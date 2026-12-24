@@ -1,0 +1,17 @@
+step,source,angle,reading,assessment_after_run,external_reward
+1,1,2,1,noise,0
+2,3,2,0,noise,0
+3,2,2,1,first,0
+4,4,0,0,first,0
+5,5,1,0,first,0
+6,6,0,1,first,0
+7,5,1,0,repeat,0
+8,5,0,1,first,0
+9,4,1,0,first,0
+10,1,1,0,noise,0
+11,2,1,1,first,0
+12,6,0,1,repeat,0
+13,3,2,1,noise,0
+14,6,0,1,repeat,0
+15,6,0,1,repeat,0
+16,6,1,1,first,0

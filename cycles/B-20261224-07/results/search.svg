@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="800" viewBox="0 0 1060 800" role="img">
+<title>Точность прогноза и переключение между приборами</title>
+<desc>Точность на скрытых положениях растёт от 50 до 96 процентов. При двух неизвестных сеть чаще переходит ко второму после получения полезных сведений о первом.</desc>
+<rect width="1060" height="800" fill="#f7fafb" rx="14"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#122f40">
+<text x="36" y="48" font-size="29" font-weight="700" text-anchor="start" fill="#122f40">Как сеть предсказывает то, чего ещё не видела</text>
+<text x="36" y="83" font-size="18" font-weight="400" text-anchor="start" fill="#122f40">Средняя точность на двух скрытых положениях каждого из четырёх устойчивых приборов</text>
+<path d="M100 419.0L692 419.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="425.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">50%</text>
+<path d="M100 361.0L692 361.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="367.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">60%</text>
+<path d="M100 303.0L692 303.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="309.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">70%</text>
+<path d="M100 245.0L692 245.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="251.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">80%</text>
+<path d="M100 187.0L692 187.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="193.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">90%</text>
+<path d="M100 129.0L692 129.0" stroke="#d2dee3" stroke-width="1"/>
+<text x="82" y="135.0" font-size="16" font-weight="400" text-anchor="end" fill="#496479">100%</text>
+<text x="100" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">0</text>
+<text x="137" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">1</text>
+<text x="174" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">2</text>
+<text x="248" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">4</text>
+<text x="322" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">6</text>
+<text x="396" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">8</text>
+<text x="544" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">12</text>
+<text x="692" y="451" font-size="15" font-weight="400" text-anchor="middle" fill="#496479">16</text>
+<text x="396" y="485" font-size="16" font-weight="400" text-anchor="middle" fill="#496479">Число доступных ходов</text>
+<polyline points="100,420.5399169921875 137,395.42333984375 174,370.7669677734375 248,323.383544921875 322,272.1768798828125 396,249.1666259765625 544,217.607177734375 692,210.06689453125" fill="none" stroke="#496479" stroke-width="2.7" stroke-dasharray="6,5"/>
+<circle cx="100" cy="420.5399169921875" r="4" fill="#496479"/>
+<circle cx="137" cy="395.42333984375" r="4" fill="#496479"/>
+<circle cx="174" cy="370.7669677734375" r="4" fill="#496479"/>
+<circle cx="248" cy="323.383544921875" r="4" fill="#496479"/>
+<circle cx="322" cy="272.1768798828125" r="4" fill="#496479"/>
+<circle cx="396" cy="249.1666259765625" r="4" fill="#496479"/>
+<circle cx="544" cy="217.607177734375" r="4" fill="#496479"/>
+<circle cx="692" cy="210.06689453125" r="4" fill="#496479"/>
+<path d="M697 210.06689453125 L728 314 L746 314" stroke="#496479" fill="none" stroke-width="1.6"/>
+<text x="756" y="320" font-size="20" font-weight="700" text-anchor="start" fill="#496479">86,02%</text>
+<text x="756" y="343" font-size="16" font-weight="400" text-anchor="start" fill="#496479">Максимум неопределённости</text>
+<polyline points="100,420.5399169921875 137,395.42333984375 174,372.6962890625 248,334.4638671875 322,299.6121826171875 396,272.8671875 544,229.784912109375 692,200.5972900390625" fill="none" stroke="#ad551d" stroke-width="2.7" />
+<circle cx="100" cy="420.5399169921875" r="4" fill="#ad551d"/>
+<circle cx="137" cy="395.42333984375" r="4" fill="#ad551d"/>
+<circle cx="174" cy="372.6962890625" r="4" fill="#ad551d"/>
+<circle cx="248" cy="334.4638671875" r="4" fill="#ad551d"/>
+<circle cx="322" cy="299.6121826171875" r="4" fill="#ad551d"/>
+<circle cx="396" cy="272.8671875" r="4" fill="#ad551d"/>
+<circle cx="544" cy="229.784912109375" r="4" fill="#ad551d"/>
+<circle cx="692" cy="200.5972900390625" r="4" fill="#ad551d"/>
+<path d="M697 200.5972900390625 L728 262 L746 262" stroke="#ad551d" fill="none" stroke-width="1.6"/>
+<text x="756" y="268" font-size="20" font-weight="700" text-anchor="start" fill="#ad551d">87,66%</text>
+<text x="756" y="291" font-size="16" font-weight="400" text-anchor="start" fill="#ad551d">Случайный выбор</text>
+<polyline points="100,420.5399169921875 137,395.42333984375 174,370.7669677734375 248,323.383544921875 322,272.1768798828125 396,248.334716796875 544,201.2344970703125 692,176.1710205078125" fill="none" stroke="#375fa8" stroke-width="2.7" />
+<circle cx="100" cy="420.5399169921875" r="4" fill="#375fa8"/>
+<circle cx="137" cy="395.42333984375" r="4" fill="#375fa8"/>
+<circle cx="174" cy="370.7669677734375" r="4" fill="#375fa8"/>
+<circle cx="248" cy="323.383544921875" r="4" fill="#375fa8"/>
+<circle cx="322" cy="272.1768798828125" r="4" fill="#375fa8"/>
+<circle cx="396" cy="248.334716796875" r="4" fill="#375fa8"/>
+<circle cx="544" cy="201.2344970703125" r="4" fill="#375fa8"/>
+<circle cx="692" cy="176.1710205078125" r="4" fill="#375fa8"/>
+<path d="M697 176.1710205078125 L728 202 L746 202" stroke="#375fa8" fill="none" stroke-width="1.6"/>
+<text x="756" y="208" font-size="20" font-weight="700" text-anchor="start" fill="#375fa8">91,87%</text>
+<text x="756" y="231" font-size="16" font-weight="400" text-anchor="start" fill="#375fa8">Равномерный обход</text>
+<polyline points="100,420.5399169921875 137,395.6888427734375 174,371.174072265625 248,322.9764404296875 322,272.1768798828125 396,245.89208984375 544,193.35791015625 692,150.6119384765625" fill="none" stroke="#00756d" stroke-width="4" />
+<circle cx="100" cy="420.5399169921875" r="4" fill="#00756d"/>
+<circle cx="137" cy="395.6888427734375" r="4" fill="#00756d"/>
+<circle cx="174" cy="371.174072265625" r="4" fill="#00756d"/>
+<circle cx="248" cy="322.9764404296875" r="4" fill="#00756d"/>
+<circle cx="322" cy="272.1768798828125" r="4" fill="#00756d"/>
+<circle cx="396" cy="245.89208984375" r="4" fill="#00756d"/>
+<circle cx="544" cy="193.35791015625" r="4" fill="#00756d"/>
+<circle cx="692" cy="150.6119384765625" r="4" fill="#00756d"/>
+<path d="M697 150.6119384765625 L728 145 L746 145" stroke="#00756d" fill="none" stroke-width="1.6"/>
+<text x="756" y="151" font-size="20" font-weight="700" text-anchor="start" fill="#00756d">96,27%</text>
+<text x="756" y="174" font-size="16" font-weight="400" text-anchor="start" fill="#00756d">Выбор сети</text>
+<path d="M36 507L1024 507" stroke="#d2dee3" stroke-width="1"/>
+<text x="36" y="550" font-size="24" font-weight="700" text-anchor="start" fill="#122f40">Когда сеть переключается на второй нерешённый вопрос</text>
+<text x="36" y="579" font-size="16" font-weight="400" text-anchor="start" fill="#122f40">Дополнительная проверка с одинаковыми частотами показаний. Всего 16 384 пары решений.</text>
+<rect x="295" y="615" width="594" height="26" rx="4" fill="#dfe9ed"/><rect x="295" y="615" width="592.767333984375" height="26" rx="4" fill="#00756d"/>
+<text x="36" y="635" font-size="17" font-weight="400" text-anchor="start" fill="#122f40">После нового знания</text>
+<text x="1003" y="636" font-size="20" font-weight="700" text-anchor="end" fill="#00756d">99,79%</text>
+<rect x="295" y="667" width="594" height="26" rx="4" fill="#dfe9ed"/><rect x="295" y="667" width="57.28271484375" height="26" rx="4" fill="#496479"/>
+<text x="36" y="687" font-size="17" font-weight="400" text-anchor="start" fill="#122f40">После повтора</text>
+<text x="1003" y="688" font-size="20" font-weight="700" text-anchor="end" fill="#496479">9,64%</text>
+<text x="36" y="738" font-size="16" font-weight="400" text-anchor="start" fill="#496479">Во всех условиях сравнивались те же 16 сетей. Когда пробелов уже не было, сеть пропустила</text>
+<text x="36" y="765" font-size="16" font-weight="400" text-anchor="start" fill="#496479">только 31 ход из 16 384. Умение сменить вопрос и умение остановиться оценивались отдельно.</text>
+</g></svg>
