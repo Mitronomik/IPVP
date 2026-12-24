@@ -1,0 +1,13 @@
+family,half,model,ordinary_accuracy,identified
+free,0,shared,1.0,shared
+free,0,split,1.0,split
+free,0,weak,1.0,weak
+free,1,shared,1.0,shared
+free,1,split,1.0,split
+free,1,weak,1.0,weak
+locked,0,shared,1.0,INSUFFICIENT_COVERAGE
+locked,0,split,1.0,INSUFFICIENT_COVERAGE
+locked,0,weak,1.0,INSUFFICIENT_COVERAGE
+locked,1,shared,1.0,INSUFFICIENT_COVERAGE
+locked,1,split,1.0,INSUFFICIENT_COVERAGE
+locked,1,weak,1.0,INSUFFICIENT_COVERAGE
