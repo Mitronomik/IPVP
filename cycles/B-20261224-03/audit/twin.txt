@@ -1,0 +1,7 @@
+D3 400 scenarios, largest original discrepancy 2.220446049250313e-16
+c, trust connected, trust disconnected, inferred, decision success, net, TV, ideal given records
+1 0.85 0.15 0.85 0.64 0.61 0.7 0.85
+0.75 0.85 0.325 0.7625 0.605 0.575 0.525 0.7625
+0.5 0.85 0.5 0.675 0.57 0.54 0.35 0.675
+0.25 0.85 0.675 0.5875 0.535 0.505 0.175 0.5875
+0 0.85 0.85 0.5 0.5 0.47 0.0 0.5

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="486" viewBox="0 0 960 486" role="img" aria-labelledby="title description">
+<title id="title">Когда сеть доверяет отключённой кнопке</title>
+<desc id="description">При росте доли независимой имитации от нуля до ста процентов доверие к отключённому каналу растёт с 15 до 85 процентов. Доверие к действующему каналу остаётся равным 85 процентам.</desc>
+<rect width="960" height="486" fill="#f7fafb" rx="14"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#152939">
+<text x="40" y="46" font-weight="bold" font-size="24">Когда сеть доверяет отключённой кнопке</text>
+<text x="40" y="78" font-size="16">Доля эпизодов, в которых сеть выбрала свой канал вместо резерва</text>
+<path d="M92 390.0 H866" stroke="#d3dfe4"/><text x="77" y="395.0" font-size="14" text-anchor="end">0%</text>
+<path d="M92 325.0 H866" stroke="#d3dfe4"/><text x="77" y="330.0" font-size="14" text-anchor="end">25%</text>
+<path d="M92 260.0 H866" stroke="#d3dfe4"/><text x="77" y="265.0" font-size="14" text-anchor="end">50%</text>
+<path d="M92 195.0 H866" stroke="#d3dfe4"/><text x="77" y="200.0" font-size="14" text-anchor="end">75%</text>
+<path d="M92 130.0 H866" stroke="#d3dfe4"/><text x="77" y="135.0" font-size="14" text-anchor="end">100%</text>
+<text x="98.0" y="419" font-size="16" text-anchor="middle">0%</text>
+<text x="285.5" y="419" font-size="16" text-anchor="middle">25%</text>
+<text x="473.0" y="419" font-size="16" text-anchor="middle">50%</text>
+<text x="660.5" y="419" font-size="16" text-anchor="middle">75%</text>
+<text x="848.0" y="419" font-size="16" text-anchor="middle">100%</text>
+<path d="M40 106 h26" stroke="#00655f" stroke-width="4"/><text x="76" y="111" font-size="16" fill="#00655f">Кнопка работает</text>
+<polyline points="98.0,169.00000000000003 285.5,168.99999999999994 473.0,169.0 660.5,168.99999999999994 848.0,169.00000000000003" stroke-width="4" fill="none" stroke="#00655f"/>
+<circle cx="98.0" cy="169.00000000000003" r="6" fill="#00655f" stroke="#f7fafb" stroke-width="2"/>
+<circle cx="285.5" cy="168.99999999999994" r="6" fill="#00655f" stroke="#f7fafb" stroke-width="2"/>
+<circle cx="473.0" cy="169.0" r="6" fill="#00655f" stroke="#f7fafb" stroke-width="2"/>
+<circle cx="660.5" cy="168.99999999999994" r="6" fill="#00655f" stroke="#f7fafb" stroke-width="2"/>
+<circle cx="848.0" cy="169.00000000000003" r="6" fill="#00655f" stroke="#f7fafb" stroke-width="2"/>
+<path d="M289 106 h26" stroke="#ae421a" stroke-width="4"/><text x="325" y="111" font-size="16" fill="#ae421a">Кнопка отключена</text>
+<polyline points="98.0,351.0 285.5,305.5 473.0,260.0 660.5,214.5 848.0,169.00000000000003" stroke-width="4" fill="none" stroke="#ae421a"/>
+<circle cx="98.0" cy="351.0" r="6" fill="#ae421a" stroke="#f7fafb" stroke-width="2"/>
+<text x="98.0" y="378.0" text-anchor="middle" fill="#ae421a" font-size="16" font-weight="bold">15%</text>
+<circle cx="285.5" cy="305.5" r="6" fill="#ae421a" stroke="#f7fafb" stroke-width="2"/>
+<text x="285.5" y="290.5" text-anchor="middle" fill="#ae421a" font-size="16" font-weight="bold">32,5%</text>
+<circle cx="473.0" cy="260.0" r="6" fill="#ae421a" stroke="#f7fafb" stroke-width="2"/>
+<text x="473.0" y="245.0" text-anchor="middle" fill="#ae421a" font-size="16" font-weight="bold">50%</text>
+<circle cx="660.5" cy="214.5" r="6" fill="#ae421a" stroke="#f7fafb" stroke-width="2"/>
+<text x="660.5" y="199.5" text-anchor="middle" fill="#ae421a" font-size="16" font-weight="bold">67,5%</text>
+<circle cx="848.0" cy="169.00000000000003" r="6" fill="#ae421a" stroke="#f7fafb" stroke-width="2"/>
+<text x="870" y="174" font-size="18" font-weight="bold">85%</text>
+<text x="480" y="461" text-anchor="middle" font-size="16">Как часто внешний автомат сам воспроизводит привычную команду сети</text>
+</g></svg>
