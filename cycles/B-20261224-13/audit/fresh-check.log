@@ -1,0 +1,1 @@
+Same initial weights, history and logits. Matched gradients on identical targets. Max error 9.46299072088208e-12
