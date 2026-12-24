@@ -1,0 +1,11 @@
+2 buy histories ['01', '10'] ideal utility 0.6156
+4 buy histories ['0011', '0101', '0110', '1001', '1010', '1100'] ideal utility 0.631088
+6 buy histories ['000111', '001011', '001101', '001110', '010011', '010101', '010110', '011001', '011010', '011100', '100011', '100101', '100110', '101001', '101010', '101100', '110001', '110010', '110100', '111000'] ideal utility 0.6391776
+1 contexts 2 strict 0
+2 contexts 4 strict 0
+3 contexts 8 strict 0
+4 contexts 16 strict 5
+5 contexts 32 strict 21
+6 contexts 64 strict 53
+hidden inputs, replay and gradients OK, maximum error 3.427311733028571e-11
+bitwise replay OK, seconds per paired batch 0.002083310399999997
