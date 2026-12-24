@@ -1,0 +1,21 @@
+x_seq_2100000 active float64 utility 0.61 abs error 0.0
+x_seq_2100000 observer float64 utility 0.61 abs error 0.0
+x_seq_2100101 active float64 utility 0.6033333333333333 abs error 0.0
+x_seq_2100101 observer float64 utility 0.6027777777777777 abs error 1.1102230246251565e-16
+x_seq_2100202 active float64 utility 0.61 abs error 0.0
+x_seq_2100202 observer float64 utility 0.61 abs error 0.0
+x_seq_2100303 active float64 utility 0.61 abs error 0.0
+x_seq_2100303 observer float64 utility 0.6048148148148148 abs error 0.0
+x_seq_2100404 active float64 utility 0.6059259259259259 abs error 1.1102230246251565e-16
+x_seq_2100404 observer float64 utility 0.61 abs error 0.0
+x_split_2200000 active float64 utility 0.61 abs error 0.0
+x_split_2200000 observer float64 utility 0.61 abs error 0.0
+x_split_2200101 active float64 utility 0.61 abs error 0.0
+x_split_2200101 observer float64 utility 0.61 abs error 0.0
+x_split_2200202 active float64 utility 0.61 abs error 0.0
+x_split_2200202 observer float64 utility 0.61 abs error 0.0
+x_split_2200303 active float64 utility 0.61 abs error 0.0
+x_split_2200303 observer float64 utility 0.61 abs error 0.0
+x_split_2200404 active float64 utility 0.61 abs error 0.0
+x_split_2200404 observer float64 utility 0.61 abs error 0.0
+X models 20 max abs error 1.1102230246251565e-16
