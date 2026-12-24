@@ -1,0 +1,23 @@
+{'D': {'count': 16, 'lower': np.float64(0.8063923194655636), 'upper': 1.0}, 'R': {'count': 16, 'lower': np.float64(0.8063923194655636), 'upper': 1.0}, 'T': {'count': 0, 'lower': 0.0, 'upper': np.float64(0.1936076805344365)}, 'joint': {'count': 0, 'lower': 0.0, 'upper': np.float64(0.1936076805344365)}, 'pass': False}
+{'AB': {'count': 0, 'lower': 0.0, 'upper': np.float64(0.1936076805344365)}, 'AC': {'count': 0, 'lower': 0.0, 'upper': np.float64(0.1936076805344365)}, 'pair': {'count': 0, 'lower': 0.0, 'upper': np.float64(0.1936076805344365)}, 'pass': False}
+results/by-law.csv identical
+results/contrasts.csv identical
+results/criteria-means.csv identical
+results/criteria.csv identical
+results/decision.json identical
+results/differences.csv identical
+results/example.csv identical
+results/individual.csv identical
+results/law-means.csv identical
+results/means.csv identical
+results/runs.csv identical
+results/timeline-means.csv identical
+results/timeline.csv identical
+link/results/by-member.csv identical
+link/results/contrasts.csv identical
+link/results/criteria.csv identical
+link/results/decision.json identical
+link/results/individual.csv identical
+link/results/means.csv identical
+link/results/pairs.csv identical
+link/results/runs.csv identical

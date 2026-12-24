@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="780" viewBox="0 0 1060 780" role="img">
+<title>Одинаковое противоречие, разные выводы. Исправление ошибочного обобщения.</title>
+<rect width="1060" height="780" fill="#fafbfc"/><g font-family="DejaVu Sans, sans-serif">
+<text x="35" y="42" font-weight="700" font-size="27" fill="#183047" text-anchor="start">Одно противоречие, два исхода</text>
+<text x="35" y="73" font-weight="400" font-size="17" fill="#475d71" text-anchor="start">Вероятность старого ответа для другого предмета того же типа. Среднее по 16 сетям.</text>
+<text x="76" y="302" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">0%</text>
+<line x1="92" y1="297" x2="752" y2="297" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="253.25" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">25%</text>
+<line x1="92" y1="248.25" x2="752" y2="248.25" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="204.5" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">50%</text>
+<line x1="92" y1="199.5" x2="752" y2="199.5" stroke="#94a8b7" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="155.75" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">75%</text>
+<line x1="92" y1="150.75" x2="752" y2="150.75" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="107" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">100%</text>
+<line x1="92" y1="102" x2="752" y2="102" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="92.0" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">до</text>
+<text x="142.76923076923077" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">факт*</text>
+<text x="193.53846153846155" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">1</text>
+<text x="244.30769230769232" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">2</text>
+<text x="295.0769230769231" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">3</text>
+<text x="345.8461538461538" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">4</text>
+<text x="396.61538461538464" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">5</text>
+<text x="447.38461538461536" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">6</text>
+<text x="498.15384615384613" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">7</text>
+<text x="548.9230769230769" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">8</text>
+<text x="599.6923076923076" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">9</text>
+<text x="650.4615384615385" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">10</text>
+<text x="701.2307692307693" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">11</text>
+<text x="752.0" y="322" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">12</text>
+<polyline points="92.0,121.4 142.8,209.7 193.5,131.7 244.3,131.3 295.1,129.1 345.8,122.7 396.6,122.4 447.4,122.3 498.2,121.8 548.9,121.1 599.7,121.3 650.5,121.0 701.2,121.4 752.0,121.3" stroke="#007468" fill="none" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="92.0" cy="121.40850455097689" r="4.3" fill="#007468"/>
+<circle cx="142.76923076923077" cy="209.7455808439663" r="4.3" fill="#007468"/>
+<circle cx="193.53846153846155" cy="131.68890375114825" r="4.3" fill="#007468"/>
+<circle cx="244.30769230769232" cy="131.34476665923057" r="4.3" fill="#007468"/>
+<circle cx="295.0769230769231" cy="129.06045654625086" r="4.3" fill="#007468"/>
+<circle cx="345.8461538461538" cy="122.65000014438283" r="4.3" fill="#007468"/>
+<circle cx="396.61538461538464" cy="122.43970760416641" r="4.3" fill="#007468"/>
+<circle cx="447.38461538461536" cy="122.26530304361131" r="4.3" fill="#007468"/>
+<circle cx="498.15384615384613" cy="121.77164092316798" r="4.3" fill="#007468"/>
+<circle cx="548.9230769230769" cy="121.06449920672458" r="4.3" fill="#007468"/>
+<circle cx="599.6923076923076" cy="121.25904622868302" r="4.3" fill="#007468"/>
+<circle cx="650.4615384615385" cy="121.04704876970982" r="4.3" fill="#007468"/>
+<circle cx="701.2307692307693" cy="121.38812151727461" r="4.3" fill="#007468"/>
+<circle cx="752.0" cy="121.25607504421805" r="4.3" fill="#007468"/>
+<text x="774" y="126.25607504421805" font-weight="700" font-size="15" fill="#007468" text-anchor="start">Разовый сбой  90,1%</text>
+<polyline points="92.0,121.4 142.8,209.7 193.5,275.5 244.3,269.2 295.1,256.9 345.8,252.7 396.6,265.8 447.4,267.3 498.2,260.9 548.9,252.5 599.7,264.1 650.5,265.6 701.2,259.7 752.0,255.6" stroke="#ad430a" fill="none" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="92.0" cy="121.40850455097689" r="4.3" fill="#ad430a"/>
+<circle cx="142.76923076923077" cy="209.7455808439663" r="4.3" fill="#ad430a"/>
+<circle cx="193.53846153846155" cy="275.5347807786684" r="4.3" fill="#ad430a"/>
+<circle cx="244.30769230769232" cy="269.1904029438383" r="4.3" fill="#ad430a"/>
+<circle cx="295.0769230769231" cy="256.9257691089133" r="4.3" fill="#ad430a"/>
+<circle cx="345.8461538461538" cy="252.74642726279308" r="4.3" fill="#ad430a"/>
+<circle cx="396.61538461538464" cy="265.824435370384" r="4.3" fill="#ad430a"/>
+<circle cx="447.38461538461536" cy="267.3072749651574" r="4.3" fill="#ad430a"/>
+<circle cx="498.15384615384613" cy="260.8696758899823" r="4.3" fill="#ad430a"/>
+<circle cx="548.9230769230769" cy="252.54864710559286" r="4.3" fill="#ad430a"/>
+<circle cx="599.6923076923076" cy="264.07030410579137" r="4.3" fill="#ad430a"/>
+<circle cx="650.4615384615385" cy="265.5895283193122" r="4.3" fill="#ad430a"/>
+<circle cx="701.2307692307693" cy="259.7366777653742" r="4.3" fill="#ad430a"/>
+<circle cx="752.0" cy="255.60446129452157" r="4.3" fill="#ad430a"/>
+<text x="774" y="260.60446129452157" font-weight="700" font-size="15" fill="#ad430a" text-anchor="start">Новое правило  21,2%</text>
+<text x="35" y="355" font-weight="400" font-size="16" fill="#475d71" text-anchor="start">* Первое показание одинаково. Далее сеть сама выбирает, что проверить на каждом ходу.</text>
+<line x1="35" y1="378" x2="1025" y2="378" stroke="#d7e1e7" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="35" y="422" font-weight="700" font-size="26" fill="#183047" text-anchor="start">Исправление лишнего обобщения</text>
+<text x="35" y="453" font-weight="400" font-size="17" fill="#475d71" text-anchor="start">Доля миров с верными прогнозами сразу для B и C после открытия приборов. 16 пар сетей.</text>
+<text x="76" y="682" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">0%</text>
+<line x1="92" y1="677" x2="752" y2="677" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="633.25" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">25%</text>
+<line x1="92" y1="628.25" x2="752" y2="628.25" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="584.5" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">50%</text>
+<line x1="92" y1="579.5" x2="752" y2="579.5" stroke="#94a8b7" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="535.75" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">75%</text>
+<line x1="92" y1="530.75" x2="752" y2="530.75" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="76" y="487" font-weight="400" font-size="14" fill="#475d71" text-anchor="end">100%</text>
+<line x1="92" y1="482" x2="752" y2="482" stroke="#ced9e1" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="92.0" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">0</text>
+<text x="174.5" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">1</text>
+<text x="257.0" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">2</text>
+<text x="339.5" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">3</text>
+<text x="422.0" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">4</text>
+<text x="504.5" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">5</text>
+<text x="587.0" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">6</text>
+<text x="669.5" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">7</text>
+<text x="752.0" y="702" font-weight="400" font-size="14" fill="#475d71" text-anchor="middle">8</text>
+<polyline points="92.0,677.0 174.5,634.7 257.0,630.5 339.5,625.3 422.0,613.9 504.5,603.5 587.0,594.6 669.5,588.5 752.0,583.9" stroke="#6542a2" fill="none" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="92.0" cy="677.0" r="4.3" fill="#6542a2"/>
+<circle cx="174.5" cy="634.7008056640625" r="4.3" fill="#6542a2"/>
+<circle cx="257.0" cy="630.53515625" r="4.3" fill="#6542a2"/>
+<circle cx="339.5" cy="625.3221435546875" r="4.3" fill="#6542a2"/>
+<circle cx="422.0" cy="613.87255859375" r="4.3" fill="#6542a2"/>
+<circle cx="504.5" cy="603.494140625" r="4.3" fill="#6542a2"/>
+<circle cx="587.0" cy="594.6153564453125" r="4.3" fill="#6542a2"/>
+<circle cx="669.5" cy="588.4501953125" r="4.3" fill="#6542a2"/>
+<circle cx="752.0" cy="583.8560791015625" r="4.3" fill="#6542a2"/>
+<text x="774" y="588.8560791015625" font-weight="700" font-size="15" fill="#6542a2" text-anchor="start">Случайный выбор  47,8%</text>
+<polyline points="92.0,677.0 174.5,578.3 257.0,583.7 339.5,581.5 422.0,561.3 504.5,551.6 587.0,551.7 669.5,551.2 752.0,543.2" stroke="#007468" fill="none" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="92.0" cy="677.0" r="4.3" fill="#007468"/>
+<circle cx="174.5" cy="578.3336181640625" r="4.3" fill="#007468"/>
+<circle cx="257.0" cy="583.7132568359375" r="4.3" fill="#007468"/>
+<circle cx="339.5" cy="581.4757080078125" r="4.3" fill="#007468"/>
+<circle cx="422.0" cy="561.266357421875" r="4.3" fill="#007468"/>
+<circle cx="504.5" cy="551.649658203125" r="4.3" fill="#007468"/>
+<circle cx="587.0" cy="551.7210693359375" r="4.3" fill="#007468"/>
+<circle cx="669.5" cy="551.173583984375" r="4.3" fill="#007468"/>
+<circle cx="752.0" cy="543.1517333984375" r="4.3" fill="#007468"/>
+<text x="774" y="548.1517333984375" font-weight="700" font-size="15" fill="#007468" text-anchor="start">Выбор сети  68,6%</text>
+<polyline points="92.0,677.0 174.5,677.0 257.0,677.0 339.5,677.0 422.0,677.0 504.5,677.0 587.0,677.0 669.5,677.0 752.0,677.0" stroke="#ad430a" fill="none" stroke-width="3.6" stroke-linejoin="round"/>
+<circle cx="92.0" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="174.5" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="257.0" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="339.5" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="422.0" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="504.5" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="587.0" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="669.5" cy="677.0" r="4.3" fill="#ad430a"/>
+<circle cx="752.0" cy="677.0" r="4.3" fill="#ad430a"/>
+<text x="774" y="682.0" font-weight="700" font-size="15" fill="#ad430a" text-anchor="start">Приборы закрыты  0,0%</text>
+<text x="35" y="744" font-weight="400" font-size="16" fill="#475d71" text-anchor="start">0 означает конец предыдущей серии. Ходы 1–8 проходят с теми же весами и накопленной памятью.</text>
+</g></svg>
