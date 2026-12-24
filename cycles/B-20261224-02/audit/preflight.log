@@ -1,0 +1,9 @@
+D 0 [0.5  0.47 0.47 0.47 0.47 0.47 0.5 ]
+D 1 [0.61       0.51666667 0.51666667 0.51666667 0.51666667 0.51666667
+ 0.5       ]
+D 2 [0.61       0.56333333 0.56333333 0.56333333 0.56333333 0.56333333
+ 0.5       ]
+D 3 [0.61 0.61 0.61 0.61 0.61 0.61 0.5 ]
+train, oracle / repeat / change / fixed 0 1 2 / skip [0.5825 0.505  0.505  0.505  0.505  0.505  0.5   ]
+seq loss, replay and null checks OK, max directional error 1.5151250046252507e-11
+split loss, replay and null checks OK, max directional error 1.2766456294888151e-11
