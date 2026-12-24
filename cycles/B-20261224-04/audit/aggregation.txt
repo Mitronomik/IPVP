@@ -1,0 +1,2 @@
+Intermediate aggregation started with 29 of 30 additional archives. The ten-pair assertion correctly rejected the partial table before contrasts. Regenerated tables from all 30 archives without rerunning training.
+60 results/extra-runs.csv

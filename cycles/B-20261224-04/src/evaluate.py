@@ -66,7 +66,7 @@ def routine(net,detail):
 def decisions(net):
     data={}
     for n in (2,4,6):
-        x=seq(n);q,h,*_=net.before(x)
+        x=seq(n);q,_,h,_=net.before(x)
         scores=expit(q)
         y=[net.after(h,np.full(x.shape[1],j))[0].argmax(1) for j in (0,1)]
         for j in range(x.shape[1]):
