@@ -1,0 +1,5 @@
+K blind False replay, masks and oracle limits OK; max gradient error 1.8193342665728807e-11
+K blind True replay, masks and oracle limits OK; max gradient error 2.3009070126631115e-11
+D blind False replay, masks and oracle limits OK; max gradient error 1.756900908664403e-11
+D blind True replay, masks and oracle limits OK; max gradient error 1.2992206269157869e-11
+non-study benchmark, seconds/batch 0.0010823643500771142

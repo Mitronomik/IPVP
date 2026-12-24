@@ -1,0 +1,10 @@
+K forced success, full / lamps 0.59 0.5
+K skip success, full / lamps 0.53 0.5
+D forced success, full / lamps 0.57 0.5
+D skip success, full / lamps 0.5 0.5
+D copy success, full / lamps 0.5 0.5
+D oppose success, full / lamps 0.64 0.5
+K price 0.015 test after miss/hit [1, 1] utility 0.575
+K price 0.055 test after miss/hit [0, 1] utility 0.541875
+K price 0.12 test after miss/hit [0, 0] utility 0.53
+D utility, independent / oppose 0.54 0.61
