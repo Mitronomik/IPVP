@@ -1,0 +1,1 @@
+{'joint': {'count': 16, 'n': 16, 'low': np.float64(0.8063923194655637), 'high': 1.0}, 'gain': {'n': 16, 'mean': np.float64(0.3908052064664622), 'low': np.float64(0.384163533963534), 'high': np.float64(0.39744687896939046), 'minimum': np.float64(0.3695073235685752), 'maximum': np.float64(0.41551246537396114)}, 'passed': True}

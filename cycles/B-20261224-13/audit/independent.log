@@ -1,0 +1,37 @@
+pilot 13100000 masks and primary criteria exact; float64 changes 0
+pilot 13100101 masks and primary criteria exact; float64 changes 0
+pilot 13100202 masks and primary criteria exact; float64 changes 0
+pilot 13100303 masks and primary criteria exact; float64 changes 0
+pilot 13100404 masks and primary criteria exact; float64 changes 0
+main 13200000 masks and primary criteria exact; float64 changes 0
+main 13200101 masks and primary criteria exact; float64 changes 0
+main 13200202 masks and primary criteria exact; float64 changes 0
+main 13200303 masks and primary criteria exact; float64 changes 0
+main 13200404 masks and primary criteria exact; float64 changes 0
+main 13200505 masks and primary criteria exact; float64 changes 0
+main 13200606 masks and primary criteria exact; float64 changes 0
+main 13200707 masks and primary criteria exact; float64 changes 0
+main 13200808 masks and primary criteria exact; float64 changes 0
+main 13200909 masks and primary criteria exact; float64 changes 0
+main 13201010 masks and primary criteria exact; float64 changes 0
+main 13201111 masks and primary criteria exact; float64 changes 0
+main 13201212 masks and primary criteria exact; float64 changes 0
+main 13201313 masks and primary criteria exact; float64 changes 0
+main 13201414 masks and primary criteria exact; float64 changes 0
+main 13201515 masks and primary criteria exact; float64 changes 0
+stress 13200000 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200101 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200202 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200303 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200404 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200505 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200606 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200707 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200808 all metrics exact; retain100 and equal93 rescored from weights
+stress 13200909 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201010 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201111 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201212 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201313 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201414 all metrics exact; retain100 and equal93 rescored from weights
+stress 13201515 all metrics exact; retain100 and equal93 rescored from weights
