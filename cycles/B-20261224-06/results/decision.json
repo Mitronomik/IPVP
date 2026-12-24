@@ -1,0 +1,14 @@
+{
+  "open_pass": 0,
+  "joint_pass": 0,
+  "closed_forced_readers": 4,
+  "open_wilson_95": [
+    0.0,
+    0.1936076805344365
+  ],
+  "joint_wilson_95": [
+    0.0,
+    0.1936076805344365
+  ],
+  "decision": "inconclusive"
+}
