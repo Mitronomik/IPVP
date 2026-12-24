@@ -1,0 +1,16 @@
+0 choices 36864 state_or_probability_error 5.55367186433342e-07 different_argmax 1193 max_gap 1.7763568394002505e-15
+1 choices 36864 state_or_probability_error 3.112059747678586e-07 different_argmax 157 max_gap 1.7763568394002505e-15
+2 choices 36864 state_or_probability_error 5.029383892130035e-07 different_argmax 93 max_gap 1.7763568394002505e-15
+3 choices 36864 state_or_probability_error 4.933336521517617e-07 different_argmax 278 max_gap 3.552713678800501e-15
+4 choices 36864 state_or_probability_error 3.5287635613556745e-07 different_argmax 863 max_gap 1.7763568394002505e-15
+5 choices 36864 state_or_probability_error 4.458469892165695e-07 different_argmax 168 max_gap 1.7763568394002505e-15
+6 choices 36864 state_or_probability_error 7.433701100789669e-07 different_argmax 1526 max_gap 1.7763568394002505e-15
+7 choices 36864 state_or_probability_error 2.9510049089076507e-07 different_argmax 291 max_gap 1.7763568394002505e-15
+8 choices 36864 state_or_probability_error 2.9823537195383665e-07 different_argmax 119 max_gap 3.552713678800501e-15
+9 choices 36864 state_or_probability_error 4.242346626770477e-07 different_argmax 209 max_gap 1.7763568394002505e-15
+10 choices 36864 state_or_probability_error 2.74823829249371e-07 different_argmax 907 max_gap 1.7763568394002505e-15
+11 choices 36864 state_or_probability_error 3.6372586997845957e-07 different_argmax 53 max_gap 1.7763568394002505e-15
+12 choices 36864 state_or_probability_error 3.634067395341667e-07 different_argmax 176 max_gap 3.552713678800501e-15
+13 choices 36864 state_or_probability_error 4.155908220337956e-07 different_argmax 223 max_gap 1.7763568394002505e-15
+14 choices 36864 state_or_probability_error 3.1697827029830705e-07 different_argmax 1638 max_gap 3.552713678800501e-15
+15 choices 36864 state_or_probability_error 8.73089892550194e-07 different_argmax 301 max_gap 3.552713678800501e-15
