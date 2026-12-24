@@ -1,0 +1,11 @@
+{
+  "task": "b0",
+  "index": 3,
+  "role": "replay",
+  "seed": 41812,
+  "world": 40824,
+  "steps": 2400,
+  "batch": 256,
+  "seconds": 7.506395587999577,
+  "status": "complete"
+}

@@ -1,0 +1,11 @@
+{
+  "task": "b5",
+  "index": 1,
+  "role": "active",
+  "seed": 120483,
+  "world": 120494,
+  "steps": 2400,
+  "batch": 256,
+  "seconds": 6.313517679000142,
+  "status": "complete"
+}
