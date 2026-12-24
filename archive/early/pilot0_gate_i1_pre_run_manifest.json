@@ -1,0 +1,39 @@
+{
+  "gate": "I1",
+  "status": "pre-run additive amendment for independent local confirmation",
+  "primary_object": "common-Sandbox passive/recurrent predictive parity-memory twin; full predictive support + finite recurrence cut profile",
+  "new_scalar": false,
+  "dib_enabled": false,
+  "death_completion": "operational dagger quenches internal state to 000; frozen modelling assumption, not a D_K theorem",
+  "expected_predictive_supports": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "horizons": [
+    1,
+    2,
+    4
+  ],
+  "viability_horizons": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "expected_recurrence": {
+    "passive": "0-bit constant binary probe in both directions on all 3 cuts",
+    "recurrent": "1-bit identity binary probe in both directions on all 3 cuts"
+  },
+  "files_sha256": {
+    "README_GATE_I1.md": "65ee52bb33c5a24bdbfcba2c747cf7890951a96697655bed766e0f28f57f3e38",
+    "preregistration/Pilot-0 — Amendment I1.md": "d00baec2947cb7647fa59bf137c80835d8fd59a59e24ffa1f181ae0d1b0063fc",
+    "pilot-0/code/gate_i1_exact.py": "731371ab441deb311df6aec43132bfe3490d3739d71d2a0dfe60fc977586898d",
+    "pilot-0/code/test_gate_i1.py": "325f5a39735752e09f21ef9cefc8d38d39f2dcb48ab5b98c06a7a2c9abe8ab9c",
+    "pilot-0/code/run_gate_i1.py": "68eb86a1ad3b5221bc635eaef21cd2c5a482cdae03f8ef8354d59f14818325aa"
+  }
+}

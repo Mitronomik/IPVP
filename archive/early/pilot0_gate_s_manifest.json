@@ -1,0 +1,48 @@
+{
+  "artifact": "IPVP Pilot-0 Gate S additive patch",
+  "date": "2026-08-27",
+  "source_sha256": {
+    "ИПВП — рабочая гипотеза проекта v1.5.md": "4984f66e1b24017b46eda2544a5bb05168d1abd0364f6184ff209445cc510316",
+    "Sandbox-M0 — формальный пререгистрационный контракт Pilot-0.md": "0783e48339423a721e6bdab15311d7029ef7141e1371cd940273c364201e7127"
+  },
+  "status": {
+    "Gate S": "RESOLVED",
+    "v1.5 modelness carrier": "REJECTED_AS_GENERAL_CARRIER",
+    "controlled predictive morph": "SURVIVES_EXACT_TOY_AND_CONFIRMATORY_S1",
+    "DIB": "BLOCKED_PENDING_CARRIER_CANONICALIZATION"
+  },
+  "files": [
+    {
+      "path": "README_GATE_S.md",
+      "sha256": "553074234db5e176a5c0c587524c950ab808147e0224f5cdd93fa380fb250b02"
+    },
+    {
+      "path": "pilot-0/code/gate_s_exact.py",
+      "sha256": "c2182fc3c15a0c8ed7d1fef3f28b5fe9b87222685f5f3adb91b19f7f6d2e9d15"
+    },
+    {
+      "path": "pilot-0/code/gate_s_s1_confirmatory.py",
+      "sha256": "f83667b8c0cfb145b1f6eb72bff131697b9aa10846f518a4f23348204dfd38e7"
+    },
+    {
+      "path": "pilot-0/code/run_gate_s.py",
+      "sha256": "07de44180e0ae31f6b8cec16207906f394a997704b353371caf1dce39fd22c29"
+    },
+    {
+      "path": "pilot-0/code/test_gate_s.py",
+      "sha256": "c7b88a8113aeb7a16e1174609b835fc1aff921b21d48234b65235968950b18bc"
+    },
+    {
+      "path": "pilot-0/code/test_gate_s_s1.py",
+      "sha256": "cd17192646fc563a0bdef4143cb551ddff0eacb03ff4b3dcf328a301a9dd4108"
+    },
+    {
+      "path": "pilot-0/results/Pilot-0 — Gate S Formal Analysis.md",
+      "sha256": "08d6fa29379e7db7412b23620ab0ddcbb6e6706b7fe29bc80c54b22713518f61"
+    },
+    {
+      "path": "pilot-0/results/pilot0_gate_s_results.json",
+      "sha256": "d2415da43a13acade7e42cea264b7d858cca58ff56cb62dffd9083f651dacd41"
+    }
+  ]
+}

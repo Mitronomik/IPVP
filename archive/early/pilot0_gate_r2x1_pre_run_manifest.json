@@ -1,0 +1,26 @@
+{
+  "artifact": "Pilot-0 R2X1 pre-run patch",
+  "expected_base_tag": "pilot0-rfh-v1",
+  "files": {
+    "README_GATE_R2X1.md": {
+      "sha256": "a9006ea330f33623e2bc8fc26684b5d56a7223fb2cfdac1b5b0f62a7ccc6e5a1",
+      "bytes": 537
+    },
+    "preregistration/Pilot-0 — Amendment R2X1.md": {
+      "sha256": "a794a798e1b2fc21cd80ef70547b98b1d565298f78c36d27ecb904404679a03c",
+      "bytes": 5380
+    },
+    "pilot-0/code/gate_r2x1_exact.py": {
+      "sha256": "53ff9dd2d7cfa1395c98e7f42aa94b0c264758643f0e4174f65c56244782e7b3",
+      "bytes": 12934
+    },
+    "pilot-0/code/test_gate_r2x1.py": {
+      "sha256": "11a6cf57ee0a0f61a242b8def26804f9f736e9b0104578f0d37d30ac099e8378",
+      "bytes": 2263
+    },
+    "pilot-0/code/run_gate_r2x1.py": {
+      "sha256": "160a6d9dc46b587194e1a4a7825a7a2cee30689a7dfa30ec5a1c320be4d33bd2",
+      "bytes": 1254
+    }
+  }
+}

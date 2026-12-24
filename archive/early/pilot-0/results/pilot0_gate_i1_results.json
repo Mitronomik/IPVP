@@ -1,0 +1,567 @@
+{
+  "status": "PASS",
+  "checks": {
+    "definition": {
+      "status": "first integrated finite positive/negative controller pair in Sandbox-M0",
+      "new_scalar": false,
+      "dib_enabled": false,
+      "cstar_used_as_modelness_carrier": false,
+      "physical_internal_component_order": [
+        "Z1",
+        "Z2",
+        "Z3"
+      ],
+      "memory_code": "parity(Z)=previous accessible observation Y_{t-1} after one-step burn-in",
+      "native_policy": "same fixed posterior-matching policy for both twins; reads parity(Z) and current Y",
+      "death_quench": "on operational dagger, internal state resets to 000 and remains physically quenched"
+    },
+    "kernel_rows_stochastic_exact": {
+      "passive": true,
+      "recurrent": true
+    },
+    "trajectory_equivalence": {
+      "full_single_time_state_distributions_equal_t0_to_t32_exact": true,
+      "external_marginals_equal_t0_to_t32_exact": true,
+      "parity_external_marginals_equal_t0_to_t32_exact": true,
+      "q_eval_equal_exact": true
+    },
+    "causal_death": {
+      "passive_DK_equals_all_dagger_internal_states": true,
+      "recurrent_DK_equals_all_dagger_internal_states": true,
+      "DK_equal_exact": true,
+      "DK_size": 8
+    },
+    "native_viability": {
+      "horizons": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "full_statewise_profiles_equal_exact": true
+    },
+    "native_policy_physically_reads_memory_exact": true,
+    "controlled_prediction": {
+      "1": {
+        "predictive_joint_equal_exact": true,
+        "passive_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "recurrent_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "J_passive_bits": 0.046365583547395374,
+        "J_recurrent_bits": 0.046365583547395374,
+        "expected_full_three_bit_support": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "pass": true
+      },
+      "2": {
+        "predictive_joint_equal_exact": true,
+        "passive_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "recurrent_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "J_passive_bits": 0.04636558354739504,
+        "J_recurrent_bits": 0.04636558354739504,
+        "expected_full_three_bit_support": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "pass": true
+      },
+      "4": {
+        "predictive_joint_equal_exact": true,
+        "passive_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "recurrent_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "J_passive_bits": 0.04636558354740621,
+        "J_recurrent_bits": 0.04636558354740621,
+        "expected_full_three_bit_support": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "pass": true
+      }
+    },
+    "recurrence_probe": {
+      "passive": {
+        "z1|z2z3": {
+          "forward_source_target": [
+            0,
+            2
+          ],
+          "reverse_source_target": [
+            1,
+            0
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reciprocal_exact": false
+        },
+        "z2|z1z3": {
+          "forward_source_target": [
+            1,
+            0
+          ],
+          "reverse_source_target": [
+            2,
+            1
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reciprocal_exact": false
+        },
+        "z3|z1z2": {
+          "forward_source_target": [
+            2,
+            1
+          ],
+          "reverse_source_target": [
+            0,
+            2
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ],
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 2,
+                  "fraction": "1/2"
+                }
+              ]
+            ],
+            "rows_differ_exact": false,
+            "capacity_bits_if_identity_or_constant": 0.0
+          },
+          "reciprocal_exact": false
+        }
+      },
+      "recurrent": {
+        "z1|z2z3": {
+          "forward_source_target": [
+            0,
+            2
+          ],
+          "reverse_source_target": [
+            1,
+            0
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reciprocal_exact": true
+        },
+        "z2|z1z3": {
+          "forward_source_target": [
+            1,
+            0
+          ],
+          "reverse_source_target": [
+            2,
+            1
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reciprocal_exact": true
+        },
+        "z3|z1z2": {
+          "forward_source_target": [
+            2,
+            1
+          ],
+          "reverse_source_target": [
+            0,
+            2
+          ],
+          "forward": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reverse": {
+            "rows": [
+              [
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                },
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                }
+              ],
+              [
+                {
+                  "numerator": 0,
+                  "denominator": 1,
+                  "fraction": "0"
+                },
+                {
+                  "numerator": 1,
+                  "denominator": 1,
+                  "fraction": "1"
+                }
+              ]
+            ],
+            "rows_differ_exact": true,
+            "capacity_bits_if_identity_or_constant": 1.0
+          },
+          "reciprocal_exact": true
+        }
+      },
+      "passive_all_cuts_nonreciprocal_exact": true,
+      "passive_all_binary_probe_capacities_zero": true,
+      "recurrent_all_cuts_reciprocal_exact": true,
+      "recurrent_all_binary_probe_capacities_one_bit": true
+    },
+    "interpretation": "The passive and recurrent twins have identical one-time physical-state distributions, external trajectories, q_eval, native viability, native policy readout, controlled predictive joints, and the same three-bit minimal predictive support. They differ only in the internal state-transition mechanism: fresh parity recoding versus a strongly-connected deterministic linear recurrence. Thus Pilot-I1 supplies the first common-Sandbox positive/negative pair with prediction and recurrence evaluated together, without introducing a new consciousness scalar."
+  }
+}

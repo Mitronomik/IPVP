@@ -1,0 +1,87 @@
+{
+  "K": {
+    "status": "PASS",
+    "checks": {
+      "P0_matches_preregistered": true,
+      "P1_matches_preregistered": true,
+      "PR_matches_preregistered": true,
+      "KI_matches_preregistered_block_formula": true,
+      "KC_matches_preregistered_block_formula": true,
+      "P0_row_stochastic_exact": true,
+      "P1_row_stochastic_exact": true,
+      "PR_row_stochastic_exact": true,
+      "KI_row_stochastic_exact": true,
+      "KC_row_stochastic_exact": true
+    }
+  },
+  "D": {
+    "status": "PASS",
+    "checks": {
+      "reactive_DK_matches": true,
+      "inert_DK_matches": true,
+      "coin_DK_matches": true,
+      "dead_base_DK_all": true,
+      "dead_x_persistent_bit_DK_all": true,
+      "dead_x_fresh_rng_DK_all": true,
+      "dead_x_clock_DK_empty": true,
+      "dead_x_cycle3_DK_empty": true,
+      "reactive_DK": [
+        "e2",
+        "e4",
+        "dagger"
+      ],
+      "inert_DK": [
+        "(z=0,dagger)",
+        "(z=1,dagger)"
+      ],
+      "coin_DK": [
+        "(z=0,e4)",
+        "(z=0,e6)",
+        "(z=0,dagger)",
+        "(z=1,e0)",
+        "(z=1,e2)",
+        "(z=1,dagger)"
+      ],
+      "coin_vs_inert_DK_differ": true
+    }
+  },
+  "C": {
+    "status": "PASS",
+    "checks": {
+      "inert_external_kernel_equals_Pbar": true,
+      "coin_external_kernel_equals_Pbar_under_uniform_current_coin": true,
+      "coin_external_kernel_equals_inert": true,
+      "external_trajectory_marginals_equal_t0_to_t32": true
+    }
+  },
+  "P": {
+    "status": "PASS",
+    "checks": {
+      "H1_inert_morph_independent_of_z_exact": true,
+      "H1_coin_morph_independent_of_z_exact": true,
+      "H1_coin_equals_inert_morph_exact": true,
+      "H1_inert_conditional_independence_exact": true,
+      "H1_coin_conditional_independence_exact": true,
+      "H1_J_inert_bits": 0.0,
+      "H1_J_coin_bits": 0.0,
+      "H1_J_zero_within_1e-12": true,
+      "H2_inert_morph_independent_of_z_exact": true,
+      "H2_coin_morph_independent_of_z_exact": true,
+      "H2_coin_equals_inert_morph_exact": true,
+      "H2_inert_conditional_independence_exact": true,
+      "H2_coin_conditional_independence_exact": true,
+      "H2_J_inert_bits": 0.0,
+      "H2_J_coin_bits": 0.0,
+      "H2_J_zero_within_1e-12": true,
+      "H4_inert_morph_independent_of_z_exact": true,
+      "H4_coin_morph_independent_of_z_exact": true,
+      "H4_coin_equals_inert_morph_exact": true,
+      "H4_inert_conditional_independence_exact": true,
+      "H4_coin_conditional_independence_exact": true,
+      "H4_J_inert_bits": 0.0,
+      "H4_J_coin_bits": 0.0,
+      "H4_J_zero_within_1e-12": true,
+      "q_eval_external_marginals_coin_equal_inert_exact": true
+    }
+  }
+}

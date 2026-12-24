@@ -1,0 +1,461 @@
+{
+  "status": "PASS",
+  "checks": {
+    "definition": {
+      "minimal_predictive_support": "full inclusion-minimal family Q such that F is exactly conditionally independent of Z\\Q given Q and current accessible interface C; nontrivial supports additionally require F not independent of Q given C",
+      "prior_art_status": "This is a conditional Markov-boundary / minimal predictive-sufficiency construction, not a novelty claim. The full family is retained.",
+      "support_internal_graph": "exact one-step causal-dependency graph restricted to the same physical support; structural diagnostic only, not E_probe and not a consciousness scalar"
+    },
+    "passive_shift": {
+      "name": "passive_shift",
+      "predictive_support_family": {
+        "n_bits": 2,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": false
+        }
+      ],
+      "any_minimal_predictive_support_strongly_connected": false,
+      "all_minimal_predictive_supports_strongly_connected": false
+    },
+    "independent_lfsr": {
+      "name": "independent_lfsr",
+      "predictive_support_family": {
+        "n_bits": 4,
+        "sufficient_subsets": [
+          [],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          []
+        ],
+        "predictive_supports": [],
+        "whole_predictive_nontrivial_exact": false
+      },
+      "support_internal_dependency_profiles": [],
+      "any_minimal_predictive_support_strongly_connected": false,
+      "all_minimal_predictive_supports_strongly_connected": false
+    },
+    "weak_bridge_frankenstein": {
+      "name": "weak_bridge_frankenstein_eps_1_64",
+      "predictive_support_family": {
+        "n_bits": 6,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": false
+        }
+      ],
+      "any_minimal_predictive_support_strongly_connected": false,
+      "all_minimal_predictive_supports_strongly_connected": false
+    },
+    "integrated_recurrent_predictor": {
+      "name": "integrated_recurrent_predictor",
+      "predictive_support_family": {
+        "n_bits": 2,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": true
+        }
+      ],
+      "any_minimal_predictive_support_strongly_connected": true,
+      "all_minimal_predictive_supports_strongly_connected": true
+    },
+    "expected_pattern": {
+      "passive_shift_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_lfsr_supports": [],
+      "weak_bridge_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "integrated_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "passive_support_strongly_connected": false,
+      "weak_support_strongly_connected": false,
+      "integrated_support_strongly_connected": true,
+      "weak_support_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "integrated_support_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "observed_pattern": {
+      "passive_shift_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "independent_lfsr_supports": [],
+      "weak_bridge_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "integrated_supports": [
+        [
+          0,
+          1
+        ]
+      ],
+      "passive_support_strongly_connected": false,
+      "weak_support_strongly_connected": false,
+      "integrated_support_strongly_connected": true,
+      "weak_support_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "integrated_support_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "pattern_matches_preregistration": true,
+    "weak_bridge_eps_family_support_internal_graph": {
+      "0": {
+        "support": [
+          0,
+          1
+        ],
+        "direct_internal_dependency_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "strongly_connected_internal_dependency_graph": false
+      },
+      "1/256": {
+        "support": [
+          0,
+          1
+        ],
+        "direct_internal_dependency_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "strongly_connected_internal_dependency_graph": false
+      },
+      "1/64": {
+        "support": [
+          0,
+          1
+        ],
+        "direct_internal_dependency_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "strongly_connected_internal_dependency_graph": false
+      },
+      "1/16": {
+        "support": [
+          0,
+          1
+        ],
+        "direct_internal_dependency_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "strongly_connected_internal_dependency_graph": false
+      },
+      "1/4": {
+        "support": [
+          0,
+          1
+        ],
+        "direct_internal_dependency_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "strongly_connected_internal_dependency_graph": false
+      }
+    },
+    "weak_bridge_support_graph_stable_without_threshold": true,
+    "interpretation": "X3 showed that arbitrarily weak reciprocal bridges defeat a binary all-cut connectivity gate. X4 localizes the controlled predictive content first. In the weak-bridge Frankenstein system the unique minimal predictive support is still the two-bit history tape; all LFSR bits are predictively redundant given that tape and the current interface. The causal dependency graph internal to that same support is one-way, not strongly connected. The integrated predictor has the same two-bit minimal predictive support but reciprocal internal direct dependencies. This rejects the X3 weak-bridge false positive without choosing an epsilon threshold. It does not solve subject boundaries, does not replace E_probe/E_cap, and may fail under redundant or non-unique Markov boundaries; those are mandatory next adversarial controls."
+  }
+}

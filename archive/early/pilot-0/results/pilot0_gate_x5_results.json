@@ -1,0 +1,493 @@
+{
+  "status": "EXPOSED",
+  "checks": {
+    "definition": {
+      "primary_object": "full inclusion-minimal predictive-support family from X4",
+      "new_scalar": false,
+      "selection_rule": "none; no support may be chosen post hoc",
+      "prior_art_status": "Multiple Markov boundaries under deterministic/information-equivalent variables are established prior art; X5 is an adversarial application."
+    },
+    "component_order": [
+      "R1",
+      "R2",
+      "P1",
+      "P2"
+    ],
+    "current_redundancy_constraint": "R1=P1=Y1 and R2=P2=Y0 exactly",
+    "expected_predictive_supports": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "observed_predictive_supports": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "support_family_matches_exact": true,
+    "two_passive_redundant_copies": {
+      "name": "two_passive_redundant_copies",
+      "predictive_support_family": {
+        "n_bits": 4,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            0,
+            3
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            1,
+            2
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            2,
+            3
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              2,
+              3
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": false
+        }
+      ],
+      "support_recurrence_map": {
+        "(0, 1)": false,
+        "(0, 3)": false,
+        "(1, 2)": false,
+        "(2, 3)": false
+      },
+      "any_support_recurrent": false,
+      "all_supports_recurrent": false,
+      "n_recurrent_supports": 0
+    },
+    "one_recurrent_one_passive_redundant_copy": {
+      "name": "one_recurrent_one_passive_redundant_copy",
+      "predictive_support_family": {
+        "n_bits": 4,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": true
+        },
+        {
+          "support": [
+            0,
+            3
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            1,
+            2
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            2,
+            3
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              2,
+              3
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": false
+        }
+      ],
+      "support_recurrence_map": {
+        "(0, 1)": true,
+        "(0, 3)": false,
+        "(1, 2)": false,
+        "(2, 3)": false
+      },
+      "any_support_recurrent": true,
+      "all_supports_recurrent": false,
+      "n_recurrent_supports": 1
+    },
+    "two_recurrent_redundant_copies": {
+      "name": "two_recurrent_redundant_copies",
+      "predictive_support_family": {
+        "n_bits": 4,
+        "sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ],
+        "minimal_sufficient_subsets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "predictive_supports": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "whole_predictive_nontrivial_exact": true
+      },
+      "support_internal_dependency_profiles": [
+        {
+          "support": [
+            0,
+            1
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": true
+        },
+        {
+          "support": [
+            0,
+            3
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            1,
+            2
+          ],
+          "direct_internal_dependency_edges": [],
+          "strongly_connected_internal_dependency_graph": false
+        },
+        {
+          "support": [
+            2,
+            3
+          ],
+          "direct_internal_dependency_edges": [
+            [
+              2,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "strongly_connected_internal_dependency_graph": true
+        }
+      ],
+      "support_recurrence_map": {
+        "(0, 1)": true,
+        "(0, 3)": false,
+        "(1, 2)": false,
+        "(2, 3)": true
+      },
+      "any_support_recurrent": true,
+      "all_supports_recurrent": false,
+      "n_recurrent_supports": 2
+    },
+    "selection_dependence_hybrid_exact": true,
+    "double_natural_copy_modules_both_recurrent_exact": true,
+    "double_mixed_minimal_supports_nonrecurrent_exact": true,
+    "ALL_support_rule_rejects_two_recurrent_copy_system": true,
+    "ANY_support_rule_same_for_hybrid_and_double": true,
+    "interpretation": "X4 correctly preserves the full minimal predictive-support family, but X5 shows that non-unique information-equivalent supports make a support-level recurrence verdict selection-dependent. Choosing the recurrent support in the hybrid system is post-hoc selection. Requiring every minimal support to be recurrent is also not representation-neutral: with two independently recurrent redundant copies, mixed information-equivalent supports remain non-recurrent. Therefore neither ANY nor ALL is preregistered as a subject criterion. The full family/profile must be retained and interpretation must return to physically grounded factorization/equivalence structure."
+  }
+}

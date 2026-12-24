@@ -1,0 +1,885 @@
+{
+  "gate_R": "PASS",
+  "gate_F": "PASS",
+  "inert_history_control": "PASS",
+  "checks": {
+    "gate_R": {
+      "ff_X_to_Y_channel": [
+        [
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          },
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          }
+        ],
+        [
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          },
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          }
+        ]
+      ],
+      "ff_Y_to_X_channel": [
+        [
+          {
+            "num": 1,
+            "den": 2,
+            "str": "1/2"
+          },
+          {
+            "num": 1,
+            "den": 2,
+            "str": "1/2"
+          }
+        ],
+        [
+          {
+            "num": 1,
+            "den": 2,
+            "str": "1/2"
+          },
+          {
+            "num": 1,
+            "den": 2,
+            "str": "1/2"
+          }
+        ]
+      ],
+      "reciprocal_X_to_Y_channel": [
+        [
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          },
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          }
+        ],
+        [
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          },
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          }
+        ]
+      ],
+      "reciprocal_Y_to_X_channel": [
+        [
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          },
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          }
+        ],
+        [
+          {
+            "num": 0,
+            "den": 1,
+            "str": "0"
+          },
+          {
+            "num": 1,
+            "den": 1,
+            "str": "1"
+          }
+        ]
+      ],
+      "ff_C_X_to_Y_bits_exact": {
+        "num": 1,
+        "den": 1,
+        "str": "1"
+      },
+      "ff_C_Y_to_X_bits_exact": {
+        "num": 0,
+        "den": 1,
+        "str": "0"
+      },
+      "ff_E_probe_bits_exact": {
+        "num": 0,
+        "den": 1,
+        "str": "0"
+      },
+      "reciprocal_C_X_to_Y_bits_exact": {
+        "num": 1,
+        "den": 1,
+        "str": "1"
+      },
+      "reciprocal_C_Y_to_X_bits_exact": {
+        "num": 1,
+        "den": 1,
+        "str": "1"
+      },
+      "reciprocal_E_probe_bits_exact": {
+        "num": 1,
+        "den": 1,
+        "str": "1"
+      }
+    },
+    "gate_F": {
+      "uniform_16_state_ensemble_exact": true,
+      "all_micro_intervention_budgets_valid": true,
+      "all_channel_rows_stochastic_exact": true,
+      "all_capacity_solvers_converged_within_tolerance": true,
+      "capacity_tolerance_bits": 1e-10,
+      "profiles": {
+        "pi1": {
+          "T1": {
+            "A_to_B": {
+              "source_bits": [
+                0
+              ],
+              "target_bits": [
+                1,
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ]
+              ],
+              "codebook_size": 3,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 8,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.9999999999417923,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 33,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.49999999997089617,
+                0.49999999997089617
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                1,
+                2,
+                3
+              ],
+              "target_bits": [
+                0
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 7,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 2,
+              "capacity_total_bits": 0.9999999999272404,
+              "capacity_rate_bits_per_step": 0.9999999999272404,
+              "ba_gap_bits": 7.275957614183426e-11,
+              "ba_iterations": 35,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                1.455191522730806e-11,
+                1.455191522730806e-11,
+                1.455191522730806e-11,
+                1.455191522730806e-11,
+                1.455191522730806e-11,
+                0.4999999999636202,
+                0.4999999999636202
+              ]
+            },
+            "E_probe_bits_per_step": 0.9999999999272404
+          },
+          "T2": {
+            "A_to_B": {
+              "source_bits": [
+                0
+              ],
+              "target_bits": [
+                1,
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ]
+              ],
+              "codebook_size": 3,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 16,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.49999999997089617,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 33,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.49999999997089617,
+                0.49999999997089617
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                1,
+                2,
+                3
+              ],
+              "target_bits": [
+                0
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 7,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 4,
+              "capacity_total_bits": 0.9999999999126885,
+              "capacity_rate_bits_per_step": 0.49999999995634425,
+              "ba_gap_bits": 8.731149137020111e-11,
+              "ba_iterations": 33,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                0.24999999997817213,
+                0.24999999997817213,
+                0.24999999997817213,
+                0.24999999997817213
+              ]
+            },
+            "E_probe_bits_per_step": 0.49999999995634425
+          },
+          "T4": {
+            "A_to_B": {
+              "source_bits": [
+                0
+              ],
+              "target_bits": [
+                1,
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ]
+              ],
+              "codebook_size": 3,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 16,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.24999999998544808,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 33,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.49999999997089617,
+                0.49999999997089617
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                1,
+                2,
+                3
+              ],
+              "target_bits": [
+                0
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 7,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 16,
+              "capacity_total_bits": 0.9999999999223899,
+              "capacity_rate_bits_per_step": 0.24999999998059746,
+              "ba_gap_bits": 7.761036258102649e-11,
+              "ba_iterations": 31,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                7.761021454526652e-11,
+                0.16666666665373162,
+                0.16666666665373162,
+                0.16666666665373162,
+                0.16666666665373162,
+                0.16666666665373162,
+                0.16666666665373162
+              ]
+            },
+            "E_probe_bits_per_step": 0.24999999998059746
+          }
+        },
+        "pi2": {
+          "T1": {
+            "A_to_B": {
+              "source_bits": [
+                0,
+                1
+              ],
+              "target_bits": [
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 4,
+              "capacity_total_bits": 0.9999999999126885,
+              "capacity_rate_bits_per_step": 0.9999999999126885,
+              "ba_gap_bits": 8.731149137020111e-11,
+              "ba_iterations": 34,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                0.49999999995634425,
+                0.49999999995634425
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                2,
+                3
+              ],
+              "target_bits": [
+                0,
+                1
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 4,
+              "capacity_total_bits": 0.9999999999126885,
+              "capacity_rate_bits_per_step": 0.9999999999126885,
+              "ba_gap_bits": 8.731149137020111e-11,
+              "ba_iterations": 34,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                2.9103830454192605e-11,
+                0.49999999995634425,
+                0.49999999995634425
+              ]
+            },
+            "E_probe_bits_per_step": 0.9999999999126885
+          },
+          "T2": {
+            "A_to_B": {
+              "source_bits": [
+                0,
+                1
+              ],
+              "target_bits": [
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 8,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.49999999997089617,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 32,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                2,
+                3
+              ],
+              "target_bits": [
+                0,
+                1
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 8,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.49999999997089617,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 32,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808
+              ]
+            },
+            "E_probe_bits_per_step": 0.49999999997089617
+          },
+          "T4": {
+            "A_to_B": {
+              "source_bits": [
+                0,
+                1
+              ],
+              "target_bits": [
+                2,
+                3
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  0,
+                  0
+                ],
+                [
+                  "set",
+                  0,
+                  1
+                ],
+                [
+                  "set",
+                  1,
+                  0
+                ],
+                [
+                  "set",
+                  1,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 16,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.24999999998544808,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 32,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808
+              ]
+            },
+            "B_to_A": {
+              "source_bits": [
+                2,
+                3
+              ],
+              "target_bits": [
+                0,
+                1
+              ],
+              "codebook": [
+                [
+                  "baseline",
+                  null,
+                  null
+                ],
+                [
+                  "set",
+                  2,
+                  0
+                ],
+                [
+                  "set",
+                  2,
+                  1
+                ],
+                [
+                  "set",
+                  3,
+                  0
+                ],
+                [
+                  "set",
+                  3,
+                  1
+                ]
+              ],
+              "codebook_size": 5,
+              "micro_budget_ok": true,
+              "channel_rows_stochastic_exact": true,
+              "output_alphabet_size": 16,
+              "capacity_total_bits": 0.9999999999417923,
+              "capacity_rate_bits_per_step": 0.24999999998544808,
+              "ba_gap_bits": 5.820766091346741e-11,
+              "ba_iterations": 32,
+              "ba_converged": true,
+              "ba_input_distribution": [
+                5.8207660910079275e-11,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808,
+                0.24999999998544808
+              ]
+            },
+            "E_probe_bits_per_step": 0.24999999998544808
+          }
+        }
+      }
+    },
+    "inert_history_control": {
+      "J_tape_bits": 0.001634755365178077,
+      "J_tape_positive": true,
+      "recurrence": {
+        "C_to_T_channel": [
+          [
+            {
+              "num": 1,
+              "den": 1,
+              "str": "1"
+            },
+            {
+              "num": 0,
+              "den": 1,
+              "str": "0"
+            }
+          ],
+          [
+            {
+              "num": 0,
+              "den": 1,
+              "str": "0"
+            },
+            {
+              "num": 1,
+              "den": 1,
+              "str": "1"
+            }
+          ]
+        ],
+        "T_to_C_channel": [
+          [
+            {
+              "num": 1,
+              "den": 2,
+              "str": "1/2"
+            },
+            {
+              "num": 1,
+              "den": 2,
+              "str": "1/2"
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2,
+              "str": "1/2"
+            },
+            {
+              "num": 1,
+              "den": 2,
+              "str": "1/2"
+            }
+          ]
+        ],
+        "C_to_T_capacity_bits_exact": {
+          "num": 1,
+          "den": 1,
+          "str": "1"
+        },
+        "T_to_C_capacity_bits_exact": {
+          "num": 0,
+          "den": 1,
+          "str": "0"
+        },
+        "E_probe_bits_exact": {
+          "num": 0,
+          "den": 1,
+          "str": "0"
+        }
+      },
+      "E_probe_zero_exact": true,
+      "separation_predictive_but_not_reciprocal": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_CONDITIONAL_ON_PHYSICAL_INTERVENTION_ANCHOR",
+  "checks": {
+    "same_physics_under_coordinate_relabeling": {
+      "single_latch_intervention_conjugacy_exact": true,
+      "post_intervention_full_closed_loop_rows_conjugate_exact": true
+    },
+    "intervention_family_identifiability": {
+      "physical_single_z_latch_family_size": 6,
+      "transported_physical_family_in_q_size": 6,
+      "coordinate_q_harddo_family_size": 6,
+      "transported_physical_family_equals_coordinate_q_family": false,
+      "family_overlap_count": 0,
+      "zero_overlap_exact": true,
+      "transported_physical_forms": {
+        "do_z0=b": "q'=(q0 xor q1 xor b, b, q2)",
+        "do_z1=b": "q'=(q0 xor q2 xor b, q1, b)",
+        "do_z2=b": "q'=(q1 xor q2 xor b, q1, q2)"
+      },
+      "q0_coordinate_witness": {
+        "coordinate_intervention": "do(q0=0) holding q1,q2 fixed",
+        "matches_any_transported_single_z_latch_overwrite": false,
+        "physical_z_form": "z2 := z0 xor z1 (state-dependent), z0,z1 unchanged"
+      }
+    },
+    "interpretation": {
+      "F2_basis_attack_is_blocked_if_Xi_phys_is_fixed_to_actual_latches": true,
+      "q_coordinates_are_not_new_physical_components_under_same_Xi_phys": true,
+      "does_not_solve_anchor_problem": true,
+      "anchor_remains": "choice/derivation of physical components and admissible local interventions Xi_diag",
+      "does_not_make_recurrence_coordinate_invariant_without_anchor": true,
+      "new_scalar_added": false,
+      "novelty_claim": "none; intervention-based causal identifiability is prior art"
+    }
+  }
+}

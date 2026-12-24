@@ -1,0 +1,20 @@
+{
+  "gate": "X6",
+  "status": "pre-run additive amendment",
+  "primary_object": "full inclusion-minimal predictive-support family; XOR synergy is control only",
+  "thresholds": "none for exact conditional independence/support enumeration; MI diagnostics have exact theoretical values 0,0,1",
+  "frozen_joint": "X1,X2,N iid fair; C=0; F=X1 XOR X2",
+  "expected_predictive_supports": [
+    [
+      0,
+      1
+    ]
+  ],
+  "files_sha256": {
+    "README_GATE_X6.md": "6271dcb6846989491849cc8a7457a02928c0894efd9fba41036ac5dd1d89cdf7",
+    "preregistration/Pilot-0 — Amendment X6.md": "270d80053445f140d50198af9734e043f70cd9ce700869d0a30734ff353e7a3b",
+    "pilot-0/code/gate_x6_exact.py": "4739a0c2d24450c0fca63e22f1adc6e07b7695ece0a1196e60132de5e69b649d",
+    "pilot-0/code/test_gate_x6.py": "025ed70db03db2a95f3ba642dbd320f9162967b11dc3a3dd5db43092a3d98c9c",
+    "pilot-0/code/run_gate_x6.py": "3c2a1f98cb049f9b40c988de844f4cdb92486b96147dd4c958d2f481952a36ec"
+  }
+}

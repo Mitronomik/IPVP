@@ -1,0 +1,46 @@
+{
+  "bell_number_B4": 15,
+  "cover_refinement_pairs": 24,
+  "dib_enabled": false,
+  "evaluable_factorizations": 14,
+  "expected_pass_to_fail_under_coarsening": 0,
+  "expected_status": "EXPOSED",
+  "files_sha256": {
+    "README_GATE_MG1.md": "a05ebdbfbdadb3f03d2582932250cf96f2d22baa25c33eb3ffaff4b8a60716b9",
+    "pilot-0/code/gate_mg1_exact.py": "11c2a8b475113f6711b319704fb156eea5cbd834b756d273244a673a163ba90b",
+    "pilot-0/code/run_gate_mg1.py": "5b3810164920da6500a2b4604cceea93b73b21f928a721721fdd27ee0218108e",
+    "pilot-0/code/test_gate_mg1.py": "3437c6b8d3d2b07dbd5807bb024009bf0efb2138036231cbcd5d67921f85b9d9",
+    "preregistration/Pilot-0 \u2014 Amendment MG1.md": "17c4b3e79557a893ef7cc78c661dc6905643607fd04a8c89cd0d82d468bc588c"
+  },
+  "gate": "MG1",
+  "granularity_selection_rule": false,
+  "hidden_sink_expected_by_block_count": {
+    "2_blocks": [
+      4,
+      3
+    ],
+    "3_blocks": [
+      0,
+      6
+    ],
+    "4_blocks": [
+      0,
+      1
+    ]
+  },
+  "hidden_sink_expected_fail_to_pass_cover_flips": 10,
+  "hidden_sink_expected_pass_fail": [
+    4,
+    10
+  ],
+  "interpretation": "binary all-cut PASS is upward-monotone under physical coarsening because coarsening deletes tested cuts; preserve full multigranular profile and do not select a passing coarse scale",
+  "new_scalar": false,
+  "parent_expected_tag": "pilot0-f3-v1",
+  "primary_object": "complete multigranular recurrence profile over all physical set partitions of four Boolean latches; one-block top is NA",
+  "robust_ring_expected_pass_fail": [
+    14,
+    0
+  ],
+  "status": "pre-run additive amendment for independent local replication",
+  "strict_refinement_pairs": 31
+}

@@ -1,0 +1,1764 @@
+{
+  "status": "EXPOSED",
+  "checks": {
+    "eps_confirmatory": {
+      "numerator": 1,
+      "denominator": 64,
+      "fraction": "1/64"
+    },
+    "predictive_joint_is_exact_X1_product": true,
+    "predictive_nontrivial_exact": true,
+    "J_product_bits_display": 0.0018856290470706362,
+    "LFSR_irrelevant_given_history_current_exact": true,
+    "disconnected_eps0_probe_irreducible": false,
+    "weak_bridge_probe_profile": {
+      "eps": {
+        "numerator": 1,
+        "denominator": 64,
+        "fraction": "1/64"
+      },
+      "horizons": [
+        1,
+        2,
+        4
+      ],
+      "n_cuts": 31,
+      "cuts": [
+        {
+          "A_bits": [
+            0
+          ],
+          "B_bits": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1
+          ],
+          "B_bits": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2
+          ],
+          "B_bits": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            3
+          ],
+          "B_bits": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            4
+          ],
+          "B_bits": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            5
+          ],
+          "B_bits": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2
+          ],
+          "B_bits": [
+            3,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": false,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": null,
+              "B_to_A_witness_bits": [
+                3,
+                2
+              ],
+              "reciprocal_exact": false
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            3
+          ],
+          "B_bits": [
+            2,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            4
+          ],
+          "B_bits": [
+            2,
+            3,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            5
+          ],
+          "B_bits": [
+            2,
+            3,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            3
+          ],
+          "B_bits": [
+            1,
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            4
+          ],
+          "B_bits": [
+            1,
+            3,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            5
+          ],
+          "B_bits": [
+            1,
+            3,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            3,
+            4
+          ],
+          "B_bits": [
+            1,
+            2,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            3,
+            5
+          ],
+          "B_bits": [
+            1,
+            2,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            4,
+            5
+          ],
+          "B_bits": [
+            1,
+            2,
+            3
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "B_bits": [
+            4,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": false,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": null,
+              "B_to_A_witness_bits": [
+                4,
+                3
+              ],
+              "reciprocal_exact": false
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                4,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                4,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "B_bits": [
+            3,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                4,
+                3
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "B_bits": [
+            3,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                5,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                2,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "B_bits": [
+            2,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "B_bits": [
+            2,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "B_bits": [
+            2,
+            3
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "B_bits": [
+            1,
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "B_bits": [
+            1,
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            4,
+            5
+          ],
+          "B_bits": [
+            1,
+            3
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            3,
+            4,
+            5
+          ],
+          "B_bits": [
+            1,
+            2
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "B_bits": [
+            5
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": false,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": null,
+              "B_to_A_witness_bits": [
+                5,
+                4
+              ],
+              "reciprocal_exact": false
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                5,
+                3
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                5
+              ],
+              "B_to_A_witness_bits": [
+                5,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "B_bits": [
+            4
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                5,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                4,
+                3
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                2,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                4,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                4
+              ],
+              "B_to_A_witness_bits": [
+                4,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            2,
+            4,
+            5
+          ],
+          "B_bits": [
+            3
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                4,
+                3
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                4,
+                3
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                3
+              ],
+              "B_to_A_witness_bits": [
+                3,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "B_bits": [
+            2
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                1,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                2
+              ],
+              "B_to_A_witness_bits": [
+                2,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        },
+        {
+          "A_bits": [
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "B_bits": [
+            1
+          ],
+          "by_horizon": {
+            "1": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                2
+              ],
+              "reciprocal_exact": true
+            },
+            "2": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            },
+            "4": {
+              "A_to_B_positive_exact": true,
+              "B_to_A_positive_exact": true,
+              "A_to_B_witness_bits": [
+                0,
+                1
+              ],
+              "B_to_A_witness_bits": [
+                1,
+                0
+              ],
+              "reciprocal_exact": true
+            }
+          },
+          "reciprocal_at_some_preregistered_horizon": true
+        }
+      ],
+      "probe_irreducible_all_cuts": true
+    },
+    "weak_bridge_probe_irreducible_all_cuts": true,
+    "separating_cut_TV": {
+      "tape_to_lfsr_TV_exact": {
+        "numerator": 1,
+        "denominator": 64,
+        "fraction": "1/64"
+      },
+      "lfsr_to_tape_TV_exact": {
+        "numerator": 1,
+        "denominator": 64,
+        "fraction": "1/64"
+      }
+    },
+    "separating_cut_TV_equals_eps_exact": true,
+    "exact_TV_family": {
+      "1/4": {
+        "tape_to_lfsr_TV_exact": {
+          "numerator": 1,
+          "denominator": 4,
+          "fraction": "1/4"
+        },
+        "lfsr_to_tape_TV_exact": {
+          "numerator": 1,
+          "denominator": 4,
+          "fraction": "1/4"
+        }
+      },
+      "1/16": {
+        "tape_to_lfsr_TV_exact": {
+          "numerator": 1,
+          "denominator": 16,
+          "fraction": "1/16"
+        },
+        "lfsr_to_tape_TV_exact": {
+          "numerator": 1,
+          "denominator": 16,
+          "fraction": "1/16"
+        }
+      },
+      "1/64": {
+        "tape_to_lfsr_TV_exact": {
+          "numerator": 1,
+          "denominator": 64,
+          "fraction": "1/64"
+        },
+        "lfsr_to_tape_TV_exact": {
+          "numerator": 1,
+          "denominator": 64,
+          "fraction": "1/64"
+        }
+      },
+      "1/256": {
+        "tape_to_lfsr_TV_exact": {
+          "numerator": 1,
+          "denominator": 256,
+          "fraction": "1/256"
+        },
+        "lfsr_to_tape_TV_exact": {
+          "numerator": 1,
+          "denominator": 256,
+          "fraction": "1/256"
+        }
+      }
+    },
+    "exact_TV_identity_holds_on_family": true,
+    "X2_same_block_decision_at_eps0": false,
+    "X2_same_block_decision_at_eps_confirmatory": true,
+    "interpretation": "X2's binary zero/nonzero all-cut criterion is exposed as a structural instability. The controlled predictive joint is held exactly fixed at the X1 Frankenstein product. At eps=0 the tape|LFSR product is rejected. At eps=1/64, every cut has exact reciprocal positive-capacity witnesses, so X2 admits the same declared block even though the direct bridge row distance across the original fault line is only eps in each direction. Because that distance is exactly eps for the bridge family, no binary capacity>0 rule can represent fault-line strength without an additional graded structural object. This does not establish where a subject boundary should lie and does not license a post-hoc epsilon threshold."
+  }
+}

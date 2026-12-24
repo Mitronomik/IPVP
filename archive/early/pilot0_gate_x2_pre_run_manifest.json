@@ -1,0 +1,10 @@
+{
+  "status": "pre-run additive manifest",
+  "files": {
+    "README_GATE_X2.md": "d21aae20ed4e859ad64500b009e265f38891d1b0b6d3250f6ee4a5b9cee9c322",
+    "preregistration/Pilot-0 — Amendment X2.md": "ccbfad2e6094ed849300a858e67d052703f891fd3d7ff1efa4b4748ee8251038",
+    "pilot-0/code/gate_x2_exact.py": "14ebec95cf4aa09eb33494008461daf0f3eeb89e8114bec10dd9285cb8983ccd",
+    "pilot-0/code/test_gate_x2.py": "6c1994be3e69a5cba80a1b8eee5d261b8cac5ee2633c6582d8ebf54f73e306ac",
+    "pilot-0/code/run_gate_x2.py": "055ed834e06bee5de1d1f6f2ad414a71e8296a61d9e4acd60ff7995cd01bf2b7"
+  }
+}

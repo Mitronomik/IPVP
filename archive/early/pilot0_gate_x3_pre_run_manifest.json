@@ -1,0 +1,17 @@
+{
+  "gate": "X3",
+  "status": "pre-run additive amendment",
+  "confirmatory_epsilon": "1/64",
+  "horizons": [
+    1,
+    2,
+    4
+  ],
+  "files_sha256": {
+    "README_GATE_X3.md": "8197b40ab1650d0eb96e569fc9df57882533e70c69e0e53eebcb590b56b9280f",
+    "preregistration/Pilot-0 — Amendment X3.md": "705df6f73785b0c53294f0790bf60aad5241ec206799aafc497822fc8e9afefb",
+    "pilot-0/code/gate_x3_exact.py": "ba422aa4ac15d7b4ff4a4e45b1b6d42e7986f0ca33505a334704ee9667610a12",
+    "pilot-0/code/test_gate_x3.py": "cff73d95a645b008a5e75dbc8bdbe16af2a7598fd77adde3da475b31e78c02a4",
+    "pilot-0/code/run_gate_x3.py": "4c8e9c94702c799d716beffb2b76d1d6bcbe1cda92d25086724f61b7f574953c"
+  }
+}

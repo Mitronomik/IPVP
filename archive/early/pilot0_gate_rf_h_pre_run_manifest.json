@@ -1,0 +1,30 @@
+{
+  "artifact": "Pilot-0 Gate R/F + inert-history pre-run patch",
+  "files": [
+    {
+      "path": "README_GATE_RF_H.md",
+      "sha256": "add847af273676b5aeb9a66ce1861de6bf07f27102f8944616ed4de0498a3352",
+      "bytes": 935
+    },
+    {
+      "path": "pilot-0/code/gate_rf_h_exact.py",
+      "sha256": "be7d98db287667643c5ab99fe0bdf3f94397800cc07325f494dd02d854bd3601",
+      "bytes": 15196
+    },
+    {
+      "path": "pilot-0/code/run_gate_rf_h.py",
+      "sha256": "1e045ab613586ee798fb9536bd97aaa602ffb65d543869d0bb2aed96a8874c6a",
+      "bytes": 1736
+    },
+    {
+      "path": "pilot-0/code/test_gate_rf_h.py",
+      "sha256": "6a6a0a29b1b7c09d35deecc2ff52a9f5c6a5b4e4ff55f6696e3e7fc2bbacc8a9",
+      "bytes": 1677
+    },
+    {
+      "path": "preregistration/Pilot-0 — Amendment RFH1.md",
+      "sha256": "646f345e414dfb40594e91cf1f83dc6ed0971151b35298c7d4b4ad4d99385479",
+      "bytes": 6130
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "artifact": "Pilot-1 B3 pre-run patch",
+  "files": [
+    {
+      "path": "README_PILOT1_B3.md",
+      "sha256": "79213a30af0aa63761976f16942e862d19e178ec6290bb7d375d24cee0135748"
+    },
+    {
+      "path": "pilot-1/code/pilot1_b3.py",
+      "sha256": "b2050d6d1271c7cae12c81dd425c1ffcba646b7b3a2d02df0744f9383d9eff64"
+    },
+    {
+      "path": "pilot-1/code/run_b3.py",
+      "sha256": "b4f8b1b3a7aed3bdfe95153c6c1fa732f8dfbd81c3c672408f39417bbfdc154a"
+    },
+    {
+      "path": "pilot-1/code/test_b3.py",
+      "sha256": "634ec44636dd30e30fb2921a24e224c7763c6654ac280950ed09b24f1e973f8a"
+    },
+    {
+      "path": "preregistration/Pilot-1 \u2014 B3 Temporal Recurrence Profile.md",
+      "sha256": "95d8f367f8cb779fc81f9e8426bca601358bd3e72ef8abe914636200932df881"
+    }
+  ]
+}

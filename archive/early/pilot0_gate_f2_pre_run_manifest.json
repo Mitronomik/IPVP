@@ -1,0 +1,48 @@
+{
+  "gate": "F2",
+  "status": "pre-run additive amendment for independent local replication",
+  "parent_expected_tag": "pilot0-i1-v1",
+  "primary_object": "invertible GF(2) state-coordinate transform of the same I1 recurrent controller; predictive-support and recurrence factorization sensitivity",
+  "new_scalar": false,
+  "dib_enabled": false,
+  "expected_status": "EXPOSED",
+  "transform_T": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "expected_original_predictive_supports": [
+    [
+      0,
+      1,
+      2
+    ]
+  ],
+  "expected_transformed_predictive_supports": [
+    [
+      0
+    ]
+  ],
+  "expected_original_all_cut_recurrence": "reciprocal / strongly connected in original z-bit basis",
+  "expected_transformed_separating_cut": "q0|q1q2 has one-way q0->mask influence and zero reverse influence; E_probe=0",
+  "interpretation": "I1 positive integrated-recurrence verdict is coordinate/factorization dependent unless physical components and local interventions are externally anchored",
+  "files_sha256": {
+    "README_GATE_F2.md": "8e2d02d9f3aab49ac7fb6cd3f27242775022327c78b834e26ab39ce2a68bb381",
+    "preregistration/Pilot-0 — Amendment F2.md": "ca01df7bb1917ff860a16be61098c1ef31d72ffe8fe78dd2e2fd97f581f13f1c",
+    "pilot-0/code/gate_f2_exact.py": "cfe9af23864872a4aa0c8cf70dcf37b722a171cc8e956cde4c8d22a87eaafb22",
+    "pilot-0/code/test_gate_f2.py": "ae4e851f4c002b95e4ce0eb7b5cb827a44ee44baacfacc5f30222fe9d743d70a",
+    "pilot-0/code/run_gate_f2.py": "5b9836405326dd0d15802da715236ca25ea0b119a145ff5858be720bbff08af5"
+  }
+}

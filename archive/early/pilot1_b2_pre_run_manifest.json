@@ -1,0 +1,44 @@
+{
+  "artifact": "Pilot-1 B2 Anchored Predictive Dynamics pre-run snapshot",
+  "status": "pre-run",
+  "created_date": "2026-08-27",
+  "files": [
+    {
+      "path": "README_PILOT1_B2.md",
+      "sha256": "e2907a72d10ac15467acf7438c9e0fce48c4d3c05f2d53447dce99df2357c23c",
+      "bytes": 541
+    },
+    {
+      "path": "pilot-1/code/pilot1_b2.py",
+      "sha256": "4cc830577eed4de723ed05d124cba7da9fb9a55e5d719def5420142c076b8ad7",
+      "bytes": 9592
+    },
+    {
+      "path": "pilot-1/code/run_b2.py",
+      "sha256": "935b3346115fa492d753810bf52275fe124e2aa0bba66b948532a21834b99882",
+      "bytes": 232
+    },
+    {
+      "path": "pilot-1/code/test_b2.py",
+      "sha256": "8d254b690aebbbf8f13111ee404e37c721b165e1e1e6c5d383f657ca6ea42041",
+      "bytes": 1879
+    },
+    {
+      "path": "preregistration/Pilot-1 — B2 Anchored Predictive Dynamics.md",
+      "sha256": "73f46cba7d39588d0f6e3d4724403501cb2ba8a4528cdd52eb60bf4486ee2e02",
+      "bytes": 6447
+    }
+  ],
+  "dependencies": [
+    {
+      "path": "pilot-1/code/pilot1_b1.py",
+      "sha256": "1466ff7f7fa816c118691eea3c789907f3c7259098930df80df1dad5fd08f42e",
+      "note": "Frozen B1 implementation imported by B2."
+    }
+  ],
+  "notes": [
+    "No B2 results file is included.",
+    "B2 reuses B1 model/data seeds and physical intervention anchor without retuning.",
+    "Status uses preregistered seed-envelope separation; full physical-probe profiles are retained."
+  ]
+}

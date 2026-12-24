@@ -1,0 +1,64 @@
+{
+  "artifact": "Pilot-1 B1 Predictive Architecture Benchmark pre-run snapshot",
+  "status": "pre-run",
+  "created_date": "2026-08-27",
+  "files": [
+    {
+      "path": "README_PILOT1_B1.md",
+      "sha256": "345f520ee1af98d67809b7f1252187266ab71fb4cf9e56b496f35af50a96240c",
+      "bytes": 772
+    },
+    {
+      "path": "pilot-1/code/__pycache__/pilot1_b1.cpython-313.pyc",
+      "sha256": "d6562a1c38bb6171ed8c77f105346244ea1dbb585448aa8d29549cd90959846b",
+      "bytes": 40528
+    },
+    {
+      "path": "pilot-1/code/__pycache__/test_b1.cpython-313.pyc",
+      "sha256": "f844649194f6ae58d88132e0756e2f4888ba2b2dff5bcc4ab2bd2ae020c7ce75",
+      "bytes": 3736
+    },
+    {
+      "path": "pilot-1/code/pilot1_b1.py",
+      "sha256": "1466ff7f7fa816c118691eea3c789907f3c7259098930df80df1dad5fd08f42e",
+      "bytes": 23712
+    },
+    {
+      "path": "pilot-1/code/run_b1.py",
+      "sha256": "4aa64c08e6bae6dd4310caf4cada7dc57c0fcf3451d951f7664c87e72f32f933",
+      "bytes": 232
+    },
+    {
+      "path": "pilot-1/code/test_b1.py",
+      "sha256": "b6cbfc268d17f60da92705d53b0264a0483304633a49567bd077c46cca519262",
+      "bytes": 1448
+    },
+    {
+      "path": "preregistration/Pilot-1 — B1 Predictive Architecture Benchmark.md",
+      "sha256": "55eccffabf68785ea734c8a3f8509f0200a7add0b0ca4b2e5ad04975a1298ad5",
+      "bytes": 9468
+    },
+    {
+      "path": "requirements-pilot1.txt",
+      "sha256": "bee975b6faf92262da37bd06fb3a748055cfa46b219449612babaf3c4da2e6d7",
+      "bytes": 22
+    }
+  ],
+  "reference_documents": [
+    {
+      "filename": "ИПВП — рабочая гипотеза проекта v1.5.md",
+      "sha256": "4984f66e1b24017b46eda2544a5bb05168d1abd0364f6184ff209445cc510316",
+      "bytes": 43869
+    },
+    {
+      "filename": "Sandbox-M0 — формальный пререгистрационный контракт Pilot-0.md",
+      "sha256": "0783e48339423a721e6bdab15311d7029ef7141e1371cd940273c364201e7127",
+      "bytes": 34890
+    }
+  ],
+  "notes": [
+    "No Pilot-1 results file is included in this pre-run patch.",
+    "Pilot-0 remains frozen.",
+    "PyTorch floating results are evaluated by preregistered rank separation, not bitwise decimal identity."
+  ]
+}

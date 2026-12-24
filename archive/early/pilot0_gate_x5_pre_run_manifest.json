@@ -1,0 +1,39 @@
+{
+  "gate": "X5",
+  "status": "pre-run additive amendment",
+  "required_baseline_tag": "pilot0-x4-v1",
+  "primary_object": "full family of inclusion-minimal predictive supports under exact deterministic redundancy",
+  "thresholds": "none",
+  "expected_status": "EXPOSED",
+  "expected_predictive_supports": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "forbidden_posthoc_rules": [
+    "select recurrent support",
+    "ANY recurrent support as subject criterion",
+    "ALL recurrent supports as subject criterion",
+    "cardinality tie-break added after run"
+  ],
+  "files_sha256": {
+    "README_GATE_X5.md": "41e9c76004c64131091cdafbb99fdf8d1b03b1e2087d8da2a9b2f0eb7c4cce7b",
+    "preregistration/Pilot-0 — Amendment X5.md": "686ee73d37df558e8e9459a1e1993557a2b0ad57b9b7ab2117215c972146b8e2",
+    "pilot-0/code/gate_x5_exact.py": "bb8a0b2e3933bdb5b79440aa6bf32b4bbe3332e746c9fba4b6eee8cccd106e8a",
+    "pilot-0/code/test_gate_x5.py": "5f6671052135dcc838d4318d4428f3d6b6e2e08db2f5b0dfe3a0751a627082f6",
+    "pilot-0/code/run_gate_x5.py": "9b3e0f3353f8d926a04df9aab04b1494873574a66183d7c1a1ba3e4df3c8e3f9"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "gate": "A1",
+  "type": "confirmatory intervention-anchor gate",
+  "expected_parent_tag": "pilot0-f2-v1",
+  "expected_parent_commit": "bbd0186",
+  "preregistered_status": "PASS_CONDITIONAL_ON_PHYSICAL_INTERVENTION_ANCHOR",
+  "exact_comparisons": true,
+  "monte_carlo": false,
+  "files_sha256": {
+    "README_GATE_A1.md": "0208618697f09f172947867dadee7ec26f2e40725c4f1cbd34e4e8c2379a41be",
+    "preregistration/Pilot-0 — Amendment A1.md": "c6587a682c300c9aa11c018af8c61353c76418f84c80d00c696b67b7bd56cf29",
+    "pilot-0/code/gate_a1_exact.py": "b156612121f3f2159044528c2ab2ca36fb09b5289064b4c9c65fbabf226ef085",
+    "pilot-0/code/test_gate_a1.py": "53954daee7565f3626a01b37a00946fc0e4899f6efe9ccb4fe48c4f0953fdd50",
+    "pilot-0/code/run_gate_a1.py": "d0ef39b42758c27762aa3223a56dc36cb2b284d2abe82dacf2de1e3cdd8fcded"
+  }
+}

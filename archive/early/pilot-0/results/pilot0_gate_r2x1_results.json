@@ -1,0 +1,429 @@
+{
+  "gate_R2X1": "PASS",
+  "checks": {
+    "identity_reset_recurrence": {
+      "identity": {
+        "X_to_Y_channel": [
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ]
+        ],
+        "Y_to_X_channel": [
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ]
+        ],
+        "C_X_to_Y_bits_exact": {
+          "num": 0,
+          "den": 1
+        },
+        "C_Y_to_X_bits_exact": {
+          "num": 0,
+          "den": 1
+        },
+        "E_probe_bits_exact": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "reset": {
+        "X_to_Y_channel": [
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ]
+        ],
+        "Y_to_X_channel": [
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 1
+            }
+          ]
+        ],
+        "C_X_to_Y_bits_exact": {
+          "num": 0,
+          "den": 1
+        },
+        "C_Y_to_X_bits_exact": {
+          "num": 0,
+          "den": 1
+        },
+        "E_probe_bits_exact": {
+          "num": 0,
+          "den": 1
+        }
+      }
+    },
+    "identity_reset_prediction": {
+      "identity_conditional_independence_exact": true,
+      "identity_J_bits": 0.0,
+      "reset_conditional_independence_exact": true,
+      "reset_J_bits": 0.0
+    },
+    "history_shift": {
+      "joint_normalized_exact": true,
+      "predictive_dependence_exact": true,
+      "witness_P_Y3eq1_given_H00_Y2eq0": {
+        "num": 23,
+        "den": 56
+      },
+      "witness_P_Y3eq1_given_H11_Y2eq0": {
+        "num": 19,
+        "den": 40
+      },
+      "witness_differs_exact": true,
+      "J_shift_bits": 0.0018856290470706293,
+      "recurrence": {
+        "H1_to_H2_channel": [
+          [
+            {
+              "num": 1,
+              "den": 1
+            },
+            {
+              "num": 0,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 1
+            }
+          ]
+        ],
+        "H2_to_H1_channel": [
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ]
+        ],
+        "C_H1_to_H2_bits_exact": {
+          "num": 1,
+          "den": 1
+        },
+        "C_H2_to_H1_bits_exact": {
+          "num": 0,
+          "den": 1
+        },
+        "E_probe_bits_exact": {
+          "num": 0,
+          "den": 1
+        }
+      },
+      "predictive_but_not_reciprocal": true
+    },
+    "lfsr": {
+      "primitive_cycle_structure_exact": true,
+      "zero_state_period": 1,
+      "nonzero_periods": [
+        15
+      ],
+      "external_conditional_independence_exact": true,
+      "J_external_bits": 0.0,
+      "recurrence": {
+        "pi1": {
+          "A_bits": [
+            0
+          ],
+          "B_bits": [
+            1,
+            2,
+            3
+          ]
+        },
+        "A_to_B_channel": [
+          [
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            },
+            {
+              "num": 1,
+              "den": 8
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 4
+            }
+          ],
+          [
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 1,
+              "den": 4
+            },
+            {
+              "num": 0,
+              "den": 1
+            }
+          ]
+        ],
+        "B_to_A_channel": [
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 1
+            },
+            {
+              "num": 0,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 0,
+              "den": 1
+            },
+            {
+              "num": 1,
+              "den": 1
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ],
+          [
+            {
+              "num": 1,
+              "den": 2
+            },
+            {
+              "num": 1,
+              "den": 2
+            }
+          ]
+        ],
+        "A_baseline_redundant_mixture_exact": true,
+        "C_A_to_B_bits_exact": {
+          "num": 1,
+          "den": 1
+        },
+        "C_B_to_A_bits_exact": {
+          "num": 1,
+          "den": 1
+        },
+        "E_probe_T1_bits_exact": {
+          "num": 1,
+          "den": 1
+        }
+      },
+      "reciprocal_but_not_external_predictive": true
+    }
+  }
+}

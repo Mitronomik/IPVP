@@ -1,0 +1,227 @@
+{
+  "status": "EXPOSED",
+  "checks": {
+    "transform": {
+      "T": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "T_inv": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "A_original": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "b_original": [
+        0,
+        0,
+        1
+      ],
+      "A_transformed": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "b_transformed": [
+        1,
+        0,
+        0
+      ],
+      "invertible_and_similarity_algebra_exact": true,
+      "step_conjugacy_all_16_state_input_cases_exact": true,
+      "q0_equals_original_predictive_parity_exact": true,
+      "native_policy_preserved_exact": true,
+      "full_72_state_closed_loop_kernels_isomorphic_exact": true
+    },
+    "predictive_profiles": {
+      "1": {
+        "original_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "transformed_predictive_supports": [
+          [
+            0
+          ]
+        ],
+        "whole_state_J_original_bits": 0.046365583547395374,
+        "whole_state_J_transformed_bits": 0.046365583547395374,
+        "whole_state_J_equal_numeric": true,
+        "support_switch_exact": true
+      },
+      "2": {
+        "original_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "transformed_predictive_supports": [
+          [
+            0
+          ]
+        ],
+        "whole_state_J_original_bits": 0.04636558354739504,
+        "whole_state_J_transformed_bits": 0.04636558354739504,
+        "whole_state_J_equal_numeric": true,
+        "support_switch_exact": true
+      },
+      "4": {
+        "original_predictive_supports": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "transformed_predictive_supports": [
+          [
+            0
+          ]
+        ],
+        "whole_state_J_original_bits": 0.04636558354740621,
+        "whole_state_J_transformed_bits": 0.04636558354740621,
+        "whole_state_J_equal_numeric": true,
+        "support_switch_exact": true
+      }
+    },
+    "recurrence_factorization_dependence": {
+      "original_dependency_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "original_full_support_strongly_connected": true,
+      "original_I1_all_preregistered_cuts_reciprocal_exact": true,
+      "transformed_dependency_edges": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "transformed_full_block_strongly_connected": false,
+      "transformed_predictive_support": [
+        0
+      ],
+      "transformed_predictive_support_edges": [],
+      "transformed_predictive_support_strongly_connected": false,
+      "transformed_q0_vs_rest_probe": {
+        "cut": "q0|q1q2",
+        "forward_source_target": [
+          0,
+          2
+        ],
+        "reverse_source_target": [
+          1,
+          0
+        ],
+        "forward_rows": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "reverse_rows": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "forward_nonzero_exact": true,
+        "reverse_nonzero_exact": false,
+        "reciprocal_exact": false,
+        "E_binary_probe_bits": 0.0
+      }
+    },
+    "interpretation": {
+      "I1_positive_integration_verdict_coordinate_dependent": true,
+      "does_not_refute_fixed_physical_factorization": true,
+      "does_refute_using_abstract_state_bits_as_unanchored_physical_components": true,
+      "anchor_problem_localized": "physical factorization + local intervention semantics",
+      "new_scalar_added": false,
+      "I1_status_after_F2": "implementation positive control only; not evidence of factorization-robust integrated predictive recurrence"
+    }
+  }
+}

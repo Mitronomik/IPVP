@@ -1,0 +1,34 @@
+{
+  "artifact": "Pilot-0 Gate X1 pre-run additive patch",
+  "status": "pre-run",
+  "files": {
+    "README_GATE_X1.md": {
+      "sha256": "6ee3c5f37b30e8223289a8cf42893edbda09362d7c7c80097b03528903198727",
+      "bytes": 827
+    },
+    "preregistration/Pilot-0 — Amendment X1.md": {
+      "sha256": "d3c7faae6e4eb6f95ca353c6ffb4ae5dbe8e1b9c2f1019ade31aca4d4e0c4649",
+      "bytes": 3001
+    },
+    "pilot-0/code/gate_x1_exact.py": {
+      "sha256": "3662d786b9f67621f84b3d1ef52585fc402a17d039349ba6dfb8e07d74d98946",
+      "bytes": 10534
+    },
+    "pilot-0/code/test_gate_x1.py": {
+      "sha256": "e43cc0e3e10be06e19d209538d3f445f1b1a8b9b8e8bc817f3fd7bb0434b712a",
+      "bytes": 1409
+    },
+    "pilot-0/code/run_gate_x1.py": {
+      "sha256": "53cd875282456cc407c18933a0c6d99d33a080b0611559c9c926202fd79cd633",
+      "bytes": 1377
+    },
+    "ИПВП — рабочая гипотеза проекта v1.5.md": {
+      "sha256": "4984f66e1b24017b46eda2544a5bb05168d1abd0364f6184ff209445cc510316",
+      "bytes": 43869
+    },
+    "Sandbox-M0 — формальный пререгистрационный контракт Pilot-0.md": {
+      "sha256": "0783e48339423a721e6bdab15311d7029ef7141e1371cd940273c364201e7127",
+      "bytes": 34890
+    }
+  }
+}

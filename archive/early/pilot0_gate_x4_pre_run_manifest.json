@@ -1,0 +1,21 @@
+{
+  "gate": "X4",
+  "status": "pre-run additive amendment",
+  "primary_object": "full inclusion-minimal predictive support family (conditional Markov-boundary style)",
+  "thresholds": "none for exact conditional independence or support graph",
+  "confirmatory_weak_bridge_epsilon": "1/64",
+  "weak_bridge_epsilon_family": [
+    "0",
+    "1/256",
+    "1/64",
+    "1/16",
+    "1/4"
+  ],
+  "files_sha256": {
+    "README_GATE_X4.md": "2c402513363d69442533dc8441ac12b71227dc38b217dce67b0c78497b7637f3",
+    "preregistration/Pilot-0 — Amendment X4.md": "a54e7e99ca851c4d9fb202e0370de57587765771e2b2a2bffeee16b10e471f30",
+    "pilot-0/code/gate_x4_exact.py": "9c2970f0dbd2d49c1b1ed566dd6b0dd883a44936560801d93c704ae6abf0b88b",
+    "pilot-0/code/test_gate_x4.py": "8ce6ba0ad894e570a3763f31eb3f4795e0da1ca4b29b1ec8a4d4a89ee3911154",
+    "pilot-0/code/run_gate_x4.py": "3a4e1feda6e53654aac9878a5ec95770d0495fed67b4f7cd80b184131086f360"
+  }
+}

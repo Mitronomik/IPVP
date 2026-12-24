@@ -1,0 +1,16 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "reference_sources": {
+    "ИПВП — рабочая гипотеза проекта v1.5.md": "4984f66e1b24017b46eda2544a5bb05168d1abd0364f6184ff209445cc510316",
+    "Sandbox-M0 — формальный пререгистрационный контракт Pilot-0.md": "0783e48339423a721e6bdab15311d7029ef7141e1371cd940273c364201e7127"
+  },
+  "implementation_files": {
+    "pilot0_exact.py": "146f4bde238a2680a961dd0c11f5710e3ec0651731cd39e9209dd12cfe0a82c7",
+    "run_gates.py": "8ae1030d5986262f5e6ef08c8aa15e12c76d7a0cc28bbcf3f9fe2bd8cc1de92f",
+    "test_pilot0.py": "b661a5fb74d0292dc342a54616e5cac0249244fef9f299758918d73a715ae773",
+    "README.md": "82dfc1755cb042dfbbcb1c743feacacd0bf19e0c065d1dc36ccdcf26e477c06d"
+  },
+  "exact_arithmetic": "fractions.Fraction",
+  "monte_carlo_used": false
+}
