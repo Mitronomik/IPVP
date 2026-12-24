@@ -1,0 +1,6 @@
+open oracle skip,L,R,noise 1 [np.float64(0.75), np.float64(0.96), np.float64(0.71), np.float64(0.71)]
+open oracle skip,L,R,noise 2 [np.float64(0.75), np.float64(0.71), np.float64(0.96), np.float64(0.71)]
+locked oracle skip,L,R,noise 0.75 0.71 0.71 0.71
+30 directional derivatives, largest error 9.573369874615878e-12
+sealed predictions, nuisance/target masking, paired draws, replay and ledger passed
+Symmetry, identical first choices and zero neutral gradients passed
