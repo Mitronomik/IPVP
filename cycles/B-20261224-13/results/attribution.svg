@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="795" viewBox="0 0 1180 795">
+<title>Может ли сеть распознать общую ошибку двух приборов?</title>
+<desc>Точность на конфликтах между парой и третьим источником. История полезна при независимом повторном измерении. Повтор старых ошибок вводит сеть в заблуждение.</desc>
+<rect x="0" y="0" width="1180" height="795" rx="0" fill="#F4F7F9"/>
+<text x="42" y="43" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#006F68" font-weight="700">ИПВП   /   ЦИКЛ 13      •      16 ОСНОВНЫХ ЗАПУСКОВ</text>
+<text x="40" y="92" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="39" fill="#16354A" font-weight="700">Когда согласованная пара ошибается</text>
+<text x="42" y="132" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="21" fill="#16354A" font-weight="400">Как часто сеть верно указывает всех ошибившихся, если A и B согласны, а C возражает</text>
+<rect x="34" y="163" width="546" height="390" rx="15" fill="white"/>
+<text x="59" y="205" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#16354A" font-weight="700">Сколько опыта накопила сеть</text>
+<polyline points="118.00,467.00 530.00,467.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="473" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">0%</text>
+<polyline points="118.00,412.00 530.00,412.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="418.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">25%</text>
+<polyline points="118.00,357.00 530.00,357.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="363.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">50%</text>
+<polyline points="118.00,302.00 530.00,302.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="308.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">75%</text>
+<polyline points="118.00,247.00 530.00,247.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="105" y="253" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">100%</text>
+<polyline points="118.00,346.47 530.00,346.47" fill="none" stroke="#526B80" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<polyline points="118.00,346.47 169.50,294.84 221.00,275.56 272.50,268.62 324.00,265.58 427.00,263.83 530.00,263.33" fill="none" stroke="#006F68" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="118.0" cy="346.46622694485995" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="118.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">0</text>
+<circle cx="169.5" cy="294.8398031789772" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="169.5" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">4</text>
+<circle cx="221.0" cy="275.55974755866623" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="221.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">8</text>
+<circle cx="272.5" cy="268.6194857398745" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="272.5" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">12</text>
+<circle cx="324.0" cy="265.5811843079657" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="324.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">16</text>
+<circle cx="427.0" cy="263.82517385810064" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="427.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">24</text>
+<circle cx="530.0" cy="263.33010874464566" r="5.5" stroke="white" stroke-width="1.7" fill="#006F68"/>
+<text x="530.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">32</text>
+<text x="113.0" y="372.46622694485995" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#006F68" font-weight="700">54,79%</text>
+<text x="538.0" y="250.33010874464566" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#006F68" font-weight="700">92,58%</text>
+<text x="307" y="531" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#526B80" font-weight="400">Число ранее измеренных объектов</text>
+<rect x="600" y="163" width="546" height="390" rx="15" fill="white"/>
+<text x="625" y="205" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#16354A" font-weight="700">Как часто прибор копирует ответ</text>
+<polyline points="684.00,467.00 1096.00,467.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="671" y="473" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">0%</text>
+<polyline points="684.00,412.00 1096.00,412.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="671" y="418.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">25%</text>
+<polyline points="684.00,357.00 1096.00,357.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="671" y="363.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">50%</text>
+<polyline points="684.00,302.00 1096.00,302.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="671" y="308.0" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">75%</text>
+<polyline points="684.00,247.00 1096.00,247.00" fill="none" stroke="#C7D5DB" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<text x="671" y="253" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">100%</text>
+<polyline points="684.00,346.47 1096.00,346.47" fill="none" stroke="#526B80" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<polyline points="684.00,263.33 787.00,268.09 890.00,296.73 993.00,363.72 1096.00,432.89" fill="none" stroke="#B74526" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="684.0" cy="263.33010874464566" r="5.5" stroke="white" stroke-width="1.7" fill="#B74526"/>
+<text x="684.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">0%</text>
+<circle cx="787.0" cy="268.0856302581258" r="5.5" stroke="white" stroke-width="1.7" fill="#B74526"/>
+<text x="787.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">25%</text>
+<circle cx="890.0" cy="296.727616550926" r="5.5" stroke="white" stroke-width="1.7" fill="#B74526"/>
+<text x="890.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">50%</text>
+<circle cx="993.0" cy="363.72353692839573" r="5.5" stroke="white" stroke-width="1.7" fill="#B74526"/>
+<text x="993.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">75%</text>
+<circle cx="1096.0" cy="432.8907201200295" r="5.5" stroke="white" stroke-width="1.7" fill="#B74526"/>
+<text x="1096.0" y="493" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#526B80" font-weight="400">100%</text>
+<text x="679.0" y="250.33010874464566" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#B74526" font-weight="700">92,58%</text>
+<text x="1104.0" y="458.8907201200295" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#B74526" font-weight="700">15,50%</text>
+<text x="873" y="531" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#526B80" font-weight="400">Доля повторов старого показания</text>
+<polyline points="49.00,583.00 98.00,583.00" fill="none" stroke="#526B80" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="111" y="589" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#526B80" font-weight="400">Голосование большинства даёт 54,79%. Справа прежний ответ копируют менее надёжные приборы.</text>
+<rect x="34" y="615" width="1112" height="151" rx="13" fill="#16354A"/>
+<text x="60" y="650" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="21" fill="white" font-weight="700">При полном копировании, после отдельного обучения на 16 новых парах</text>
+<text x="61" y="702" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="32" fill="white" font-weight="700">53,29%</text>
+<text x="61" y="738" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#DEEDF2" font-weight="400">Прогноз обычного повтора</text>
+<text x="616" y="702" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="32" fill="white" font-weight="700">92,37%</text>
+<text x="616" y="738" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#DEEDF2" font-weight="400">Прогноз нового замера с другими помехами</text>
+</svg>
