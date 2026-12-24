@@ -1,0 +1,4 @@
+('seq', 'group') {'source': 0, 'donor': 0, 'supported': 0, 'unsupported': 4320, 'unchanged_control': 0, 'candidates': 4320, 'n': 40, 'pass': 0}
+('seq', 'unit') {'source': 0, 'donor': 0, 'supported': 0, 'unsupported': 34560, 'unchanged_control': 0, 'candidates': 34560, 'n': 320, 'pass': 0}
+('split', 'group') {'source': 0, 'donor': 0, 'supported': 4320, 'unsupported': 0, 'unchanged_control': 2160, 'candidates': 4320, 'n': 60, 'pass': 60}
+('split', 'unit') {'source': 0, 'donor': 0, 'supported': 0, 'unsupported': 69120, 'unchanged_control': 34560, 'candidates': 69120, 'n': 960, 'pass': 0}
