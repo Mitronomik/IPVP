@@ -1,0 +1,8 @@
+. mixed locked 1200 joint 0 of 16
+. ledger locked 1200 joint 5 of 16
+. switch blind 1800 joint 2 of 16
+separated mixed locked 1200 joint 0 of 16
+separated ledger locked 1200 joint 16 of 16
+separated switch blind 1800 joint 16 of 16
+episodes including continuations 31948800
+post-switch 9830400 paid 1985352 new 1984691 cost 79414.08
