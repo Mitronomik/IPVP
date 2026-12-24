@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img">
+<title>На каком шаге сеть ошибается при проверке нового механизма</title>
+<desc>Доля правильных префиксов после шести шагов составляет 0 процентов без обучения, 23 процента при обучении со случайными действиями и 40,4 процента без случайных подмен.</desc>
+<rect width="1000" height="552" fill="#f7fafb" rx="14"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#172f40">
+<text x="38" y="46" font-weight="bold" font-size="25">На каком шаге сеть ошибается</text>
+<text x="38" y="78" font-size="16">Доля последовательностей без единой ошибки к указанному шагу, 10 сетей × 53 задания</text>
+<path d="M92 454.0 H866" stroke="#d3dfe4"/><text x="78" y="459.0" font-size="15" text-anchor="end">0%</text>
+<path d="M92 383.0 H866" stroke="#d3dfe4"/><text x="78" y="388.0" font-size="15" text-anchor="end">25%</text>
+<path d="M92 312.0 H866" stroke="#d3dfe4"/><text x="78" y="317.0" font-size="15" text-anchor="end">50%</text>
+<path d="M92 241.0 H866" stroke="#d3dfe4"/><text x="78" y="246.0" font-size="15" text-anchor="end">75%</text>
+<path d="M92 170.0 H866" stroke="#d3dfe4"/><text x="78" y="175.0" font-size="15" text-anchor="end">100%</text>
+<text x="98" y="480" font-size="16" text-anchor="middle">1</text>
+<text x="247" y="480" font-size="16" text-anchor="middle">2</text>
+<text x="396" y="480" font-size="16" text-anchor="middle">3</text>
+<text x="545" y="480" font-size="16" text-anchor="middle">4</text>
+<text x="694" y="480" font-size="16" text-anchor="middle">5</text>
+<text x="843" y="480" font-size="16" text-anchor="middle">6</text>
+<rect x="470.5" y="149" width="396" height="305" fill="#526b96" opacity=".045"/><path d="M470.5 149 V454" stroke="#68809f" stroke-dasharray="4 5"/><text x="481" y="150" font-size="14" fill="#526b96">Дальше, чем при обучении</text>
+<path d="M38 112 h26" stroke="#7b5374" stroke-width="4"/><text x="74" y="118" font-size="16" fill="#7b5374">Сразу после смены</text>
+<polyline points="98,170.0 247,314.6792452830189 396,384.33962264150944 545,421.8490566037736 694,443.2830188679245 843,454.0" stroke-width="4" fill="none" stroke="#7b5374"/>
+<circle cx="98" cy="170.0" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="247" cy="314.6792452830189" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="396" cy="384.33962264150944" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="545" cy="421.8490566037736" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="694" cy="443.2830188679245" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="843" cy="454.0" r="5" fill="#7b5374" stroke="#f7fafb" stroke-width="1.5"/>
+<text x="864" y="460.0" font-size="19" font-weight="bold" fill="#7b5374">0%</text>
+<path d="M282 112 h26" stroke="#b44d1e" stroke-width="4"/><text x="318" y="118" font-size="16" fill="#b44d1e">Со случайными подменами</text>
+<polyline points="98,170.0 247,176.96603773584906 396,255.20000000000002 545,317.8943396226415 694,360.7622641509434 843,388.6264150943396" stroke-width="4" fill="none" stroke="#b44d1e"/>
+<circle cx="98" cy="170.0" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="247" cy="176.96603773584906" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="396" cy="255.20000000000002" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="545" cy="317.8943396226415" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="694" cy="360.7622641509434" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="843" cy="388.6264150943396" r="5" fill="#b44d1e" stroke="#f7fafb" stroke-width="1.5"/>
+<text x="864" y="394.6264150943396" font-size="19" font-weight="bold" fill="#b44d1e">23%</text>
+<path d="M610 112 h26" stroke="#006760" stroke-width="4"/><text x="646" y="118" font-size="16" fill="#006760">Без подмен после смены</text>
+<polyline points="98,183.9320754716981 247,198.4 396,219.83396226415093 545,265.9169811320755 694,306.1056603773585 843,339.3283018867925" stroke-width="4" fill="none" stroke="#006760"/>
+<circle cx="98" cy="183.9320754716981" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="247" cy="198.4" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="396" cy="219.83396226415093" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="545" cy="265.9169811320755" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="694" cy="306.1056603773585" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<circle cx="843" cy="339.3283018867925" r="5" fill="#006760" stroke="#f7fafb" stroke-width="1.5"/>
+<text x="864" y="345.3283018867925" font-size="19" font-weight="bold" fill="#006760">40,4%</text>
+<text x="470" y="519" text-anchor="middle" font-size="17">Номер нажатия после запроса проверки</text></g></svg>
