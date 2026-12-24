@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="784" viewBox="0 0 1110 784" role="img">
+<title>Сохранение правильного прогноза в двух мирах и проверка уверенного ответа</title>
+<rect width="1110" height="784" fill="#fafbfc"/><g font-family="DejaVu Sans, sans-serif">
+<text x="35" y="42" text-anchor="start" fill="#142c40" font-weight="700" font-size="26">Сколько проверенных знаний сохраняется после перерыва</text>
+<text x="35" y="75" text-anchor="start" fill="#52647a" font-weight="400" font-size="17">Доля пар, где сеть верно предсказала исход в обоих мирах. Среднее по 16 исходным моделям.</text>
+<rect x="45" y="102" width="16" height="16" fill="#225fa4" rx="2"/>
+<text x="70" y="116" text-anchor="start" fill="#225fa4" font-weight="700" font-size="16">Основной опыт</text>
+<rect x="346" y="102" width="16" height="16" fill="#b24d18" rx="2"/>
+<text x="371" y="116" text-anchor="start" fill="#b24d18" font-weight="700" font-size="16">L · проверка на шагах 1–8</text>
+<rect x="704" y="102" width="16" height="16" fill="#007567" rx="2"/>
+<text x="729" y="116" text-anchor="start" fill="#007567" font-weight="700" font-size="16">L · проверка на шагах 41–48</text>
+<text x="76" y="396.0" text-anchor="end" fill="#52647a" font-weight="400" font-size="14">0%</text>
+<rect x="87" y="392.0" width="987" height="1" fill="#d1dce4" rx="2"/>
+<text x="76" y="337.25" text-anchor="end" fill="#52647a" font-weight="400" font-size="14">25%</text>
+<rect x="87" y="333.25" width="987" height="1" fill="#d1dce4" rx="2"/>
+<text x="76" y="278.5" text-anchor="end" fill="#52647a" font-weight="400" font-size="14">50%</text>
+<rect x="87" y="274.5" width="987" height="1" fill="#d1dce4" rx="2"/>
+<text x="76" y="219.75" text-anchor="end" fill="#52647a" font-weight="400" font-size="14">75%</text>
+<rect x="87" y="215.75" width="987" height="1" fill="#d1dce4" rx="2"/>
+<text x="76" y="161.0" text-anchor="end" fill="#52647a" font-weight="400" font-size="14">100%</text>
+<rect x="87" y="157.0" width="987" height="1" fill="#d1dce4" rx="2"/>
+<rect x="107" y="159.75390625" width="47" height="232.24609375" fill="#225fa4" rx="2"/>
+<text x="130" y="151.75390625" text-anchor="middle" fill="#225fa4" font-weight="700" font-size="13">98,8%</text>
+<rect x="304" y="159.75390625" width="47" height="232.24609375" fill="#225fa4" rx="2"/>
+<text x="327" y="151.75390625" text-anchor="middle" fill="#225fa4" font-weight="700" font-size="13">98,8%</text>
+<rect x="501" y="180.29345703125" width="47" height="211.70654296875" fill="#225fa4" rx="2"/>
+<text x="524" y="172.29345703125" text-anchor="middle" fill="#225fa4" font-weight="700" font-size="13">90,1%</text>
+<rect x="698" y="315.69384765625" width="47" height="76.30615234375" fill="#225fa4" rx="2"/>
+<text x="721" y="307.69384765625" text-anchor="middle" fill="#225fa4" font-weight="700" font-size="13">32,5%</text>
+<rect x="895" y="350.404541015625" width="47" height="41.595458984375" fill="#225fa4" rx="2"/>
+<text x="918" y="342.404541015625" text-anchor="middle" fill="#225fa4" font-weight="700" font-size="13">17,7%</text>
+<rect x="161" y="160.385009765625" width="47" height="231.614990234375" fill="#b24d18" rx="2"/>
+<text x="184" y="152.385009765625" text-anchor="middle" fill="#b24d18" font-weight="700" font-size="13">98,6%</text>
+<rect x="358" y="160.385009765625" width="47" height="231.614990234375" fill="#b24d18" rx="2"/>
+<text x="381" y="152.385009765625" text-anchor="middle" fill="#b24d18" font-weight="700" font-size="13">98,6%</text>
+<rect x="555" y="188.4404296875" width="47" height="203.5595703125" fill="#b24d18" rx="2"/>
+<text x="578" y="180.4404296875" text-anchor="middle" fill="#b24d18" font-weight="700" font-size="13">86,6%</text>
+<rect x="752" y="321.20166015625" width="47" height="70.79833984375" fill="#b24d18" rx="2"/>
+<text x="775" y="313.20166015625" text-anchor="middle" fill="#b24d18" font-weight="700" font-size="13">30,1%</text>
+<rect x="949" y="354.191162109375" width="47" height="37.808837890625" fill="#b24d18" rx="2"/>
+<text x="972" y="346.191162109375" text-anchor="middle" fill="#b24d18" font-weight="700" font-size="13">16,1%</text>
+<rect x="215" y="161.073486328125" width="47" height="230.926513671875" fill="#007567" rx="2"/>
+<text x="238" y="153.073486328125" text-anchor="middle" fill="#007567" font-weight="700" font-size="13">98,3%</text>
+<rect x="412" y="161.073486328125" width="47" height="230.926513671875" fill="#007567" rx="2"/>
+<text x="435" y="153.073486328125" text-anchor="middle" fill="#007567" font-weight="700" font-size="13">98,3%</text>
+<rect x="609" y="161.47509765625" width="47" height="230.52490234375" fill="#007567" rx="2"/>
+<text x="632" y="153.47509765625" text-anchor="middle" fill="#007567" font-weight="700" font-size="13">98,1%</text>
+<rect x="806" y="187.809326171875" width="47" height="204.190673828125" fill="#007567" rx="2"/>
+<text x="829" y="179.809326171875" text-anchor="middle" fill="#007567" font-weight="700" font-size="13">86,9%</text>
+<rect x="1003" y="285.228759765625" width="47" height="106.771240234375" fill="#007567" rx="2"/>
+<text x="1026" y="277.228759765625" text-anchor="middle" fill="#007567" font-weight="700" font-size="13">45,4%</text>
+<text x="184" y="419" text-anchor="middle" fill="#142c40" font-weight="700" font-size="16">Сразу</text>
+<text x="381" y="419" text-anchor="middle" fill="#142c40" font-weight="700" font-size="16">8</text>
+<text x="578" y="419" text-anchor="middle" fill="#142c40" font-weight="700" font-size="16">64</text>
+<text x="775" y="419" text-anchor="middle" fill="#142c40" font-weight="700" font-size="16">256</text>
+<text x="972" y="419" text-anchor="middle" fill="#142c40" font-weight="700" font-size="16">1024</text>
+<text x="37" y="453" text-anchor="start" fill="#52647a" font-weight="400" font-size="16">Число отвлекающих событий. В серии L две копии каждой сети обучались на одних и тех же данных.</text>
+<rect x="36" y="478" width="1035" height="1" fill="#c7d7e0" rx="2"/>
+<text x="35" y="519" text-anchor="start" fill="#142c40" font-weight="700" font-size="25">Если исходный прогноз был ошибочным</text>
+<text x="35" y="550" text-anchor="start" fill="#52647a" font-weight="400" font-size="16">Доля ошибок, которые сеть исправила сразу после двух решающих показаний</text>
+<text x="37" y="601" text-anchor="start" fill="#225fa4" font-weight="700" font-size="17">Уверенность 78,7%</text>
+<rect x="278" y="580" width="684" height="29" fill="#e1e9ee" rx="2"/>
+<rect x="278" y="580" width="684.0" height="29" fill="#225fa4" rx="2"/>
+<text x="984" y="601" text-anchor="start" fill="#225fa4" font-weight="700" font-size="17">100,00%</text>
+<text x="37" y="656" text-anchor="start" fill="#b24d18" font-weight="700" font-size="17">Уверенность 99,7%</text>
+<rect x="278" y="635" width="684" height="29" fill="#e1e9ee" rx="2"/>
+<rect x="278" y="635" width="18.369140625" height="29" fill="#b24d18" rx="2"/>
+<text x="984" y="656" text-anchor="start" fill="#b24d18" font-weight="700" font-size="17">2,69%</text>
+<text x="37" y="708" text-anchor="start" fill="#52647a" font-weight="400" font-size="16">Обе копии видели одни и те же показания. Различалась только надёжность исходных сообщений.</text>
+<text x="37" y="747" text-anchor="start" fill="#52647a" font-weight="400" font-size="14">ИПВП   /   B-20261224-09     •     Основной опыт и две дополнительные проверки</text>
+</g></svg>
