@@ -1,0 +1,15 @@
+{
+  "capable_and_reads": 16,
+  "open_pass": 16,
+  "joint_pass": 0,
+  "closed_forced_readers": 16,
+  "open_wilson_95": [
+    0.8063923194655636,
+    1.0000000000000002
+  ],
+  "joint_wilson_95": [
+    0.0,
+    0.1936076805344365
+  ],
+  "decision": "criterion_not_met"
+}
