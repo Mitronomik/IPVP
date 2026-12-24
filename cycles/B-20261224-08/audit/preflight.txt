@@ -1,0 +1,2 @@
+24 directional derivatives max error 1.3728956860248331e-10
+16 rules, disjoint training rules, equal pairs, unseen features, transfer oracle and visible replay passed
