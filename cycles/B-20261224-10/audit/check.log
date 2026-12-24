@@ -1,0 +1,4 @@
+24 directional derivatives, largest error 7.617587116648394e-12
+All 21 original weight files against SHA256SUMS, feedback, sign balance and recency controls checked
+Target panel unique. Exact reference accuracy 0.74 raw, 0.80 external, 0.89 correctly switched.
+Untrained forward test and causal masking passed
