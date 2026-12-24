@@ -1,0 +1,1 @@
+Smoke test only. NumPy integer 256 overflow with int8 indexing corrected using native index before training. No measurement or protocol change.

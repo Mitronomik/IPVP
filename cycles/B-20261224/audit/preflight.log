@@ -1,0 +1,5 @@
+{"B0_window_1": [0.625, 0.8125, 0.8125], "B0_window_8": [0.6856977369170636, 0.8428488684585318, 0.8751293885035778], "B0_window_12": [0.6900316696402564, 0.8450158348201282, 0.8777973027570751], "B5a": 0.69892898825}
+b0 replay identical, sec/batch 0.003505
+b5 replay identical, sec/batch 0.001239
+max gradient error 1.1317391468423921e-10
+direction, masking and label checks OK

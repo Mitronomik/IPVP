@@ -1,0 +1,10 @@
+{
+  "task": "paid",
+  "role": "active",
+  "seed": 60203,
+  "world": 60214,
+  "steps": 2400,
+  "batch": 256,
+  "seconds": 9.711419634999856,
+  "status": "complete"
+}

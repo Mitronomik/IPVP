@@ -1,0 +1,1 @@
+{"cycle":"B-20261224","historical_weights_written":0,"max_processes":5,"threads_per_process":1,"steps":2400,"batch":256,"n_primary_and_control":25,"n_optional_information":5,"n_optional_probe":5,"distinct_logs":20,"simulation_only":true,"cpu":"x86_64","accelerators":0,"series":"independent pilot"}
