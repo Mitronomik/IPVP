@@ -1,0 +1,1 @@
+{'g': np.float64(11300757.5), 'native_buy': np.float64(0.31439208984375), 'native_change': np.float64(0.0), 'native_acc_ok': np.float64(0.91815185546875), 'native_acc_bad': np.float64(0.766693115234375), 'carry_buy_ok': np.float64(0.37591552734375), 'carry_buy_bad': np.float64(0.37506103515625), 'drop': np.float64(0.0008544921875), 'passed': np.float64(0.0)}
