@@ -1,0 +1,4 @@
+733dd52aa46dfa70ba27edd6b07be5987bedf0befc0adbaff9f2465477fa0430  src/stand.py
+2536b45572d2fcfef40ac60975ba36002e522de1f68865b51a90a5e4182bfb10  src/evaluate.py
+c2e24401d9c2a3bca48181b8c287f48bec7eefce9414d54ff7c6ba098ddb6e84  tests/check.py
+68c88862037f0ba5bffbf6b1cdf33c758dd27cf7a8236e3a5cf5e4f0f2796588  protocol.md

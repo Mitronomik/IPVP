@@ -1,0 +1,10 @@
+gradient 6 V 2.0430601654908287e-12
+gradient 6 v 1.7240740085577855e-12
+gradient 6 W 5.967951133278859e-11
+gradient 6 b 1.3916940516667253e-12
+gradient 10 V 6.482253622763778e-11
+gradient 10 v 4.4267367549366554e-12
+gradient 10 W 2.237349194800231e-11
+gradient 10 b 1.5712396661538008e-12
+exhaustive 4.1860632649104446e-07
+PASS: 729 programs, 73 short, blindness, gate, calibration identity, action encoding
