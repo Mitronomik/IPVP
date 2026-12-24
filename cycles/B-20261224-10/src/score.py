@@ -109,7 +109,7 @@ def one(i,detail,profiles,examples,logs):
         C=flip_img>=.7 and false_img<=.30 and vs_sensor>=.05 and vs_raw>=.08 and bs_gain>=.01
         return dict(seed=g,initial=initial,high_gap=high,moderate_gap=low,same_outcome_high=fixed_h,
                     same_outcome_moderate=fixed_l,min_switch=flip,max_false_switch=false,agree=agree,
-                    min_image_switch=flip_img,max_false_image_switch=false,image_accuracy=ac,
+                    min_image_switch=flip_img,max_false_image_switch=false_img,image_accuracy=ac,
                     gain_sensor=vs_sensor,gain_raw=vs_raw,brier_gain=bs_gain,
                     image_count_delta=ac-pair('count')[0],reverse=totals['images','reverse','learned'][0],
                     neutral=totals['images','neutral','learned'][0],
