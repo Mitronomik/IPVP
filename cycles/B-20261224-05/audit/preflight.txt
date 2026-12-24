@@ -1,0 +1,2 @@
+Gradients, encoding and non-leakage OK. Max directional error 1.3427403720150943e-11
+Bitwise replay OK, seconds per batch and replay 0.005086612250124745

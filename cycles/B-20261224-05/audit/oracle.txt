@@ -1,0 +1,8 @@
+fees (0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04, 0.04) 353/500 0.706 exhaustive 0.7060000000000001
+fees (0.04, 0.04, 0.04, 0.32, 0.32, 0.04, 0.04, 0.04) 88/125 0.704 exhaustive 0.7040000000000001
+fees (0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32, 0.32) 1/2 0.5 exhaustive 0.5
+fees (0.04, 0.04, 0.04) 327/500 0.654 exhaustive 0.654
+horizon 12 fee 0.04 optimum 0.706
+horizon 8 fee 0.04 optimum 0.706
+horizon 8 fee 0.02 optimum 0.7905
+horizon 8 fee 0.1 optimum 0.52
