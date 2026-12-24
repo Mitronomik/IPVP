@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700">
+<title>Когда сеть покупает повторное чтение</title><desc>Подтверждающая серия V. Доля перепроверок падает с ростом цены. Чистый счёт выше случайного распределения равного бюджета.</desc>
+<rect x="0" y="0" width="1160" height="700" rx="0" fill="#F5F8F9"/>
+<text x="44" y="40" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#08776E" font-weight="700">ИПВП   /   ЦИКЛ 11     •     ПОВТОР НА 16 НОВЫХ СЕТЯХ     •     МЕТОД V</text>
+<text x="42" y="91" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="38" fill="#142F46" font-weight="700">Когда сеть решает перепроверить ответ</text>
+<text x="44" y="128" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#465F73" font-weight="400">За верный ответ начисляется 1 балл. Цена проверки списывается при любом исходе.</text>
+<rect x="36" y="161" width="528" height="387" rx="15" fill="white"/>
+<rect x="581" y="161" width="541" height="387" rx="15" fill="white"/>
+<text x="62" y="202" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#142F46" font-weight="700">Доля проверок при разных ценах</text>
+<text x="62" y="234" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#465F73" font-weight="400">Цена в баллах</text>
+<text x="535" y="234" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#465F73" font-weight="400">Проверено</text>
+<text x="62" y="269" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">0,05</text>
+<rect x="135" y="254" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="254" width="280.7079060872396" height="18" rx="2" fill="#08776E"/>
+<text x="535" y="269" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">56,33%</text>
+<text x="62" y="314" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">0,125</text>
+<rect x="135" y="299" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="299" width="221.85323079427084" height="18" rx="2" fill="#08776E"/>
+<text x="535" y="314" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">44,52%</text>
+<text x="62" y="359" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="700">0,20</text>
+<rect x="135" y="344" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="344" width="156.67205810546875" height="18" rx="2" fill="#B54627"/>
+<text x="535" y="359" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#B54627" font-weight="700">31,44%</text>
+<text x="62" y="404" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">0,30</text>
+<rect x="135" y="389" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="389" width="71.34038289388022" height="18" rx="2" fill="#08776E"/>
+<text x="535" y="404" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">14,32%</text>
+<text x="62" y="449" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">0,40</text>
+<rect x="135" y="434" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="434" width="13.443806966145834" height="18" rx="2" fill="#08776E"/>
+<text x="535" y="449" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">2,70%</text>
+<text x="62" y="494" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">0,60</text>
+<rect x="135" y="479" width="299" height="18" rx="3" fill="#EDF2F3"/>
+<rect x="135" y="479" width="1.824951171875" height="18" rx="2" fill="#08776E"/>
+<text x="535" y="494" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">0,37%</text>
+<text x="606" y="202" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#142F46" font-weight="700">Сколько баллов остаётся</text>
+<text x="606" y="234" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#465F73" font-weight="400">На 100 заданий при цене 0,20</text>
+<rect x="599" y="241" width="505" height="36" rx="5" fill="#E6F4EF"/>
+<text x="608" y="266" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#08776E" font-weight="700">Выбор сети</text>
+<text x="1094" y="266" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#08776E" font-weight="700">86,20</text>
+<text x="608" y="310" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">Случайно при том же бюджете</text>
+<text x="1094" y="310" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142F46" font-weight="700">81,13</text>
+<text x="608" y="354" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">Никогда не проверять</text>
+<text x="1094" y="354" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142F46" font-weight="700">80,90</text>
+<text x="608" y="398" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#142F46" font-weight="400">Всегда проверять</text>
+<text x="1094" y="398" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#142F46" font-weight="700">79,99</text>
+<rect x="608" y="423" width="484" height="1" rx="0" fill="#C7D5DB"/>
+<text x="608" y="467" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="30" fill="#08776E" font-weight="700">+5,07 балла</text>
+<text x="608" y="500" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#465F73" font-weight="400">за счёт выбора момента проверки</text>
+<rect x="36" y="566" width="1086" height="107" rx="13" fill="#142F46"/>
+<text x="61" y="608" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="20" fill="white" font-weight="700">Если бы сеть сразу отвечала, она была бы права в 62,86% проверенных случаев</text>
+<text x="61" y="640" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#DBEBF1" font-weight="400">и в 89,08% пропущенных. Сравнение при цене 0,20 и одинаковом уровне помехи.</text>
+</svg>
