@@ -1,0 +1,5 @@
+block 0 done
+block 1 done
+block 2 done
+block 3 done
+{'transfer_failure': {'count': 16, 'n': 16, 'low': np.float64(0.8063923194655637), 'high': 1.0}, 'substantial_loss': True, 'drop': {'n': 16, 'mean': np.float64(0.7707300517062902), 'low': np.float64(0.7522072958815023), 'high': np.float64(0.7892528075310781), 'minimum': np.float64(0.716025641025641), 'maximum': np.float64(0.8318240620957309)}}
