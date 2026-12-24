@@ -1,0 +1,7 @@
+matched first-view law (0.1, 0.3, 0.05, 0.2777777777777778) max difference 5.551115123125783e-17
+matched first-view law (0.15, 0.26, 0.08, 0.21428571428571427) max difference 5.551115123125783e-17
+P(100 | truth, role 0), S and P 0 [0.243      0.02938889]
+P(100 | truth, role 0), S and P 1 [0.007      0.22061111]
+R directions 18 max gradient error 9.211682889457944e-12 no future readout leakage
+D directions 18 max gradient error 8.349213681535517e-12 no future readout leakage
+Bayes and packing checks passed
