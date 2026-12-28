@@ -210,13 +210,13 @@ def softmax(z):
     return p / p.sum(axis=-1, keepdims=True)
 
 
-def learn(x, future, seed):
+def learn(x, future, seed, prices=PRICES):
     """Learn which intervention worked on past episodes from subsequent observations."""
     r = rng(seed)
     mean = x.mean(axis=(0, 1))
     std = np.maximum(x.std(axis=(0, 1)), 0.1)
     z = ((x - mean) / std).reshape(-1, x.shape[-1])
-    winner = np.argmin(future[:, 1:] + PRICES, axis=1)
+    winner = np.argmin(future[:, 1:] + prices, axis=1)
     y = np.eye(4)[np.repeat(winner, x.shape[1])]
     w = r.normal(0, 1 / np.sqrt(z.shape[1]), (z.shape[1], 32))
     b = np.zeros(32)

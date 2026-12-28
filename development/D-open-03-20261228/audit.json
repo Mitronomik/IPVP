@@ -1,0 +1,102 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.1.3",
+  "reproduced": {
+    "1-controller": 9,
+    "1-train": 24,
+    "1-I": 24,
+    "1-T": 24,
+    "2-controller": 9,
+    "2-train": 24,
+    "2-I": 24,
+    "2-T": 24,
+    "B00": 27,
+    "B01": 27,
+    "B10": 27,
+    "B11": 27,
+    "free1": 15,
+    "free2": 15
+  },
+  "panels": {
+    "1-train": {
+      "worlds": 384,
+      "restored": 1920,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 96,
+      "A_better_costed": 96,
+      "mean_raw_gain": 0.10757838904415458
+    },
+    "1-I": {
+      "worlds": 128,
+      "restored": 640,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 32,
+      "A_better_costed": 32,
+      "mean_raw_gain": 0.10795119169086782
+    },
+    "1-T": {
+      "worlds": 128,
+      "restored": 640,
+      "max_difference": 1.3877787807814457e-17,
+      "A_better_raw": 26,
+      "A_better_costed": 2,
+      "mean_raw_gain": 0.008039433335079494
+    },
+    "2-train": {
+      "worlds": 384,
+      "restored": 1920,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 96,
+      "A_better_costed": 96,
+      "mean_raw_gain": 0.09943027607890126
+    },
+    "2-I": {
+      "worlds": 128,
+      "restored": 640,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 32,
+      "A_better_costed": 32,
+      "mean_raw_gain": 0.10546467878822183
+    },
+    "2-T": {
+      "worlds": 128,
+      "restored": 640,
+      "max_difference": 1.3877787807814457e-17,
+      "A_better_raw": 29,
+      "A_better_costed": 3,
+      "mean_raw_gain": 0.010245123219699875
+    },
+    "B00": {
+      "worlds": 256,
+      "restored": 1280,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 41,
+      "A_better_costed": 0,
+      "mean_raw_gain": 0.0011091281940124758
+    },
+    "B01": {
+      "worlds": 256,
+      "restored": 1280,
+      "max_difference": 6.938893903907228e-18,
+      "A_better_raw": 40,
+      "A_better_costed": 0,
+      "mean_raw_gain": 0.000857497701276392
+    },
+    "B10": {
+      "worlds": 256,
+      "restored": 1280,
+      "max_difference": 1.3877787807814457e-17,
+      "A_better_raw": 56,
+      "A_better_costed": 6,
+      "mean_raw_gain": 0.009851016868531914
+    },
+    "B11": {
+      "worlds": 256,
+      "restored": 1280,
+      "max_difference": 1.3877787807814457e-17,
+      "A_better_raw": 55,
+      "A_better_costed": 5,
+      "mean_raw_gain": 0.00870963142600936
+    }
+  }
+}
