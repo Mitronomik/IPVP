@@ -81,12 +81,12 @@ def ratio(x, y):
     return x / y if y else None
 
 
-def analyze(records, seed):
+def analyze(records, seed, policies=POLICIES):
     idx = rng(seed, 177).integers(len(records), size=(5000, len(records)))
     out = {}
     for mode in MODES:
         groups = {}
-        for p in POLICIES:
+        for p in policies:
             data = [r[mode][p] for r in records]
 
             def values(k):

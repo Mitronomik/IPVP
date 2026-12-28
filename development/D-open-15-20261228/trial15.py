@@ -16,18 +16,18 @@ def edit_test(agent, old, seed, t, d, shift):
     ]
 
 
-def run(seed, mode, net):
+def run(seed, mode, net, policies=POLICIES, factory=Stream):
     x, y, target, cuts, orders = segment(seed, mode)
     labels = np.repeat(orders, np.diff(cuts))
     n = len(x)
-    err = np.empty((len(POLICIES), n))
+    err = np.empty((len(policies), n))
     width = np.empty_like(err, dtype=np.int16)
     events = []
     edits = []
     end = []
     weights = []
-    for i, p in enumerate(POLICIES):
-        a = Stream(p, net)
+    for i, p in enumerate(policies):
+        a = factory(p, net)
         for t, (u, v) in enumerate(zip(x, y)):
             pred, report = a.step(u, v)
             err[i, t] = np.mean((pred - target[t]) ** 2)
