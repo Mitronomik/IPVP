@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="938" viewBox="0 0 1160 938">
+<title>ИПВП, цикл 24. Различение четырёх причин и выбор действия</title>
+<rect x="0" y="0" width="1160" height="938" rx="0" fill="white"/>
+<text x="44" y="40" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#007665" font-weight="700">ИПВП    /    ЦИКЛ 24       •       13 ОСНОВНЫХ СИСТЕМ</text>
+<text x="44" y="90" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="36" fill="#132F46" font-weight="700">Когда сети стоило остановиться</text>
+<text x="44" y="126" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#435E72" font-weight="400">На каждой задаче первые два показания расходятся. Решение опирается на 48 прошлых случаев.</text>
+<text x="44" y="185" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="700">Причина и полезный выход</text>
+<text x="421" y="185" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#386291" font-weight="700">Причина распознана¹</text>
+<text x="786" y="185" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">Выход выбран верно</text>
+<rect x="44" y="204" width="1072" height="2" rx="0" fill="#EAF0F5"/>
+<text x="44" y="246" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#132F46" font-weight="700">Мало наблюдений</text>
+<text x="44" y="270" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Повторить измерение</text>
+<rect x="421" y="240" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="240" width="202.7827523942" height="16" rx="3" fill="#386291"/>
+<text x="738" y="254" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#386291" font-weight="700">97,03%</text>
+<rect x="786" y="240" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="240" width="195.1838942372" height="16" rx="3" fill="#007665"/>
+<text x="1103" y="254" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">93,39%</text>
+<text x="44" y="319" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#132F46" font-weight="700">Неисправен прибор</text>
+<text x="44" y="343" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Перейти на резервный</text>
+<rect x="421" y="313" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="313" width="191.2274639407" height="16" rx="3" fill="#386291"/>
+<text x="738" y="327" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#386291" font-weight="700">91,50%</text>
+<rect x="786" y="313" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="313" width="208.5603966314" height="16" rx="3" fill="#007665"/>
+<text x="1103" y="327" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">99,79%</text>
+<text x="44" y="392" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#132F46" font-weight="700">Устарела модель</text>
+<text x="44" y="416" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Обновить модель</text>
+<rect x="421" y="386" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="386" width="208.1207932628" height="16" rx="3" fill="#386291"/>
+<text x="738" y="400" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#386291" font-weight="700">99,58%</text>
+<rect x="786" y="386" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="386" width="209.0" height="16" rx="3" fill="#007665"/>
+<text x="1103" y="400" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">100,00%</text>
+<text x="44" y="465" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="19" fill="#132F46" font-weight="700">Истина недоступна</text>
+<text x="44" y="489" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Отказаться от расхода</text>
+<rect x="421" y="459" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="459" width="182.9378004872" height="16" rx="3" fill="#386291"/>
+<text x="738" y="473" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#386291" font-weight="700">87,53%</text>
+<rect x="786" y="459" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="459" width="114.4852764407" height="16" rx="3" fill="#AD4925"/>
+<text x="1103" y="473" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#AD4925" font-weight="700">54,78%</text>
+<text x="44" y="532" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">¹ Причину определял внешний классификатор по состоянию сети. Он не влиял на выбор действия.</text>
+<rect x="44" y="558" width="1072" height="2" rx="0" fill="#EAF0F5"/>
+<text x="44" y="600" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#132F46" font-weight="700">Как часто удалось избежать бесполезных действий</text>
+<text x="44" y="634" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435E72" font-weight="400">Дополнительная серия 24R на новых задачах с недоступной истиной. Целевой минимум – 80%.</text>
+<text x="421" y="684" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="700">48 прошлых случаев</text>
+<text x="786" y="684" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="700">192 прошлых случая</text>
+<text x="44" y="732" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Исходная сеть</text>
+<rect x="421" y="718" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="718" width="114.4852764407" height="16" rx="3" fill="#AD4925"/>
+<text x="738" y="732" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#AD4925" font-weight="700">54,78%</text>
+<rect x="786" y="718" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="718" width="147.2043269279" height="16" rx="3" fill="#AD4925"/>
+<text x="1103" y="732" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#AD4925" font-weight="700">70,43%</text>
+<text x="44" y="784" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">После калибровки</text>
+<rect x="421" y="770" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="770" width="127.9873798093" height="16" rx="3" fill="#AD4925"/>
+<text x="738" y="784" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#AD4925" font-weight="700">61,24%</text>
+<rect x="786" y="770" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="770" width="168.4936898942" height="16" rx="3" fill="#007665"/>
+<text x="1103" y="784" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">80,62%</text>
+<text x="44" y="836" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Простой подсчёт прошлой платы</text>
+<rect x="421" y="822" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="421" y="822" width="133.2626201907" height="16" rx="3" fill="#AD4925"/>
+<text x="738" y="836" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#AD4925" font-weight="700">63,76%</text>
+<rect x="786" y="822" width="209" height="16" rx="3" fill="#EAF0F5"/>
+<rect x="786" y="822" width="198.8891226058" height="16" rx="3" fill="#007665"/>
+<text x="1103" y="836" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#007665" font-weight="700">95,16%</text>
+<rect x="44" y="866" width="1072" height="2" rx="0" fill="#EAF0F5"/>
+<text x="44" y="903" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="700">При 192 случаях весь набор условий 24R выполнили 7 из 13, 9 из 13 и 13 из 13 систем соответственно.</text>
+</svg>
