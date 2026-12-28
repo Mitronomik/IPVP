@@ -1,0 +1,5605 @@
+{
+  "1010001": {
+    "open": {
+      "learned": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 120,
+        "hits": 27,
+        "returns": 60,
+        "recalls": 69,
+        "add": 345,
+        "useful": 239,
+        "trim": 100,
+        "skips": 0,
+        "spent": 214068916,
+        "n": 20268,
+        "mse": 0.04238204442081013,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.9166666666666666,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.45,
+        "helpful": 0.6927536231884058,
+        "usage": 0.26404790309848036,
+        "peak": 1965,
+        "mean_units": 10.353164124140708,
+        "max_units": 30,
+        "archive": 12.0,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 16.00625,
+          "8": 20.2375
+        },
+        "by_order": {
+          "1": 0.022818489890130526,
+          "2": 0.03611909141146085,
+          "3": 0.03856131266224678,
+          "4": 0.04496866571652721,
+          "6": 0.08080983729025117,
+          "8": 0.06128122636149839
+        },
+        "first32": 0.0680682050528167,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "difference": 11.121875,
+        "correct_calls": 34
+      },
+      "no_archive": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 112,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 591,
+        "useful": 423,
+        "trim": 153,
+        "skips": 0,
+        "spent": 296617685,
+        "n": 20268,
+        "mse": 0.06652544761766703,
+        "gain": [
+          0.02414340319685691,
+          0.022175403362454636,
+          0.026436725233087145
+        ],
+        "precision": 0.9821428571428571,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7157360406091371,
+        "usage": 0.3658694555456878,
+        "peak": 1623,
+        "mean_units": 9.802832137043552,
+        "max_units": 30,
+        "archive": 0.0,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 16.14375,
+          "8": 20.0375
+        },
+        "by_order": {
+          "1": 0.04823870653521032,
+          "2": 0.05472676468407202,
+          "3": 0.06456542121614083,
+          "4": 0.06997028912896053,
+          "6": 0.081651221934821,
+          "8": 0.0971560937293907
+        },
+        "first32": 0.26206307259547007,
+        "early_gain": [
+          0.19399486754265338,
+          0.17660053489046335,
+          0.2108472479437473
+        ],
+        "difference": 11.090625,
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 110,
+        "detected": 4,
+        "alarms": 6,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 24026826,
+        "n": 20268,
+        "mse": 0.26598905162246217,
+        "gain": [
+          0.223607007201652,
+          0.2170059479648803,
+          0.22902731759640152
+        ],
+        "precision": 0.6666666666666666,
+        "sensitivity": 0.03636363636363636,
+        "median_delay": 7.5,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.029636404677323862,
+        "peak": 851,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.6,
+        "late": {
+          "1": 4.0,
+          "2": 4.0,
+          "3": 4.0,
+          "4": 4.0,
+          "6": 4.0,
+          "8": 4.0
+        },
+        "by_order": {
+          "1": 0.2700680167496536,
+          "2": 0.25914219860912785,
+          "3": 0.2761487313241658,
+          "4": 0.2590395029545818,
+          "6": 0.26744071587277984,
+          "8": 0.2620234217687917
+        },
+        "first32": 0.29590402878435923,
+        "early_gain": [
+          0.2278358237315425,
+          0.21409824050276516,
+          0.24060064132583278
+        ],
+        "difference": 0.0,
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 110,
+        "detected": 22,
+        "alarms": 24,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 1,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 105632016,
+        "n": 20268,
+        "mse": 0.24645142544012266,
+        "gain": [
+          0.2040693810193126,
+          0.17365017824474724,
+          0.227188644629793
+        ],
+        "precision": 0.9166666666666666,
+        "sensitivity": 0.2,
+        "median_delay": 4.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.13029407933688572,
+        "peak": 1085,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 2.4,
+        "late": {
+          "1": 12.0,
+          "2": 12.0,
+          "3": 12.0,
+          "4": 12.0,
+          "6": 12.0,
+          "8": 12.0
+        },
+        "by_order": {
+          "1": 0.24577727866588242,
+          "2": 0.24206264198399427,
+          "3": 0.2567001026074319,
+          "4": 0.23912175037590924,
+          "6": 0.23882819435215188,
+          "8": 0.2517756299141482
+        },
+        "first32": 0.32467376018747596,
+        "early_gain": [
+          0.25660555513465927,
+          0.23943787115777374,
+          0.2722737319660211
+        ],
+        "difference": 0.0,
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 110,
+        "detected": 108,
+        "alarms": 214,
+        "hits": 33,
+        "returns": 60,
+        "recalls": 157,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 253465560,
+        "n": 20268,
+        "mse": 0.09885596176737446,
+        "gain": [
+          0.05647391734656434,
+          0.046433246857353026,
+          0.06669675399824562
+        ],
+        "precision": 0.5046728971962616,
+        "sensitivity": 0.9818181818181818,
+        "median_delay": 2.0,
+        "recall_rate": 0.55,
+        "helpful": null,
+        "usage": 0.312642539964476,
+        "peak": 3267,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 21.4,
+        "late": {
+          "1": 36.0,
+          "2": 36.0,
+          "3": 36.0,
+          "4": 36.0,
+          "6": 36.0,
+          "8": 36.0
+        },
+        "by_order": {
+          "1": 0.036653912924890446,
+          "2": 0.09375299167874548,
+          "3": 0.13048848817748687,
+          "4": 0.11013613925325369,
+          "6": 0.21430905149568602,
+          "8": 0.10214726304187476
+        },
+        "first32": 0.10903284573946018,
+        "early_gain": [
+          0.040964640686643475,
+          0.01864339217914728,
+          0.07151770372826025
+        ],
+        "difference": 0.0,
+        "correct_calls": 80
+      },
+      "scheduled": {
+        "switches": 110,
+        "detected": 109,
+        "alarms": 148,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 313,
+        "useful": 99,
+        "trim": 0,
+        "skips": 0,
+        "spent": 551161970,
+        "n": 20268,
+        "mse": 0.1509140508705266,
+        "gain": [
+          0.10853200644971643,
+          0.09770105946610266,
+          0.11917581225976548
+        ],
+        "precision": 0.7364864864864865,
+        "sensitivity": 0.990909090909091,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.31629392971246006,
+        "usage": 0.6798425720347345,
+        "peak": 2844,
+        "mean_units": 34.70551476080276,
+        "max_units": 70,
+        "archive": 14.8,
+        "late": {
+          "1": 7.875,
+          "2": 12.8875,
+          "3": 23.48125,
+          "4": 28.8125,
+          "6": 38.95625,
+          "8": 49.61875
+        },
+        "by_order": {
+          "1": 0.11418604457643651,
+          "2": 0.08363261500072572,
+          "3": 0.11510710945578177,
+          "4": 0.13821708846004715,
+          "6": 0.266826825628744,
+          "8": 0.2654185878135798
+        },
+        "first32": 0.29285295382942345,
+        "early_gain": [
+          0.22478474877660676,
+          0.2123014953811535,
+          0.2417273698626688
+        ],
+        "difference": 33.90625,
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 119,
+        "hits": 26,
+        "returns": 60,
+        "recalls": 69,
+        "add": 277,
+        "useful": 245,
+        "trim": 36,
+        "skips": 0,
+        "spent": 188229534,
+        "n": 20268,
+        "mse": 0.045210138042136444,
+        "gain": [
+          0.002828093621326316,
+          0.0012841905248113744,
+          0.00414921664176785
+        ],
+        "precision": 0.9243697478991597,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.43333333333333335,
+        "helpful": 0.8844765342960289,
+        "usage": 0.23217576228537595,
+        "peak": 1225,
+        "mean_units": 9.834774907969296,
+        "max_units": 22,
+        "archive": 11.9,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 16.0,
+          "8": 20.0
+        },
+        "by_order": {
+          "1": 0.022659937732500923,
+          "2": 0.03730038729972178,
+          "3": 0.03942366718396322,
+          "4": 0.044794437878006105,
+          "6": 0.0928282077322873,
+          "8": 0.07166435870722057
+        },
+        "first32": 0.067905460440741,
+        "early_gain": [
+          -0.00016274461207570272,
+          -0.0035086526038342536,
+          0.00357796402135091
+        ],
+        "difference": 11.0,
+        "correct_calls": 32
+      },
+      "original": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 112,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 1,
+        "add": 590,
+        "useful": 419,
+        "trim": 154,
+        "skips": 0,
+        "spent": 309673903,
+        "n": 20268,
+        "mse": 0.06635860610294553,
+        "gain": [
+          0.023976561682135394,
+          0.02217158564926871,
+          0.025995462982417547
+        ],
+        "precision": 0.9821428571428571,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7101694915254237,
+        "usage": 0.381973928113282,
+        "peak": 1936,
+        "mean_units": 9.840913244857598,
+        "max_units": 30,
+        "archive": 11.2,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 16.14375,
+          "8": 20.2375
+        },
+        "by_order": {
+          "1": 0.04821972045182988,
+          "2": 0.05472676468407202,
+          "3": 0.06279901170826299,
+          "4": 0.06997028912896053,
+          "6": 0.081651221934821,
+          "8": 0.09775819357231016
+        },
+        "first32": 0.26201531072946616,
+        "early_gain": [
+          0.19394710567664947,
+          0.17660053489046335,
+          0.2107209856873997
+        ],
+        "difference": 11.190625,
+        "correct_calls": 1
+      }
+    },
+    "stable": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 12893219,
+        "n": 5120,
+        "mse": 0.016574733550860952,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0629551708984375,
+        "peak": 1588,
+        "mean_units": 7.796875,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016574733550860952
+        },
+        "correct_calls": 0
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 12893219,
+        "n": 5120,
+        "mse": 0.016574733550860952,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0629551708984375,
+        "peak": 1588,
+        "mean_units": 7.796875,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016574733550860952
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 4,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5430487,
+        "n": 5120,
+        "mse": 0.24476958253924402,
+        "gain": [
+          0.22819484898838302,
+          0.2144208452845844,
+          0.23889108092002695
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.0265160498046875,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.4,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.24476958253924402
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 23446872,
+        "n": 5120,
+        "mse": 0.22402546617882574,
+        "gain": [
+          0.2074507326279648,
+          0.14550954878294528,
+          0.25526056819923526
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.1144866796875,
+        "peak": 882,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.3,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.22402546617882574
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 37056312,
+        "n": 5120,
+        "mse": 0.019714302037448898,
+        "gain": [
+          0.0031395684865879485,
+          0.001980567509412314,
+          0.004333005288093717
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.1809390234375,
+        "peak": 913,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.019714302037448898
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 38804926,
+        "n": 5120,
+        "mse": 0.052113103476095234,
+        "gain": [
+          0.035538369925234285,
+          0.03212235289784919,
+          0.0386563517956047
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25,
+        "usage": 0.189477177734375,
+        "peak": 882,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.1,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.052113103476095234
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 20,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 12760295,
+        "n": 5120,
+        "mse": 0.016260279442006895,
+        "gain": [
+          -0.00031445410885405786,
+          -0.0009433623265621735,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 1.0,
+        "usage": 0.0623061279296875,
+        "peak": 843,
+        "mean_units": 7.78984375,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016260279442006895
+        },
+        "correct_calls": 0
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 12893219,
+        "n": 5120,
+        "mse": 0.016574733550860952,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0629551708984375,
+        "peak": 1588,
+        "mean_units": 7.796875,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016574733550860952
+        },
+        "correct_calls": 0
+      }
+    },
+    "noise": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 1,
+        "add": 45,
+        "useful": 24,
+        "trim": 21,
+        "skips": 144,
+        "spent": 196037488,
+        "n": 5120,
+        "mse": 0.026114668359987714,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5333333333333333,
+        "usage": 0.957214296875,
+        "peak": 1607,
+        "mean_units": 7.821875,
+        "max_units": 12,
+        "archive": 0.3,
+        "late": {
+          "2": 8.14375
+        },
+        "by_order": {
+          "2": 0.026114668359987714
+        },
+        "correct_calls": 1
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 47,
+        "useful": 26,
+        "trim": 21,
+        "skips": 144,
+        "spent": 195997671,
+        "n": 5120,
+        "mse": 0.026889422640658207,
+        "gain": [
+          0.0007747542806704897,
+          0.0,
+          0.002324262842011469
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5531914893617021,
+        "usage": 0.9570198779296875,
+        "peak": 1593,
+        "mean_units": 7.8109375,
+        "max_units": 12,
+        "archive": 0.0,
+        "late": {
+          "2": 8.14375
+        },
+        "by_order": {
+          "2": 0.026889422640658207
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 6,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5292793,
+        "n": 5120,
+        "mse": 0.24850723187072177,
+        "gain": [
+          0.22239256351073405,
+          0.2098227423509213,
+          0.23211676143489715
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.0258437158203125,
+        "peak": 851,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.6,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.24850723187072177
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 25104240,
+        "n": 5120,
+        "mse": 0.23520238296381962,
+        "gain": [
+          0.2090877146038319,
+          0.15152248888239317,
+          0.2556458675303069
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.122579296875,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.5,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.23520238296381962
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 4,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 168194448,
+        "n": 5120,
+        "mse": 0.0897118808721643,
+        "gain": [
+          0.06359721251217657,
+          0.0468377982967827,
+          0.08164443558515952
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.821261953125,
+        "peak": 1002,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.4,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.0897118808721643
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 4,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 21,
+        "trim": 0,
+        "skips": 0,
+        "spent": 56024475,
+        "n": 5120,
+        "mse": 0.06431173266822136,
+        "gain": [
+          0.03819706430823365,
+          0.03450854570051008,
+          0.041977582168252224
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.2625,
+        "usage": 0.2735570068359375,
+        "peak": 907,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.4,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.06431173266822136
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 1,
+        "add": 61,
+        "useful": 24,
+        "trim": 37,
+        "skips": 148,
+        "spent": 196048828,
+        "n": 5120,
+        "mse": 0.025405602402397608,
+        "gain": [
+          -0.0007090659575901086,
+          -0.001912339218461895,
+          0.00039743773538613176
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.39344262295081966,
+        "usage": 0.95726966796875,
+        "peak": 867,
+        "mean_units": 7.9578125,
+        "max_units": 12,
+        "archive": 0.3,
+        "late": {
+          "2": 8.13125
+        },
+        "by_order": {
+          "2": 0.025405602402397608
+        },
+        "correct_calls": 1
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 47,
+        "useful": 26,
+        "trim": 21,
+        "skips": 144,
+        "spent": 196035111,
+        "n": 5120,
+        "mse": 0.026889422640658207,
+        "gain": [
+          0.0007747542806704897,
+          0.0,
+          0.002324262842011469
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5531914893617021,
+        "usage": 0.9572026904296875,
+        "peak": 1607,
+        "mean_units": 7.8109375,
+        "max_units": 12,
+        "archive": 0.3,
+        "late": {
+          "2": 8.14375
+        },
+        "by_order": {
+          "2": 0.026889422640658207
+        },
+        "correct_calls": 0
+      }
+    },
+    "shift": {
+      "learned": {
+        "switches": 20,
+        "detected": 20,
+        "alarms": 55,
+        "hits": 8,
+        "returns": 10,
+        "recalls": 41,
+        "add": 334,
+        "useful": 238,
+        "trim": 216,
+        "skips": 16,
+        "spent": 142685802,
+        "n": 4989,
+        "mse": 0.09925733052515145,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.36363636363636365,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.8,
+        "helpful": 0.7125748502994012,
+        "usage": 0.7150020144317498,
+        "peak": 1765,
+        "mean_units": 13.520930306039508,
+        "max_units": 28,
+        "archive": 5.5,
+        "late": {
+          "2": 16.06875,
+          "4": 20.0125
+        },
+        "by_order": {
+          "2": 0.08724293995714047,
+          "4": 0.12292268836365687
+        },
+        "first32": 0.1587089569879144,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correct_calls": 38
+      },
+      "no_archive": {
+        "switches": 20,
+        "detected": 20,
+        "alarms": 27,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 428,
+        "useful": 318,
+        "trim": 202,
+        "skips": 17,
+        "spent": 169767690,
+        "n": 4989,
+        "mse": 0.11195324551807859,
+        "gain": [
+          0.012695914992927137,
+          0.001976630003008417,
+          0.022070147311651578
+        ],
+        "precision": 0.7407407407407407,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7429906542056075,
+        "usage": 0.8507100120264582,
+        "peak": 1638,
+        "mean_units": 12.4813321709661,
+        "max_units": 28,
+        "archive": 0.0,
+        "late": {
+          "2": 15.75625,
+          "4": 20.1
+        },
+        "by_order": {
+          "2": 0.10440658434835162,
+          "4": 0.126704183771367
+        },
+        "first32": 0.27087428825994386,
+        "early_gain": [
+          0.11216533127202943,
+          0.04375068283987881,
+          0.17184811747251802
+        ],
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 20,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5420457,
+        "n": 4989,
+        "mse": 0.27155248322913345,
+        "gain": [
+          0.17229515270398194,
+          0.16108014688458375,
+          0.18451554751766028
+        ],
+        "precision": null,
+        "sensitivity": 0.0,
+        "median_delay": null,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.02716204149128082,
+        "peak": 833,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.0,
+        "late": {
+          "2": 4.0,
+          "4": 4.0
+        },
+        "by_order": {
+          "2": 0.27242255186109315,
+          "4": 0.2698209620390322
+        },
+        "first32": 0.3087404640049858,
+        "early_gain": [
+          0.15003150701707132,
+          0.0721668569413336,
+          0.22873911680449321
+        ],
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 20,
+        "detected": 3,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 24235320,
+        "n": 4989,
+        "mse": 0.25738632163662334,
+        "gain": [
+          0.1581289911114719,
+          0.1270917212341168,
+          0.183922169924528
+        ],
+        "precision": 0.6,
+        "sensitivity": 0.15,
+        "median_delay": 10.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.12144377630787732,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.5,
+        "late": {
+          "2": 12.0,
+          "4": 12.0
+        },
+        "by_order": {
+          "2": 0.2623030813491588,
+          "4": 0.24853715803987866
+        },
+        "first32": 0.3594771818831435,
+        "early_gain": [
+          0.20076822489522902,
+          0.1149822138383859,
+          0.27918315913571695
+        ],
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 20,
+        "detected": 15,
+        "alarms": 63,
+        "hits": 5,
+        "returns": 10,
+        "recalls": 45,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 92722608,
+        "n": 4989,
+        "mse": 0.18291049442183643,
+        "gain": [
+          0.08365316389668496,
+          0.05276239702526777,
+          0.11352603259813211
+        ],
+        "precision": 0.23809523809523808,
+        "sensitivity": 0.75,
+        "median_delay": 2.0,
+        "recall_rate": 0.5,
+        "helpful": null,
+        "usage": 0.4646352375225496,
+        "peak": 1625,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 6.3,
+        "late": {
+          "2": 36.0,
+          "4": 36.0
+        },
+        "by_order": {
+          "2": 0.16130479921079907,
+          "4": 0.2266263202659168
+        },
+        "first32": 0.3719692491331567,
+        "early_gain": [
+          0.2132602921452423,
+          0.09074026599986443,
+          0.34523320106797517
+        ],
+        "correct_calls": 43
+      },
+      "scheduled": {
+        "switches": 20,
+        "detected": 14,
+        "alarms": 22,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 74,
+        "useful": 64,
+        "trim": 0,
+        "skips": 0,
+        "spent": 31721445,
+        "n": 4989,
+        "mse": 0.16364688669993976,
+        "gain": [
+          0.06438955617478832,
+          0.06112408571719124,
+          0.06789014797694509
+        ],
+        "precision": 0.6363636363636364,
+        "sensitivity": 0.7,
+        "median_delay": 4.0,
+        "recall_rate": 0.0,
+        "helpful": 0.8648648648648649,
+        "usage": 0.1589569302465424,
+        "peak": 940,
+        "mean_units": 10.839945277567288,
+        "max_units": 20,
+        "archive": 2.2,
+        "late": {
+          "2": 7.875,
+          "4": 12.8875
+        },
+        "by_order": {
+          "2": 0.15930010195648905,
+          "4": 0.17419495116657424
+        },
+        "first32": 0.27857030223369666,
+        "early_gain": [
+          0.11986134524578225,
+          0.05439654547699138,
+          0.17488888216241713
+        ],
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 44,
+        "hits": 5,
+        "returns": 10,
+        "recalls": 31,
+        "add": 248,
+        "useful": 203,
+        "trim": 82,
+        "skips": 15,
+        "spent": 159889212,
+        "n": 4989,
+        "mse": 0.11537524126819285,
+        "gain": [
+          0.016117910743041395,
+          0.0014967390065197526,
+          0.03127131788705517
+        ],
+        "precision": 0.4090909090909091,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.5,
+        "helpful": 0.8185483870967742,
+        "usage": 0.8012087191822008,
+        "peak": 976,
+        "mean_units": 13.423589812461625,
+        "max_units": 26,
+        "archive": 4.4,
+        "late": {
+          "2": 16.98125,
+          "4": 18.19375
+        },
+        "by_order": {
+          "2": 0.09745299900525509,
+          "4": 0.15137363354851036
+        },
+        "first32": 0.23321032678575446,
+        "early_gain": [
+          0.07450136979784006,
+          0.011109787870714729,
+          0.14622632221564708
+        ],
+        "correct_calls": 25
+      },
+      "original": {
+        "switches": 20,
+        "detected": 20,
+        "alarms": 28,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 3,
+        "add": 418,
+        "useful": 307,
+        "trim": 202,
+        "skips": 17,
+        "spent": 171269066,
+        "n": 4989,
+        "mse": 0.10923295480785841,
+        "gain": [
+          0.009975624282706956,
+          0.0007355035449570032,
+          0.01724686562612199
+        ],
+        "precision": 0.7142857142857143,
+        "sensitivity": 1.0,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7344497607655502,
+        "usage": 0.858233443575867,
+        "peak": 1736,
+        "mean_units": 12.673093592222964,
+        "max_units": 28,
+        "archive": 2.8,
+        "late": {
+          "2": 15.75625,
+          "4": 20.0625
+        },
+        "by_order": {
+          "2": 0.1006265668071272,
+          "4": 0.12668685860696932
+        },
+        "first32": 0.271397234936141,
+        "early_gain": [
+          0.11268827794822656,
+          0.04493401987077248,
+          0.17184811747251802
+        ],
+        "correct_calls": 3
+      }
+    },
+    "checks": {
+      "detection": true,
+      "growth": true,
+      "reuse": false,
+      "controls": true,
+      "heuristic": true
+    },
+    "joint": false,
+    "retrieval": false
+  },
+  "1020001": {
+    "open": {
+      "learned": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 126,
+        "hits": 32,
+        "returns": 60,
+        "recalls": 75,
+        "add": 315,
+        "useful": 236,
+        "trim": 79,
+        "skips": 0,
+        "spent": 217015093,
+        "n": 20350,
+        "mse": 0.0418849250555418,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.873015873015873,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.5333333333333333,
+        "helpful": 0.7492063492063492,
+        "usage": 0.26660330835380835,
+        "peak": 1965,
+        "mean_units": 10.17652569959855,
+        "max_units": 24,
+        "archive": 12.6,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 15.7375,
+          "8": 19.54375
+        },
+        "by_order": {
+          "1": 0.022972885609573297,
+          "2": 0.031011541232633177,
+          "3": 0.03945492780262734,
+          "4": 0.04058787960199316,
+          "6": 0.0940708634616825,
+          "8": 0.05919807693397422
+        },
+        "first32": 0.06634447168466331,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "difference": 10.640625,
+        "correct_calls": 44
+      },
+      "no_archive": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 113,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 561,
+        "useful": 420,
+        "trim": 127,
+        "skips": 0,
+        "spent": 291928812,
+        "n": 20350,
+        "mse": 0.06697733830564231,
+        "gain": [
+          0.025092413250100504,
+          0.02320962906388138,
+          0.02688822477535883
+        ],
+        "precision": 0.9734513274336283,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7486631016042781,
+        "usage": 0.3586349041769042,
+        "peak": 1618,
+        "mean_units": 9.608730535414663,
+        "max_units": 24,
+        "archive": 0.0,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 14.89375,
+          "8": 19.54375
+        },
+        "by_order": {
+          "1": 0.0436966220019753,
+          "2": 0.05029057234500497,
+          "3": 0.0705896940959336,
+          "4": 0.072346931150194,
+          "6": 0.09747154522148549,
+          "8": 0.0967923292376696
+        },
+        "first32": 0.2508871204932842,
+        "early_gain": [
+          0.1845426488086209,
+          0.1708084883960247,
+          0.19687364885711517
+        ],
+        "difference": 10.21875,
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 110,
+        "detected": 9,
+        "alarms": 12,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 23742443,
+        "n": 20350,
+        "mse": 0.26075417987257593,
+        "gain": [
+          0.21886925481703418,
+          0.2097754073511905,
+          0.22567953565097598
+        ],
+        "precision": 0.75,
+        "sensitivity": 0.08181818181818182,
+        "median_delay": 8.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.029167620393120392,
+        "peak": 869,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 1.2,
+        "late": {
+          "1": 4.0,
+          "2": 4.0,
+          "3": 4.0,
+          "4": 4.0,
+          "6": 4.0,
+          "8": 4.0
+        },
+        "by_order": {
+          "1": 0.2628104722356946,
+          "2": 0.25975241832253537,
+          "3": 0.26113814254558565,
+          "4": 0.25962338216017045,
+          "6": 0.26801124454650405,
+          "8": 0.25761261762731413
+        },
+        "first32": 0.3079003406649573,
+        "early_gain": [
+          0.24155586898029396,
+          0.2283727204981284,
+          0.2558593976814047
+        ],
+        "difference": 0.0,
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 110,
+        "detected": 33,
+        "alarms": 38,
+        "hits": 1,
+        "returns": 60,
+        "recalls": 2,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 102879888,
+        "n": 20350,
+        "mse": 0.2520362557136826,
+        "gain": [
+          0.2101513306581408,
+          0.18404299763710436,
+          0.22774642897963407
+        ],
+        "precision": 0.868421052631579,
+        "sensitivity": 0.3,
+        "median_delay": 6.0,
+        "recall_rate": 0.016666666666666666,
+        "helpful": null,
+        "usage": 0.1263880687960688,
+        "peak": 1114,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 3.8,
+        "late": {
+          "1": 12.0,
+          "2": 12.0,
+          "3": 12.0,
+          "4": 12.0,
+          "6": 12.0,
+          "8": 12.0
+        },
+        "by_order": {
+          "1": 0.28156075834828864,
+          "2": 0.24554311795634556,
+          "3": 0.24871791899746304,
+          "4": 0.23711166021154112,
+          "6": 0.24759428487517404,
+          "8": 0.2363083814810242
+        },
+        "first32": 0.3409215708900816,
+        "early_gain": [
+          0.2745770992054183,
+          0.24641206129438673,
+          0.296954118932995
+        ],
+        "difference": 0.0,
+        "correct_calls": 1
+      },
+      "large": {
+        "switches": 110,
+        "detected": 109,
+        "alarms": 205,
+        "hits": 36,
+        "returns": 60,
+        "recalls": 149,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 248680872,
+        "n": 20350,
+        "mse": 0.08649363818414096,
+        "gain": [
+          0.04460871312859917,
+          0.03546865214261512,
+          0.05638300389319753
+        ],
+        "precision": 0.5317073170731708,
+        "sensitivity": 0.990909090909091,
+        "median_delay": 1.0,
+        "recall_rate": 0.6,
+        "helpful": null,
+        "usage": 0.30550475675675676,
+        "peak": 3494,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 20.5,
+        "late": {
+          "1": 36.0,
+          "2": 36.0,
+          "3": 36.0,
+          "4": 36.0,
+          "6": 36.0,
+          "8": 36.0
+        },
+        "by_order": {
+          "1": 0.036800442092235604,
+          "2": 0.07286452983105428,
+          "3": 0.07072487430785859,
+          "4": 0.10689780530577167,
+          "6": 0.2681786724679105,
+          "8": 0.08590411208468299
+        },
+        "first32": 0.10130763083282564,
+        "early_gain": [
+          0.034963159148162344,
+          0.016745891798500053,
+          0.055010896494504996
+        ],
+        "difference": 0.0,
+        "correct_calls": 84
+      },
+      "scheduled": {
+        "switches": 110,
+        "detected": 108,
+        "alarms": 142,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 314,
+        "useful": 97,
+        "trim": 0,
+        "skips": 0,
+        "spent": 569953409,
+        "n": 20350,
+        "mse": 0.1408419746516024,
+        "gain": [
+          0.0989570495960606,
+          0.08871095861906377,
+          0.10960356506215632
+        ],
+        "precision": 0.7605633802816901,
+        "sensitivity": 0.9818181818181818,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.3089171974522293,
+        "usage": 0.7001884631449632,
+        "peak": 2487,
+        "mean_units": 34.833364799142984,
+        "max_units": 68,
+        "archive": 14.2,
+        "late": {
+          "1": 7.88125,
+          "2": 13.25,
+          "3": 23.85,
+          "4": 29.125,
+          "6": 39.64375,
+          "8": 50.025
+        },
+        "by_order": {
+          "1": 0.10502750015234556,
+          "2": 0.08177073635085173,
+          "3": 0.1352306037435448,
+          "4": 0.1524425004162722,
+          "6": 0.2844690657375086,
+          "8": 0.18351117357708957
+        },
+        "first32": 0.3030296438316643,
+        "early_gain": [
+          0.236685172147001,
+          0.21660109308718456,
+          0.2569873014982053
+        ],
+        "difference": 34.26875,
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 118,
+        "hits": 31,
+        "returns": 60,
+        "recalls": 67,
+        "add": 279,
+        "useful": 250,
+        "trim": 33,
+        "skips": 0,
+        "spent": 196823369,
+        "n": 20350,
+        "mse": 0.04341340862422648,
+        "gain": [
+          0.0015284835686846742,
+          0.0003854347204450781,
+          0.002573367541330652
+        ],
+        "precision": 0.9322033898305084,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.5166666666666667,
+        "helpful": 0.8960573476702509,
+        "usage": 0.2417977506142506,
+        "peak": 1225,
+        "mean_units": 9.920316924205334,
+        "max_units": 22,
+        "archive": 11.8,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 15.89375,
+          "8": 20.0
+        },
+        "by_order": {
+          "1": 0.02292981542228192,
+          "2": 0.029760938860480018,
+          "3": 0.03999685377900361,
+          "4": 0.04290587024428578,
+          "6": 0.10126981533826133,
+          "8": 0.06333922115167935
+        },
+        "first32": 0.06442942745888525,
+        "early_gain": [
+          -0.0019150442257780613,
+          -0.003820050002161866,
+          -0.0003190110414486982
+        ],
+        "difference": 10.946875,
+        "correct_calls": 35
+      },
+      "original": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 113,
+        "hits": 1,
+        "returns": 60,
+        "recalls": 1,
+        "add": 557,
+        "useful": 416,
+        "trim": 127,
+        "skips": 0,
+        "spent": 301534096,
+        "n": 20350,
+        "mse": 0.06670842696279865,
+        "gain": [
+          0.02482350190725685,
+          0.022993968189817002,
+          0.026684414728919265
+        ],
+        "precision": 0.9734513274336283,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.016666666666666666,
+        "helpful": 0.7468581687612208,
+        "usage": 0.3704350073710074,
+        "peak": 1916,
+        "mean_units": 9.616303350948645,
+        "max_units": 24,
+        "archive": 11.3,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 14.89375,
+          "8": 19.54375
+        },
+        "by_order": {
+          "1": 0.0436966220019753,
+          "2": 0.05029057234500497,
+          "3": 0.0705896940959336,
+          "4": 0.07084161222014529,
+          "6": 0.09747154522148549,
+          "8": 0.0967923292376696
+        },
+        "first32": 0.24872698518367398,
+        "early_gain": [
+          0.1823825134990107,
+          0.1680751847992054,
+          0.19589087148804568
+        ],
+        "difference": 10.21875,
+        "correct_calls": 1
+      }
+    },
+    "stable": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 14247385,
+        "n": 5120,
+        "mse": 0.015519702656009455,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0695673095703125,
+        "peak": 1588,
+        "mean_units": 7.79453125,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.015519702656009455
+        },
+        "correct_calls": 0
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 14247385,
+        "n": 5120,
+        "mse": 0.015519702656009455,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0695673095703125,
+        "peak": 1588,
+        "mean_units": 7.79453125,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.015519702656009455
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5591780,
+        "n": 5120,
+        "mse": 0.24872418213020478,
+        "gain": [
+          0.2332044794741953,
+          0.21347873030564818,
+          0.24754312965524458
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.02730361328125,
+        "peak": 833,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.0,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.24872418213020478
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 26167296,
+        "n": 5120,
+        "mse": 0.22509805301158062,
+        "gain": [
+          0.20957835035557118,
+          0.16471433717924946,
+          0.2537899689693041
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.12777,
+        "peak": 882,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.1,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.22509805301158062
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 37920528,
+        "n": 5120,
+        "mse": 0.019429666181679604,
+        "gain": [
+          0.003909963525670152,
+          0.0031170301754453217,
+          0.0049002573203685675
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.185158828125,
+        "peak": 913,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.019429666181679604
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 38167071,
+        "n": 5120,
+        "mse": 0.05181520530312137,
+        "gain": [
+          0.03629550264711191,
+          0.03332643529883996,
+          0.03952487050161591
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25,
+        "usage": 0.1863626513671875,
+        "peak": 887,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.1,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.05181520530312137
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 14201850,
+        "n": 5120,
+        "mse": 0.01596817102080398,
+        "gain": [
+          0.00044846836479452476,
+          -7.825110382255005e-05,
+          0.0013928257261059678
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.069344970703125,
+        "peak": 843,
+        "mean_units": 7.7828125,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.01596817102080398
+        },
+        "correct_calls": 0
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 21,
+        "useful": 20,
+        "trim": 1,
+        "skips": 0,
+        "spent": 14247385,
+        "n": 5120,
+        "mse": 0.015519702656009455,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9523809523809523,
+        "usage": 0.0695673095703125,
+        "peak": 1588,
+        "mean_units": 7.79453125,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.015519702656009455
+        },
+        "correct_calls": 0
+      }
+    },
+    "noise": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 1,
+        "add": 39,
+        "useful": 20,
+        "trim": 19,
+        "skips": 173,
+        "spent": 198036869,
+        "n": 5120,
+        "mse": 0.021035729180668185,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5128205128205128,
+        "usage": 0.9669768994140625,
+        "peak": 1607,
+        "mean_units": 7.83125,
+        "max_units": 10,
+        "archive": 0.1,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.021035729180668185
+        },
+        "correct_calls": 1
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 40,
+        "useful": 22,
+        "trim": 18,
+        "skips": 173,
+        "spent": 197995754,
+        "n": 5120,
+        "mse": 0.021442790250747336,
+        "gain": [
+          0.0004070610700791535,
+          0.0,
+          0.0012211832102374605
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.55,
+        "usage": 0.966776142578125,
+        "peak": 1588,
+        "mean_units": 7.8203125,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.021442790250747336
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5580218,
+        "n": 5120,
+        "mse": 0.2506863234519405,
+        "gain": [
+          0.22965059427127227,
+          0.21048307502525282,
+          0.24366368595065435
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.027247158203125,
+        "peak": 833,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.1,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.2506863234519405
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 25801152,
+        "n": 5120,
+        "mse": 0.234489762413372,
+        "gain": [
+          0.21345403323270382,
+          0.17096425536450915,
+          0.2537806201472092
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.1259821875,
+        "peak": 882,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.3,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.234489762413372
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 6,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 164821248,
+        "n": 5120,
+        "mse": 0.110229689870689,
+        "gain": [
+          0.08919396069002081,
+          0.06610031328106772,
+          0.11598328387322165
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.80479125,
+        "peak": 1091,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.6,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.110229689870689
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 3,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 21,
+        "trim": 0,
+        "skips": 0,
+        "spent": 57691645,
+        "n": 5120,
+        "mse": 0.06144459879654417,
+        "gain": [
+          0.04040886961587599,
+          0.033757777489435224,
+          0.046751204621366595
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.2625,
+        "usage": 0.2816974853515625,
+        "peak": 902,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.3,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.06144459879654417
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 1,
+        "add": 56,
+        "useful": 20,
+        "trim": 36,
+        "skips": 175,
+        "spent": 199471415,
+        "n": 5120,
+        "mse": 0.022147817526961898,
+        "gain": [
+          0.0011120883462937144,
+          0.0003764676579553658,
+          0.0020567046595264646
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.35714285714285715,
+        "usage": 0.9739815185546875,
+        "peak": 862,
+        "mean_units": 7.984375,
+        "max_units": 12,
+        "archive": 0.1,
+        "late": {
+          "2": 8.1125
+        },
+        "by_order": {
+          "2": 0.022147817526961898
+        },
+        "correct_calls": 1
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 40,
+        "useful": 22,
+        "trim": 18,
+        "skips": 173,
+        "spent": 198008234,
+        "n": 5120,
+        "mse": 0.021442790250747336,
+        "gain": [
+          0.0004070610700791535,
+          0.0,
+          0.0012211832102374605
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.55,
+        "usage": 0.966837080078125,
+        "peak": 1607,
+        "mean_units": 7.8203125,
+        "max_units": 10,
+        "archive": 0.1,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.021442790250747336
+        },
+        "correct_calls": 0
+      }
+    },
+    "shift": {
+      "learned": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 37,
+        "hits": 8,
+        "returns": 10,
+        "recalls": 23,
+        "add": 287,
+        "useful": 214,
+        "trim": 160,
+        "skips": 9,
+        "spent": 161391727,
+        "n": 5127,
+        "mse": 0.10124671376763612,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.4864864864864865,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.8,
+        "helpful": 0.7456445993031359,
+        "usage": 0.786969606982641,
+        "peak": 1745,
+        "mean_units": 12.293773465245254,
+        "max_units": 30,
+        "archive": 3.7,
+        "late": {
+          "2": 12.1625,
+          "4": 15.16875
+        },
+        "by_order": {
+          "2": 0.08611415773270277,
+          "4": 0.13180691661867663
+        },
+        "first32": 0.17592568278241721,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correct_calls": 23
+      },
+      "no_archive": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 25,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 334,
+        "useful": 255,
+        "trim": 161,
+        "skips": 9,
+        "spent": 171317378,
+        "n": 5127,
+        "mse": 0.11348217946348213,
+        "gain": [
+          0.012235465695846019,
+          0.004966514156497437,
+          0.021223958095578244
+        ],
+        "precision": 0.72,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7634730538922155,
+        "usage": 0.8353685293543983,
+        "peak": 1643,
+        "mean_units": 11.818340036174119,
+        "max_units": 30,
+        "archive": 0.0,
+        "late": {
+          "2": 11.45625,
+          "4": 14.7125
+        },
+        "by_order": {
+          "2": 0.10302181274760802,
+          "4": 0.1347393560697121
+        },
+        "first32": 0.29239093368451535,
+        "early_gain": [
+          0.11646525090209817,
+          0.06873969968117896,
+          0.16155205903977524
+        ],
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 20,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5606502,
+        "n": 5127,
+        "mse": 0.2756389176956279,
+        "gain": [
+          0.1743922039279918,
+          0.15477408568264836,
+          0.19111769229749861
+        ],
+        "precision": null,
+        "sensitivity": 0.0,
+        "median_delay": null,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.02733812170860152,
+        "peak": 833,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.0,
+        "late": {
+          "2": 4.0,
+          "4": 4.0
+        },
+        "by_order": {
+          "2": 0.27156243584831335,
+          "4": 0.284145036348991
+        },
+        "first32": 0.3003279391760539,
+        "early_gain": [
+          0.12440225639363664,
+          0.06358616195422571,
+          0.17842524503528645
+        ],
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 20,
+        "detected": 6,
+        "alarms": 7,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 24363576,
+        "n": 5127,
+        "mse": 0.25352396213336476,
+        "gain": [
+          0.15227724836572865,
+          0.12670946181317685,
+          0.1791290076316504
+        ],
+        "precision": 0.8571428571428571,
+        "sensitivity": 0.3,
+        "median_delay": 5.5,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.11880035108250439,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.7,
+        "late": {
+          "2": 12.0,
+          "4": 12.0
+        },
+        "by_order": {
+          "2": 0.2621259386028903,
+          "4": 0.23758541484489895
+        },
+        "first32": 0.3408755261590309,
+        "early_gain": [
+          0.16494984337661364,
+          0.11074566554100161,
+          0.22166570327715257
+        ],
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 20,
+        "detected": 19,
+        "alarms": 72,
+        "hits": 6,
+        "returns": 10,
+        "recalls": 61,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 86617800,
+        "n": 5127,
+        "mse": 0.11677287341387596,
+        "gain": [
+          0.015526159646239846,
+          -0.006261339801932283,
+          0.04059806329667233
+        ],
+        "precision": 0.2638888888888889,
+        "sensitivity": 0.95,
+        "median_delay": 2.0,
+        "recall_rate": 0.6,
+        "helpful": null,
+        "usage": 0.42236102984201285,
+        "peak": 1617,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 7.2,
+        "late": {
+          "2": 36.0,
+          "4": 36.0
+        },
+        "by_order": {
+          "2": 0.09482103110516552,
+          "4": 0.15894936368690188
+        },
+        "first32": 0.21220647623001404,
+        "early_gain": [
+          0.03628079344759687,
+          -0.04514182159107002,
+          0.12499300816077077
+        ],
+        "correct_calls": 52
+      },
+      "scheduled": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 23,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 75,
+        "useful": 64,
+        "trim": 0,
+        "skips": 0,
+        "spent": 31404658,
+        "n": 5127,
+        "mse": 0.1562747446704893,
+        "gain": [
+          0.055028030902853166,
+          0.033447219376460294,
+          0.08229772923508409
+        ],
+        "precision": 0.782608695652174,
+        "sensitivity": 0.9,
+        "median_delay": 4.0,
+        "recall_rate": 0.0,
+        "helpful": 0.8533333333333334,
+        "usage": 0.1531336941681295,
+        "peak": 931,
+        "mean_units": 11.060982159564372,
+        "max_units": 20,
+        "archive": 2.3,
+        "late": {
+          "2": 7.88125,
+          "4": 13.25
+        },
+        "by_order": {
+          "2": 0.15014472698521192,
+          "4": 0.16932489357388425
+        },
+        "first32": 0.2712717097918895,
+        "early_gain": [
+          0.09534602700947234,
+          0.05015073686784446,
+          0.13070070249059493
+        ],
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 48,
+        "hits": 7,
+        "returns": 10,
+        "recalls": 34,
+        "add": 245,
+        "useful": 203,
+        "trim": 76,
+        "skips": 18,
+        "spent": 158451365,
+        "n": 5127,
+        "mse": 0.11270689604846151,
+        "gain": [
+          0.011460182280825407,
+          -0.0022058803087328708,
+          0.030251544173387306
+        ],
+        "precision": 0.375,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.7,
+        "helpful": 0.8285714285714286,
+        "usage": 0.7726319728886288,
+        "peak": 1010,
+        "mean_units": 13.7797422706453,
+        "max_units": 26,
+        "archive": 4.8,
+        "late": {
+          "2": 16.95625,
+          "4": 16.78125
+        },
+        "by_order": {
+          "2": 0.09608184443176888,
+          "4": 0.1483284703370843
+        },
+        "first32": 0.2704556242636226,
+        "early_gain": [
+          0.09452994148120539,
+          -0.04362247551269327,
+          0.2997293845032862
+        ],
+        "correct_calls": 32
+      },
+      "original": {
+        "switches": 20,
+        "detected": 18,
+        "alarms": 25,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 334,
+        "useful": 255,
+        "trim": 161,
+        "skips": 9,
+        "spent": 172281358,
+        "n": 5127,
+        "mse": 0.1134675663394185,
+        "gain": [
+          0.012220852571782397,
+          0.004943926280522197,
+          0.021219819956236712
+        ],
+        "precision": 0.72,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7634730538922155,
+        "usage": 0.8400690364735713,
+        "peak": 1745,
+        "mean_units": 11.820932628766712,
+        "max_units": 30,
+        "archive": 2.5,
+        "late": {
+          "2": 11.45625,
+          "4": 14.7125
+        },
+        "by_order": {
+          "2": 0.10301836000319002,
+          "4": 0.13470300625101034
+        },
+        "first32": 0.2923479557929635,
+        "early_gain": [
+          0.11642227301054633,
+          0.06865374389807531,
+          0.1616096157900481
+        ],
+        "correct_calls": 0
+      }
+    },
+    "checks": {
+      "detection": true,
+      "growth": true,
+      "reuse": false,
+      "controls": true,
+      "heuristic": true
+    },
+    "joint": false,
+    "retrieval": false
+  },
+  "1030001": {
+    "open": {
+      "learned": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 117,
+        "hits": 38,
+        "returns": 60,
+        "recalls": 66,
+        "add": 295,
+        "useful": 258,
+        "trim": 54,
+        "skips": 0,
+        "spent": 189265774,
+        "n": 20194,
+        "mse": 0.04697153149304324,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.9401709401709402,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.6333333333333333,
+        "helpful": 0.8745762711864407,
+        "usage": 0.2343094161632168,
+        "peak": 1936,
+        "mean_units": 9.976697291170893,
+        "max_units": 24,
+        "archive": 11.7,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9625,
+          "6": 15.9375,
+          "8": 20.0625
+        },
+        "by_order": {
+          "1": 0.023040996626005835,
+          "2": 0.03662505612360754,
+          "3": 0.04797055016208929,
+          "4": 0.05200954750654453,
+          "6": 0.11003520609018444,
+          "8": 0.05594086834825268
+        },
+        "first32": 0.06382029422166738,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "difference": 11.0,
+        "correct_calls": 42
+      },
+      "no_archive": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 111,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 516,
+        "useful": 460,
+        "trim": 83,
+        "skips": 0,
+        "spent": 272218475,
+        "n": 20194,
+        "mse": 0.07292136691188428,
+        "gain": [
+          0.02594983541884105,
+          0.024338187489248035,
+          0.027861124000118236
+        ],
+        "precision": 0.990990990990991,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.8914728682170543,
+        "usage": 0.3370041534614242,
+        "peak": 1623,
+        "mean_units": 9.211156262367227,
+        "max_units": 24,
+        "archive": 0.0,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9625,
+          "6": 15.9375,
+          "8": 20.0625
+        },
+        "by_order": {
+          "1": 0.04405843865138914,
+          "2": 0.05774162516086943,
+          "3": 0.07389000369530013,
+          "4": 0.08251580664858223,
+          "6": 0.11005074691438507,
+          "8": 0.10335792858098129
+        },
+        "first32": 0.24812912504408996,
+        "early_gain": [
+          0.1843088308224226,
+          0.17891737110709802,
+          0.18934603704664793
+        ],
+        "difference": 11.0,
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 110,
+        "detected": 7,
+        "alarms": 8,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 23793099,
+        "n": 20194,
+        "mse": 0.26250848827114626,
+        "gain": [
+          0.215536956778103,
+          0.2091147363013108,
+          0.22134461320904114
+        ],
+        "precision": 0.875,
+        "sensitivity": 0.06363636363636363,
+        "median_delay": 11.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.029455653907101118,
+        "peak": 851,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.8,
+        "late": {
+          "1": 4.0,
+          "2": 4.0,
+          "3": 4.0,
+          "4": 4.0,
+          "6": 4.0,
+          "8": 4.0
+        },
+        "by_order": {
+          "1": 0.26449651988924233,
+          "2": 0.25754815740769854,
+          "3": 0.2632578412828906,
+          "4": 0.2657368888123742,
+          "6": 0.2724276884400239,
+          "8": 0.2575381138413107
+        },
+        "first32": 0.3087639172448921,
+        "early_gain": [
+          0.24494362302322478,
+          0.22826026697228918,
+          0.2633500903258842
+        ],
+        "difference": 0.0,
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 110,
+        "detected": 35,
+        "alarms": 44,
+        "hits": 2,
+        "returns": 60,
+        "recalls": 3,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 98980968,
+        "n": 20194,
+        "mse": 0.23677826903790042,
+        "gain": [
+          0.18980673754485716,
+          0.1580617717042101,
+          0.21907071700354605
+        ],
+        "precision": 0.7954545454545454,
+        "sensitivity": 0.3181818181818182,
+        "median_delay": 5.0,
+        "recall_rate": 0.03333333333333333,
+        "helpful": null,
+        "usage": 0.12253759532534417,
+        "peak": 1114,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 4.4,
+        "late": {
+          "1": 12.0,
+          "2": 12.0,
+          "3": 12.0,
+          "4": 12.0,
+          "6": 12.0,
+          "8": 12.0
+        },
+        "by_order": {
+          "1": 0.2348583614172889,
+          "2": 0.23847451838998218,
+          "3": 0.22885983583449473,
+          "4": 0.2398537511052159,
+          "6": 0.23773250298637003,
+          "8": 0.24343278724180442
+        },
+        "first32": 0.3343146790141591,
+        "early_gain": [
+          0.27049438479249177,
+          0.24578306408823367,
+          0.2949006087192471
+        ],
+        "difference": 0.0,
+        "correct_calls": 3
+      },
+      "large": {
+        "switches": 110,
+        "detected": 109,
+        "alarms": 215,
+        "hits": 41,
+        "returns": 60,
+        "recalls": 157,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 246340584,
+        "n": 20194,
+        "mse": 0.090924875564351,
+        "gain": [
+          0.043953344071307764,
+          0.02944317617221024,
+          0.06246622402934503
+        ],
+        "precision": 0.5069767441860465,
+        "sensitivity": 0.990909090909091,
+        "median_delay": 1.0,
+        "recall_rate": 0.6833333333333333,
+        "helpful": null,
+        "usage": 0.30496754481529165,
+        "peak": 3138,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 21.5,
+        "late": {
+          "1": 36.0,
+          "2": 36.0,
+          "3": 36.0,
+          "4": 36.0,
+          "6": 36.0,
+          "8": 36.0
+        },
+        "by_order": {
+          "1": 0.046527207870469565,
+          "2": 0.07953262524205523,
+          "3": 0.1237412322732302,
+          "4": 0.0959055358689407,
+          "6": 0.18333292610344007,
+          "8": 0.08386888641883872
+        },
+        "first32": 0.1286019870728202,
+        "early_gain": [
+          0.06478169285115284,
+          0.026537869112296116,
+          0.12463108825864412
+        ],
+        "difference": 0.0,
+        "correct_calls": 92
+      },
+      "scheduled": {
+        "switches": 110,
+        "detected": 109,
+        "alarms": 144,
+        "hits": 0,
+        "returns": 60,
+        "recalls": 0,
+        "add": 311,
+        "useful": 100,
+        "trim": 0,
+        "skips": 0,
+        "spent": 540116613,
+        "n": 20194,
+        "mse": 0.15101683819083428,
+        "gain": [
+          0.10404530669779104,
+          0.09083176218160298,
+          0.1181523269481001
+        ],
+        "precision": 0.7569444444444444,
+        "sensitivity": 0.990909090909091,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.3215434083601286,
+        "usage": 0.6686597665148064,
+        "peak": 2655,
+        "mean_units": 34.5880882959529,
+        "max_units": 68,
+        "archive": 14.4,
+        "late": {
+          "1": 7.9,
+          "2": 13.06875,
+          "3": 23.55625,
+          "4": 28.8375,
+          "6": 39.35,
+          "8": 50.05
+        },
+        "by_order": {
+          "1": 0.10888226667035288,
+          "2": 0.0943726546168824,
+          "3": 0.1305516305232409,
+          "4": 0.20010185836508235,
+          "6": 0.23059368246226275,
+          "8": 0.20802251730312618
+        },
+        "first32": 0.3523709261758806,
+        "early_gain": [
+          0.28855063195421327,
+          0.2564570974618468,
+          0.32346134433671225
+        ],
+        "difference": 34.215625,
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 116,
+        "hits": 38,
+        "returns": 60,
+        "recalls": 66,
+        "add": 284,
+        "useful": 246,
+        "trim": 42,
+        "skips": 0,
+        "spent": 188846734,
+        "n": 20194,
+        "mse": 0.04632395984459406,
+        "gain": [
+          -0.0006475716484491793,
+          -0.002049562416953319,
+          0.0007143998239112236
+        ],
+        "precision": 0.9482758620689655,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.6333333333333333,
+        "helpful": 0.8661971830985915,
+        "usage": 0.2337906482123403,
+        "peak": 1201,
+        "mean_units": 9.958590403313295,
+        "max_units": 22,
+        "archive": 11.6,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 15.9375,
+          "8": 20.0
+        },
+        "by_order": {
+          "1": 0.023041130850748413,
+          "2": 0.03447463286033813,
+          "3": 0.04480494708928522,
+          "4": 0.05110823347037323,
+          "6": 0.1119342602189132,
+          "8": 0.0569217389816953
+        },
+        "first32": 0.0641048620479048,
+        "early_gain": [
+          0.0002845678262374224,
+          -4.4676321088117646e-05,
+          0.0009093311463865817
+        ],
+        "difference": 10.96875,
+        "correct_calls": 42
+      },
+      "original": {
+        "switches": 110,
+        "detected": 110,
+        "alarms": 111,
+        "hits": 1,
+        "returns": 60,
+        "recalls": 1,
+        "add": 515,
+        "useful": 459,
+        "trim": 83,
+        "skips": 0,
+        "spent": 281566241,
+        "n": 20194,
+        "mse": 0.07271378785235302,
+        "gain": [
+          0.025742256359309785,
+          0.024032348552756527,
+          0.027717020701868145
+        ],
+        "precision": 0.990990990990991,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.016666666666666666,
+        "helpful": 0.8912621359223301,
+        "usage": 0.34857660815093594,
+        "peak": 1916,
+        "mean_units": 9.212459520512592,
+        "max_units": 24,
+        "archive": 11.1,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9625,
+          "6": 15.9375,
+          "8": 20.0625
+        },
+        "by_order": {
+          "1": 0.04311810406248575,
+          "2": 0.05774162516086943,
+          "3": 0.07389000369530013,
+          "4": 0.08250897733396048,
+          "6": 0.11005074691438507,
+          "8": 0.10335792858098129
+        },
+        "first32": 0.24604758558567813,
+        "early_gain": [
+          0.18222729136401078,
+          0.17585891725873834,
+          0.1884757358646382
+        ],
+        "difference": 11.0,
+        "correct_calls": 1
+      }
+    },
+    "stable": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 20,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 10047169,
+        "n": 5120,
+        "mse": 0.016026817601253428,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 1.0,
+        "usage": 0.0490584423828125,
+        "peak": 1588,
+        "mean_units": 7.78984375,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016026817601253428
+        },
+        "correct_calls": 0
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 20,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 10047169,
+        "n": 5120,
+        "mse": 0.016026817601253428,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 1.0,
+        "usage": 0.0490584423828125,
+        "peak": 1588,
+        "mean_units": 7.78984375,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016026817601253428
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 2,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5449190,
+        "n": 5120,
+        "mse": 0.24620856535779173,
+        "gain": [
+          0.2301817477565383,
+          0.21810824823121527,
+          0.24003315074538906
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.026607373046875,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.2,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.24620856535779173
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 2,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 25972368,
+        "n": 5120,
+        "mse": 0.21058284336447372,
+        "gain": [
+          0.1945560257632203,
+          0.1601021427318295,
+          0.23030302561027513
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.126818203125,
+        "peak": 882,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.2,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.21058284336447372
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 39983328,
+        "n": 5120,
+        "mse": 0.018143601347264626,
+        "gain": [
+          0.0021167837460112004,
+          0.0013272008098037561,
+          0.0028692054950868093
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.19523109375,
+        "peak": 913,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.018143601347264626
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 39203745,
+        "n": 5120,
+        "mse": 0.046991616201698054,
+        "gain": [
+          0.030964798600444637,
+          0.027892798009822268,
+          0.03386608219741485
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25,
+        "usage": 0.1914245361328125,
+        "peak": 873,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.0,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.046991616201698054
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 20,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 10010086,
+        "n": 5120,
+        "mse": 0.015747368046652437,
+        "gain": [
+          -0.0002794495546009889,
+          -0.000739825948862464,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 1.0,
+        "usage": 0.048877373046875,
+        "peak": 843,
+        "mean_units": 7.796875,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.015747368046652437
+        },
+        "correct_calls": 0
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 20,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 10047169,
+        "n": 5120,
+        "mse": 0.016026817601253428,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 1.0,
+        "usage": 0.0490584423828125,
+        "peak": 1588,
+        "mean_units": 7.78984375,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016026817601253428
+        },
+        "correct_calls": 0
+      }
+    },
+    "noise": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 33,
+        "useful": 23,
+        "trim": 10,
+        "skips": 171,
+        "spent": 198447744,
+        "n": 5120,
+        "mse": 0.025583551592717746,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.696969696969697,
+        "usage": 0.968983125,
+        "peak": 1607,
+        "mean_units": 7.734765625,
+        "max_units": 10,
+        "archive": 0.1,
+        "late": {
+          "2": 8.05625
+        },
+        "by_order": {
+          "2": 0.025583551592717746
+        },
+        "correct_calls": 0
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 33,
+        "useful": 23,
+        "trim": 10,
+        "skips": 171,
+        "spent": 198441504,
+        "n": 5120,
+        "mse": 0.025583551592717746,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.696969696969697,
+        "usage": 0.96895265625,
+        "peak": 1593,
+        "mean_units": 7.734765625,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.05625
+        },
+        "by_order": {
+          "2": 0.025583551592717746
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5279859,
+        "n": 5120,
+        "mse": 0.24878992519724163,
+        "gain": [
+          0.22320637360452392,
+          0.21278964395350428,
+          0.2318195839879563
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.0257805615234375,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.5,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.24878992519724163
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 26513760,
+        "n": 5120,
+        "mse": 0.21667023735490448,
+        "gain": [
+          0.19108668576218676,
+          0.15513654748589983,
+          0.22849461039111457
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.12946171875,
+        "peak": 853,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.0,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.21667023735490448
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 2,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 172411920,
+        "n": 5120,
+        "mse": 0.07304508413702254,
+        "gain": [
+          0.0474615325443048,
+          0.03219931310155391,
+          0.06928505194867245
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.841855078125,
+        "peak": 1091,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.2,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.07304508413702254
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 2,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 80,
+        "useful": 20,
+        "trim": 0,
+        "skips": 0,
+        "spent": 60245772,
+        "n": 5120,
+        "mse": 0.05515166744542305,
+        "gain": [
+          0.0295681158527053,
+          0.026501401358069446,
+          0.03264453292851211
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25,
+        "usage": 0.29416880859375,
+        "peak": 892,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.2,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.05515166744542305
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 57,
+        "useful": 22,
+        "trim": 35,
+        "skips": 172,
+        "spent": 200600490,
+        "n": 5120,
+        "mse": 0.022465132036431704,
+        "gain": [
+          -0.003118419556286043,
+          -0.005321361681171968,
+          -0.0011484044269204636
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.38596491228070173,
+        "usage": 0.979494580078125,
+        "peak": 867,
+        "mean_units": 7.98203125,
+        "max_units": 12,
+        "archive": 0.1,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.022465132036431704
+        },
+        "correct_calls": 0
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 1,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 33,
+        "useful": 23,
+        "trim": 10,
+        "skips": 171,
+        "spent": 198453984,
+        "n": 5120,
+        "mse": 0.025583551592717746,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.696969696969697,
+        "usage": 0.96901359375,
+        "peak": 1607,
+        "mean_units": 7.734765625,
+        "max_units": 10,
+        "archive": 0.1,
+        "late": {
+          "2": 8.05625
+        },
+        "by_order": {
+          "2": 0.025583551592717746
+        },
+        "correct_calls": 0
+      }
+    },
+    "shift": {
+      "learned": {
+        "switches": 20,
+        "detected": 19,
+        "alarms": 32,
+        "hits": 5,
+        "returns": 10,
+        "recalls": 14,
+        "add": 334,
+        "useful": 275,
+        "trim": 194,
+        "skips": 8,
+        "spent": 160857584,
+        "n": 5041,
+        "mse": 0.12893983189175567,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.59375,
+        "sensitivity": 0.95,
+        "median_delay": 3.0,
+        "recall_rate": 0.5,
+        "helpful": 0.8233532934131736,
+        "usage": 0.797746399523904,
+        "peak": 1730,
+        "mean_units": 11.244610969951381,
+        "max_units": 28,
+        "archive": 3.2,
+        "late": {
+          "2": 11.75,
+          "4": 15.125
+        },
+        "by_order": {
+          "2": 0.11619980605698779,
+          "4": 0.1541812495097139
+        },
+        "first32": 0.2307019528539313,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correct_calls": 13
+      },
+      "no_archive": {
+        "switches": 20,
+        "detected": 16,
+        "alarms": 24,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 356,
+        "useful": 285,
+        "trim": 172,
+        "skips": 27,
+        "spent": 173310192,
+        "n": 5041,
+        "mse": 0.140517994390424,
+        "gain": [
+          0.01157816249866836,
+          0.004698453075390604,
+          0.019323104860568176
+        ],
+        "precision": 0.6666666666666666,
+        "sensitivity": 0.8,
+        "median_delay": 3.0,
+        "recall_rate": 0.0,
+        "helpful": 0.800561797752809,
+        "usage": 0.8595030351120809,
+        "peak": 1658,
+        "mean_units": 11.565608306926048,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 11.1125,
+          "4": 16.09375
+        },
+        "by_order": {
+          "2": 0.13323190818230282,
+          "4": 0.15623003774554287
+        },
+        "first32": 0.30785660408355225,
+        "early_gain": [
+          0.07715465122962098,
+          0.02973556341099786,
+          0.1310459756139815
+        ],
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 20,
+        "detected": 1,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 5208928,
+        "n": 5041,
+        "mse": 0.26853572475063425,
+        "gain": [
+          0.13959589285887858,
+          0.1262748826623425,
+          0.15239058744567002
+        ],
+        "precision": 0.2,
+        "sensitivity": 0.05,
+        "median_delay": 5.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.02583281095020829,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.5,
+        "late": {
+          "2": 4.0,
+          "4": 4.0
+        },
+        "by_order": {
+          "2": 0.2719444123665676,
+          "4": 0.2629772797146325
+        },
+        "first32": 0.315362568333363,
+        "early_gain": [
+          0.0846606154794317,
+          0.012086046888090115,
+          0.1603414279408407
+        ],
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 20,
+        "detected": 5,
+        "alarms": 9,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 23349240,
+        "n": 5041,
+        "mse": 0.24598173044823893,
+        "gain": [
+          0.11704189855648324,
+          0.0919295751450362,
+          0.14132049407193367
+        ],
+        "precision": 0.5555555555555556,
+        "sensitivity": 0.25,
+        "median_delay": 6.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.11579666732791113,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.9,
+        "late": {
+          "2": 12.0,
+          "4": 12.0
+        },
+        "by_order": {
+          "2": 0.25426990694529117,
+          "4": 0.23134493938398187
+        },
+        "first32": 0.35949876651410595,
+        "early_gain": [
+          0.12879681366017465,
+          0.061033239052590775,
+          0.19591513870981833
+        ],
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 20,
+        "detected": 15,
+        "alarms": 79,
+        "hits": 6,
+        "returns": 10,
+        "recalls": 60,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 79923456,
+        "n": 5041,
+        "mse": 0.1875142571572262,
+        "gain": [
+          0.05857442526547056,
+          -0.002380191886364745,
+          0.12120260614028411
+        ],
+        "precision": 0.189873417721519,
+        "sensitivity": 0.75,
+        "median_delay": 3.0,
+        "recall_rate": 0.6,
+        "helpful": null,
+        "usage": 0.3963670700257885,
+        "peak": 1447,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 7.9,
+        "late": {
+          "2": 36.0,
+          "4": 36.0
+        },
+        "by_order": {
+          "2": 0.17502099721665199,
+          "4": 0.21570610640329693
+        },
+        "first32": 0.42869393135611944,
+        "early_gain": [
+          0.19799197850218817,
+          -0.04079770878415918,
+          0.47584845194904657
+        ],
+        "correct_calls": 53
+      },
+      "scheduled": {
+        "switches": 20,
+        "detected": 19,
+        "alarms": 22,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 75,
+        "useful": 64,
+        "trim": 0,
+        "skips": 0,
+        "spent": 30503999,
+        "n": 5041,
+        "mse": 0.1603920214677323,
+        "gain": [
+          0.03145218957597665,
+          0.016019941229844004,
+          0.04689902126775325
+        ],
+        "precision": 0.8636363636363636,
+        "sensitivity": 0.95,
+        "median_delay": 4.0,
+        "recall_rate": 0.0,
+        "helpful": 0.8533333333333334,
+        "usage": 0.15127950307478674,
+        "peak": 935,
+        "mean_units": 10.921616206299376,
+        "max_units": 20,
+        "archive": 2.2,
+        "late": {
+          "2": 7.9,
+          "4": 13.06875
+        },
+        "by_order": {
+          "2": 0.15308035432863745,
+          "4": 0.1762878574145867
+        },
+        "first32": 0.2873547959652985,
+        "early_gain": [
+          0.05665284311136718,
+          -0.003937595720585031,
+          0.1178593160046431
+        ],
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 20,
+        "detected": 19,
+        "alarms": 52,
+        "hits": 9,
+        "returns": 10,
+        "recalls": 41,
+        "add": 261,
+        "useful": 197,
+        "trim": 87,
+        "skips": 26,
+        "spent": 154089948,
+        "n": 5041,
+        "mse": 0.10956008342321417,
+        "gain": [
+          -0.019379748468541493,
+          -0.034288105532813966,
+          -0.0064465085395377375
+        ],
+        "precision": 0.36538461538461536,
+        "sensitivity": 0.95,
+        "median_delay": 2.0,
+        "recall_rate": 0.9,
+        "helpful": 0.7547892720306514,
+        "usage": 0.7641834358262249,
+        "peak": 1020,
+        "mean_units": 14.889108821734663,
+        "max_units": 28,
+        "archive": 5.2,
+        "late": {
+          "2": 19.975,
+          "4": 21.1
+        },
+        "by_order": {
+          "2": 0.09083708179376604,
+          "4": 0.14870195460471755
+        },
+        "first32": 0.1813808740570539,
+        "early_gain": [
+          -0.049321078796877374,
+          -0.12037350462667597,
+          0.019758365158650374
+        ],
+        "correct_calls": 41
+      },
+      "original": {
+        "switches": 20,
+        "detected": 16,
+        "alarms": 24,
+        "hits": 0,
+        "returns": 10,
+        "recalls": 0,
+        "add": 356,
+        "useful": 285,
+        "trim": 172,
+        "skips": 28,
+        "spent": 174244472,
+        "n": 5041,
+        "mse": 0.14052894848842484,
+        "gain": [
+          0.0115891165966692,
+          0.0047307239744226294,
+          0.019326179182561413
+        ],
+        "precision": 0.6666666666666666,
+        "sensitivity": 0.8,
+        "median_delay": 3.0,
+        "recall_rate": 0.0,
+        "helpful": 0.800561797752809,
+        "usage": 0.8641364411823051,
+        "peak": 1721,
+        "mean_units": 11.564825528061077,
+        "max_units": 36,
+        "archive": 2.4,
+        "late": {
+          "2": 11.1125,
+          "4": 16.09375
+        },
+        "by_order": {
+          "2": 0.13324648512000706,
+          "4": 0.15623003774554287
+        },
+        "first32": 0.30785660408355225,
+        "early_gain": [
+          0.07715465122962098,
+          0.02973556341099786,
+          0.1310459756139815
+        ],
+        "correct_calls": 0
+      }
+    },
+    "checks": {
+      "detection": true,
+      "growth": true,
+      "reuse": true,
+      "controls": true,
+      "heuristic": false
+    },
+    "joint": true,
+    "retrieval": true
+  },
+  "pooled": {
+    "open": {
+      "learned": {
+        "switches": 330,
+        "detected": 330,
+        "alarms": 363,
+        "hits": 97,
+        "returns": 180,
+        "recalls": 210,
+        "add": 955,
+        "useful": 733,
+        "trim": 233,
+        "skips": 0,
+        "spent": 620349783,
+        "n": 60812,
+        "mse": 0.04374616698979839,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.9090909090909091,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.5388888888888889,
+        "helpful": 0.7675392670157068,
+        "usage": 0.25502770135828456,
+        "peak": 1965,
+        "mean_units": 10.168795704970051,
+        "max_units": 30,
+        "archive": 12.1,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9875,
+          "6": 15.89375,
+          "8": 19.947916666666668
+        },
+        "by_order": {
+          "1": 0.02294412404190322,
+          "2": 0.03458522958923385,
+          "3": 0.04199559687565448,
+          "4": 0.04585536427502163,
+          "6": 0.0949719689473727,
+          "8": 0.058806723881241765
+        },
+        "first32": 0.06607765698638246,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "difference": 10.920833333333333,
+        "correct_calls": 120
+      },
+      "no_archive": {
+        "switches": 330,
+        "detected": 330,
+        "alarms": 336,
+        "hits": 0,
+        "returns": 180,
+        "recalls": 0,
+        "add": 1668,
+        "useful": 1303,
+        "trim": 363,
+        "skips": 0,
+        "spent": 860764972,
+        "n": 60812,
+        "mse": 0.06880805094506455,
+        "gain": [
+          0.025061883955266158,
+          0.023950252508392385,
+          0.02622062357817583
+        ],
+        "precision": 0.9821428571428571,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7811750599520384,
+        "usage": 0.3538631240544629,
+        "peak": 1623,
+        "mean_units": 9.54090631160848,
+        "max_units": 30,
+        "archive": 0.0,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9875,
+          "6": 15.658333333333333,
+          "8": 19.88125
+        },
+        "by_order": {
+          "1": 0.04533125572952493,
+          "2": 0.05425298739664881,
+          "3": 0.06968170633579152,
+          "4": 0.07494434230924557,
+          "6": 0.09639117135689718,
+          "8": 0.09910211718268054
+        },
+        "first32": 0.2536931060442814,
+        "early_gain": [
+          0.18761544905789893,
+          0.18016233328179757,
+          0.1950445283840515
+        ],
+        "difference": 10.769791666666666,
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 330,
+        "detected": 20,
+        "alarms": 26,
+        "hits": 0,
+        "returns": 180,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 71562368,
+        "n": 60812,
+        "mse": 0.2630839065887281,
+        "gain": [
+          0.21933773959892974,
+          0.2150156029094753,
+          0.22319045125338804
+        ],
+        "precision": 0.7692307692307693,
+        "sensitivity": 0.06060606060606061,
+        "median_delay": 8.5,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.029419509307373543,
+        "peak": 869,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.8666666666666667,
+        "late": {
+          "1": 4.0,
+          "2": 4.0,
+          "3": 4.0,
+          "4": 4.0,
+          "6": 4.0,
+          "8": 4.0
+        },
+        "by_order": {
+          "1": 0.2657916696248635,
+          "2": 0.2588142581131206,
+          "3": 0.266848238384214,
+          "4": 0.26146659130904215,
+          "6": 0.26929321628643593,
+          "8": 0.2590580510791388
+        },
+        "first32": 0.3041894288980695,
+        "early_gain": [
+          0.2381117719116871,
+          0.22897737643666247,
+          0.24740007842715533
+        ],
+        "difference": 0.0,
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 330,
+        "detected": 90,
+        "alarms": 106,
+        "hits": 3,
+        "returns": 180,
+        "recalls": 6,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 307492872,
+        "n": 60812,
+        "mse": 0.2450886500639019,
+        "gain": [
+          0.2013424830741035,
+          0.18448334781968012,
+          0.21642345104942534
+        ],
+        "precision": 0.8490566037735849,
+        "sensitivity": 0.2727272727272727,
+        "median_delay": 5.0,
+        "recall_rate": 0.016666666666666666,
+        "helpful": null,
+        "usage": 0.1264112642241663,
+        "peak": 1114,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 3.533333333333333,
+        "late": {
+          "1": 12.0,
+          "2": 12.0,
+          "3": 12.0,
+          "4": 12.0,
+          "6": 12.0,
+          "8": 12.0
+        },
+        "by_order": {
+          "1": 0.25406546614382003,
+          "2": 0.24202675944344063,
+          "3": 0.2447592858131299,
+          "4": 0.23869572056422206,
+          "6": 0.24138499407123198,
+          "8": 0.24383893287899225
+        },
+        "first32": 0.3333033366972389,
+        "early_gain": [
+          0.2672256797108564,
+          0.2533863952372012,
+          0.28044835425617654
+        ],
+        "difference": 0.0,
+        "correct_calls": 4
+      },
+      "large": {
+        "switches": 330,
+        "detected": 326,
+        "alarms": 634,
+        "hits": 110,
+        "returns": 180,
+        "recalls": 463,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 748487016,
+        "n": 60812,
+        "mse": 0.09209149183862214,
+        "gain": [
+          0.04834532484882376,
+          0.04079651019580818,
+          0.05611654618263116
+        ],
+        "precision": 0.5141955835962145,
+        "sensitivity": 0.9878787878787879,
+        "median_delay": 1.0,
+        "recall_rate": 0.6111111111111112,
+        "helpful": null,
+        "usage": 0.30770531145168717,
+        "peak": 3494,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 21.133333333333333,
+        "late": {
+          "1": 36.0,
+          "2": 36.0,
+          "3": 36.0,
+          "4": 36.0,
+          "6": 36.0,
+          "8": 36.0
+        },
+        "by_order": {
+          "1": 0.0399938542958652,
+          "2": 0.08205004891728503,
+          "3": 0.10831819825285856,
+          "4": 0.10431316014265533,
+          "6": 0.22194021668901218,
+          "8": 0.09064008718179882
+        },
+        "first32": 0.11298082121503535,
+        "early_gain": [
+          0.04690316422865289,
+          0.02900405761646752,
+          0.07075248304342585
+        ],
+        "difference": 0.0,
+        "correct_calls": 256
+      },
+      "scheduled": {
+        "switches": 330,
+        "detected": 326,
+        "alarms": 434,
+        "hits": 0,
+        "returns": 180,
+        "recalls": 0,
+        "add": 938,
+        "useful": 296,
+        "trim": 0,
+        "skips": 0,
+        "spent": 1661231992,
+        "n": 60812,
+        "mse": 0.14759095457098775,
+        "gain": [
+          0.10384478758118937,
+          0.09697089464778959,
+          0.11073963036195021
+        ],
+        "precision": 0.7511520737327189,
+        "sensitivity": 0.9878787878787879,
+        "median_delay": 1.0,
+        "recall_rate": 0.0,
+        "helpful": 0.31556503198294245,
+        "usage": 0.682937574820759,
+        "peak": 2844,
+        "mean_units": 34.708989285299545,
+        "max_units": 70,
+        "archive": 14.466666666666667,
+        "late": {
+          "1": 7.885416666666667,
+          "2": 13.06875,
+          "3": 23.629166666666666,
+          "4": 28.925,
+          "6": 39.31666666666667,
+          "8": 49.89791666666667
+        },
+        "by_order": {
+          "1": 0.10936527046637833,
+          "2": 0.08659200198948662,
+          "3": 0.12696311457418916,
+          "4": 0.1635871490804672,
+          "6": 0.2606298579428385,
+          "8": 0.2189840928979319
+        },
+        "first32": 0.3160845079456561,
+        "early_gain": [
+          0.25000685095927366,
+          0.23413256244783706,
+          0.26833467407819844
+        ],
+        "difference": 34.130208333333336,
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 330,
+        "detected": 330,
+        "alarms": 353,
+        "hits": 95,
+        "returns": 180,
+        "recalls": 202,
+        "add": 840,
+        "useful": 741,
+        "trim": 111,
+        "skips": 0,
+        "spent": 573899637,
+        "n": 60812,
+        "mse": 0.044982502170318996,
+        "gain": [
+          0.0012363351805206038,
+          0.0002865585300144729,
+          0.0021412808760747047
+        ],
+        "precision": 0.9348441926345609,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.5277777777777778,
+        "helpful": 0.8821428571428571,
+        "usage": 0.2359319036538841,
+        "peak": 1225,
+        "mean_units": 9.904560745162643,
+        "max_units": 22,
+        "archive": 11.766666666666667,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 12.0,
+          "6": 15.94375,
+          "8": 20.0
+        },
+        "by_order": {
+          "1": 0.022876961335177082,
+          "2": 0.03384531967351332,
+          "3": 0.04140848935075069,
+          "4": 0.046269513864221706,
+          "6": 0.10201076109648728,
+          "8": 0.0639751062801984
+        },
+        "first32": 0.06547991664917702,
+        "early_gain": [
+          -0.0005977403372054472,
+          -0.0018976230104729636,
+          0.0007889674391718837
+        ],
+        "difference": 10.971875,
+        "correct_calls": 109
+      },
+      "original": {
+        "switches": 330,
+        "detected": 330,
+        "alarms": 336,
+        "hits": 2,
+        "returns": 180,
+        "recalls": 3,
+        "add": 1662,
+        "useful": 1294,
+        "trim": 364,
+        "skips": 0,
+        "spent": 892774240,
+        "n": 60812,
+        "mse": 0.06859360697269908,
+        "gain": [
+          0.024847439982900683,
+          0.02377605892867781,
+          0.025983134683103055
+        ],
+        "precision": 0.9821428571428571,
+        "sensitivity": 1.0,
+        "median_delay": 1.0,
+        "recall_rate": 0.011111111111111112,
+        "helpful": 0.7785800240673887,
+        "usage": 0.3670222324541209,
+        "peak": 1936,
+        "mean_units": 9.55655870543961,
+        "max_units": 30,
+        "archive": 11.2,
+        "late": {
+          "1": 6.0,
+          "2": 8.0,
+          "3": 10.0,
+          "4": 11.9875,
+          "6": 15.658333333333333,
+          "8": 19.947916666666668
+        },
+        "by_order": {
+          "1": 0.04501148217209698,
+          "2": 0.05425298739664881,
+          "3": 0.06909290316649891,
+          "4": 0.07444029289435541,
+          "6": 0.09639117135689718,
+          "8": 0.09930281713032037
+        },
+        "first32": 0.25226329383293944,
+        "early_gain": [
+          0.18618563684655695,
+          0.17841185526042708,
+          0.19399766198749002
+        ],
+        "difference": 10.803125,
+        "correct_calls": 3
+      }
+    },
+    "stable": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 62,
+        "useful": 60,
+        "trim": 2,
+        "skips": 0,
+        "spent": 37187773,
+        "n": 15360,
+        "mse": 0.016040417936041277,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.967741935483871,
+        "usage": 0.06052697428385417,
+        "peak": 1588,
+        "mean_units": 7.79375,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016040417936041277
+        },
+        "correct_calls": 0
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 62,
+        "useful": 60,
+        "trim": 2,
+        "skips": 0,
+        "spent": 37187773,
+        "n": 15360,
+        "mse": 0.016040417936041277,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.967741935483871,
+        "usage": 0.06052697428385417,
+        "peak": 1588,
+        "mean_units": 7.79375,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016040417936041277
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 6,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 16471457,
+        "n": 15360,
+        "mse": 0.2465674433424135,
+        "gain": [
+          0.23052702540637218,
+          0.22202126672881753,
+          0.2381709161155632
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.026809012044270834,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.2,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.2465674433424135
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 6,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 75586536,
+        "n": 15360,
+        "mse": 0.21990212085162672,
+        "gain": [
+          0.20386170291558547,
+          0.17639925944051166,
+          0.22912512331139037
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.1230249609375,
+        "peak": 882,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.2,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.21990212085162672
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 114960168,
+        "n": 15360,
+        "mse": 0.01909585652213104,
+        "gain": [
+          0.0030554385860897667,
+          0.0024357802180235955,
+          0.0036804802493089045
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.1871096484375,
+        "peak": 913,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.01909585652213104
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 2,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 240,
+        "useful": 60,
+        "trim": 0,
+        "skips": 0,
+        "spent": 116175742,
+        "n": 15360,
+        "mse": 0.050306641660304886,
+        "gain": [
+          0.03426622372426361,
+          0.03230341315379869,
+          0.03631294920766944
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25,
+        "usage": 0.18908812174479167,
+        "peak": 887,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.06666666666666667,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.050306641660304886
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 61,
+        "useful": 60,
+        "trim": 1,
+        "skips": 0,
+        "spent": 36972231,
+        "n": 15360,
+        "mse": 0.015991939503154435,
+        "gain": [
+          -4.847843288684067e-05,
+          -0.0004159259337657208,
+          0.0003633473995181535
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.9836065573770492,
+        "usage": 0.0601761572265625,
+        "peak": 843,
+        "mean_units": 7.78984375,
+        "max_units": 8,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.015991939503154435
+        },
+        "correct_calls": 0
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 0,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 62,
+        "useful": 60,
+        "trim": 2,
+        "skips": 0,
+        "spent": 37187773,
+        "n": 15360,
+        "mse": 0.016040417936041277,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": null,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.967741935483871,
+        "usage": 0.06052697428385417,
+        "peak": 1588,
+        "mean_units": 7.79375,
+        "max_units": 10,
+        "archive": 0.0,
+        "late": {
+          "2": 8.0
+        },
+        "by_order": {
+          "2": 0.016040417936041277
+        },
+        "correct_calls": 0
+      }
+    },
+    "noise": {
+      "learned": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 2,
+        "add": 117,
+        "useful": 67,
+        "trim": 50,
+        "skips": 488,
+        "spent": 592522101,
+        "n": 15360,
+        "mse": 0.024244649711124555,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5726495726495726,
+        "usage": 0.9643914404296875,
+        "peak": 1607,
+        "mean_units": 7.795963541666667,
+        "max_units": 12,
+        "archive": 0.16666666666666666,
+        "late": {
+          "2": 8.066666666666666
+        },
+        "by_order": {
+          "2": 0.024244649711124555
+        },
+        "correct_calls": 2
+      },
+      "no_archive": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 120,
+        "useful": 71,
+        "trim": 49,
+        "skips": 488,
+        "spent": 592434929,
+        "n": 15360,
+        "mse": 0.024638588161374434,
+        "gain": [
+          0.00039393845024988103,
+          0.0,
+          0.0010461283273899252
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5916666666666667,
+        "usage": 0.9642495589192709,
+        "peak": 1593,
+        "mean_units": 7.788671875,
+        "max_units": 12,
+        "archive": 0.0,
+        "late": {
+          "2": 8.066666666666666
+        },
+        "by_order": {
+          "2": 0.024638588161374434
+        },
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 12,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 16152870,
+        "n": 15360,
+        "mse": 0.249327826839968,
+        "gain": [
+          0.2250831771288434,
+          0.2169833633572271,
+          0.2322637910196182
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.026290478515625,
+        "peak": 851,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.4,
+        "late": {
+          "2": 4.0
+        },
+        "by_order": {
+          "2": 0.249327826839968
+        },
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 8,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 77419152,
+        "n": 15360,
+        "mse": 0.22878746091069868,
+        "gain": [
+          0.20454281119957415,
+          0.17823465466459495,
+          0.2296811979871915
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.126007734375,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.26666666666666666,
+        "late": {
+          "2": 12.0
+        },
+        "by_order": {
+          "2": 0.22878746091069868
+        },
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 12,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 505427616,
+        "n": 15360,
+        "mse": 0.09099555162662529,
+        "gain": [
+          0.06675090191550075,
+          0.05375759350304806,
+          0.08068639366649734
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": null,
+        "usage": 0.82263609375,
+        "peak": 1091,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 0.4,
+        "late": {
+          "2": 36.0
+        },
+        "by_order": {
+          "2": 0.09099555162662529
+        },
+        "correct_calls": 0
+      },
+      "scheduled": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 9,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 240,
+        "useful": 62,
+        "trim": 0,
+        "skips": 0,
+        "spent": 173961892,
+        "n": 15360,
+        "mse": 0.060302666303396195,
+        "gain": [
+          0.03605801659227164,
+          0.03280327018293666,
+          0.03939137683058783
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.25833333333333336,
+        "usage": 0.28314110026041667,
+        "peak": 907,
+        "mean_units": 11.03125,
+        "max_units": 20,
+        "archive": 0.3,
+        "late": {
+          "2": 18.0625
+        },
+        "by_order": {
+          "2": 0.060302666303396195
+        },
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 2,
+        "add": 174,
+        "useful": 66,
+        "trim": 108,
+        "skips": 495,
+        "spent": 596120733,
+        "n": 15360,
+        "mse": 0.0233395173219304,
+        "gain": [
+          -0.0009051323891941457,
+          -0.0020226996570166223,
+          5.890048245906309e-05
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.3793103448275862,
+        "usage": 0.9702485888671875,
+        "peak": 867,
+        "mean_units": 7.974739583333333,
+        "max_units": 12,
+        "archive": 0.16666666666666666,
+        "late": {
+          "2": 8.08125
+        },
+        "by_order": {
+          "2": 0.0233395173219304
+        },
+        "correct_calls": 2
+      },
+      "original": {
+        "switches": 0,
+        "detected": 0,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 0,
+        "recalls": 0,
+        "add": 120,
+        "useful": 71,
+        "trim": 49,
+        "skips": 488,
+        "spent": 592497329,
+        "n": 15360,
+        "mse": 0.024638588161374434,
+        "gain": [
+          0.00039393845024988103,
+          0.0,
+          0.0010461283273899252
+        ],
+        "precision": 0.0,
+        "sensitivity": null,
+        "median_delay": null,
+        "recall_rate": null,
+        "helpful": 0.5916666666666667,
+        "usage": 0.9643511214192708,
+        "peak": 1607,
+        "mean_units": 7.788671875,
+        "max_units": 12,
+        "archive": 0.16666666666666666,
+        "late": {
+          "2": 8.066666666666666
+        },
+        "by_order": {
+          "2": 0.024638588161374434
+        },
+        "correct_calls": 0
+      }
+    },
+    "shift": {
+      "learned": {
+        "switches": 60,
+        "detected": 57,
+        "alarms": 124,
+        "hits": 21,
+        "returns": 30,
+        "recalls": 78,
+        "add": 955,
+        "useful": 727,
+        "trim": 570,
+        "skips": 33,
+        "spent": 464935113,
+        "n": 15157,
+        "mse": 0.10981462539484774,
+        "gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "precision": 0.4596774193548387,
+        "sensitivity": 0.95,
+        "median_delay": 2.0,
+        "recall_rate": 0.7,
+        "helpful": 0.7612565445026178,
+        "usage": 0.7668653312001056,
+        "peak": 1765,
+        "mean_units": 12.353104913745378,
+        "max_units": 30,
+        "archive": 4.133333333333334,
+        "late": {
+          "2": 13.327083333333333,
+          "4": 16.76875
+        },
+        "by_order": {
+          "2": 0.09651896791561035,
+          "4": 0.13630361816401582
+        },
+        "first32": 0.18844553087475427,
+        "early_gain": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correct_calls": 74
+      },
+      "no_archive": {
+        "switches": 60,
+        "detected": 54,
+        "alarms": 76,
+        "hits": 0,
+        "returns": 30,
+        "recalls": 0,
+        "add": 1118,
+        "useful": 858,
+        "trim": 535,
+        "skips": 53,
+        "spent": 514395260,
+        "n": 15157,
+        "mse": 0.12198447312399491,
+        "gain": [
+          0.012169847729147174,
+          0.007420615030402854,
+          0.01719236665508663
+        ],
+        "precision": 0.7105263157894737,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7674418604651163,
+        "usage": 0.848445041894834,
+        "peak": 1658,
+        "mean_units": 11.955093504688755,
+        "max_units": 36,
+        "archive": 0.0,
+        "late": {
+          "2": 12.775,
+          "4": 16.96875
+        },
+        "by_order": {
+          "2": 0.11355343509275416,
+          "4": 0.13922452586220732
+        },
+        "first32": 0.29037394200933714,
+        "early_gain": [
+          0.10192841113458287,
+          0.06946240275389318,
+          0.1341971717239286
+        ],
+        "correct_calls": 0
+      },
+      "base": {
+        "switches": 60,
+        "detected": 1,
+        "alarms": 5,
+        "hits": 0,
+        "returns": 30,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 16235887,
+        "n": 15157,
+        "mse": 0.2719090418917985,
+        "gain": [
+          0.16209441649695078,
+          0.1519822204973259,
+          0.1723686363523613
+        ],
+        "precision": 0.2,
+        "sensitivity": 0.016666666666666666,
+        "median_delay": 5.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.026779519363990235,
+        "peak": 842,
+        "mean_units": 4.0,
+        "max_units": 4,
+        "archive": 0.16666666666666666,
+        "late": {
+          "2": 4.0,
+          "4": 4.0
+        },
+        "by_order": {
+          "2": 0.2719764666919913,
+          "4": 0.2723144260342185
+        },
+        "first32": 0.3081436571714675,
+        "early_gain": [
+          0.11969812629671323,
+          0.07681536429485925,
+          0.1624658659948754
+        ],
+        "correct_calls": 0
+      },
+      "small": {
+        "switches": 60,
+        "detected": 14,
+        "alarms": 21,
+        "hits": 0,
+        "returns": 30,
+        "recalls": 0,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 71948136,
+        "n": 15157,
+        "mse": 0.25229733807274235,
+        "gain": [
+          0.14248271267789456,
+          0.12578633311461357,
+          0.15896416286255682
+        ],
+        "precision": 0.6666666666666666,
+        "sensitivity": 0.23333333333333334,
+        "median_delay": 6.0,
+        "recall_rate": 0.0,
+        "helpful": null,
+        "usage": 0.1186714653295507,
+        "peak": 911,
+        "mean_units": 12.0,
+        "max_units": 12,
+        "archive": 0.7,
+        "late": {
+          "2": 12.0,
+          "4": 12.0
+        },
+        "by_order": {
+          "2": 0.2595663089657801,
+          "4": 0.23915583742291982
+        },
+        "first32": 0.3532838248520934,
+        "early_gain": [
+          0.16483829397733912,
+          0.12214324486422196,
+          0.20564963947467454
+        ],
+        "correct_calls": 0
+      },
+      "large": {
+        "switches": 60,
+        "detected": 49,
+        "alarms": 214,
+        "hits": 17,
+        "returns": 30,
+        "recalls": 166,
+        "add": 0,
+        "useful": 0,
+        "trim": 0,
+        "skips": 0,
+        "spent": 259263864,
+        "n": 15157,
+        "mse": 0.16239920833097957,
+        "gain": [
+          0.05258458293613179,
+          0.026367061140390936,
+          0.07884432955224525
+        ],
+        "precision": 0.22897196261682243,
+        "sensitivity": 0.8166666666666667,
+        "median_delay": 2.0,
+        "recall_rate": 0.5666666666666667,
+        "helpful": null,
+        "usage": 0.42763057333245363,
+        "peak": 1625,
+        "mean_units": 36.0,
+        "max_units": 36,
+        "archive": 7.133333333333334,
+        "late": {
+          "2": 36.0,
+          "4": 36.0
+        },
+        "by_order": {
+          "2": 0.14371560917753887,
+          "4": 0.2004272634520385
+        },
+        "first32": 0.33762321890643016,
+        "early_gain": [
+          0.1491776880316758,
+          0.04971448916164197,
+          0.25978366545769516
+        ],
+        "correct_calls": 148
+      },
+      "scheduled": {
+        "switches": 60,
+        "detected": 51,
+        "alarms": 67,
+        "hits": 0,
+        "returns": 30,
+        "recalls": 0,
+        "add": 224,
+        "useful": 192,
+        "trim": 0,
+        "skips": 0,
+        "spent": 93630102,
+        "n": 15157,
+        "mse": 0.16010455094605378,
+        "gain": [
+          0.05028992555120604,
+          0.03949454417531455,
+          0.06187952104985011
+        ],
+        "precision": 0.7611940298507462,
+        "sensitivity": 0.85,
+        "median_delay": 4.0,
+        "recall_rate": 0.0,
+        "helpful": 0.8571428571428571,
+        "usage": 0.15443376327769348,
+        "peak": 940,
+        "mean_units": 10.940847881143679,
+        "max_units": 20,
+        "archive": 2.2333333333333334,
+        "late": {
+          "2": 7.885416666666667,
+          "4": 13.06875
+        },
+        "by_order": {
+          "2": 0.1541750610901128,
+          "4": 0.17326923405168174
+        },
+        "first32": 0.27906560266362823,
+        "early_gain": [
+          0.09062007178887393,
+          0.05549504741608634,
+          0.12319877244041985
+        ],
+        "correct_calls": 0
+      },
+      "heuristic": {
+        "switches": 60,
+        "detected": 55,
+        "alarms": 144,
+        "hits": 21,
+        "returns": 30,
+        "recalls": 106,
+        "add": 754,
+        "useful": 603,
+        "trim": 245,
+        "skips": 59,
+        "spent": 472430525,
+        "n": 15157,
+        "mse": 0.11254740691328952,
+        "gain": [
+          0.0027327815184417696,
+          -0.007684321194946183,
+          0.013522893848751587
+        ],
+        "precision": 0.3819444444444444,
+        "sensitivity": 0.9166666666666666,
+        "median_delay": 2.0,
+        "recall_rate": 0.7,
+        "helpful": 0.7997347480106101,
+        "usage": 0.779228285610609,
+        "peak": 1020,
+        "mean_units": 14.030813634947197,
+        "max_units": 28,
+        "archive": 4.8,
+        "late": {
+          "2": 17.970833333333335,
+          "4": 18.691666666666666
+        },
+        "by_order": {
+          "2": 0.09479064174359665,
+          "4": 0.14946801949677072
+        },
+        "first32": 0.22834894170214368,
+        "early_gain": [
+          0.03990341082738937,
+          -0.024110287262476528,
+          0.12210641375128434
+        ],
+        "correct_calls": 98
+      },
+      "original": {
+        "switches": 60,
+        "detected": 54,
+        "alarms": 77,
+        "hits": 0,
+        "returns": 30,
+        "recalls": 3,
+        "add": 1108,
+        "useful": 847,
+        "trim": 535,
+        "skips": 54,
+        "spent": 517794896,
+        "n": 15157,
+        "mse": 0.12107648987856723,
+        "gain": [
+          0.011261864483719517,
+          0.006762931717400286,
+          0.015959302170561417
+        ],
+        "precision": 0.7012987012987013,
+        "sensitivity": 0.9,
+        "median_delay": 2.0,
+        "recall_rate": 0.0,
+        "helpful": 0.7644404332129964,
+        "usage": 0.8540524114270635,
+        "peak": 1745,
+        "mean_units": 12.019617249683582,
+        "max_units": 36,
+        "archive": 2.566666666666667,
+        "late": {
+          "2": 12.775,
+          "4": 16.95625
+        },
+        "by_order": {
+          "2": 0.1122971373101081,
+          "4": 0.13920663420117416
+        },
+        "first32": 0.2905339316042189,
+        "early_gain": [
+          0.10208840072946465,
+          0.06950300781477887,
+          0.13429429817411986
+        ],
+        "correct_calls": 3
+      }
+    }
+  }
+}

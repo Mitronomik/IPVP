@@ -16,8 +16,8 @@ def edit_test(agent, old, seed, t, d, shift):
     ]
 
 
-def run(seed, mode, net, policies=POLICIES, factory=Stream):
-    x, y, target, cuts, orders = segment(seed, mode)
+def run(seed, mode, net, policies=POLICIES, factory=Stream, orders=None):
+    x, y, target, cuts, orders = segment(seed, mode, orders)
     labels = np.repeat(orders, np.diff(cuts))
     n = len(x)
     err = np.empty((len(policies), n))
