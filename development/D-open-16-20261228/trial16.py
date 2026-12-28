@@ -117,17 +117,17 @@ def exam(w, j, g, at, prior, seen):
     )
 
 
-def trial(w, net):
+def trial(w, net, groups=GROUPS, factory=Agent):
     n = len(w.x)
-    err = np.empty((len(GROUPS), n))
+    err = np.empty((len(groups), n))
     width = np.empty_like(err, dtype=np.int16)
     events = []
     metrics = []
     weights = []
     tests = []
     starts = {t: j for j, t in enumerate(w.cuts[:-1])}
-    for p, mode in enumerate(GROUPS):
-        a = Agent(mode, net)
+    for p, mode in enumerate(groups):
+        a = factory(mode, net)
         seen = set()
         alarms = []
         rows = []
@@ -201,7 +201,7 @@ def trial(w, net):
         width=width,
         events=np.array(events, dtype=np.int64),
         metrics=np.asarray(metrics),
-        exam=np.asarray(tests, dtype=float).reshape(len(GROUPS), -1, len(FIELDS)),
+        exam=np.asarray(tests, dtype=float).reshape(len(groups), -1, len(FIELDS)),
         weights=np.frombuffer(
             json.dumps(weights, separators=(",", ":"), allow_nan=False).encode(),
             dtype=np.uint8,
