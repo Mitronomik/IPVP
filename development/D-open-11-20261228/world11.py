@@ -32,7 +32,7 @@ def world(seed, mode, train=False):
     r = rng(seed, 113)
     w = r.normal(0, 0.6, (4, 2))
     basis = orthogonal(r, 4)
-    gap = {"gap": 1, "double": 2, "mixed": 1}.get(mode, 0)
+    gap = {"gap": 1, "double": 2, "mixed": 1, "mixed_novel": 1}.get(mode, 0)
     x = r.normal(size=(64, 4))
     x[:, :gap] = 0
     x = unit(x) @ basis
@@ -43,7 +43,7 @@ def world(seed, mode, train=False):
 
     def target(z):
         out = response(z, w, mode in ("curved", "mixed"))
-        if mode == "novel":
+        if mode in ("novel", "mixed_novel"):
             out += 0.8 * np.stack(
                 [
                     np.sin(5 * z[:, 1] * z[:, 3]),
@@ -65,7 +65,7 @@ def world(seed, mode, train=False):
 
 def setup(seed, mode, sample, policy=None, train=False):
     x, y, menu, answers, exam = world(seed, mode, train)
-    k = 3 if mode in ("backlog", "mixed") else len(x)
+    k = 3 if mode in ("backlog", "mixed", "mixed_novel") else len(x)
     m = create(seed)
     refit(m, x[:k], y[:k])
     return Agent(m, x, y, menu, sample, policy, seed), answers, exam
@@ -80,10 +80,12 @@ def forks(agent, j, answers, exam):
     return np.array(vals)
 
 
-def train(seed):
+def train(seed, include_mixed=False):
     sample = sampler(seed)
     r = rng(seed, 114)
     modes = r.integers(5, size=1536)
+    if include_mixed:
+        modes[5::6] = MODES.index("mixed")
     steps = r.integers(1, 4, size=len(modes))
     raw = []
     for i, mode in enumerate(modes):
