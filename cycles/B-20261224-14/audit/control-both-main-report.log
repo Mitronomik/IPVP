@@ -1,0 +1,8 @@
+main {'observation': 0, 'new_program': 16, 'advantage': 16, 'localization': 15, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99902 mse=0.00532 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00532 regression_mse=0.00573
+ok4 probe=1.00000 worked=0.00000 exact=0.99805 mse=0.00559 old_mse=0.00510 short_mse=0.00510 forced_mse=0.00559 regression_mse=0.00571
+bad4 probe=1.00000 worked=0.90674 exact=0.60767 mse=0.12695 old_mse=0.99250 short_mse=0.42989 forced_mse=0.12695 regression_mse=0.00609
+ok6 probe=1.00000 worked=0.00000 exact=0.99438 mse=0.00650 old_mse=0.00511 short_mse=0.00511 forced_mse=0.00650 regression_mse=0.00567
+bad6 probe=1.00000 worked=0.92798 exact=0.39307 mse=0.24606 old_mse=1.48463 short_mse=0.84120 forced_mse=0.24606 regression_mse=0.00627
+mixA probe=1.00000 worked=0.68701 exact=0.68555 mse=0.09803 old_mse=0.74571 short_mse=0.22578 forced_mse=0.09803 regression_mse=0.00604
+mixB probe=1.00000 worked=0.68652 exact=0.68433 mse=0.09919 old_mse=0.74500 short_mse=0.22562 forced_mse=0.09919 regression_mse=0.00592
