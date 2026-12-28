@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640">
+<title>Влияние выбора пробы на вероятность успеха в режимах L и P</title>
+<rect width="1060" height="640" fill="#f7f8f6"/>
+<text x="42" y="43" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#007468" font-weight="700">ИПВП   /   32 + 32B      •      13 систем   /   208 эпизодов</text>
+<text x="40" y="88" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="32" fill="#183346" font-weight="700">Что даёт новая комбинация воздействий?</text>
+<text x="42" y="126" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#486578" font-weight="400">Ожидаемый успех на новых сценах, среднее по двум скрытым правилам L и P</text>
+<path d="M438.0 184 L438.0 465" stroke="#d7e1e3" stroke-width="1"/>
+<text x="438.0" y="173" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">50%</text>
+<path d="M556.0 184 L556.0 465" stroke="#d7e1e3" stroke-width="1"/>
+<text x="556.0" y="173" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">60%</text>
+<path d="M674.0 184 L674.0 465" stroke="#d7e1e3" stroke-width="1"/>
+<text x="674.0" y="173" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">70%</text>
+<path d="M792.0 184 L792.0 465" stroke="#d7e1e3" stroke-width="1"/>
+<text x="792.0" y="173" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">80%</text>
+<path d="M910.0 184 L910.0 465" stroke="#d7e1e3" stroke-width="1"/>
+<text x="910.0" y="173" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">90%</text>
+<text x="42" y="211" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#486578" font-weight="400">Одна случайная проба</text>
+<path d="M438.0 205 L584.991528206 205" stroke="#c6d6de" stroke-width="11"/>
+<path d="M558.856012764 205 L611.1270436480002 205" stroke="#486578" stroke-width="3"/>
+<circle cx="584.991528206" cy="205" r="5" fill="#486578"/>
+<text x="1016" y="211" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#486578" font-weight="700">62,46%</text>
+<text x="42" y="260" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#486578" font-weight="400">Перемешаны исходы разведки</text>
+<path d="M438.0 254 L596.400656746 254" stroke="#c6d6de" stroke-width="11"/>
+<path d="M572.8046460900001 254 L619.9966672840001 254" stroke="#486578" stroke-width="3"/>
+<circle cx="596.400656746" cy="254" r="5" fill="#486578"/>
+<text x="1016" y="260" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#486578" font-weight="700">63,42%</text>
+<text x="42" y="309" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#486578" font-weight="400">Прямой прогноз после разведки</text>
+<path d="M438.0 303 L669.6216673480001 303" stroke="#c6d6de" stroke-width="11"/>
+<path d="M666.5904583320001 303 L672.6528763640001 303" stroke="#486578" stroke-width="3"/>
+<circle cx="669.6216673480001" cy="303" r="5" fill="#486578"/>
+<text x="1016" y="309" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#486578" font-weight="700">69,63%</text>
+<text x="42" y="358" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#486578" font-weight="400">Тот же объём случайных проб</text>
+<path d="M438.0 352 L724.251733818 352" stroke="#c6d6de" stroke-width="11"/>
+<path d="M721.801696632 352 L726.7017708860001 352" stroke="#486578" stroke-width="3"/>
+<circle cx="724.251733818" cy="352" r="5" fill="#486578"/>
+<text x="1016" y="358" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#486578" font-weight="700">74,26%</text>
+<text x="42" y="407" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183346" font-weight="400">Лучшая из испытанных по прогнозу</text>
+<path d="M438.0 401 L828.7961387119999 401" stroke="#c6d6de" stroke-width="11"/>
+<path d="M825.738023218 401 L831.8542540880001 401" stroke="#183346" stroke-width="3"/>
+<circle cx="828.7961387119999" cy="401" r="5" fill="#183346"/>
+<text x="1016" y="407" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#183346" font-weight="700">83,12%</text>
+<text x="42" y="456" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#007468" font-weight="700">Новая комбинация</text>
+<path d="M438.0 450 L833.0620168920002 450" stroke="#9ccfc4" stroke-width="11"/>
+<path d="M830.778968704 450 L835.345065198 450" stroke="#007468" stroke-width="3"/>
+<circle cx="833.0620168920002" cy="450" r="5" fill="#007468"/>
+<text x="1016" y="456" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#007468" font-weight="700">83,48%</text>
+<rect x="36" y="488" width="987" height="76" rx="8" fill="#dcefe9"/>
+<text x="54" y="519" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#007468" font-weight="700">Выигрыш синтеза над повтором выбранной пробы</text>
+<text x="54" y="546" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#007468" font-weight="400">Парный 95% интервал по системам от +0,17 до +0,55 п. п.</text>
+<text x="998" y="539" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="29" fill="#007468" font-weight="700">+0,36 п. п.</text>
+<text x="42" y="600" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">Шкала начинается с 50% – уровня привычного действия. Отрезки у точек показывают</text>
+<text x="42" y="622" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#486578" font-weight="400">95% интервалы средних. Сравнение с повтором в 32B использует те же эпизоды.</text>
+</svg>
