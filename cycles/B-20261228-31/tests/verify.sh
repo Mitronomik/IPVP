@@ -15,10 +15,11 @@ for prefix in '' boundary_; do
 done
 python3 src/score31.py "$tmp" | diff audit/score.log -
 python3 src/boundary.py score "$tmp"
+python3 src/compare.py "$tmp"
 python3 tests/independent.py | diff audit/independent.log -
 python3 tests/context_check.py | diff audit/context.log -
 python3 tests/exception.py | diff audit/exception.log -
 python3 tests/boundary_check.py | diff audit/boundary_check.log -
 python3 src/plot.py "$tmp"
 for file in results/*; do cmp "$file" "$tmp/$(basename "$file")"; done
-echo 'PASS: parent hashes, paired replay logs, all 4 audits, all tables and figure.'
+echo 'PASS: parent hashes, paired replay logs, 4 audits, comparison interventions, all tables and figure.'
