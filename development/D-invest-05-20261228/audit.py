@@ -71,7 +71,7 @@ for s in ('11','23','37'):
                      ('sham',(own+own[:,::-1])/2,(act>=3)*cost),
                      ('replay',routes[ix,:,np.choose(act,[0,1,2,3,3,6,6])],(act>=3)*cost)]:
             same(out,u[tag]);same((out*loss).sum(2)+fee[:,None],u[tag+'_cost'])
-        detail=np.genfromtxt(f'results/pairs{s}_{k}.csv',delimiter=',',names=True,dtype=float)
+        detail=np.genfromtxt(f'results/pairs{s}_{k}.csv',delimiter=',',names=True,dtype=None,encoding='utf-8')
         assert np.array_equal(detail['choice'],act)
         same(detail['own_cost'],u['own_cost'].mean(1))
         same(detail['nocheck'],loss.mean(1).min(1))
