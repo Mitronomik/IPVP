@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="664" viewBox="0 0 1160 664">
+<rect width="1160" height="664" fill="#fafaf7"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="44" y="40" font-size="15" fill="#00776e" font-weight="700" text-anchor="start">ИПВП    /    ЦИКЛ 29    •    13 ОСНОВНЫХ СИСТЕМ</text>
+<text x="44" y="88" font-size="32" fill="#152b3c" font-weight="700" text-anchor="start">Сеть освоила смену знака. Сдвиг нуля даётся труднее.</text>
+<text x="44" y="127" font-size="17" fill="#4b6170" font-weight="400" text-anchor="start">Слева показана точность с доступной опорой на двух новых шкалах. Справа – отдельная линейная проверка.</text>
+<path d="M44 156 L1116 156" stroke="#152b3c" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="196" font-size="22" fill="#152b3c" font-weight="700" text-anchor="start">Как менялись решения</text>
+<text x="615" y="196" font-size="22" fill="#152b3c" font-weight="700" text-anchor="start">Что происходит при сдвиге шкалы</text>
+<text x="44" y="225" font-size="16" fill="#4b6170" font-weight="400" text-anchor="start">29   /   Средняя точность, %</text>
+<text x="615" y="225" font-size="16" fill="#4b6170" font-weight="400" text-anchor="start">29А   /   Средняя точность, %</text>
+<path d="M93 492 L520 492" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="497" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">0</text>
+<path d="M93 434.5 L520 434.5" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="439.5" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">25</text>
+<path d="M93 377.0 L520 377.0" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="382.0" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">50</text>
+<path d="M93 319.5 L520 319.5" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="324.5" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">75</text>
+<path d="M93 262 L520 262" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="267" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">100</text>
+<path d="M663 492 L1090 492" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="650" y="497" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">0</text>
+<path d="M663 434.5 L1090 434.5" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="650" y="439.5" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">25</text>
+<path d="M663 377.0 L1090 377.0" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="650" y="382.0" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">50</text>
+<path d="M663 319.5 L1090 319.5" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="650" y="324.5" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">75</text>
+<path d="M663 262 L1090 262" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="650" y="267" font-size="14" fill="#4b6170" font-weight="400" text-anchor="end">100</text>
+<path d="M191.53846153846155 255 L191.53846153846155 492" stroke="#b44227" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="203.53846153846155" y="405" font-size="15" fill="#b44227" font-weight="400" text-anchor="start">Шкала начинает</text>
+<text x="203.53846153846155" y="425" font-size="15" fill="#b44227" font-weight="400" text-anchor="start">менять знак</text>
+<polyline points="93.00,424.01 101.21,376.00 109.42,351.54 117.63,346.53 125.85,340.11 134.06,341.29 142.27,339.81 150.48,340.49 158.69,339.70 166.90,339.52 175.12,339.62 183.33,339.60 191.54,339.92 199.75,340.03 207.96,334.07 216.17,328.31 224.38,318.61 232.60,311.98 240.81,298.32 249.02,298.32 257.23,295.54 265.44,287.35 273.65,282.41 281.87,281.55 290.08,278.28 298.29,276.90 306.50,276.46 314.71,276.59 322.92,276.06 331.13,270.84 339.35,268.86 347.56,266.26 355.77,266.07 363.98,266.17 372.19,265.19 380.40,265.19 388.62,264.57 396.83,265.61 405.04,265.58 413.25,264.63 421.46,265.17 429.67,265.18 437.88,265.27 446.10,265.59 454.31,265.02 462.52,264.89 470.73,265.44 478.94,264.42 487.15,264.80 495.37,265.20 503.58,264.99 511.79,265.13 520.00,264.59" stroke="#00776e" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<text x="93.0" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">0</text>
+<text x="191.53846153846155" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">96</text>
+<text x="273.6538461538462" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">176</text>
+<text x="355.7692307692308" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">256</text>
+<text x="437.88461538461536" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">336</text>
+<text x="520.0" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">416</text>
+<text x="307" y="545" font-size="16" fill="#152b3c" font-weight="400" text-anchor="middle">Пакеты обучения</text>
+<text x="663.0" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">0</text>
+<text x="769.75" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">0,5</text>
+<text x="876.5" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">1</text>
+<text x="983.25" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">1,5</text>
+<text x="1090.0" y="517" font-size="15" fill="#4b6170" font-weight="400" text-anchor="middle">2</text>
+<polyline points="663.00,262.00 769.75,262.48 876.50,273.40 983.25,293.02 1090.00,314.69" stroke="#00776e" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<circle cx="663.0" cy="262.0" r="5" fill="#00776e"/>
+<circle cx="769.75" cy="262.475135219" r="5" fill="#00776e"/>
+<circle cx="876.5" cy="273.400365587" r="5" fill="#00776e"/>
+<circle cx="983.25" cy="293.016250996" r="5" fill="#00776e"/>
+<circle cx="1090.0" cy="314.685296472" r="5" fill="#00776e"/>
+<polyline points="663.00,262.00 769.75,262.71 876.50,278.81 983.25,308.27 1090.00,340.72" stroke="#2c56a0" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+<circle cx="663.0" cy="262.0" r="5" fill="#2c56a0"/>
+<circle cx="769.75" cy="262.71270281700004" r="5" fill="#2c56a0"/>
+<circle cx="876.5" cy="278.80682843299996" r="5" fill="#2c56a0"/>
+<circle cx="983.25" cy="308.27385065" r="5" fill="#2c56a0"/>
+<circle cx="1090.0" cy="340.721266526" r="5" fill="#2c56a0"/>
+<text x="1090" y="247" font-size="16" fill="#00776e" font-weight="700" text-anchor="end">Все случаи  77,1%</text>
+<text x="1090" y="369" font-size="16" fill="#2c56a0" font-weight="700" text-anchor="end">Только движение  65,8%</text>
+<text x="877" y="545" font-size="16" fill="#152b3c" font-weight="400" text-anchor="middle">Величина сдвига в обе стороны</text>
+<path d="M44 570 L1116 570" stroke="#d8dfe0" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="606" font-size="20" fill="#152b3c" font-weight="700" text-anchor="start">Внутреннее представление осталось чувствительным к шкале</text>
+<text x="44" y="638" font-size="17" fill="#b44227" font-weight="400" text-anchor="start">Отношение расстояний R снизилось с 1,004 до 0,885. При пороге 0,35 полный зачёт прошли 0 из 13 систем.</text>
+</g></svg>
