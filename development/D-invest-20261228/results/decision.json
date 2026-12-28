@@ -1,0 +1,20 @@
+{
+  "11": {
+    "selective": true,
+    "uses_feedback": true,
+    "pays_back": true,
+    "all": true
+  },
+  "23": {
+    "selective": true,
+    "uses_feedback": true,
+    "pays_back": true,
+    "all": true
+  },
+  "37": {
+    "selective": true,
+    "uses_feedback": true,
+    "pays_back": true,
+    "all": true
+  }
+}
