@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="754" viewBox="0 0 1180 754" role="img" aria-labelledby="title desc">
+<title id="title">Распознавание общей причины в 21R и 21S</title>
+<desc id="desc">Повторы снижают частоту ложных связей. В задаче различения реального общего сбоя и общего управления синхронные наблюдения информативнее перемешанных.</desc>
+<rect width="1180" height="754" fill="#f7fafb"/><g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="40" text-anchor="start" font-size="16" fill="#466072" font-weight="700">ИПВП   /   21R  +  21S                      13 основных сетей   ·   256 установок на сеть в каждой серии</text>
+<text x="40" y="92" text-anchor="start" font-size="32" fill="#162f40" font-weight="700">Сеть находит нужную кнопку раньше, чем всю группу</text>
+<path d="M42 122 L1138 122" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="42" y="166" text-anchor="start" font-size="20" fill="#162f40" font-weight="700">21R   /   Больше повторов на каждую кнопку</text>
+<rect x="42" y="198" width="13" height="13" rx="2" fill="#00725e"/>
+<text x="63" y="210" text-anchor="start" font-size="15" fill="#00725e" font-weight="700">Группа найдена целиком</text>
+<rect x="314" y="198" width="13" height="13" rx="2" fill="#b74229"/>
+<text x="335" y="210" text-anchor="start" font-size="15" fill="#b74229" font-weight="700">Ложная связь</text>
+<rect x="481" y="198" width="13" height="13" rx="2" fill="#3555a2"/>
+<text x="502" y="210" text-anchor="start" font-size="15" fill="#3555a2" font-weight="700">Ответ верен</text>
+<path d="M98 508 L608 508" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="89" y="513" text-anchor="end" font-size="14" fill="#466072" font-weight="400">0%</text>
+<path d="M98 443.0 L608 443.0" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="89" y="448.0" text-anchor="end" font-size="14" fill="#466072" font-weight="400">25%</text>
+<path d="M98 378.0 L608 378.0" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="89" y="383.0" text-anchor="end" font-size="14" fill="#466072" font-weight="400">50%</text>
+<path d="M98 313.0 L608 313.0" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="89" y="318.0" text-anchor="end" font-size="14" fill="#466072" font-weight="400">75%</text>
+<path d="M98 248 L608 248" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="89" y="253" text-anchor="end" font-size="14" fill="#466072" font-weight="400">100%</text>
+<rect x="118" y="353.078125" width="27" height="154.921875" rx="2" fill="#00725e"/>
+<text x="131.5" y="347.078125" text-anchor="middle" font-size="14" fill="#00725e" font-weight="700">60</text>
+<rect x="151" y="377.921875" width="27" height="130.078125" rx="2" fill="#b74229"/>
+<text x="164.5" y="371.921875" text-anchor="middle" font-size="14" fill="#b74229" font-weight="700">50</text>
+<rect x="184" y="277.921875" width="27" height="230.078125" rx="2" fill="#3555a2"/>
+<text x="197.5" y="271.921875" text-anchor="middle" font-size="14" fill="#3555a2" font-weight="700">88</text>
+<text x="165" y="536" text-anchor="middle" font-size="17" fill="#162f40" font-weight="700">6</text>
+<text x="165" y="574" text-anchor="middle" font-size="15" fill="#466072" font-weight="700">0 из 13</text>
+<rect x="243" y="314.796875" width="27" height="193.203125" rx="2" fill="#00725e"/>
+<text x="256.5" y="308.796875" text-anchor="middle" font-size="14" fill="#00725e" font-weight="700">74</text>
+<rect x="276" y="410.65625" width="27" height="97.34375" rx="2" fill="#b74229"/>
+<text x="289.5" y="404.65625" text-anchor="middle" font-size="14" fill="#b74229" font-weight="700">37</text>
+<rect x="309" y="274.9921875" width="27" height="233.0078125" rx="2" fill="#3555a2"/>
+<text x="322.5" y="268.9921875" text-anchor="middle" font-size="14" fill="#3555a2" font-weight="700">90</text>
+<text x="290" y="536" text-anchor="middle" font-size="17" fill="#162f40" font-weight="700">12</text>
+<text x="290" y="574" text-anchor="middle" font-size="15" fill="#466072" font-weight="700">0 из 13</text>
+<rect x="368" y="274.40625" width="27" height="233.59375" rx="2" fill="#00725e"/>
+<text x="381.5" y="268.40625" text-anchor="middle" font-size="14" fill="#00725e" font-weight="700">90</text>
+<rect x="401" y="467.21875" width="27" height="40.78125" rx="2" fill="#b74229"/>
+<text x="414.5" y="461.21875" text-anchor="middle" font-size="14" fill="#b74229" font-weight="700">16</text>
+<rect x="434" y="274.484375" width="27" height="233.515625" rx="2" fill="#3555a2"/>
+<text x="447.5" y="268.484375" text-anchor="middle" font-size="14" fill="#3555a2" font-weight="700">90</text>
+<text x="415" y="536" text-anchor="middle" font-size="17" fill="#162f40" font-weight="700">24</text>
+<text x="415" y="574" text-anchor="middle" font-size="15" fill="#466072" font-weight="700">10 из 13</text>
+<rect x="493" y="251.75" width="27" height="256.25" rx="2" fill="#00725e"/>
+<text x="506.5" y="245.75" text-anchor="middle" font-size="14" fill="#00725e" font-weight="700">99</text>
+<rect x="526" y="501.125" width="27" height="6.875" rx="2" fill="#b74229"/>
+<text x="539.5" y="495.125" text-anchor="middle" font-size="14" fill="#b74229" font-weight="700">3</text>
+<rect x="559" y="274.796875" width="27" height="233.203125" rx="2" fill="#3555a2"/>
+<text x="572.5" y="268.796875" text-anchor="middle" font-size="14" fill="#3555a2" font-weight="700">90</text>
+<text x="540" y="536" text-anchor="middle" font-size="17" fill="#162f40" font-weight="700">48</text>
+<text x="540" y="574" text-anchor="middle" font-size="15" fill="#466072" font-weight="700">12 из 13</text>
+<text x="352" y="608" text-anchor="middle" font-size="15" fill="#466072" font-weight="400">В нижней строке – сколько сетей прошли все критерии</text>
+<path d="M638 149 L638 613" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="666" y="166" text-anchor="start" font-size="19" fill="#162f40" font-weight="700">21S   /   Что меняют обычные наблюдения</text>
+<text x="666" y="208" text-anchor="start" font-size="16" fill="#466072" font-weight="400">Одна кнопка управляет тремя датчиками.</text>
+<text x="666" y="234" text-anchor="start" font-size="16" fill="#466072" font-weight="400">Общий сбой или независимые ошибки?</text>
+<text x="666" y="288" text-anchor="start" font-size="16" fill="#162f40" font-weight="400">Сеть, исходные показания</text>
+<text x="1137" y="288" text-anchor="end" font-size="19" fill="#00725e" font-weight="700">94,5%</text>
+<rect x="666" y="302" width="471" height="18" rx="2" fill="#e1eaf0"/>
+<rect x="666" y="302" width="445.31295072115387" height="18" rx="2" fill="#00725e"/>
+<text x="666" y="376" text-anchor="start" font-size="16" fill="#162f40" font-weight="400">После перемешивания</text>
+<text x="1137" y="376" text-anchor="end" font-size="19" fill="#b74229" font-weight="700">50,5%</text>
+<rect x="666" y="390" width="471" height="18" rx="2" fill="#e1eaf0"/>
+<rect x="666" y="390" width="237.83518629807693" height="18" rx="2" fill="#b74229"/>
+<text x="666" y="464" text-anchor="start" font-size="16" fill="#162f40" font-weight="400">Простое правило согласия</text>
+<text x="1137" y="464" text-anchor="end" font-size="19" fill="#466072" font-weight="700">94,7%</text>
+<rect x="666" y="478" width="471" height="18" rx="2" fill="#e1eaf0"/>
+<rect x="666" y="478" width="445.8790564903846" height="18" rx="2" fill="#466072"/>
+<text x="666" y="553" text-anchor="start" font-size="16" fill="#466072" font-weight="400">Перемешивание сохраняет частоту ответов</text>
+<text x="666" y="578" text-anchor="start" font-size="16" fill="#466072" font-weight="400">каждого датчика и разрушает их связь</text>
+<text x="666" y="603" text-anchor="start" font-size="16" fill="#466072" font-weight="400">с показаниями остальных на том же объекте.</text>
+<path d="M42 636 L1138 636" stroke="#d4e0e7" stroke-width="1" fill="none"/>
+<text x="42" y="682" text-anchor="start" font-size="19" fill="#162f40" font-weight="700">21S   /   Верно определены и механизм сбоя, и состояние нового объекта</text>
+<text x="1137" y="686" text-anchor="end" font-size="31" fill="#00725e" font-weight="700">84,6%</text>
+<text x="42" y="721" text-anchor="start" font-size="16" fill="#466072" font-weight="400">Причину оценивали по 32 объектам до вмешательства. Итоговый ответ проверяли на 16 других объектах.</text>
+</g></svg>
