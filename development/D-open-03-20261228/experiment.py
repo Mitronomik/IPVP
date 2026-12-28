@@ -5,7 +5,7 @@ import hashlib
 from pathlib import Path
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "D-open-20261228"))
+sys.path.append(str(Path(__file__).resolve().parents[1] / "D-open-20261228"))
 from engine import RNN, rng
 
 PRICES = np.array([0.0, 0.004, 0.012, 0.022])
@@ -29,6 +29,8 @@ def make_quad(seed, transfer=False):
         v = r.choice([-1.0, 1.0]) * u
     scale = 1.45 if transfer else 1.0
     sigma = 0.07 if transfer else 0.02
+    if isinstance(transfer, tuple):  # Open 03B only, same collinear response as T
+        scale, sigma = transfer
 
     def draw(n, past=False, clean=False):
         z = r.uniform(-scale, scale, size=(n, 4))
