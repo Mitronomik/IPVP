@@ -1,0 +1,9 @@
+test_choice (test_design.Design.test_choice) ... ok
+test_copy (test_design.Design.test_copy) ... ok
+test_exact (test_design.Design.test_exact) ... ok
+test_prechoice (test_design.Design.test_prechoice) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.227s
+
+OK

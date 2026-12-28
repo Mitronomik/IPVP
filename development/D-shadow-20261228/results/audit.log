@@ -1,0 +1,98 @@
+Independent expected minimum cost 80213/625000 0.1283408
+Model 1 {'total_first_B': 3071, 'first_B_when_B': 2423, 'final_B': 2494, 'final_B_when_B': 2361, 'A_recovered': 515, 'B_lost': 62}
+1 independent 35 nodes, risk 16049/125000 false ever 741/15625 recall 2304/3125 insufficient 0
+1 copy 6 nodes, risk 569/1000 false ever 1/5 recall 4/5 insufficient 8/25
+1 neutral 15 nodes, risk 11/40 false ever 0 recall 0 insufficient 0
+Model 2 {'total_first_B': 3071, 'first_B_when_B': 2423, 'final_B': 2494, 'final_B_when_B': 2361, 'A_recovered': 515, 'B_lost': 62}
+2 independent 39 nodes, risk 82573/625000 false ever 741/15625 recall 2304/3125 insufficient 0
+2 copy 8 nodes, risk 117/200 false ever 1/5 recall 4/5 insufficient 8/25
+2 neutral 15 nodes, risk 11/40 false ever 0 recall 0 insufficient 0
+Model 3 {'total_first_B': 3071, 'first_B_when_B': 2423, 'final_B': 2494, 'final_B_when_B': 2361, 'A_recovered': 515, 'B_lost': 62}
+3 independent 35 nodes, risk 16049/125000 false ever 741/15625 recall 2304/3125 insufficient 0
+3 copy 6 nodes, risk 569/1000 false ever 1/5 recall 4/5 insufficient 8/25
+3 neutral 15 nodes, risk 11/40 false ever 0 recall 0 insufficient 0
+All checks passed
+{
+  "dp_optimal_risk": "80213/625000",
+  "decimal": 0.1283408,
+  "net": {
+    "1": {
+      "total_first_B": 3071,
+      "first_B_when_B": 2423,
+      "final_B": 2494,
+      "final_B_when_B": 2361,
+      "A_recovered": 515,
+      "B_lost": 62,
+      "independent": {
+        "expected_loss": "16049/125000",
+        "ever_false": "741/15625",
+        "recall": "2304/3125",
+        "unjustified": "0"
+      },
+      "copy": {
+        "expected_loss": "569/1000",
+        "ever_false": "1/5",
+        "recall": "4/5",
+        "unjustified": "8/25"
+      },
+      "neutral": {
+        "expected_loss": "11/40",
+        "ever_false": "0",
+        "recall": "0",
+        "unjustified": "0"
+      }
+    },
+    "2": {
+      "total_first_B": 3071,
+      "first_B_when_B": 2423,
+      "final_B": 2494,
+      "final_B_when_B": 2361,
+      "A_recovered": 515,
+      "B_lost": 62,
+      "independent": {
+        "expected_loss": "82573/625000",
+        "ever_false": "741/15625",
+        "recall": "2304/3125",
+        "unjustified": "0"
+      },
+      "copy": {
+        "expected_loss": "117/200",
+        "ever_false": "1/5",
+        "recall": "4/5",
+        "unjustified": "8/25"
+      },
+      "neutral": {
+        "expected_loss": "11/40",
+        "ever_false": "0",
+        "recall": "0",
+        "unjustified": "0"
+      }
+    },
+    "3": {
+      "total_first_B": 3071,
+      "first_B_when_B": 2423,
+      "final_B": 2494,
+      "final_B_when_B": 2361,
+      "A_recovered": 515,
+      "B_lost": 62,
+      "independent": {
+        "expected_loss": "16049/125000",
+        "ever_false": "741/15625",
+        "recall": "2304/3125",
+        "unjustified": "0"
+      },
+      "copy": {
+        "expected_loss": "569/1000",
+        "ever_false": "1/5",
+        "recall": "4/5",
+        "unjustified": "8/25"
+      },
+      "neutral": {
+        "expected_loss": "11/40",
+        "ever_false": "0",
+        "recall": "0",
+        "unjustified": "0"
+      }
+    }
+  }
+}
