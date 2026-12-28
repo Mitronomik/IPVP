@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="652" viewBox="0 0 1180 652" role="img" aria-labelledby="title description">
+<title id="title">Реакция на сбой и вес прошлых данных</title>
+<desc id="description">До второго наблюдения временный сбой неотличим от смены. Через 12 шагов доля старых данных в стабильных каналах 34,9%, после смены 3,7%.</desc>
+<rect width="1180" height="652" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="40" text-anchor="start" font-size="16" fill="#476178" font-weight="700">ИПВП   /   19R   +   19X                                 13 сетей   ·   96 миров на сеть</text>
+<text x="40" y="91" text-anchor="start" font-size="34" fill="#172e42" font-weight="700">Когда сеть меняет прогноз и что остаётся в памяти</text>
+<text x="42" y="128" text-anchor="start" font-size="18" fill="#476178" font-weight="400">Пока длится сбой, сеть получает те же показания, что и при настоящей смене режима.</text>
+<text x="42" y="188" text-anchor="start" font-size="21" fill="#172e42" font-weight="700">Как часто сеть меняет вывод</text>
+<text x="42" y="218" text-anchor="start" font-size="16" fill="#476178" font-weight="400">Доля прогнозов по другую сторону порога 50%</text>
+<rect x="96" y="266" width="28.53333333333333" height="220" fill="#e1e9ef"/>
+<path d="M96 486 L524 486" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="87" y="491" text-anchor="end" font-size="14" fill="#476178" font-weight="400">0%</text>
+<path d="M96 431.0 L524 431.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="87" y="436.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">25%</text>
+<path d="M96 376.0 L524 376.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="87" y="381.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">50%</text>
+<path d="M96 321.0 L524 321.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="87" y="326.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">75%</text>
+<path d="M96 266 L524 266" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="87" y="271" text-anchor="end" font-size="14" fill="#476178" font-weight="400">100%</text>
+<text x="96.0" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">1</text>
+<text x="124.53333333333333" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">2</text>
+<text x="181.6" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">4</text>
+<text x="238.66666666666666" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">6</text>
+<text x="295.73333333333335" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">8</text>
+<text x="352.8" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">10</text>
+<text x="409.8666666666667" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="700">12</text>
+<text x="466.93333333333334" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">14</text>
+<text x="524.0" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">16</text>
+<path d="M409.8666666666667 252 L409.8666666666667 486" stroke="#476178" stroke-width="1.3" stroke-dasharray="4 4" fill="none"/>
+<path d="M96.0 484.9423076923077 L124.53333333333333 480.71153846153845" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M124.53333333333333 480.71153846153845 L153.06666666666666 453.56410256410254" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M153.06666666666666 453.56410256410254 L181.6 365.86378205128204" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M181.6 365.86378205128204 L210.13333333333333 333.8685897435897" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M210.13333333333333 333.8685897435897 L238.66666666666666 297.8189102564102" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M238.66666666666666 297.8189102564102 L267.2 286.9775641025641" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M267.2 286.9775641025641 L295.73333333333335 276.75320512820514" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M295.73333333333335 276.75320512820514 L324.26666666666665 272.4342948717949" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M324.26666666666665 272.4342948717949 L352.8 269.79006410256414" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M352.8 269.79006410256414 L381.3333333333333 268.9086538461538" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M381.3333333333333 268.9086538461538 L409.8666666666667 267.41025641025647" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M409.8666666666667 267.41025641025647 L438.4 267.05769230769226" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M438.4 267.05769230769226 L466.93333333333334 266.96955128205127" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M466.93333333333334 266.96955128205127 L495.46666666666664 266.70512820512823" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M495.46666666666664 266.70512820512823 L524.0 266.70512820512823" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<circle cx="409.8666666666667" cy="267.41025641025647" r="5" fill="#b54325"/>
+<path d="M42 548 L64 548" stroke="#b54325" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<text x="71" y="554" text-anchor="start" font-size="15" fill="#b54325" font-weight="700">Смена режима</text>
+<path d="M96.0 484.9423076923077 L124.53333333333333 480.71153846153845" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M124.53333333333333 480.71153846153845 L153.06666666666666 481.5048076923077" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M153.06666666666666 481.5048076923077 L181.6 482.2099358974359" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M181.6 482.2099358974359 L210.13333333333333 483.53205128205127" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M210.13333333333333 483.53205128205127 L238.66666666666666 484.41346153846155" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M238.66666666666666 484.41346153846155 L267.2 484.67788461538464" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M267.2 484.67788461538464 L295.73333333333335 484.76602564102564" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M295.73333333333335 484.76602564102564 L324.26666666666665 485.47115384615387" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M324.26666666666665 485.47115384615387 L352.8 485.6474358974359" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M352.8 485.6474358974359 L381.3333333333333 485.47115384615387" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M381.3333333333333 485.47115384615387 L409.8666666666667 485.29487179487177" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M409.8666666666667 485.29487179487177 L438.4 485.55929487179486" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M438.4 485.55929487179486 L466.93333333333334 485.6474358974359" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M466.93333333333334 485.6474358974359 L495.46666666666664 485.6474358974359" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M495.46666666666664 485.6474358974359 L524.0 485.82371794871796" stroke="#3558ac" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<circle cx="409.8666666666667" cy="485.29487179487177" r="5" fill="#3558ac"/>
+<path d="M216 548 L238 548" stroke="#3558ac" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<text x="245" y="554" text-anchor="start" font-size="15" fill="#3558ac" font-weight="700">Двойной сбой</text>
+<path d="M295.73333333333335 276.75320512820514 L324.26666666666665 300.46314102564105" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M324.26666666666665 300.46314102564105 L352.8 348.411858974359" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M352.8 348.411858974359 L381.3333333333333 420.775641025641" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M381.3333333333333 420.775641025641 L409.8666666666667 440.2548076923077" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M409.8666666666667 440.2548076923077 L438.4 462.9951923076923" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M438.4 462.9951923076923 L466.93333333333334 472.42628205128204" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M466.93333333333334 472.42628205128204 L495.46666666666664 477.89102564102564" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M495.46666666666664 477.89102564102564 L524.0 481.32852564102564" stroke="#a06408" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<circle cx="409.8666666666667" cy="440.2548076923077" r="5" fill="#a06408"/>
+<path d="M382 548 L404 548" stroke="#a06408" stroke-width="3.6" stroke-dasharray="6 5" fill="none"/>
+<text x="411" y="554" text-anchor="start" font-size="15" fill="#a06408" font-weight="700">Сбой на 8 шагов</text>
+<text x="310.0" y="592" text-anchor="middle" font-size="16" fill="#476178" font-weight="400">Число новых наблюдений</text>
+<text x="612" y="188" text-anchor="start" font-size="21" fill="#172e42" font-weight="700">Доля прежних данных в памяти</text>
+<text x="612" y="218" text-anchor="start" font-size="16" fill="#476178" font-weight="400">Доля в текущем весе всех наблюдений</text>
+<path d="M666 486 L1094 486" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="657" y="491" text-anchor="end" font-size="14" fill="#476178" font-weight="400">0%</text>
+<path d="M666 431.0 L1094 431.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="657" y="436.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">25%</text>
+<path d="M666 376.0 L1094 376.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="657" y="381.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">50%</text>
+<path d="M666 321.0 L1094 321.0" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="657" y="326.0" text-anchor="end" font-size="14" fill="#476178" font-weight="400">75%</text>
+<path d="M666 266 L1094 266" stroke="#cddbe3" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="657" y="271" text-anchor="end" font-size="14" fill="#476178" font-weight="400">100%</text>
+<text x="666.0" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">1</text>
+<text x="694.5333333333333" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">2</text>
+<text x="751.6" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">4</text>
+<text x="808.6666666666666" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">6</text>
+<text x="865.7333333333333" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">8</text>
+<text x="922.8" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">10</text>
+<text x="979.8666666666667" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="700">12</text>
+<text x="1036.9333333333334" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">14</text>
+<text x="1094.0" y="511" text-anchor="middle" font-size="15" fill="#476178" font-weight="400">16</text>
+<path d="M979.8666666666667 252 L979.8666666666667 486" stroke="#476178" stroke-width="1.3" stroke-dasharray="4 4" fill="none"/>
+<path d="M666.0 285.66452622833924 L694.5333333333333 303.34593153764035" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M694.5333333333333 303.34593153764035 L723.0666666666667 319.273989307718" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M723.0666666666667 319.273989307718 L751.6 333.61624671494917" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M751.6 333.61624671494917 L780.1333333333333 346.58098441168954" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M780.1333333333333 346.58098441168954 L808.6666666666666 358.3024597963414" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M808.6666666666666 358.3024597963414 L837.2 368.9232892474064" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M837.2 368.9232892474064 L865.7333333333333 378.5851805169637" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M865.7333333333333 378.5851805169637 L894.2666666666667 387.3615332759368" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M894.2666666666667 387.3615332759368 L922.8 395.34394354949916" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M922.8 395.34394354949916 L951.3333333333333 402.6417597889458" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M951.3333333333333 402.6417597889458 L979.8666666666667 409.2940018387177" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M979.8666666666667 409.2940018387177 L1008.4 415.3482475787049" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1008.4 415.3482475787049 L1036.9333333333334 420.8566395058953" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1036.9333333333334 420.8566395058953 L1065.4666666666667 425.8996581887164" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1065.4666666666667 425.8996581887164 L1094.0 430.5095051536993" stroke="#087965" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<circle cx="979.8666666666667" cy="409.2940018387177" r="5" fill="#087965"/>
+<path d="M612 548 L634 548" stroke="#087965" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<text x="641" y="554" text-anchor="start" font-size="15" fill="#087965" font-weight="700">Стабильно</text>
+<path d="M666.0 285.1604135006379 L694.5333333333333 305.780692550091" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M694.5333333333333 305.780692550091 L723.0666666666667 336.447750978339" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M723.0666666666667 336.447750978339 L751.6 380.00753170532437" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M751.6 380.00753170532437 L780.1333333333333 416.7660246397763" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M780.1333333333333 416.7660246397763 L808.6666666666666 440.77004809140897" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M808.6666666666666 440.77004809140897 L837.2 455.3257971150347" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M837.2 455.3257971150347 L865.7333333333333 464.2339328339246" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M865.7333333333333 464.2339328339246 L894.2666666666667 469.82098441049516" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M894.2666666666667 469.82098441049516 L922.8 473.49615759366395" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M922.8 473.49615759366395 L951.3333333333333 476.0305139766006" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M951.3333333333333 476.0305139766006 L979.8666666666667 477.8590969101523" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M979.8666666666667 477.8590969101523 L1008.4 479.2191365196531" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1008.4 479.2191365196531 L1036.9333333333334 480.2609506449923" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1036.9333333333334 480.2609506449923 L1065.4666666666667 481.0831886149349" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<path d="M1065.4666666666667 481.0831886149349 L1094.0 481.74630832633727" stroke="#b54325" stroke-width="3.8" stroke-dasharray="none" fill="none"/>
+<circle cx="979.8666666666667" cy="477.8590969101523" r="5" fill="#b54325"/>
+<path d="M762 548 L784 548" stroke="#b54325" stroke-width="3.6" stroke-dasharray="none" fill="none"/>
+<text x="791" y="554" text-anchor="start" font-size="15" fill="#b54325" font-weight="700">Смена режима</text>
+<path d="M666.0 324.1190043109923 L694.5333333333333 366.1394971710845" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M694.5333333333333 366.1394971710845 L723.0666666666667 396.81623935451114" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M723.0666666666667 396.81623935451114 L751.6 419.42680760814494" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M751.6 419.42680760814494 L780.1333333333333 436.1336249564058" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M780.1333333333333 436.1336249564058 L808.6666666666666 448.5582858508166" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M808.6666666666666 448.5582858508166 L837.2 457.8309359485582" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M837.2 457.8309359485582 L865.7333333333333 464.7639036817321" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M865.7333333333333 464.7639036817321 L894.2666666666667 469.9707093229756" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M894.2666666666667 469.9707093229756 L922.8 473.88727539812385" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M922.8 473.88727539812385 L951.3333333333333 476.8455746721376" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M951.3333333333333 476.8455746721376 L979.8666666666667 479.08558723986306" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M979.8666666666667 479.08558723986306 L1008.4 480.7747960344676" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M1008.4 480.7747960344676 L1036.9333333333334 482.05044790451734" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M1036.9333333333334 482.05044790451734 L1065.4666666666667 483.0133790150617" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<path d="M1065.4666666666667 483.0133790150617 L1094.0 483.7406665837724" stroke="#476178" stroke-width="3.8" stroke-dasharray="6 5" fill="none"/>
+<circle cx="979.8666666666667" cy="479.08558723986306" r="5" fill="#476178"/>
+<path d="M932 548 L954 548" stroke="#476178" stroke-width="3.6" stroke-dasharray="6 5" fill="none"/>
+<text x="961" y="554" text-anchor="start" font-size="15" fill="#476178" font-weight="700">Стабильно, 19X</text>
+<text x="880.0" y="592" text-anchor="middle" font-size="16" fill="#476178" font-weight="400">Число новых наблюдений</text>
+<text x="42" y="631" text-anchor="start" font-size="16" fill="#476178" font-weight="400">Пунктир по вертикали отмечает 12-е наблюдение. Контроль 19X использует прежние сети на тех же данных.</text>
+</g></svg>
