@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="730" viewBox="0 0 1180 730">
+<title>Число полезных открытий при смене метода и объёма наблюдений</title>
+<rect width="1180" height="730" fill="#f7f8f6"/>
+<text x="40" y="42" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">ИПВП   /   34–34C      •      13 систем   /   104 эпизода на каждое слабое правило</text>
+<text x="40" y="90" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="32" fill="#17344a" font-weight="700">Когда дополнительный опыт помогает заметить сигнал</text>
+<text x="40" y="130" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#49677b" font-weight="400">При прежнем бюджете в 34 агент сменил метод с полезным результатом в 5 случаях из 208.</text>
+<path d="M595 168 L595 582" stroke="#cbd8db" stroke-width="1"/>
+<text x="40" y="199" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#17344a" font-weight="700">34А   /   Общий журнал действий</text>
+<text x="40" y="233" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#49677b" font-weight="400">Полезные открытия при заданном объёме</text>
+<path d="M107 502.0 L549 502.0" stroke="#d7e1e3" stroke-width="1"/>
+<text x="96" y="508.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">0%</text>
+<path d="M107 444.0 L549 444.0" stroke="#d7e1e3" stroke-width="1"/>
+<text x="96" y="450.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">25%</text>
+<path d="M107 386.0 L549 386.0" stroke="#d7e1e3" stroke-width="1"/>
+<text x="96" y="392.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">50%</text>
+<path d="M107 328.0 L549 328.0" stroke="#d7e1e3" stroke-width="1"/>
+<text x="96" y="334.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">75%</text>
+<path d="M107 270.0 L549 270.0" stroke="#d7e1e3" stroke-width="1"/>
+<text x="96" y="276.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">100%</text>
+<text x="120" y="528" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">6 144</text>
+<text x="255" y="528" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">24 576</text>
+<text x="390" y="528" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">98 304</text>
+<text x="525" y="528" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">196 608</text>
+<path d="M120 495.3076923184 L255 401.6153846136" stroke="#00776a" stroke-width="3"/>
+<path d="M255 401.6153846136 L390 314.6153846136" stroke="#00776a" stroke-width="3"/>
+<path d="M390 314.6153846136 L525 294.53846154560006" stroke="#00776a" stroke-width="3"/>
+<circle cx="120" cy="495.3076923184" r="5" fill="#00776a"/>
+<text x="120" y="478.3076923184" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">2,9%</text>
+<circle cx="255" cy="401.6153846136" r="5" fill="#00776a"/>
+<text x="239" y="384.6153846136" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">43,3%</text>
+<circle cx="390" cy="314.6153846136" r="5" fill="#00776a"/>
+<text x="374" y="297.6153846136" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">80,8%</text>
+<circle cx="525" cy="294.53846154560006" r="5" fill="#00776a"/>
+<text x="525" y="277.53846154560006" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">89,4%</text>
+<path d="M120 502.0 L255 502.0" stroke="#b45028" stroke-width="3"/>
+<path d="M255 502.0 L390 455.1538461592" stroke="#b45028" stroke-width="3"/>
+<path d="M390 455.1538461592 L525 390.4615384544" stroke="#b45028" stroke-width="3"/>
+<circle cx="120" cy="502.0" r="5" fill="#b45028"/>
+<circle cx="255" cy="502.0" r="5" fill="#b45028"/>
+<text x="239" y="485.0" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">0,0%</text>
+<circle cx="390" cy="455.1538461592" r="5" fill="#b45028"/>
+<text x="374" y="438.1538461592" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">20,2%</text>
+<circle cx="525" cy="390.4615384544" r="5" fill="#b45028"/>
+<text x="525" y="373.4615384544" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">48,1%</text>
+<path d="M40 566 L60 566" stroke="#00776a" stroke-width="4"/>
+<text x="68" y="571" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="600">Один признак L</text>
+<path d="M279 566 L299 566" stroke="#b45028" stroke-width="4"/>
+<text x="307" y="571" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="600">Связь двух признаков P</text>
+<text x="629" y="199" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="22" fill="#17344a" font-weight="700">34B и 34C   /   Момент остановки</text>
+<text x="629" y="233" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#49677b" font-weight="400">Полезные открытия по двум правилам вместе</text>
+<text x="629" y="277" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="400">Случайное назначение объёмов</text>
+<path d="M629 300 L1032 300" stroke="#d7e1e3" stroke-width="12"/>
+<path d="M629 300 L946.3463541676999 300" stroke="#49677b" stroke-width="12"/>
+<text x="1134" y="306" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#49677b" font-weight="700">78,7%</text>
+<text x="629" y="354" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="400">Смесь двух соседних объёмов</text>
+<path d="M629 377 L1032 377" stroke="#d7e1e3" stroke-width="12"/>
+<path d="M629 377 L969.8789062562 377" stroke="#49677b" stroke-width="12"/>
+<text x="1134" y="383" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#49677b" font-weight="700">84,6%</text>
+<text x="629" y="431" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="700">Остановку выбирает сеть</text>
+<path d="M629 454 L1032 454" stroke="#d7e1e3" stroke-width="12"/>
+<path d="M629 454 L977.7500000062 454" stroke="#00776a" stroke-width="12"/>
+<text x="1134" y="460" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#00776a" font-weight="700">86,5%</text>
+<path d="M629 480 L1134 480" stroke="#b4c6cf" stroke-width="1"/>
+<text x="629" y="508" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="400">Всегда 196 608 проб</text>
+<path d="M629 531 L1032 531" stroke="#d7e1e3" stroke-width="12"/>
+<path d="M629 531 L1022.31249999535 531" stroke="#49677b" stroke-width="12"/>
+<text x="1134" y="537" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="19" fill="#49677b" font-weight="700">97,6%</text>
+<text x="629" y="571" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">Первые три варианта в среднем тратят 132 096 проб.</text>
+<path d="M40 610 L1140 610" stroke="#cbd8db" stroke-width="1"/>
+<text x="40" y="645" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="400">Засчитано применение метода, который повысил ожидаемый успех более чем на 2 процентных пункта.</text>
+<text x="40" y="677" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#49677b" font-weight="400">Слева способы сравниваются на отдельных испытаниях. Справа сеть оценивает параметры моделей</text>
+<text x="40" y="702" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#49677b" font-weight="400">по накопленным случайным действиям. В 34B и 34C шум учитывается отдельно от слабых правил.</text>
+</svg>
