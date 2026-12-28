@@ -1,5 +1,6 @@
 """16F. Same optimiser and role ordering as 16, no action overrides. See free.md."""
 from exam import *
+sys.path.insert(0,str(ROOT/'src'))  # Prefer this cycle's report module after loading apparatus.
 import experiment,exam,report
 ARMS=['change','stable','repaired','blocked','misleading','fixed']
 def seeds(i):
