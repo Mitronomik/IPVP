@@ -1,0 +1,57 @@
+{
+  "group": "main",
+  "n": 16,
+  "counts": {
+    "observation": 0,
+    "new_program": 0,
+    "advantage": 0,
+    "localization": 0,
+    "joint": 0
+  },
+  "joint_wilson_95": [
+    0.0,
+    0.1936076805344365
+  ],
+  "failed_seeds": [
+    14200000,
+    14200101,
+    14200202,
+    14200303,
+    14200404,
+    14200505,
+    14200606,
+    14200707,
+    14200808,
+    14200909,
+    14201010,
+    14201111,
+    14201212,
+    14201313,
+    14201414,
+    14201515
+  ],
+  "old_gain_family_95": {
+    "bad4": {
+      "mean": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "bad6": {
+      "mean": 0.0,
+      "low": 0.0,
+      "high": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.0
+    }
+  },
+  "mixed_exact": {
+    "mean": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "minimum": 0.0,
+    "maximum": 0.0
+  },
+  "primary_pass": false
+}
