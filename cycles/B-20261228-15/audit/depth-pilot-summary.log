@@ -1,0 +1,15 @@
+pilot {'n': 5, 'single': 5, 'deep': 0, 'gap': {'mean': 1.0, 'low': 1.0, 'high': 1.0, 'minimum': 1.0, 'maximum': 1.0}}
+single reach 1.0
+single stop 0.0
+single active_joint 1.0
+single ideal_joint 1.0
+single early_reach 0.2724062
+single late_reach 0.710125
+single training_reversals 174481.8
+deep reach 0.0
+deep stop 1.0
+deep active_joint 0.0
+deep ideal_joint 0.0
+deep early_reach 0.00025
+deep late_reach 0.0
+deep training_reversals 3.2
