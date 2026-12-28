@@ -24,7 +24,7 @@ FIELDS = (
 )
 
 
-def record(w, net):
+def record(w, net, groups=GROUPS, factory=make):
     n = len(w.x)
     events = []
     decisions = []
@@ -34,8 +34,8 @@ def record(w, net):
     early = []
     chosen = []
     curves = []
-    for p, name in enumerate(GROUPS):
-        a = make(name, net, w.seed)
+    for p, name in enumerate(groups):
+        a = factory(name, net, w.seed)
         adaptive = isinstance(a, Adaptive)
         if adaptive:
             start = a.judge.vector()

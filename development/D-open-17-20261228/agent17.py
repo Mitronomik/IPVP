@@ -143,6 +143,10 @@ class Adaptive(Agent):
                         best = err
         return candidates
 
+    @staticmethod
+    def prior(raw, ratio):
+        return raw + 0.5 * ratio
+
     def adapt(self):
         data = np.asarray(self.buf)
         x, y = data[:, :4], data[:, 4:]
@@ -155,7 +159,7 @@ class Adaptive(Agent):
         dof = np.array([options[k][1] for k in ids], float)
         ratio = dof / n
         raw = np.log(train + 0.001)
-        base = raw + 0.5 * ratio
+        base = self.prior(raw, ratio)
         f = np.column_stack(
             [
                 np.eye(5)[ids],

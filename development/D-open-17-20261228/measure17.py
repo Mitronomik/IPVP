@@ -26,7 +26,7 @@ def analyze(m, e, actions, kinds, seed):
 
     d = {k: m[:, :, i] for i, k in enumerate(FIELDS)}
     out = {}
-    for p, group in enumerate(GROUPS):
+    for p, group in enumerate(GROUPS[: m.shape[1]]):
         row = {k: float(v[:, p].mean()) for k, v in d.items()}
         for k in ("alarms", "detected", "skips", "used", "windows", "steps"):
             row[k] = int(d[k][:, p].sum())
@@ -71,9 +71,10 @@ def analyze(m, e, actions, kinds, seed):
                 and np.all(d["delta_v"][:, 0] > 0)
             ),
             retention=v["life"] <= 1.05 * out["frozen"]["life"],
-            heuristic=out["heuristic"]["gain"][1] > 0,
-            v07=out["v07"]["gain"][1] > 0,
         )
+        for name in ("heuristic", "v07"):
+            if name in out:
+                out["criteria"][name] = out[name]["gain"][1] > 0
     return out
 
 
