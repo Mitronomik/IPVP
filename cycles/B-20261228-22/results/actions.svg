@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="864" viewBox="0 0 1160 864">
+<title>ИПВП, цикл 22. Доля оптимальных действий по 13 системам.</title>
+<rect width="1160" height="864" fill="#ffffff"/>
+<text x="44" y="40" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="16" fill="#00786D">ИПВП   /   ЦИКЛ 22      •      13 ОСНОВНЫХ СИСТЕМ</text>
+<text x="44" y="90" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="36" fill="#152F46">Когда сеть выбирает лучшее действие</text>
+<text x="44" y="124" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#496176">Оптимальный выбор даёт наибольший шанс достичь цели. Из-за шума результат не гарантирован.</text>
+<path d="M44 149L1116 149" stroke="#D6E0E7" stroke-width="2"/>
+<text x="44" y="186" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="23" fill="#152F46">Одна кнопка и три звена</text>
+<text x="419" y="213" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">0%</text>
+<text x="557" y="213" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">25%</text>
+<text x="695" y="213" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">50%</text>
+<text x="833" y="213" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">75%</text>
+<text x="971" y="213" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">100%</text>
+<text x="44" y="245" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">С независимыми пробами</text>
+<path d="M419 239L971 239" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 239L890.2650240512 239" stroke="#00786D" stroke-width="15"/>
+<path d="M886.3737873224 239L894.1562607248 239" stroke="#152F46" stroke-width="2"/>
+<path d="M886.3737873224 233L886.3737873224 245" stroke="#152F46" stroke-width="2"/>
+<path d="M894.1562607248 233L894.1562607248 245" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="246" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#00786D">85,37%</text>
+<text x="44" y="285" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">С общим сигналом</text>
+<path d="M419 279L971 279" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 279L696.6171875 279" stroke="#315B99" stroke-width="15"/>
+<path d="M691.6005330056 279L701.6338419944 279" stroke="#152F46" stroke-width="2"/>
+<path d="M691.6005330056 273L691.6005330056 285" stroke="#152F46" stroke-width="2"/>
+<path d="M701.6338419944 273L701.6338419944 285" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="286" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#315B99">50,29%</text>
+<text x="44" y="325" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Диагноз отключён</text>
+<path d="M419 319L971 319" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 319L698.1099759488 319" stroke="#315B99" stroke-width="15"/>
+<path d="M694.906781276 319L701.3131706216 319" stroke="#152F46" stroke-width="2"/>
+<path d="M694.906781276 313L694.906781276 325" stroke="#152F46" stroke-width="2"/>
+<path d="M701.3131706216 313L701.3131706216 325" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="326" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#315B99">50,56%</text>
+<text x="44" y="365" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Изменён диагноз первого звена</text>
+<path d="M419 359L971 359" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 359L499.527644252 359" stroke="#AD4B25" stroke-width="15"/>
+<path d="M495.4665307928 359L503.588757656 359" stroke="#152F46" stroke-width="2"/>
+<path d="M495.4665307928 353L495.4665307928 365" stroke="#152F46" stroke-width="2"/>
+<path d="M503.588757656 353L503.588757656 365" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="366" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#AD4B25">14,59%</text>
+<text x="44" y="405" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Изменён диагноз вне пути</text>
+<path d="M419 399L971 399" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 399L890.2650240512 399" stroke="#00786D" stroke-width="15"/>
+<path d="M886.3737873224 399L894.1562607248 399" stroke="#152F46" stroke-width="2"/>
+<path d="M886.3737873224 393L886.3737873224 405" stroke="#152F46" stroke-width="2"/>
+<path d="M894.1562607248 393L894.1562607248 405" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="406" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#00786D">85,37%</text>
+<path d="M44 433L1116 433" stroke="#D6E0E7" stroke-width="2"/>
+<text x="44" y="473" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="23" fill="#152F46">Две кнопки и скрытая схема</text>
+<text x="44" y="505" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="17" fill="#496176">Здесь сеть предсказывает следующий такт только по начальным состояниям и кнопкам.</text>
+<text x="419" y="535" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">0%</text>
+<text x="557" y="535" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">25%</text>
+<text x="695" y="535" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">50%</text>
+<text x="833" y="535" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">75%</text>
+<text x="971" y="535" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="14" fill="#496176">100%</text>
+<text x="44" y="563" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">И / ИЛИ  ·  связи восстановлены</text>
+<path d="M419 557L971 557" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 557L968.6778845983999 557" stroke="#315B99" stroke-width="15"/>
+<path d="M966.3922559 557L970.9635132968 557" stroke="#152F46" stroke-width="2"/>
+<path d="M966.3922559 551L966.3922559 563" stroke="#152F46" stroke-width="2"/>
+<path d="M970.9635132968 551L970.9635132968 563" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="564" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#315B99">99,58%</text>
+<text x="44" y="599" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">И / ИЛИ  ·  оптимальный выбор</text>
+<path d="M419 593L971 593" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 593L756.7019231024 593" stroke="#AD4B25" stroke-width="15"/>
+<path d="M750.1535536712 593L763.2502924784 593" stroke="#152F46" stroke-width="2"/>
+<path d="M750.1535536712 587L750.1535536712 599" stroke="#152F46" stroke-width="2"/>
+<path d="M763.2502924784 587L763.2502924784 599" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="600" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#AD4B25">61,18%</text>
+<text x="44" y="635" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">И / ИЛИ  ·  с учётом всех состояний</text>
+<path d="M419 629L971 629" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 629L835.4879807479999 629" stroke="#00786D" stroke-width="15"/>
+<path d="M827.5469970127999 629L843.4289644831999 629" stroke="#152F46" stroke-width="2"/>
+<path d="M827.5469970127999 623L827.5469970127999 635" stroke="#152F46" stroke-width="2"/>
+<path d="M843.4289644831999 623L843.4289644831999 635" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="636" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#00786D">75,45%</text>
+<text x="44" y="684" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Различие  ·  связи восстановлены</text>
+<path d="M419 678L971 678" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 678L958.394230748 678" stroke="#315B99" stroke-width="15"/>
+<path d="M954.9531132008 678L961.8353482952 678" stroke="#152F46" stroke-width="2"/>
+<path d="M954.9531132008 672L954.9531132008 684" stroke="#152F46" stroke-width="2"/>
+<path d="M961.8353482952 672L961.8353482952 684" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="685" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#315B99">97,72%</text>
+<text x="44" y="720" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Различие  ·  оптимальный выбор</text>
+<path d="M419 714L971 714" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 714L943.4663461496 714" stroke="#AD4B25" stroke-width="15"/>
+<path d="M939.6247216904001 714L947.3079706088 714" stroke="#152F46" stroke-width="2"/>
+<path d="M939.6247216904001 708L939.6247216904001 720" stroke="#152F46" stroke-width="2"/>
+<path d="M947.3079706088 708L947.3079706088 720" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="721" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#AD4B25">95,01%</text>
+<text x="44" y="756" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="18" fill="#152F46">Различие  ·  с учётом всех состояний</text>
+<path d="M419 750L971 750" stroke="#EDF2F5" stroke-width="15"/>
+<path d="M419 750L961.5456731024 750" stroke="#00786D" stroke-width="15"/>
+<path d="M959.2552875992 750L963.8360585504 750" stroke="#152F46" stroke-width="2"/>
+<path d="M959.2552875992 744L959.2552875992 756" stroke="#152F46" stroke-width="2"/>
+<path d="M963.8360585504 744L963.8360585504 756" stroke="#152F46" stroke-width="2"/>
+<text x="1112" y="757" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="20" fill="#00786D">98,29%</text>
+<path d="M44 779L1116 779" stroke="#D6E0E7" stroke-width="2"/>
+<text x="44" y="810" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#496176">Усы показывают 95% интервалы по системам. Для связей требуется совпадение всей схемы.</text>
+<text x="44" y="838" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-weight="400" font-size="16" fill="#496176">Перебор состояний выполнен после испытания на тех же весах. Зачёт определён по исходным решениям.</text>
+</svg>
