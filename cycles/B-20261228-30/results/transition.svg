@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="780" viewBox="0 0 1180 780">
+<rect width="1180" height="780" fill="#fbfaf6"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="44" y="40" font-size="15" fill="#007367" font-weight="700" text-anchor="start">ИПВП    /    ЦИКЛ 30     •     ОСНОВНАЯ ГРУППА ИЗ 13 СИСТЕМ</text>
+<text x="44" y="87" font-size="34" fill="#142f42" font-weight="700" text-anchor="start">Когда системе стоит менять модель мира?</text>
+<text x="44" y="123" font-size="19" fill="#516679" font-weight="400" text-anchor="start">8 систем начали поиск при обеих постоянных переменах. Полный зачёт прошли 5 при пороге 10.</text>
+<path d="M44 150 L1136 150" stroke="#142f42" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="195" font-size="22" fill="#142f42" font-weight="700" text-anchor="start">30   /   Точность действий после изменения среды</text>
+<text x="378" y="235" font-size="17" fill="#516679" font-weight="700" text-anchor="start">Сдвиг начала шкалы</text>
+<text x="798" y="235" font-size="17" fill="#516679" font-weight="700" text-anchor="start">Разворот правила</text>
+<text x="44" y="276" font-size="17" fill="#516679" font-weight="400" text-anchor="start">Сохранить старую модель</text>
+<rect x="378" y="264" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="378" y="264" width="152.1771709745" height="13" rx="3" fill="#516679"/>
+<text x="714" y="276" font-size="16" fill="#516679" font-weight="700" text-anchor="end">62,11%</text>
+<rect x="798" y="264" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="798" y="264" width="81.55623998334615" height="13" rx="3" fill="#516679"/>
+<text x="1134" y="276" font-size="16" fill="#516679" font-weight="700" text-anchor="end">33,29%</text>
+<text x="44" y="317" font-size="17" fill="#007367" font-weight="700" text-anchor="start">Фактическое решение агента</text>
+<rect x="378" y="305" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="378" y="305" width="215.90563652" height="13" rx="3" fill="#007367"/>
+<text x="714" y="317" font-size="16" fill="#007367" font-weight="700" text-anchor="end">88,12%</text>
+<rect x="798" y="305" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="798" y="305" width="182.03531901261536" height="13" rx="3" fill="#007367"/>
+<text x="1134" y="317" font-size="16" fill="#007367" font-weight="700" text-anchor="end">74,30%</text>
+<text x="44" y="358" font-size="17" fill="#295b98" font-weight="400" text-anchor="start">Всегда строить и заменять</text>
+<rect x="378" y="346" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="378" y="346" width="244.9708596265" height="13" rx="3" fill="#295b98"/>
+<text x="714" y="358" font-size="16" fill="#295b98" font-weight="700" text-anchor="end">99,99%</text>
+<rect x="798" y="346" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="798" y="346" width="244.96932592461536" height="13" rx="3" fill="#295b98"/>
+<text x="1134" y="358" font-size="16" fill="#295b98" font-weight="700" text-anchor="end">99,99%</text>
+<text x="44" y="399" font-size="17" fill="#516679" font-weight="400" text-anchor="start">Дообучить прежнюю сеть</text>
+<rect x="378" y="387" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="378" y="387" width="244.9217811002308" height="13" rx="3" fill="#516679"/>
+<text x="714" y="399" font-size="16" fill="#516679" font-weight="700" text-anchor="end">99,97%</text>
+<rect x="798" y="387" width="245" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="798" y="387" width="221.34415063976925" height="13" rx="3" fill="#516679"/>
+<text x="1134" y="399" font-size="16" fill="#516679" font-weight="700" text-anchor="end">90,34%</text>
+<text x="44" y="440" font-size="16" fill="#516679" font-weight="400" text-anchor="start">Контроли используют те же сцены. Принудительная замена включает случаи, где агент сам отказался от поиска.</text>
+<path d="M44 465 L1136 465" stroke="#142f42" stroke-width="1" stroke-dasharray="none"/>
+<text x="44" y="505" font-size="22" fill="#142f42" font-weight="700" text-anchor="start">30А   /   Удалось ли отличить смену правила от случайного шума?</text>
+<text x="44" y="538" font-size="16" fill="#516679" font-weight="400" text-anchor="start">Доля верных решений о начале поиска при равном числе эпизодов двух типов. Свежие сцены тех же систем.</text>
+<text x="44" y="583" font-size="17" fill="#142f42" font-weight="400" text-anchor="start">Исходный контроллер</text>
+<rect x="480" y="571" width="560" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="480" y="571" width="280.0" height="13" rx="3" fill="#295b98"/>
+<text x="1131" y="583" font-size="16" fill="#295b98" font-weight="700" text-anchor="end">50,00%</text>
+<text x="44" y="623" font-size="17" fill="#142f42" font-weight="400" text-anchor="start">Добавлен разброс успеха по действиям</text>
+<rect x="480" y="611" width="560" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="480" y="611" width="308.7179487193846" height="13" rx="3" fill="#295b98"/>
+<text x="1131" y="623" font-size="16" fill="#295b98" font-weight="700" text-anchor="end">55,13%</text>
+<text x="44" y="663" font-size="17" fill="#142f42" font-weight="400" text-anchor="start">Разнообразнее опыт</text>
+<rect x="480" y="651" width="560" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="480" y="651" width="280.0" height="13" rx="3" fill="#295b98"/>
+<text x="1131" y="663" font-size="16" fill="#295b98" font-weight="700" text-anchor="end">50,00%</text>
+<text x="44" y="703" font-size="17" fill="#142f42" font-weight="700" text-anchor="start">Оба изменения вместе</text>
+<rect x="480" y="691" width="560" height="13" rx="3" fill="#e0e7e9"/>
+<rect x="480" y="691" width="414.61538461538464" height="13" rx="3" fill="#007367"/>
+<text x="1131" y="703" font-size="16" fill="#007367" font-weight="700" text-anchor="end">74,04%</text>
+<path d="M760 557 L760 716" stroke="#a83d21" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="760" y="745" font-size="15" fill="#a83d21" font-weight="400" text-anchor="middle">50%   /   одинаковый ответ в обоих режимах</text>
+</g></svg>
