@@ -1,0 +1,12 @@
+pilot 16 frozen 4 4 4 4 0 0
+pilot 16 learned 4 4 4 4 0 0
+pilot 16 split 4 4 4 4 4 4
+pilot 16F frozen 3 3 3 3 0 0
+pilot 16F learned 3 3 3 3 0 0
+pilot 16F split 3 3 3 3 3 3
+main 16 frozen 13 13 13 13 0 0
+main 16 learned 13 13 11 13 0 0
+main 16 split 13 13 13 13 13 13
+main 16F frozen 4 4 4 4 0 0
+main 16F learned 4 4 4 4 0 0
+main 16F split 4 4 4 4 4 4
