@@ -60,7 +60,11 @@ def check(i,w):
     out['no_adaptation']=oldp
     # In the repaired world only B=0 is real. Duplicate that twin for aggregate diagnostics.
     for lab in ['deployed','probe','no_feedback','no_adaptation',*tests]:
-        assert np.array_equal(out[lab][2,:,0],out[lab][2,:,1])
+        # A shuffled negative control assigns two different objects to the duplicate pair.
+        if lab=='shuffle':
+            if pref[2]!=2:assert np.array_equal(out[lab][2,:,0],out[lab][2,:,1])
+            else:assert np.array_equal(out[lab][2],decode(team,x,z[:,perm,:])[2])
+        else:assert np.array_equal(out[lab][2,:,0],out[lab][2,:,1])
     ref=positive(g,axes,sign);out.update(ref)
     best=ref['ref_u'][int(ref['ref_j'])]
     refz=take(np.broadcast_to(np.stack([best,-best]),(K,2,6)))[0]
