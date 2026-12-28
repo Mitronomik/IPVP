@@ -1,0 +1,4 @@
+11 {'detection': True, 'response': True, 'forecasting': True, 'economy': True}
+23 {'detection': True, 'response': True, 'forecasting': True, 'economy': True}
+37 {'detection': True, 'response': True, 'forecasting': True, 'economy': True}
+OK. 3 networks, 5 regimes, 63 recurrent paths per stream. Paired observability, actions, costs and decisions verified.
