@@ -1,0 +1,30 @@
+All run, replay and first pilot digests OK
+21100000 PASS primary, transfer, 21R, 21N
+21100101 PASS primary, transfer, 21R, 21N
+21100303 PASS primary, transfer, 21R, 21N
+21100404 PASS primary, transfer, 21R, 21N
+21300000 PASS primary, transfer, 21R, 21N
+21300101 PASS primary, transfer, 21R, 21N
+21300303 PASS primary, transfer, 21R, 21N
+21200000 PASS primary, transfer, 21R, 21N
+21200202 PASS primary, transfer, 21R, 21N
+21200303 PASS primary, transfer, 21R, 21N
+21200505 PASS primary, transfer, 21R, 21N
+21200606 PASS primary, transfer, 21R, 21N
+Arithmetic tie 21200707 differences 1 of 512
+Arithmetic tie 21200707 differences 1 of 512
+21200707 PASS primary, transfer, 21R, 21N
+Arithmetic tie 21200808 differences 1 of 512
+21200808 PASS primary, transfer, 21R, 21N
+21200909 PASS primary, transfer, 21R, 21N
+21201010 PASS primary, transfer, 21R, 21N
+21201111 PASS primary, transfer, 21R, 21N
+21201212 PASS primary, transfer, 21R, 21N
+21201313 PASS primary, transfer, 21R, 21N
+21201414 PASS primary, transfer, 21R, 21N
+Arithmetic tie 21400404 differences 1 of 512
+21400404 PASS primary, transfer, 21R, 21N
+21400606 PASS primary, transfer, 21R, 21N
+21401212 PASS primary, transfer, 21R, 21N
+21401414 PASS primary, transfer, 21R, 21N
+All 24 systems passed independent audit
