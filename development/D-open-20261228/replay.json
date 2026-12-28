@@ -1,0 +1,31 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.1.3",
+  "exact": {
+    "C": {
+      "runs": 160,
+      "blocks": 2880,
+      "snapshots": 480
+    },
+    "M": {
+      "runs": 40,
+      "blocks": 1200,
+      "snapshots": 200
+    },
+    "A": {
+      "runs": 40,
+      "blocks": 1200,
+      "snapshots": 200
+    },
+    "R": {
+      "runs": 80,
+      "blocks": 2400,
+      "snapshots": 400
+    },
+    "cost": {
+      "runs": 112,
+      "blocks": 3360,
+      "snapshots": 560
+    }
+  }
+}
