@@ -1,0 +1,9 @@
+. 112 stand groups, passes 0
+contrast 112 stand groups, passes 0
+practice 112 stand groups, passes 0
+both 112 stand groups, passes 0
+control-both 112 stand groups, passes 0
+value-both 112 stand groups, passes 3
+bad4 3714 worked of 4096, unnecessary probes 2026 of 4096, no success with common contamination
+bad6 3801 worked of 4096, unnecessary probes 2029 of 4096, no success with common contamination
+Summary checks passed
