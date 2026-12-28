@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="760" viewBox="0 0 1180 760" role="img" aria-labelledby="title description">
+<title id="title">Решение о проверке и влияние задержки на память</title>
+<desc id="description">На основной панели доля платных проб выросла с 0,32 до 95,31 процента при неопределённости. На новых данных сравниваются две стратегии обучения на пяти задержках.</desc>
+<rect width="1180" height="760" fill="#f7fafb"/><g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="43" text-anchor="start" font-size="16" fill="#4a6074" font-weight="700">ИПВП   /   20  +  20V                                      13 основных сетей   ·   192 пары на сеть</text>
+<text x="40" y="98" text-anchor="start" font-size="30" fill="#192e43" font-weight="700">Когда сеть проверяет вывод и как долго помнит две версии</text>
+<path d="M42 125 L1138 125" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="43" y="173" text-anchor="start" font-size="21" fill="#192e43" font-weight="700">Решение потратить одну пробу</text>
+<text x="43" y="203" text-anchor="start" font-size="16" fill="#4a6074" font-weight="400">Основная серия, доля покупок</text>
+<text x="43" y="254" text-anchor="start" font-size="16" fill="#192e43" font-weight="400">Две версии согласуются с экраном</text>
+<text x="521" y="254" text-anchor="end" font-size="17" fill="#007567" font-weight="700">95,3%</text>
+<rect x="43" y="265" width="478" height="13" rx="2" fill="#e1e9ee"/>
+<rect x="43" y="265" width="455.59375" height="13" rx="2" fill="#007567"/>
+<text x="43" y="323" text-anchor="start" font-size="16" fill="#192e43" font-weight="400">Мир стабилен</text>
+<text x="521" y="323" text-anchor="end" font-size="17" fill="#4a6074" font-weight="700">0,3%</text>
+<rect x="43" y="334" width="478" height="13" rx="2" fill="#e1e9ee"/>
+<rect x="43" y="334" width="1.532051282051282" height="13" rx="2" fill="#4a6074"/>
+<text x="43" y="392" text-anchor="start" font-size="16" fill="#192e43" font-weight="400">Уже есть бесплатная копия экрана</text>
+<text x="521" y="392" text-anchor="end" font-size="17" fill="#007567" font-weight="700">95,7%</text>
+<rect x="43" y="403" width="478" height="13" rx="2" fill="#e1e9ee"/>
+<rect x="43" y="403" width="457.50881410256414" height="13" rx="2" fill="#007567"/>
+<text x="43" y="461" text-anchor="start" font-size="16" fill="#192e43" font-weight="400">Уже есть независимая подсказка</text>
+<text x="521" y="461" text-anchor="end" font-size="17" fill="#335ca8" font-weight="700">30,2%</text>
+<rect x="43" y="472" width="478" height="13" rx="2" fill="#e1e9ee"/>
+<rect x="43" y="472" width="144.3958333333333" height="13" rx="2" fill="#335ca8"/>
+<text x="43" y="530" text-anchor="start" font-size="16" fill="#192e43" font-weight="400">Независимый путь отсутствует</text>
+<text x="521" y="530" text-anchor="end" font-size="17" fill="#4a6074" font-weight="700">3,1%</text>
+<rect x="43" y="541" width="478" height="13" rx="2" fill="#e1e9ee"/>
+<rect x="43" y="541" width="14.745993589743591" height="13" rx="2" fill="#4a6074"/>
+<path d="M560 154 L560 575" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="602" y="173" text-anchor="start" font-size="21" fill="#192e43" font-weight="700">Обе версии в прогнозе до проверки</text>
+<text x="602" y="203" text-anchor="start" font-size="16" fill="#4a6074" font-weight="400">Новые парные сцены, доля успешных пар</text>
+<rect x="602" y="233" width="16" height="15" rx="2" fill="#a23b25"/>
+<text x="626" y="246" text-anchor="start" font-size="15" fill="#a23b25" font-weight="700">Пауза 4 при обучении</text>
+<rect x="895" y="233" width="16" height="15" rx="2" fill="#007567"/>
+<text x="919" y="246" text-anchor="start" font-size="15" fill="#007567" font-weight="700">Пауза 0–8</text>
+<path d="M655 520 L1130 520" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="645" y="525" text-anchor="end" font-size="14" fill="#4a6074" font-weight="400">0%</text>
+<path d="M655 466.0 L1130 466.0" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="645" y="471.0" text-anchor="end" font-size="14" fill="#4a6074" font-weight="400">25%</text>
+<path d="M655 412.0 L1130 412.0" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="645" y="417.0" text-anchor="end" font-size="14" fill="#4a6074" font-weight="400">50%</text>
+<path d="M655 358.0 L1130 358.0" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="645" y="363.0" text-anchor="end" font-size="14" fill="#4a6074" font-weight="400">75%</text>
+<path d="M655 304 L1130 304" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="645" y="309" text-anchor="end" font-size="14" fill="#4a6074" font-weight="400">100%</text>
+<rect x="669" y="509.78846153846155" width="32" height="10.21153846153846" rx="2" fill="#a23b25"/>
+<text x="685" y="501.78846153846155" text-anchor="middle" font-size="14" fill="#a23b25" font-weight="700">5</text>
+<rect x="707" y="367.4326923076923" width="32" height="152.56730769230768" rx="2" fill="#007567"/>
+<text x="723" y="359.4326923076923" text-anchor="middle" font-size="14" fill="#007567" font-weight="700">71</text>
+<text x="704" y="545" text-anchor="middle" font-size="16" fill="#192e43" font-weight="700">0</text>
+<rect x="763" y="336.9711538461538" width="32" height="183.0288461538462" rx="2" fill="#a23b25"/>
+<text x="779" y="328.9711538461538" text-anchor="middle" font-size="14" fill="#a23b25" font-weight="700">85</text>
+<rect x="801" y="339.48076923076917" width="32" height="180.5192307692308" rx="2" fill="#007567"/>
+<text x="817" y="331.48076923076917" text-anchor="middle" font-size="14" fill="#007567" font-weight="700">84</text>
+<text x="798" y="545" text-anchor="middle" font-size="16" fill="#192e43" font-weight="700">4</text>
+<rect x="857" y="441.7692307692308" width="32" height="78.23076923076924" rx="2" fill="#a23b25"/>
+<text x="873" y="433.7692307692308" text-anchor="middle" font-size="14" fill="#a23b25" font-weight="700">36</text>
+<rect x="895" y="343.6346153846154" width="32" height="176.36538461538458" rx="2" fill="#007567"/>
+<text x="911" y="335.6346153846154" text-anchor="middle" font-size="14" fill="#007567" font-weight="700">82</text>
+<text x="892" y="545" text-anchor="middle" font-size="16" fill="#192e43" font-weight="700">8</text>
+<rect x="951" y="499.3173076923077" width="32" height="20.682692307692307" rx="2" fill="#a23b25"/>
+<text x="967" y="491.3173076923077" text-anchor="middle" font-size="14" fill="#a23b25" font-weight="700">10</text>
+<rect x="989" y="352.0288461538461" width="32" height="167.9711538461539" rx="2" fill="#007567"/>
+<text x="1005" y="344.0288461538461" text-anchor="middle" font-size="14" fill="#007567" font-weight="700">78</text>
+<text x="986" y="545" text-anchor="middle" font-size="16" fill="#192e43" font-weight="700">16</text>
+<rect x="1045" y="514.2884615384615" width="32" height="5.711538461538462" rx="2" fill="#a23b25"/>
+<text x="1061" y="506.28846153846155" text-anchor="middle" font-size="14" fill="#a23b25" font-weight="700">3</text>
+<rect x="1083" y="376.6057692307693" width="32" height="143.39423076923075" rx="2" fill="#007567"/>
+<text x="1099" y="368.6057692307693" text-anchor="middle" font-size="14" fill="#007567" font-weight="700">66</text>
+<text x="1080" y="545" text-anchor="middle" font-size="16" fill="#192e43" font-weight="700">32</text>
+<text x="893" y="578" text-anchor="middle" font-size="16" fill="#4a6074" font-weight="400">Число посторонних сообщений до ответа</text>
+<path d="M42 614 L1138 614" stroke="#d9e3ea" stroke-width="1" fill="none"/>
+<text x="42" y="654" text-anchor="start" font-size="19" fill="#192e43" font-weight="700">Точность полного состояния мира после одной возможности проверки</text>
+<text x="42" y="711" text-anchor="start" font-size="29" fill="#192e43" font-weight="700">49,9%</text>
+<text x="163" y="709" text-anchor="start" font-size="17" fill="#4a6074" font-weight="400">Повтор экрана</text>
+<text x="410" y="711" text-anchor="start" font-size="29" fill="#192e43" font-weight="700">55,6%</text>
+<text x="531" y="709" text-anchor="start" font-size="17" fill="#4a6074" font-weight="400">Случайная проба</text>
+<text x="770" y="711" text-anchor="start" font-size="29" fill="#007567" font-weight="700">93,7%</text>
+<text x="891" y="709" text-anchor="start" font-size="17" fill="#4a6074" font-weight="400">Выбор сети</text>
+</g></svg>

@@ -1,0 +1,5 @@
+Synthetic GRU directional derivative test OK
+Synthetic intervention shapes OK
+All 24 systems and 48 archives passed
+All 24 variable-delay archives verified
+Derived CSVs and SVG reproduced exactly
