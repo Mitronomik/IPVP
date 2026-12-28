@@ -43,7 +43,14 @@ unzip -q research/data/supplement.zip -d work/snapshot
 
 ## Большие массивы
 
-В [archives.csv](archives.csv) поле destination разделяет постоянные файлы git и крупные модули release. Реестр описывает подготовленные материалы, сам по себе он не подтверждает загрузку вложений. Для полной проверки нужны все 27 файлов из [перечня](releases.sha256), включая files.csv.gz. Поместите их в отдельную папку work/release. При отсутствии любого файла полная проверка не пройдёт.
+Откройте [выпуск data-am-20261224](https://github.com/Mitronomik/IPVP/releases/tag/data-am-20261224). В папку `work/release` скачайте [все 27 вложений](DOWNLOADS.md), включая `files.csv.gz`. Два автоматически созданных GitHub архива исходного кода можно пропустить. Если установлен GitHub CLI, все вложения можно скачать одной командой после создания каталога.
+
+```sh
+mkdir -p work/release
+gh release download data-am-20261224 --repo Mitronomik/IPVP --dir work/release
+```
+
+В [archives.csv](archives.csv) поле `destination` разделяет базовые архивы (`git`) и вложения (`release`). Сначала распакуйте базовый набор по инструкции выше. Следующие команды проверят вложения, добавят их к базовому набору и сверят все 145 915 файлов с описью.
 
 ```sh
 set -eu

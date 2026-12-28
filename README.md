@@ -1,6 +1,10 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
-**[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Статус передачи](research/STATUS.md)
+**[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Состав и проверка](research/STATUS.md)
+
+**[Скачать данные до AM включительно, 3,49 ГБ](https://github.com/Mitronomik/IPVP/releases/tag/data-am-20261224)** · [Выбрать архив по эксперименту](research/DOWNLOADS.md) · [Опись 145 915 файлов](https://github.com/Mitronomik/IPVP/releases/download/data-am-20261224/files.csv.gz)
+
+Для полного восстановления нужны базовые файлы из `research/data` и 27 вложений выпуска. При клонировании репозитория вложения нужно скачать отдельно.
 
 ### Как читать проект
 
