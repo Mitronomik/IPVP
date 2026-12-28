@@ -1,0 +1,14 @@
+selector W 0.0
+selector b 0.0
+selector V 1.495059458178627e-11
+selector v 8.502198944881911e-12
+actor W 2.6461597357752e-09
+actor b 1.0792228222200606e-10
+actor V 3.265987480460808e-11
+actor v 3.4640290635934434e-11
+decoder W 5.387612578289236e-10
+decoder b 8.78802863812922e-11
+decoder V 6.587175249705979e-12
+decoder v 2.041894084370277e-11
+policy score derivative 2.085337132140541e-09
+All 21 parent routes and endpoint inferences OK. All 20 triples satisfy sensitivity tests.
