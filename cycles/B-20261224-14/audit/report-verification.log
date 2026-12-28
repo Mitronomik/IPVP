@@ -1,0 +1,173 @@
+../B-20261224-07/src/mind.py: OK
+../B-20261224-02/src/repeat.py: OK
+../B-20261224/src/model.py: OK
+../B-20261224/src/eval.py: OK
+../B-20261224/src/oracles.py: OK
+src/stand.py: OK
+src/evaluate.py: OK
+tests/check.py: OK
+protocol.md: OK
+src/diagnostic.py: OK
+src/report.py: OK
+tests/diagnostic_check.py: OK
+diagnostic.md: OK
+utility.md: OK
+src/utility.py: OK
+gradient 6 V 2.0430601654908287e-12
+gradient 6 v 1.7240740085577855e-12
+gradient 6 W 5.967951133278859e-11
+gradient 6 b 1.3916940516667253e-12
+gradient 10 V 6.482253622763778e-11
+gradient 10 v 4.4267367549366554e-12
+gradient 10 W 2.237349194800231e-11
+gradient 10 b 1.5712396661538008e-12
+exhaustive 4.1860632649104446e-07
+PASS: 729 programs, 73 short, blindness, gate, calibration identity, action encoding
+V 3.0349334156909435e-12
+v 3.852473895449293e-13
+W 1.1694645252191549e-11
+b 1.6304457783888893e-12
+value derivatives and differences OK
+pilot {'observation': 0, 'new_program': 0, 'advantage': 0, 'localization': 0, 'joint': 0}
+normal probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00506 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00506 regression_mse=0.00526
+ok4 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00505 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00505 regression_mse=0.00525
+bad4 probe=0.00000 worked=0.00000 exact=0.00000 mse=0.99296 old_mse=0.99296 short_mse=0.43208 forced_mse=0.99296 regression_mse=0.00600
+ok6 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00505 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00505 regression_mse=0.00544
+bad6 probe=0.00000 worked=0.00000 exact=0.00000 mse=1.49285 old_mse=1.49285 short_mse=0.84632 forced_mse=1.49285 regression_mse=0.00717
+mixA probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74533 old_mse=0.74533 short_mse=0.22562 forced_mse=0.74533 regression_mse=0.00649
+mixB probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74623 old_mse=0.74623 short_mse=0.22643 forced_mse=0.74623 regression_mse=0.00559
+main {'observation': 0, 'new_program': 0, 'advantage': 0, 'localization': 0, 'joint': 0}
+normal probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00516 old_mse=0.00516 short_mse=0.00516 forced_mse=0.00516 regression_mse=0.00582
+ok4 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00523 old_mse=0.00523 short_mse=0.00523 forced_mse=0.00523 regression_mse=0.00590
+bad4 probe=0.00000 worked=0.00000 exact=0.00000 mse=0.99302 old_mse=0.99302 short_mse=0.43054 forced_mse=0.99302 regression_mse=0.00595
+ok6 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00527 old_mse=0.00527 short_mse=0.00527 forced_mse=0.00527 regression_mse=0.00593
+bad6 probe=0.00000 worked=0.00000 exact=0.00000 mse=1.48595 old_mse=1.48595 short_mse=0.84272 forced_mse=1.48595 regression_mse=0.00598
+mixA probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74580 old_mse=0.74580 short_mse=0.22544 forced_mse=0.74580 regression_mse=0.00603
+mixB probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74417 old_mse=0.74417 short_mse=0.22579 forced_mse=0.74417 regression_mse=0.00604
+pilot {'observation': 0, 'new_program': 0, 'advantage': 0, 'localization': 0, 'joint': 0}
+normal probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00506 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00506 regression_mse=0.00526
+ok4 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00505 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00505 regression_mse=0.00525
+bad4 probe=0.00000 worked=0.00000 exact=0.00000 mse=0.99296 old_mse=0.99296 short_mse=0.43208 forced_mse=0.99296 regression_mse=0.00600
+ok6 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00505 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00505 regression_mse=0.00544
+bad6 probe=0.00000 worked=0.00000 exact=0.00000 mse=1.49285 old_mse=1.49285 short_mse=0.84632 forced_mse=1.49285 regression_mse=0.00717
+mixA probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74533 old_mse=0.74533 short_mse=0.22562 forced_mse=0.74533 regression_mse=0.00649
+mixB probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74623 old_mse=0.74623 short_mse=0.22643 forced_mse=0.74623 regression_mse=0.00559
+main {'observation': 0, 'new_program': 0, 'advantage': 0, 'localization': 0, 'joint': 0}
+normal probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00516 old_mse=0.00516 short_mse=0.00516 forced_mse=0.00516 regression_mse=0.00582
+ok4 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00523 old_mse=0.00523 short_mse=0.00523 forced_mse=0.00523 regression_mse=0.00590
+bad4 probe=0.00000 worked=0.00000 exact=0.00000 mse=0.99302 old_mse=0.99302 short_mse=0.43054 forced_mse=0.99302 regression_mse=0.00595
+ok6 probe=0.00000 worked=0.00000 exact=1.00000 mse=0.00527 old_mse=0.00527 short_mse=0.00527 forced_mse=0.00527 regression_mse=0.00593
+bad6 probe=0.00000 worked=0.00000 exact=0.00000 mse=1.48595 old_mse=1.48595 short_mse=0.84272 forced_mse=1.48595 regression_mse=0.00598
+mixA probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74580 old_mse=0.74580 short_mse=0.22544 forced_mse=0.74580 regression_mse=0.00603
+mixB probe=0.00000 worked=0.00000 exact=0.00000 mse=0.74417 old_mse=0.74417 short_mse=0.22579 forced_mse=0.74417 regression_mse=0.00604
+pilot {'observation': 0, 'new_program': 5, 'advantage': 5, 'localization': 2, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99531 mse=0.00615 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00615 regression_mse=0.00526
+ok4 probe=1.00000 worked=0.00000 exact=0.99687 mse=0.00597 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00597 regression_mse=0.00525
+bad4 probe=1.00000 worked=0.86641 exact=0.52891 mse=0.15900 old_mse=0.99296 short_mse=0.43208 forced_mse=0.15900 regression_mse=0.00600
+ok6 probe=1.00000 worked=0.00000 exact=0.99531 mse=0.00628 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00628 regression_mse=0.00544
+bad6 probe=1.00000 worked=0.86172 exact=0.28750 mse=0.32488 old_mse=1.49285 short_mse=0.84632 forced_mse=0.32488 regression_mse=0.00717
+mixA probe=1.00000 worked=0.47578 exact=0.47578 mse=0.19704 old_mse=0.74533 short_mse=0.22562 forced_mse=0.19704 regression_mse=0.00649
+mixB probe=1.00000 worked=0.48516 exact=0.48438 mse=0.18245 old_mse=0.74623 short_mse=0.22643 forced_mse=0.18245 regression_mse=0.00559
+main {'observation': 0, 'new_program': 15, 'advantage': 16, 'localization': 3, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.98926 mse=0.00804 old_mse=0.00516 short_mse=0.00516 forced_mse=0.00804 regression_mse=0.00582
+ok4 probe=1.00000 worked=0.00000 exact=0.92651 mse=0.03147 old_mse=0.00523 short_mse=0.00523 forced_mse=0.03147 regression_mse=0.00590
+bad4 probe=1.00000 worked=0.83032 exact=0.47241 mse=0.18600 old_mse=0.99302 short_mse=0.43054 forced_mse=0.18600 regression_mse=0.00595
+ok6 probe=1.00000 worked=0.00000 exact=0.85693 mse=0.08604 old_mse=0.00527 short_mse=0.00527 forced_mse=0.08604 regression_mse=0.00593
+bad6 probe=1.00000 worked=0.83887 exact=0.30713 mse=0.34279 old_mse=1.48595 short_mse=0.84272 forced_mse=0.34279 regression_mse=0.00598
+mixA probe=1.00000 worked=0.35938 exact=0.35645 mse=0.25898 old_mse=0.74580 short_mse=0.22544 forced_mse=0.25898 regression_mse=0.00603
+mixB probe=1.00000 worked=0.36670 exact=0.36450 mse=0.25634 old_mse=0.74417 short_mse=0.22579 forced_mse=0.25634 regression_mse=0.00604
+pilot {'observation': 0, 'new_program': 5, 'advantage': 5, 'localization': 5, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99922 mse=0.00522 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00522 regression_mse=0.00526
+ok4 probe=1.00000 worked=0.00000 exact=1.00000 mse=0.00505 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00505 regression_mse=0.00525
+bad4 probe=1.00000 worked=0.91172 exact=0.57109 mse=0.13305 old_mse=0.99296 short_mse=0.43208 forced_mse=0.13305 regression_mse=0.00600
+ok6 probe=1.00000 worked=0.00000 exact=0.99844 mse=0.00538 old_mse=0.00505 short_mse=0.00505 forced_mse=0.00538 regression_mse=0.00544
+bad6 probe=1.00000 worked=0.94219 exact=0.36953 mse=0.24787 old_mse=1.49285 short_mse=0.84632 forced_mse=0.24787 regression_mse=0.00717
+mixA probe=1.00000 worked=0.67812 exact=0.67734 mse=0.09980 old_mse=0.74533 short_mse=0.22562 forced_mse=0.09980 regression_mse=0.00649
+mixB probe=1.00000 worked=0.67656 exact=0.67500 mse=0.09942 old_mse=0.74623 short_mse=0.22643 forced_mse=0.09942 regression_mse=0.00559
+main {'observation': 0, 'new_program': 16, 'advantage': 16, 'localization': 15, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99902 mse=0.00539 old_mse=0.00516 short_mse=0.00516 forced_mse=0.00539 regression_mse=0.00582
+ok4 probe=1.00000 worked=0.00000 exact=0.99854 mse=0.00558 old_mse=0.00523 short_mse=0.00523 forced_mse=0.00558 regression_mse=0.00590
+bad4 probe=1.00000 worked=0.93237 exact=0.63184 mse=0.11284 old_mse=0.99302 short_mse=0.43054 forced_mse=0.11284 regression_mse=0.00595
+ok6 probe=1.00000 worked=0.00000 exact=0.99756 mse=0.00589 old_mse=0.00527 short_mse=0.00527 forced_mse=0.00589 regression_mse=0.00593
+bad6 probe=1.00000 worked=0.94604 exact=0.47681 mse=0.20508 old_mse=1.48595 short_mse=0.84272 forced_mse=0.20508 regression_mse=0.00598
+mixA probe=1.00000 worked=0.70190 exact=0.69995 mse=0.09000 old_mse=0.74580 short_mse=0.22544 forced_mse=0.09000 regression_mse=0.00603
+mixB probe=1.00000 worked=0.71045 exact=0.70850 mse=0.08700 old_mse=0.74417 short_mse=0.22579 forced_mse=0.08700 regression_mse=0.00604
+pilot {'observation': 0, 'new_program': 5, 'advantage': 5, 'localization': 5, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99609 mse=0.00609 old_mse=0.00508 short_mse=0.00508 forced_mse=0.00609 regression_mse=0.00531
+ok4 probe=1.00000 worked=0.00000 exact=0.99219 mse=0.00719 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00719 regression_mse=0.00529
+bad4 probe=1.00000 worked=0.95391 exact=0.67266 mse=0.09703 old_mse=0.99666 short_mse=0.43216 forced_mse=0.09703 regression_mse=0.00548
+ok6 probe=1.00000 worked=0.00000 exact=0.96406 mse=0.01481 old_mse=0.00504 short_mse=0.00504 forced_mse=0.01481 regression_mse=0.00527
+bad6 probe=1.00000 worked=0.97656 exact=0.49375 mse=0.17884 old_mse=1.49538 short_mse=0.84693 forced_mse=0.17884 regression_mse=0.00548
+mixA probe=1.00000 worked=0.72578 exact=0.72422 mse=0.08282 old_mse=0.74913 short_mse=0.22595 forced_mse=0.08282 regression_mse=0.00567
+mixB probe=1.00000 worked=0.72188 exact=0.71875 mse=0.08486 old_mse=0.75191 short_mse=0.22684 forced_mse=0.08486 regression_mse=0.00606
+main {'observation': 0, 'new_program': 16, 'advantage': 16, 'localization': 15, 'joint': 0}
+normal probe=1.00000 worked=0.00000 exact=0.99902 mse=0.00532 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00532 regression_mse=0.00573
+ok4 probe=1.00000 worked=0.00000 exact=0.99805 mse=0.00559 old_mse=0.00510 short_mse=0.00510 forced_mse=0.00559 regression_mse=0.00571
+bad4 probe=1.00000 worked=0.90674 exact=0.60767 mse=0.12695 old_mse=0.99250 short_mse=0.42989 forced_mse=0.12695 regression_mse=0.00609
+ok6 probe=1.00000 worked=0.00000 exact=0.99438 mse=0.00650 old_mse=0.00511 short_mse=0.00511 forced_mse=0.00650 regression_mse=0.00567
+bad6 probe=1.00000 worked=0.92798 exact=0.39307 mse=0.24606 old_mse=1.48463 short_mse=0.84120 forced_mse=0.24606 regression_mse=0.00627
+mixA probe=1.00000 worked=0.68701 exact=0.68555 mse=0.09803 old_mse=0.74571 short_mse=0.22578 forced_mse=0.09803 regression_mse=0.00604
+mixB probe=1.00000 worked=0.68652 exact=0.68433 mse=0.09919 old_mse=0.74500 short_mse=0.22562 forced_mse=0.09919 regression_mse=0.00592
+pilot {'observation': 2, 'new_program': 5, 'advantage': 5, 'localization': 5, 'joint': 2}
+normal probe=0.25391 worked=0.00000 exact=0.99844 mse=0.00545 old_mse=0.00508 short_mse=0.00508 forced_mse=0.00609 regression_mse=0.00531
+ok4 probe=0.32031 worked=0.00000 exact=0.99766 mse=0.00562 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00719 regression_mse=0.00529
+bad4 probe=1.00000 worked=0.95391 exact=0.67266 mse=0.09703 old_mse=0.99666 short_mse=0.43216 forced_mse=0.09703 regression_mse=0.00548
+ok6 probe=0.35703 worked=0.00000 exact=0.99375 mse=0.00673 old_mse=0.00504 short_mse=0.00504 forced_mse=0.01481 regression_mse=0.00527
+bad6 probe=1.00000 worked=0.97656 exact=0.49375 mse=0.17884 old_mse=1.49538 short_mse=0.84693 forced_mse=0.17884 regression_mse=0.00548
+mixA probe=1.00000 worked=0.72578 exact=0.72422 mse=0.08282 old_mse=0.74913 short_mse=0.22595 forced_mse=0.08282 regression_mse=0.00567
+mixB probe=1.00000 worked=0.72188 exact=0.71875 mse=0.08486 old_mse=0.75191 short_mse=0.22684 forced_mse=0.08486 regression_mse=0.00606
+main {'observation': 3, 'new_program': 16, 'advantage': 16, 'localization': 15, 'joint': 3}
+normal probe=0.38208 worked=0.00000 exact=0.99951 mse=0.00520 old_mse=0.00506 short_mse=0.00506 forced_mse=0.00532 regression_mse=0.00573
+ok4 probe=0.49463 worked=0.00000 exact=0.99854 mse=0.00547 old_mse=0.00510 short_mse=0.00510 forced_mse=0.00559 regression_mse=0.00571
+bad4 probe=1.00000 worked=0.90674 exact=0.60767 mse=0.12695 old_mse=0.99250 short_mse=0.42989 forced_mse=0.12695 regression_mse=0.00609
+ok6 probe=0.49536 worked=0.00000 exact=0.99487 mse=0.00639 old_mse=0.00511 short_mse=0.00511 forced_mse=0.00650 regression_mse=0.00567
+bad6 probe=1.00000 worked=0.92798 exact=0.39307 mse=0.24606 old_mse=1.48463 short_mse=0.84120 forced_mse=0.24606 regression_mse=0.00627
+mixA probe=1.00000 worked=0.68701 exact=0.68555 mse=0.09803 old_mse=0.74571 short_mse=0.22578 forced_mse=0.09803 regression_mse=0.00604
+mixB probe=1.00000 worked=0.68652 exact=0.68433 mse=0.09919 old_mse=0.74500 short_mse=0.22562 forced_mse=0.09919 regression_mse=0.00592
+pilot unpriced joint 0 of 5
+bad4 bad_only 0.679688
+bad4 corrupt_mse 0.997038
+bad4 corrupt_worked 0.0
+bad4 healthy_t_mse 0.097025
+bad4 missing_t_mse 0.188574
+bad6 bad_only 0.642969
+bad6 corrupt_mse 1.498008
+bad6 corrupt_worked 0.0
+bad6 healthy_t_mse 0.178839
+bad6 missing_t_mse 0.226038
+main unpriced joint 0 of 16
+bad4 bad_only 0.505371
+bad4 corrupt_mse 0.992236
+bad4 corrupt_worked 0.0
+bad4 healthy_t_mse 0.126952
+bad4 missing_t_mse 0.227423
+bad6 bad_only 0.504639
+bad6 corrupt_mse 1.484227
+bad6 corrupt_worked 0.0
+bad6 healthy_t_mse 0.246063
+bad6 missing_t_mse 0.351214
+. bad4 network 0.888491
+. bad4 proxy_disagreement 1.0
+. bad4 t_energy 0.990274
+. bad4 two_readings_only 0.5
+. bad6 network 0.926578
+. bad6 proxy_disagreement 1.0
+. bad6 t_energy 0.999046
+. bad6 two_readings_only 0.5
+control-both bad4 network 0.408867
+control-both bad4 proxy_disagreement 1.0
+control-both bad4 t_energy 0.990202
+control-both bad4 two_readings_only 0.5
+control-both bad6 network 0.338888
+control-both bad6 proxy_disagreement 1.0
+control-both bad6 t_energy 0.998986
+control-both bad6 two_readings_only 0.5
+value-both bad4 network 1.0
+value-both bad4 proxy_disagreement 1.0
+value-both bad4 t_energy 0.990202
+value-both bad4 two_readings_only 0.5
+value-both bad6 network 1.0
+value-both bad6 proxy_disagreement 1.0
+value-both bad6 t_energy 0.998986
+value-both bad6 two_readings_only 0.5
+Verified reports

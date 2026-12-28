@@ -1,0 +1,22 @@
+pilot unpriced joint 0 of 5
+bad4 bad_only 0.679688
+bad4 corrupt_mse 0.997038
+bad4 corrupt_worked 0.0
+bad4 healthy_t_mse 0.097025
+bad4 missing_t_mse 0.188574
+bad6 bad_only 0.642969
+bad6 corrupt_mse 1.498008
+bad6 corrupt_worked 0.0
+bad6 healthy_t_mse 0.178839
+bad6 missing_t_mse 0.226038
+main unpriced joint 0 of 16
+bad4 bad_only 0.505371
+bad4 corrupt_mse 0.992236
+bad4 corrupt_worked 0.0
+bad4 healthy_t_mse 0.126952
+bad4 missing_t_mse 0.227423
+bad6 bad_only 0.504639
+bad6 corrupt_mse 1.484227
+bad6 corrupt_worked 0.0
+bad6 healthy_t_mse 0.246063
+bad6 missing_t_mse 0.351214

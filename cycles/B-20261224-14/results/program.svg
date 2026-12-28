@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="769" viewBox="0 0 1150 769" font-family="DejaVu Sans, sans-serif">
+<title>Новая проверка при шести общих ошибках</title>
+<rect x="0" y="0" width="1150" height="769" fill="#fbfcfa"/>
+<text x="37" y="39" font-size="15" text-anchor="start" font-weight="700" fill="#465f70">ИПВП   /   14     •     ОСНОВНЫЕ ЗАПУСКИ     •     ШЕСТЬ ОБЩИХ ПОМЕХ</text>
+<text x="36" y="84" font-size="34" text-anchor="start" font-weight="700" fill="#172e3c">Когда сеть меняет способ проверки</text>
+<text x="37" y="118" font-size="18" text-anchor="start" font-weight="400" fill="#465f70">Средние по 16 обучениям. Два последних варианта испытаны на одних и тех же новых данных.</text>
+<rect x="39" y="149" width="15" height="15" fill="#22658c"/>
+<text x="63" y="163" font-size="17" text-anchor="start" font-weight="700" fill="#22658c">Проба при ошибке</text>
+<rect x="370" y="149" width="15" height="15" fill="#bd482e"/>
+<text x="394" y="163" font-size="17" text-anchor="start" font-weight="700" fill="#bd482e">Проба на исправном</text>
+<rect x="701" y="149" width="15" height="15" fill="#057a68"/>
+<text x="725" y="163" font-size="17" text-anchor="start" font-weight="700" fill="#057a68">Успешная новая настройка</text>
+<rect x="37" y="186" width="1073" height="1" fill="#d5dfe6"/>
+<text x="38" y="222" font-size="20" text-anchor="start" font-weight="700" fill="#172e3c">Исходная сеть</text>
+<text x="38" y="249" font-size="16" text-anchor="start" font-weight="400" fill="#465f70">Серия 14</text>
+<rect x="288" y="199" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="199" width="0.0" height="13" fill="#22658c"/>
+<text x="801" y="212" font-size="17" text-anchor="start" font-weight="700" fill="#22658c">0,0%</text>
+<rect x="288" y="223" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="223" width="0.0" height="13" fill="#bd482e"/>
+<text x="801" y="236" font-size="17" text-anchor="start" font-weight="700" fill="#bd482e">0,0%</text>
+<rect x="288" y="247" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="247" width="0.0" height="13" fill="#057a68"/>
+<text x="801" y="260" font-size="17" text-anchor="start" font-weight="700" fill="#057a68">0,0%</text>
+<text x="1004" y="222" font-size="21" text-anchor="middle" font-weight="700" fill="#172e3c">0 из 16</text>
+<text x="1004" y="249" font-size="16" text-anchor="middle" font-weight="400" fill="#465f70">все критерии</text>
+<rect x="37" y="285" width="1073" height="1" fill="#d5dfe6"/>
+<text x="38" y="321" font-size="20" text-anchor="start" font-weight="700" fill="#172e3c">После практики</text>
+<text x="38" y="348" font-size="16" text-anchor="start" font-weight="400" fill="#465f70">14U, контроль</text>
+<rect x="288" y="298" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="298" width="492.0" height="13" fill="#22658c"/>
+<text x="801" y="311" font-size="17" text-anchor="start" font-weight="700" fill="#22658c">100,0%</text>
+<rect x="288" y="322" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="322" width="492.0" height="13" fill="#bd482e"/>
+<text x="801" y="335" font-size="17" text-anchor="start" font-weight="700" fill="#bd482e">100,0%</text>
+<rect x="288" y="346" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="346" width="456.5654296875" height="13" fill="#057a68"/>
+<text x="801" y="359" font-size="17" text-anchor="start" font-weight="700" fill="#057a68">92,8%</text>
+<text x="1004" y="321" font-size="21" text-anchor="middle" font-weight="700" fill="#172e3c">0 из 16</text>
+<text x="1004" y="348" font-size="16" text-anchor="middle" font-weight="400" fill="#465f70">все критерии</text>
+<rect x="37" y="384" width="1073" height="1" fill="#d5dfe6"/>
+<text x="38" y="420" font-size="20" text-anchor="start" font-weight="700" fill="#172e3c">С оценкой пользы</text>
+<text x="38" y="447" font-size="16" text-anchor="start" font-weight="400" fill="#465f70">14U, опыт</text>
+<rect x="288" y="397" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="397" width="492.0" height="13" fill="#22658c"/>
+<text x="801" y="410" font-size="17" text-anchor="start" font-weight="700" fill="#22658c">100,0%</text>
+<rect x="288" y="421" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="421" width="243.7177734375" height="13" fill="#bd482e"/>
+<text x="801" y="434" font-size="17" text-anchor="start" font-weight="700" fill="#bd482e">49,5%</text>
+<rect x="288" y="445" width="492" height="13" fill="#e5ebef"/>
+<rect x="288" y="445" width="456.5654296875" height="13" fill="#057a68"/>
+<text x="801" y="458" font-size="17" text-anchor="start" font-weight="700" fill="#057a68">92,8%</text>
+<text x="1004" y="420" font-size="21" text-anchor="middle" font-weight="700" fill="#172e3c">3 из 16</text>
+<text x="1004" y="447" font-size="16" text-anchor="middle" font-weight="400" fill="#465f70">все критерии</text>
+<rect x="37" y="486" width="1073" height="1" fill="#d5dfe6"/>
+<text x="37" y="524" font-size="23" text-anchor="start" font-weight="700" fill="#172e3c">Что происходит, если последняя проверка тоже ошибается</text>
+<text x="38" y="555" font-size="17" text-anchor="start" font-weight="400" fill="#465f70">Средний квадрат ошибки в 14U. Меньше означает точнее.</text>
+<text x="38" y="594" font-size="17" text-anchor="start" font-weight="400" fill="#172e3c">Старый способ</text>
+<rect x="390" y="579" width="575" height="17" fill="#e5ebef"/>
+<rect x="390" y="579" width="569.1087368169634" height="17" fill="#465f70"/>
+<text x="996" y="594" font-size="17" text-anchor="start" font-weight="700" fill="#465f70">1,4846</text>
+<text x="38" y="630" font-size="17" text-anchor="start" font-weight="400" fill="#172e3c">Независимый поздний замер</text>
+<rect x="390" y="615" width="575" height="17" fill="#e5ebef"/>
+<rect x="390" y="615" width="94.32405186791152" height="17" fill="#057a68"/>
+<text x="996" y="630" font-size="17" text-anchor="start" font-weight="700" fill="#057a68">0,2461</text>
+<text x="38" y="666" font-size="17" text-anchor="start" font-weight="400" fill="#172e3c">Та же ошибка в позднем замере</text>
+<rect x="390" y="651" width="575" height="17" fill="#e5ebef"/>
+<rect x="390" y="651" width="568.9538439114889" height="17" fill="#bd482e"/>
+<text x="996" y="666" font-size="17" text-anchor="start" font-weight="700" fill="#bd482e">1,4842</text>
+<text x="38" y="702" font-size="17" text-anchor="start" font-weight="400" fill="#172e3c">Линейная регрессия¹</text>
+<rect x="390" y="687" width="575" height="17" fill="#e5ebef"/>
+<rect x="390" y="687" width="2.4021119671489357" height="17" fill="#22658c"/>
+<text x="996" y="702" font-size="17" text-anchor="start" font-weight="700" fill="#22658c">0,0063</text>
+<text x="38" y="744" font-size="16" text-anchor="start" font-weight="400" fill="#465f70">¹ Расчёт с независимым поздним замером и заранее заданным правилом сложения эффектов.</text>
+</svg>
