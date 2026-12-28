@@ -1,0 +1,89 @@
+{
+  "direct": {
+    "11": {
+      "original_loss": false,
+      "area": false,
+      "less_overpay": true,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "all": false
+    },
+    "23": {
+      "original_loss": true,
+      "area": true,
+      "less_overpay": false,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "all": false
+    },
+    "37": {
+      "original_loss": true,
+      "area": true,
+      "less_overpay": true,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "all": true
+    },
+    "all": false
+  },
+  "critic": {
+    "11": {
+      "original_loss": true,
+      "area": true,
+      "less_overpay": true,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "correct_price_interval": true,
+      "all": true
+    },
+    "23": {
+      "original_loss": true,
+      "area": true,
+      "less_overpay": true,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "correct_price_interval": true,
+      "all": true
+    },
+    "37": {
+      "original_loss": true,
+      "area": true,
+      "less_overpay": true,
+      "retain": true,
+      "weak_p": true,
+      "weak_loss": true,
+      "strong_p": true,
+      "strong_loss": true,
+      "beats_early": true,
+      "beats_shuffled": true,
+      "correct_price_interval": true,
+      "all": true
+    },
+    "all": true
+  }
+}

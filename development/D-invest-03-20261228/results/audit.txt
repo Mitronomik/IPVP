@@ -1,0 +1,10 @@
+11 0 20971520 episodes, recursive costs, gradients, trajectories, medians OK
+11 1 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+11 2 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+23 0 20971520 episodes, recursive costs, gradients, trajectories, medians OK
+23 1 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+23 2 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+37 0 20971520 episodes, recursive costs, gradients, trajectories, medians OK
+37 1 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+37 2 10485760 episodes, recursive costs, gradients, trajectories, medians OK
+125829120 total episodes, all verdicts verified
