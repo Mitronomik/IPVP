@@ -51,12 +51,12 @@ def trial(seed,rep,mode,base,gate):
     def branch(name,net,g):
         table=update(g[:D-C],old[C:D],cal,bit)
         candidate=table[g,old[C:]].argmax(1).astype(np.int8)
-        used=np.where(side,candidate[:E-D],old[D:E])
+        used=np.where(side,candidate[D-C:E-C],old[D:E])
         trial_bit=play(used,target[D:E],f[D:E])
         stats=np.array([trial_bit[side==i].mean() for i in (0,1)])
         accept=gates(judge,stats)
         selected=bool(accept>=.5)
-        new=candidate[E-D:]
+        new=candidate[E-C:]
         action=new if selected else old[E:]
         prob=table[g[E-C:],old[E:]]
         exact=.1+.8*np.eye(3)[target[E:]]

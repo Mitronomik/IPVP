@@ -1,0 +1,3 @@
+32A first attempt at 20b33d79f1506a1da2958a738dd84ab99546104e: 24 calls stopped in the first episode, no archives. ValueError: operands could not be broadcast together with shapes (2560,) (1024,).
+The discrete candidate array starts at C. Corrected the comparison slice to [D-C:E-C] and final predictions to [E-C:]. All 32A seeds retained.
+The independent B32 check initially divided by zero for an unobserved class. It now applies the registered implementation's default unit action when the fitted vector is zero. No change to B32 code or results.
