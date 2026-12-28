@@ -4,7 +4,7 @@ import numpy as np
 from world import ROOT,POOL,source,sha,parent,panel,feedback,states,examine,save,read,same,success
 from agent import fit,choose,apply
 
-def exam(seed,a,b,editor,selector):
+def exam(seed,a,b,editor,selector,choose=choose,apply=apply):
     d=panel(seed+150,a,b)
     bits,reports=feedback(d)
     h=bits.mean(-1)
