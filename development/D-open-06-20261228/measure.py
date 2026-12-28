@@ -165,4 +165,4 @@ if __name__ == "__main__":
         for seed, row in report.items():
             for name, values in row["contrasts"].items():
                 out.writerow([seed, name, *values])
-    np.savez_compressed("raw/by_world.npz", **stats)
+    np.savez_compressed("derived/by_world.npz", **stats)
