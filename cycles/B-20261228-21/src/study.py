@@ -47,7 +47,9 @@ def choose(q,p,lottery,available=None):
     v=values(q,p)
     if available is not None:
         v=np.where(available,v,-np.inf)
-    return argbest(v,lottery)
+    # BLAS may change the last bit after relabelling equivalent arms.
+    tied=(v.max(1,keepdims=True)-v)<=1.e-12
+    return np.where(tied,lottery,-1.).argmax(1)
 
 
 def evaluate(d,first,w,q,tape):
