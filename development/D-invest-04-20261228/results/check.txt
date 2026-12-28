@@ -1,0 +1,8 @@
+gradient 0 1.971907541225247e-13
+gradient 1 2.3355553839391526e-12
+gradient 2 3.5038891005225586e-12
+gradient 3 3.47752902862819e-12
+11 verified original inputs
+23 verified original inputs
+37 verified original inputs
+OK
