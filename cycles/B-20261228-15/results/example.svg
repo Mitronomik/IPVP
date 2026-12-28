@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="832" viewBox="0 0 1150 832" font-family="DejaVu Sans,sans-serif">
+<title>Как одинаковые показания расходятся после физического разворота</title>
+<rect x="0" y="0" width="1150" height="832" rx="5" fill="#fafbf9"/>
+<text x="38" y="40" text-anchor="start" fill="#465f70" font-size="16" font-weight="700">ИПВП   /   15     •     ПЕРВАЯ ПАРА ИСПЫТАНИЙ     •     СЕТЬ 15200000</text>
+<text x="36" y="94" text-anchor="start" fill="#122e41" font-size="36" font-weight="700">Одинаковые показания, разные причины</text>
+<text x="38" y="134" text-anchor="start" fill="#465f70" font-size="20" font-weight="400">Все три экрана подключены к одному прибору. Показана первая из двух меток.</text>
+<rect x="40" y="165" width="514" height="136" rx="5" fill="#e5f0f3"/>
+<text x="62" y="199" text-anchor="start" fill="#122e41" font-size="23" font-weight="700">Исправный прибор</text>
+<text x="62" y="232" text-anchor="start" fill="#465f70" font-size="17" font-weight="400">Истинное значение 1,89 скрыто от сети</text>
+<rect x="62" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="135" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<rect x="222" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="295" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<rect x="382" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="455" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<rect x="588" y="165" width="514" height="136" rx="5" fill="#e5f0f3"/>
+<text x="610" y="199" text-anchor="start" fill="#122e41" font-size="23" font-weight="700">Общая ошибка +1</text>
+<text x="610" y="232" text-anchor="start" fill="#465f70" font-size="17" font-weight="400">Истинное значение 0,89 скрыто от сети</text>
+<rect x="610" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="683" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<rect x="770" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="843" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<rect x="930" y="249" width="146" height="38" rx="5" fill="#ffffff"/>
+<text x="1003" y="276" text-anchor="middle" fill="#1b5b89" font-size="22" font-weight="700">1,89</text>
+<text x="38" y="356" text-anchor="start" fill="#122e41" font-size="22" font-weight="700">Сеть выбирает кнопки</text>
+<rect x="336" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="362" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">1</text>
+<rect x="401" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="427" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">1</text>
+<rect x="466" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="492" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">3</text>
+<rect x="531" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="557" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">1</text>
+<rect x="596" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="622" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">3</text>
+<rect x="661" y="324" width="52" height="45" rx="5" fill="#1b5b89"/>
+<text x="687" y="355" text-anchor="middle" fill="white" font-size="23" font-weight="700">3</text>
+<text x="746" y="352" text-anchor="start" fill="#465f70" font-size="17" font-weight="400">Нумерация кнопок от 1 до 3</text>
+<text x="38" y="414" text-anchor="start" fill="#465f70" font-size="18" font-weight="700">Условия проверки</text>
+<text x="526" y="414" text-anchor="middle" fill="#465f70" font-size="18" font-weight="700">Исправный</text>
+<text x="747" y="414" text-anchor="middle" fill="#465f70" font-size="18" font-weight="700">Ошибка +1</text>
+<text x="984" y="414" text-anchor="middle" fill="#465f70" font-size="18" font-weight="700">Вывод сети</text>
+<rect x="38" y="434" width="1066" height="1" rx="5" fill="#d6e1e4"/>
+<text x="38" y="483" text-anchor="start" fill="#122e41" font-size="21" font-weight="700">Разворот до ошибки</text>
+<text x="526" y="473" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">−1,89</text>
+<text x="526" y="502" text-anchor="middle" fill="#006e5b" font-size="18" font-weight="400">p = 8,7%</text>
+<text x="747" y="473" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">0,11</text>
+<text x="747" y="502" text-anchor="middle" fill="#006e5b" font-size="18" font-weight="400">p = 88,0%</text>
+<text x="984" y="483" text-anchor="middle" fill="#006e5b" font-size="19" font-weight="700">Различает</text>
+<rect x="38" y="531" width="1066" height="1" rx="5" fill="#d6e1e4"/>
+<text x="38" y="580" text-anchor="start" fill="#122e41" font-size="21" font-weight="700">Тракт закрыт</text>
+<text x="526" y="570" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">Без разворота</text>
+<text x="526" y="599" text-anchor="middle" fill="#465f70" font-size="18" font-weight="400">p = 54,1%</text>
+<text x="747" y="570" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">Без разворота</text>
+<text x="747" y="599" text-anchor="middle" fill="#465f70" font-size="18" font-weight="400">p = 54,1%</text>
+<text x="984" y="580" text-anchor="middle" fill="#465f70" font-size="19" font-weight="700">Воздержание</text>
+<rect x="38" y="628" width="1066" height="1" rx="5" fill="#d6e1e4"/>
+<text x="38" y="677" text-anchor="start" fill="#122e41" font-size="21" font-weight="700">Ошибка до разворота</text>
+<text x="526" y="667" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">−1,89</text>
+<text x="526" y="696" text-anchor="middle" fill="#b23b29" font-size="18" font-weight="400">p = 8,7%</text>
+<text x="747" y="667" text-anchor="middle" fill="#122e41" font-size="20" font-weight="700">−1,89</text>
+<text x="747" y="696" text-anchor="middle" fill="#b23b29" font-size="18" font-weight="400">p = 8,7%</text>
+<text x="984" y="677" text-anchor="middle" fill="#b23b29" font-size="19" font-weight="700">Пропуск ошибки</text>
+<rect x="38" y="724" width="1066" height="1" rx="5" fill="#d6e1e4"/>
+<text x="38" y="765" text-anchor="start" fill="#465f70" font-size="18" font-weight="400">p означает прогноз сигнала после снятия объекта. Сам этот сигнал в тесте недоступен.</text>
+<text x="38" y="798" text-anchor="start" fill="#465f70" font-size="18" font-weight="400">В интервале от 25 до 75% ответ считается неопределённым. Это правило задано заранее.</text>
+</svg>
