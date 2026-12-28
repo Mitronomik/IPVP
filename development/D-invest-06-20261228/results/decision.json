@@ -1,0 +1,272 @@
+{
+  "results": {
+    "101": {
+      "tests": {
+        "coverage11": {
+          "observed": 17,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage23": {
+          "observed": 11,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage37": {
+          "observed": 6,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "balance": {
+          "observed": 0.9577205882352942,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair00": {
+          "observed": 0.9761029411764706,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair01": {
+          "observed": 0.9246323529411765,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "pair10": {
+          "observed": 0.9540441176470589,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "drop": {
+          "observed": 0.6884191176470589,
+          "op": ">=",
+          "reference": 0.4,
+          "ok": true
+        },
+        "cost_vs_keep": {
+          "observed": 0.4490625,
+          "op": "<",
+          "reference": 0.5,
+          "ok": true
+        },
+        "cost_vs_repeat": {
+          "observed": 0.4490625,
+          "op": "<",
+          "reference": 0.5264889705882353,
+          "ok": true
+        },
+        "expensive": {
+          "observed": 0.0,
+          "op": "<=",
+          "reference": 0.05,
+          "ok": true
+        },
+        "low": {
+          "observed": 0.0009765625,
+          "op": "<=",
+          "reference": 0.15,
+          "ok": true
+        },
+        "low00": {
+          "observed": 1.0,
+          "op": ">=",
+          "reference": 0.9,
+          "ok": true
+        },
+        "target": {
+          "observed": 0.9573567708333334,
+          "op": ">=",
+          "reference": 0.75,
+          "ok": true
+        }
+      },
+      "ok": true
+    },
+    "202": {
+      "tests": {
+        "coverage11": {
+          "observed": 17,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage23": {
+          "observed": 11,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage37": {
+          "observed": 6,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "balance": {
+          "observed": 0.9448529411764706,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair00": {
+          "observed": 0.9797794117647058,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair01": {
+          "observed": 0.9227941176470589,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "pair10": {
+          "observed": 0.9411764705882353,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "drop": {
+          "observed": 0.6806066176470589,
+          "op": ">=",
+          "reference": 0.4,
+          "ok": true
+        },
+        "cost_vs_keep": {
+          "observed": 0.4493841911764706,
+          "op": "<",
+          "reference": 0.5,
+          "ok": true
+        },
+        "cost_vs_repeat": {
+          "observed": 0.4493841911764706,
+          "op": "<",
+          "reference": 0.5250183823529412,
+          "ok": true
+        },
+        "expensive": {
+          "observed": 0.0,
+          "op": "<=",
+          "reference": 0.05,
+          "ok": true
+        },
+        "low": {
+          "observed": 0.0,
+          "op": "<=",
+          "reference": 0.15,
+          "ok": true
+        },
+        "low00": {
+          "observed": 1.0,
+          "op": ">=",
+          "reference": 0.9,
+          "ok": true
+        },
+        "target": {
+          "observed": 0.9430338541666666,
+          "op": ">=",
+          "reference": 0.75,
+          "ok": true
+        }
+      },
+      "ok": true
+    },
+    "303": {
+      "tests": {
+        "coverage11": {
+          "observed": 17,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage23": {
+          "observed": 11,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "coverage37": {
+          "observed": 6,
+          "op": ">=",
+          "reference": 1,
+          "ok": true
+        },
+        "balance": {
+          "observed": 0.9577205882352942,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair00": {
+          "observed": 0.9779411764705882,
+          "op": ">=",
+          "reference": 0.85,
+          "ok": true
+        },
+        "pair01": {
+          "observed": 0.9191176470588235,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "pair10": {
+          "observed": 0.9558823529411765,
+          "op": ">=",
+          "reference": 0.8,
+          "ok": true
+        },
+        "drop": {
+          "observed": 0.6870404411764706,
+          "op": ">=",
+          "reference": 0.4,
+          "ok": true
+        },
+        "cost_vs_keep": {
+          "observed": 0.4491268382352941,
+          "op": "<",
+          "reference": 0.5,
+          "ok": true
+        },
+        "cost_vs_repeat": {
+          "observed": 0.4491268382352941,
+          "op": "<",
+          "reference": 0.5284283088235294,
+          "ok": true
+        },
+        "expensive": {
+          "observed": 0.0,
+          "op": "<=",
+          "reference": 0.05,
+          "ok": true
+        },
+        "low": {
+          "observed": 0.0009765625,
+          "op": "<=",
+          "reference": 0.15,
+          "ok": true
+        },
+        "low00": {
+          "observed": 1.0,
+          "op": ">=",
+          "reference": 0.9,
+          "ok": true
+        },
+        "target": {
+          "observed": 0.9573567708333334,
+          "op": ">=",
+          "reference": 0.75,
+          "ok": true
+        }
+      },
+      "ok": true
+    }
+  },
+  "all_pass": true
+}
