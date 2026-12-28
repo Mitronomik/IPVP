@@ -1,0 +1,21 @@
+pilot {'route': 5, 'diagnosis': 5, 'abstention': 5, 'beats_control': 5, 'passed': 5} {'mean': 1.0, 'low': 1.0, 'high': 1.0, 'minimum': 1.0, 'maximum': 1.0}
+linked reach 1.0
+linked stop 0.0
+linked active_joint 1.0
+linked active_brier 0.0107614
+linked sealed_unsure 1.0
+linked replay_reach 0.0046875
+linked random_reach 0.0009766
+linked upstream_wrong_bias 1.0
+linked upstream_unsure 0.0
+linked simple_joint 1.0
+shifted reach 0.0
+shifted stop 1.0
+shifted active_joint 0.0
+shifted active_brier 0.2502756
+shifted sealed_unsure 1.0
+shifted replay_reach 0.0
+shifted random_reach 0.0009766
+shifted upstream_wrong_bias 0.0
+shifted upstream_unsure 1.0
+shifted simple_joint 1.0
