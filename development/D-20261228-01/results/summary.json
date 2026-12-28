@@ -1,0 +1,92 @@
+[
+  {
+    "complex_after_phase2_mean": 0.10607455795147772,
+    "complex_final_mean": 0.11554148305275871,
+    "grow_events": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mac_estimate_mean": 13250304.0,
+    "mode": "fixed3",
+    "n": 5,
+    "params_final": [
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "simple_after_phase1_mean": 0.050275068420704096,
+    "simple_final_mean": 0.00991202286274919,
+    "units_final": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "complex_after_phase2_mean": 0.0976993937577317,
+    "complex_final_mean": 0.1159648753524452,
+    "grow_events": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mac_estimate_mean": 92565504.0,
+    "mode": "fixed12",
+    "n": 5,
+    "params_final": [
+      230,
+      230,
+      230,
+      230,
+      230
+    ],
+    "simple_after_phase1_mean": 0.010705838666480916,
+    "simple_final_mean": 0.005501268832197889,
+    "units_final": [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  {
+    "complex_after_phase2_mean": 0.09680275467695795,
+    "complex_final_mean": 0.11156512366100677,
+    "grow_events": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "mac_estimate_mean": 95310864.0,
+    "mode": "grow3",
+    "n": 5,
+    "params_final": [
+      230,
+      230,
+      230,
+      230,
+      230
+    ],
+    "simple_after_phase1_mean": 0.01732458073181435,
+    "simple_final_mean": 0.005593881484104753,
+    "units_final": [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  }
+]
