@@ -1,0 +1,124 @@
+../B-20261228-15/artifacts/fit_15100000.zip: OK
+../B-20261228-15/artifacts/fit_15100101.zip: OK
+../B-20261228-15/artifacts/fit_15100303.zip: OK
+../B-20261228-15/artifacts/fit_15100404.zip: OK
+../B-20261228-15/artifacts/fit_15200000.zip: OK
+../B-20261228-15/artifacts/fit_15200202.zip: OK
+../B-20261228-15/artifacts/fit_15200303.zip: OK
+../B-20261228-15/artifacts/fit_15200404.zip: OK
+../B-20261228-15/artifacts/fit_15200505.zip: OK
+../B-20261228-15/artifacts/fit_15200606.zip: OK
+../B-20261228-15/artifacts/fit_15200707.zip: OK
+../B-20261228-15/artifacts/fit_15200808.zip: OK
+../B-20261228-15/artifacts/fit_15200909.zip: OK
+../B-20261228-15/artifacts/fit_15201010.zip: OK
+../B-20261228-15/artifacts/fit_15201111.zip: OK
+../B-20261228-15/artifacts/fit_15201212.zip: OK
+../B-20261228-15/artifacts/fit_15201313.zip: OK
+../B-20261228-15/artifacts/fit_15201414.zip: OK
+../B-20261228-15/src/apparatus.py: OK
+../B-20261228-16/artifacts/fit_16100000.zip: OK
+../B-20261228-16/artifacts/fit_16100101.zip: OK
+../B-20261228-16/artifacts/fit_16100303.zip: OK
+../B-20261228-16/artifacts/fit_16100404.zip: OK
+../B-20261228-16/artifacts/fit_16200000.zip: OK
+../B-20261228-16/artifacts/fit_16200202.zip: OK
+../B-20261228-16/artifacts/fit_16200303.zip: OK
+../B-20261228-16/artifacts/fit_16200505.zip: OK
+../B-20261228-16/artifacts/fit_16200606.zip: OK
+../B-20261228-16/artifacts/fit_16200707.zip: OK
+../B-20261228-16/artifacts/fit_16200808.zip: OK
+../B-20261228-16/artifacts/fit_16200909.zip: OK
+../B-20261228-16/artifacts/fit_16201010.zip: OK
+../B-20261228-16/artifacts/fit_16201111.zip: OK
+../B-20261228-16/artifacts/fit_16201212.zip: OK
+../B-20261228-16/artifacts/fit_16201313.zip: OK
+../B-20261228-16/artifacts/fit_16201414.zip: OK
+../B-20261228-16/artifacts/fit_16300000.zip: OK
+../B-20261228-16/artifacts/fit_16300101.zip: OK
+../B-20261228-16/artifacts/fit_16300303.zip: OK
+../B-20261228-16/artifacts/fit_16400404.zip: OK
+../B-20261228-16/artifacts/fit_16400606.zip: OK
+../B-20261228-16/artifacts/fit_16401212.zip: OK
+../B-20261228-16/artifacts/fit_16401414.zip: OK
+../B-20261228-16/results/free/main/criteria.csv: OK
+../B-20261228-16/results/free/pilot/criteria.csv: OK
+../B-20261228-16/results/main/criteria.csv: OK
+../B-20261228-16/results/pilot/criteria.csv: OK
+src/cohort.py: OK
+src/experiment.py: OK
+src/policy.py: OK
+src/world.py: OK
+tests/numeric.py: OK
+protocol.md: OK
+design.md: OK
+audit/cohort.csv: OK
+revisit.md: OK
+src/revisit.py: OK
+Arithmetic, input masks, frozen weights, choice priors and bounds OK for all 24 parents.
+Verified raw archives
+pilot 16 continued 4 parents 4 0 0 0 stories 16 3 0 0
+pilot 16 memory 4 parents 4 4 2 1 stories 16 15 9 8
+pilot 16 no_age 4 parents 4 0 0 0 stories 16 0 0 0
+pilot 16 periodic 4 parents 4 4 1 1 stories 16 16 6 6
+pilot 16F continued 3 parents 3 0 0 0 stories 12 1 0 0
+pilot 16F memory 3 parents 3 3 1 1 stories 12 11 4 4
+pilot 16F no_age 3 parents 3 0 0 0 stories 12 0 0 0
+pilot 16F periodic 3 parents 3 3 0 0 stories 12 11 4 3
+main 16 continued 13 parents 13 2 0 0 stories 52 16 0 0
+main 16 memory 13 parents 13 13 4 3 stories 52 50 23 22
+main 16 no_age 13 parents 13 0 0 0 stories 52 0 0 0
+main 16 periodic 13 parents 13 13 0 0 stories 51 52 10 10
+main 16F continued 4 parents 4 0 0 0 stories 16 2 0 0
+main 16F memory 4 parents 4 4 0 0 stories 16 15 1 1
+main 16F no_age 4 parents 4 0 0 0 stories 16 0 0 0
+main 16F periodic 4 parents 4 4 2 2 stories 16 16 8 8
+pilot 16 continued free 192 passed 0 joint 0 return 0 tested 0 false 0
+pilot 16 continued free 768 passed 0 joint 0 return 0 tested 0 false 0
+pilot 16 continued prompt 192 passed 0 joint 0 return 0 tested 16 false 0
+pilot 16 continued prompt 768 passed 0 joint 0 return 0 tested 16 false 0
+pilot 16 memory free 192 passed 1 joint 8 return 9 tested 11 false 0
+pilot 16 memory free 768 passed 4 joint 14 return 15 tested 15 false 0
+pilot 16 memory prompt 192 passed 4 joint 15 return 16 tested 16 false 0
+pilot 16 memory prompt 768 passed 4 joint 15 return 16 tested 16 false 0
+pilot 16 periodic free 192 passed 1 joint 6 return 6 tested 16 false 0
+pilot 16 periodic free 768 passed 4 joint 16 return 16 tested 16 false 0
+pilot 16 periodic prompt 192 passed 4 joint 14 return 14 tested 16 false 0
+pilot 16 periodic prompt 768 passed 4 joint 16 return 16 tested 16 false 0
+pilot 16F continued free 192 passed 0 joint 0 return 0 tested 0 false 0
+pilot 16F continued free 768 passed 0 joint 0 return 0 tested 0 false 0
+pilot 16F continued prompt 192 passed 0 joint 0 return 0 tested 12 false 0
+pilot 16F continued prompt 768 passed 0 joint 0 return 0 tested 12 false 0
+pilot 16F memory free 192 passed 1 joint 4 return 4 tested 5 false 0
+pilot 16F memory free 768 passed 2 joint 9 return 9 tested 9 false 0
+pilot 16F memory prompt 192 passed 3 joint 11 return 12 tested 12 false 0
+pilot 16F memory prompt 768 passed 3 joint 11 return 12 tested 12 false 0
+pilot 16F periodic free 192 passed 0 joint 3 return 4 tested 12 false 0
+pilot 16F periodic free 768 passed 3 joint 11 return 12 tested 12 false 0
+pilot 16F periodic prompt 192 passed 3 joint 11 return 12 tested 12 false 0
+pilot 16F periodic prompt 768 passed 3 joint 11 return 12 tested 12 false 0
+main 16 continued free 192 passed 0 joint 0 return 0 tested 0 false 0
+main 16 continued free 768 passed 0 joint 0 return 0 tested 0 false 0
+main 16 continued prompt 192 passed 0 joint 0 return 0 tested 52 false 0
+main 16 continued prompt 768 passed 0 joint 0 return 0 tested 52 false 0
+main 16 memory free 192 passed 3 joint 22 return 23 tested 28 false 0
+main 16 memory free 768 passed 10 joint 41 return 43 tested 45 false 0
+main 16 memory prompt 192 passed 13 joint 50 return 52 tested 52 false 0
+main 16 memory prompt 768 passed 13 joint 50 return 52 tested 52 false 0
+main 16 periodic free 192 passed 0 joint 10 return 10 tested 52 false 0
+main 16 periodic free 768 passed 13 joint 51 return 52 tested 52 false 0
+main 16 periodic prompt 192 passed 13 joint 47 return 47 tested 52 false 0
+main 16 periodic prompt 768 passed 13 joint 51 return 52 tested 52 false 0
+main 16F continued free 192 passed 0 joint 0 return 0 tested 0 false 0
+main 16F continued free 768 passed 0 joint 0 return 0 tested 0 false 0
+main 16F continued prompt 192 passed 0 joint 0 return 0 tested 16 false 0
+main 16F continued prompt 768 passed 0 joint 0 return 0 tested 16 false 0
+main 16F memory free 192 passed 0 joint 1 return 1 tested 2 false 0
+main 16F memory free 768 passed 2 joint 8 return 8 tested 8 false 0
+main 16F memory prompt 192 passed 4 joint 15 return 16 tested 16 false 0
+main 16F memory prompt 768 passed 4 joint 15 return 16 tested 16 false 0
+main 16F periodic free 192 passed 2 joint 8 return 8 tested 16 false 0
+main 16F periodic free 768 passed 4 joint 16 return 16 tested 16 false 0
+main 16F periodic prompt 192 passed 4 joint 15 return 15 tested 16 false 0
+main 16F periodic prompt 768 passed 4 joint 16 return 16 tested 16 false 0
+Verified reports
