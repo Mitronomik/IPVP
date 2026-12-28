@@ -1,0 +1,5 @@
+First launch at 42498978540dd509d0b017cd4569c947f29616fd
+24/24 calls stopped at the first episode, before training, with zero artifacts.
+run32.py, episode: ValueError: not enough values to unpack (expected 4, got 3)
+family.load omitted the existing frozen comparison controller from its return tuple.
+Restored the fourth element. No changes to protocol, seeds, fitting or evaluation.

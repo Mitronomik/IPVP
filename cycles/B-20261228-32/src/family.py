@@ -12,10 +12,10 @@ ROWS=[dict(group=r['group'],origin=r['origin'],parent=r['seed'],seed=r['seed']+1
 def path(row): return ROOT/f"artifacts/design_{row['seed']}.zip"
 
 def load(i):
-    arm,world,*_=parent(i)
+    arm,world,select,_=parent(i)
     meta,d=read(source(PREV[i]))
     assert meta['parent_sha256']==digest(prior(PREV30[i]))
-    return arm,world,{k[5:]:v for k,v in d.items() if k.startswith('gate_')}
+    return arm,world,{k[5:]:v for k,v in d.items() if k.startswith('gate_')},select
 
 if __name__=='__main__':
     manifest={l.split('  ')[1]:l.split('  ')[0] for l in (ROOT.parents[1]/'SHA256SUMS').read_text().splitlines()}
