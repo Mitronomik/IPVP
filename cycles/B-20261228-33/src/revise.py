@@ -19,11 +19,14 @@ def expand(old):
     return dict(mean=mean,sd=sd,w=w,b=b,v=old['v'].copy(),c=old['c'].copy())
 
 def learn(old,counts,pay,order,first=False):
-    m=expand(old)
     a=rates(counts).reshape(len(counts),6)
     if first: a[:,2:]=.5
+    if len(old['mean'])==6:
+        m={k:v.copy() for k,v in old.items()}
+    else:
+        m=expand(old)
+        np.testing.assert_allclose(gates(m,a),gates(old,a[:,:2]),atol=1.e-13,rtol=0.)
     x=(a-m['mean'])/m['sd']
-    np.testing.assert_allclose(gates(m,a),gates(old,a[:,:2]),atol=1.e-13,rtol=0.)
     # Contrast estimated from two disjoint sets of realised outcomes.
     adv=(pay[:,1]-pay[:,0])/SIZES[-1]-COST
     opt=Adam()
