@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="498" viewBox="0 0 1040 498">
+<rect width="1040" height="498" fill="#fafbfc"/><g font-family="Arial,sans-serif">
+<text x="30" y="38" text-anchor="start" font-size="24" fill="#172f44" font-weight="700">IPVP-D v0.1 · изменение архитектуры и ошибка прогноза</text>
+<text x="30" y="69" text-anchor="start" font-size="16" fill="#52677b" font-weight="400">Средние 48 запусков на условие. В каждом блоке сеть получает до трёх дополнительных наблюдений.</text>
+<text x="78" y="116" text-anchor="start" font-size="18" fill="#172f44" font-weight="700">Скрытые узлы модели мира</text>
+<path d="M78 363.0 L480 363.0" stroke="#cbd6dc" stroke-width="1"/>
+<text x="69" y="368.0" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0</text>
+<path d="M78 308.5 L480 308.5" stroke="#cbd6dc" stroke-width="1"/>
+<text x="69" y="313.5" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">8</text>
+<path d="M78 254.0 L480 254.0" stroke="#cbd6dc" stroke-width="1"/>
+<text x="69" y="259.0" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">16</text>
+<path d="M78 199.5 L480 199.5" stroke="#cbd6dc" stroke-width="1"/>
+<text x="69" y="204.5" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">24</text>
+<path d="M78 145.0 L480 145.0" stroke="#cbd6dc" stroke-width="1"/>
+<text x="69" y="150.0" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">32</text>
+<text x="78.0" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">1</text>
+<text x="158.4" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">4</text>
+<text x="265.6" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">8</text>
+<text x="372.8" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">12</text>
+<text x="480.0" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">16</text>
+<polyline points="78.00,333.48 104.80,328.94 131.60,328.09 158.40,328.09 185.20,327.94 212.00,327.66 238.80,328.23 265.60,326.95 292.40,326.95 319.20,326.38 346.00,326.10 372.80,325.96 399.60,325.25 426.40,325.11 453.20,324.54 480.00,324.68" fill="none" stroke="#52677b" stroke-width="3"/>
+<path d="M78 421 L100 421" stroke="#52677b" stroke-width="3"/>
+<text x="108" y="426" text-anchor="start" font-size="15" fill="#52677b" font-weight="400">Линейный мир</text>
+<polyline points="78.00,329.22 104.80,322.98 131.60,318.01 158.40,312.19 185.20,306.80 212.00,302.54 238.80,297.29 265.60,292.60 292.40,287.64 319.20,281.53 346.00,275.15 372.80,269.61 399.60,264.93 426.40,259.25 453.20,253.72 480.00,247.19" fill="none" stroke="#006e67" stroke-width="3"/>
+<path d="M293 421 L315 421" stroke="#006e67" stroke-width="3"/>
+<text x="323" y="426" text-anchor="start" font-size="15" fill="#006e67" font-weight="400">Нелинейный мир</text>
+<text x="588" y="116" text-anchor="start" font-size="18" fill="#172f44" font-weight="700">Ошибка в нелинейном мире · log(1 + 20 MSE)</text>
+<path d="M588 363.0 L990 363.0" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="368.0" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0</text>
+<path d="M588 316.05625517000016 L990 316.05625517000016" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="321.05625517000016" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0,05</text>
+<path d="M588 288.5959248010276 L990 288.5959248010276" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="293.5959248010276" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0,1</text>
+<path d="M588 254.0 L990 254.0" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="259.0" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0,2</text>
+<path d="M588 214.19184960205519 L990 214.19184960205519" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="219.19184960205519" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0,4</text>
+<path d="M588 171.11918737823788 L990 171.11918737823788" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="176.11918737823788" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">0,8</text>
+<path d="M588 145.00000000000003 L990 145.00000000000003" stroke="#cbd6dc" stroke-width="1"/>
+<text x="579" y="150.00000000000003" text-anchor="end" font-size="14" fill="#52677b" font-weight="400">1,2</text>
+<text x="588.0" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">1</text>
+<text x="668.4" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">4</text>
+<text x="775.6" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">8</text>
+<text x="882.8" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">12</text>
+<text x="990.0" y="387" text-anchor="middle" font-size="14" fill="#52677b" font-weight="400">16</text>
+<polyline points="588.00,230.93 614.80,244.44 641.60,249.40 668.40,252.43 695.20,255.59 722.00,256.94 748.80,258.57 775.60,260.02 802.40,262.18 829.20,261.80 856.00,265.63 882.80,267.31 909.60,268.47 936.40,269.33 963.20,271.59 990.00,272.94" fill="none" stroke="#006e67" stroke-width="3"/>
+<path d="M588 421 L610 421" stroke="#006e67" stroke-width="3"/>
+<text x="618" y="426" text-anchor="start" font-size="15" fill="#006e67" font-weight="400">v0.1</text>
+<polyline points="588.00,146.95 614.80,236.48 641.60,248.90 668.40,255.82 695.20,259.66 722.00,261.44 748.80,263.30 775.60,262.80 802.40,265.29 829.20,264.91 856.00,265.66 882.80,266.54 909.60,266.85 936.40,266.83 963.20,268.61 990.00,267.59" fill="none" stroke="#52677b" stroke-width="3"/>
+<path d="M719 421 L741 421" stroke="#52677b" stroke-width="3"/>
+<text x="749" y="426" text-anchor="start" font-size="15" fill="#52677b" font-weight="400">16 узлов</text>
+<polyline points="588.00,216.97 614.80,242.86 641.60,249.54 668.40,255.82 695.20,262.43 722.00,268.77 748.80,274.26 775.60,280.38 802.40,287.79 829.20,287.17 856.00,288.45 882.80,290.09 909.60,291.44 936.40,291.38 963.20,292.84 990.00,291.51" fill="none" stroke="#b14b20" stroke-width="3"/>
+<path d="M850 421 L872 421" stroke="#b14b20" stroke-width="3"/>
+<text x="880" y="426" text-anchor="start" font-size="15" fill="#b14b20" font-weight="400">Эвристика</text>
+<text x="520" y="469" text-anchor="middle" font-size="15" fill="#52677b" font-weight="400">По горизонтали – последовательные блоки наблюдений. Ниже MSE означает более точный прогноз.</text>
+</g></svg>
