@@ -1,0 +1,10 @@
+Policy W 7.502149942939518e-12
+Policy b 2.019640531203404e-12
+Policy V 2.8286400999277816e-12
+Policy v 2.299895083407444e-12
+Policy stop 1.9363464824617704e-12
+Forecast W 4.285927723834959e-10
+Forecast b 1.1543949823833444e-11
+Forecast V 1.7670864771446304e-12
+Forecast v 1.3180602442819378e-12
+PASS: mirrored reading, correct wiring, blind decisions, no future input, action codec
