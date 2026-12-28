@@ -11,6 +11,8 @@ from world16 import World, SEEDS, MODES, policy
 from trial16 import matches, FIELDS, METRICS
 from measure16 import report
 from transfer16 import report as report_b
+from trace16 import trace
+from figure16 import figure
 
 sys.path.append(str(PREV.parents[1] / "tools"))
 from verify import verify  # noqa: E402
@@ -168,6 +170,8 @@ def audit():
     print(count, "arrays")
     assert report() == Path("summary.json").read_text()
     assert report_b() == Path("transfer/summary.json").read_text()
+    assert trace() == Path("late.json").read_text()
+    assert figure() == Path("assembly.svg").read_text()
     assert detail() == Path("components.csv").read_text()
     replay()
 

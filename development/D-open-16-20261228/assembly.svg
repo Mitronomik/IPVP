@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="654" viewBox="0 0 1120 654">
+<title>Первая сборка IPVP-D v0.7, семя 1115001</title>
+<rect width="1120" height="654" fill="#f3f6f7"/>
+<g font-family="Arial, sans-serif">
+<text x="38" y="42" font-size="29" fill="#112f45" font-weight="700">Как сеть собрала первую новую комбинацию</text>
+<text x="38" y="76" font-size="17" fill="#112f45" font-weight="400">IPVP-D v0.7    /    Поток 1115001    /    Смена закона на шаге 455 скрыта от агента</text>
+<rect x="38" y="105" width="338" height="95" rx="9" fill="#fff"/>
+<text x="54" y="141" font-size="21" fill="#00695c" font-weight="700">Модуль 12</text>
+<text x="54" y="174" font-size="16" fill="#112f45" font-weight="400">Копия из записи на шаге 226</text>
+<rect x="389" y="105" width="338" height="95" rx="9" fill="#fff"/>
+<text x="405" y="141" font-size="21" fill="#00695c" font-weight="700">Модуль 1</text>
+<text x="405" y="174" font-size="16" fill="#112f45" font-weight="400">Копия из записи на шаге 342</text>
+<rect x="740" y="105" width="338" height="95" rx="9" fill="#fff"/>
+<text x="756" y="141" font-size="21" fill="#995011" font-weight="700">Модуль 4</text>
+<text x="756" y="174" font-size="16" fill="#112f45" font-weight="400">Новые веса после смены знака</text>
+<rect x="38" y="219" width="565" height="393" rx="9" fill="#fff"/>
+<text x="59" y="256" font-size="21" fill="#112f45" font-weight="700">Как менялся активный граф</text>
+<text x="59" y="291" font-size="16" fill="#112f45" font-weight="400">Шаг</text>
+<text x="164" y="291" font-size="16" fill="#112f45" font-weight="400">Ключи модулей после ответа</text>
+<text x="60" y="330" font-size="19" fill="#112f45" font-weight="700">455</text>
+<text x="164" y="330" font-size="17" fill="#112f45" font-weight="400">Тревога, осталась базовая сеть</text>
+<text x="60" y="382" font-size="19" fill="#112f45" font-weight="700">466</text>
+<rect x="164" y="355" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="183" y="381" font-size="20" fill="#112f45" font-weight="700">2</text>
+<rect x="244" y="355" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="263" y="381" font-size="20" fill="#112f45" font-weight="700">3</text>
+<text x="60" y="434" font-size="19" fill="#112f45" font-weight="700">472</text>
+<rect x="164" y="407" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="183" y="433" font-size="20" fill="#112f45" font-weight="700">2</text>
+<rect x="244" y="407" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="263" y="433" font-size="20" fill="#112f45" font-weight="700">3</text>
+<rect x="324" y="407" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="343" y="433" font-size="20" fill="#112f45" font-weight="700">10</text>
+<text x="60" y="486" font-size="19" fill="#112f45" font-weight="700">478</text>
+<rect x="164" y="459" width="66" height="38" rx="9" fill="#d8f3eb"/>
+<text x="183" y="485" font-size="20" fill="#00695c" font-weight="700">12</text>
+<rect x="244" y="459" width="66" height="38" rx="9" fill="#ffebd4"/>
+<text x="263" y="485" font-size="20" fill="#995011" font-weight="700">4</text>
+<rect x="324" y="459" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="343" y="485" font-size="20" fill="#112f45" font-weight="700">3</text>
+<rect x="404" y="459" width="66" height="38" rx="9" fill="#e8eef2"/>
+<text x="423" y="485" font-size="20" fill="#112f45" font-weight="700">14</text>
+<text x="60" y="538" font-size="19" fill="#112f45" font-weight="700">484</text>
+<rect x="164" y="511" width="66" height="38" rx="9" fill="#d8f3eb"/>
+<text x="183" y="537" font-size="20" fill="#00695c" font-weight="700">12</text>
+<rect x="244" y="511" width="66" height="38" rx="9" fill="#ffebd4"/>
+<text x="263" y="537" font-size="20" fill="#995011" font-weight="700">4</text>
+<rect x="324" y="511" width="66" height="38" rx="9" fill="#d8f3eb"/>
+<text x="343" y="537" font-size="20" fill="#00695c" font-weight="700">1</text>
+<text x="59" y="588" font-size="17" fill="#112f45" font-weight="400">На 30-м ответе остались три нужных модуля.</text>
+<rect x="620" y="219" width="458" height="393" rx="9" fill="#fff"/>
+<text x="642" y="256" font-size="21" fill="#112f45" font-weight="700">Что даёт каждый старый модуль</text>
+<text x="642" y="291" font-size="16" fill="#112f45" font-weight="400">MSE на 256 новых командах, меньше лучше</text>
+<text x="642" y="330" font-size="17" fill="#112f45" font-weight="400">Весь граф</text>
+<text x="964" y="330" font-size="18" fill="#112f45" font-weight="700">0,00141</text>
+<rect x="642" y="342" width="400" height="16" rx="9" fill="#edf1f3"/>
+<rect x="642" y="342" width="2.17" height="16" rx="9" fill="#00695c"/>
+<text x="642" y="415" font-size="17" fill="#112f45" font-weight="400">Без модуля 12</text>
+<text x="964" y="415" font-size="18" fill="#112f45" font-weight="700">0,24790</text>
+<rect x="642" y="427" width="400" height="16" rx="9" fill="#edf1f3"/>
+<rect x="642" y="427" width="381.38" height="16" rx="9" fill="#527591"/>
+<text x="642" y="500" font-size="17" fill="#112f45" font-weight="400">Без модуля 1</text>
+<text x="964" y="500" font-size="18" fill="#112f45" font-weight="700">0,24079</text>
+<rect x="642" y="512" width="400" height="16" rx="9" fill="#edf1f3"/>
+<rect x="642" y="512" width="370.44" height="16" rx="9" fill="#527591"/>
+<text x="642" y="588" font-size="17" fill="#112f45" font-weight="400">Срез после 32 ответов, без дообучения.</text>
+</g></svg>
