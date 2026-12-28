@@ -99,7 +99,7 @@ def execute2(i,mode):
     for key in ('split_reversed','split_pooled','split_cold'):
         for ci in [0,1,2,5]:
             assert np.array_equal(base['spent'][ALL.index(key),ci],base['spent'][ALL.index('split'),ci])
-    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+    description=dict(meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
     arrays=dict(initial=np.zeros(2*WIDTH),legacy=prior['policy'],**base,**fit)
     if mode=='fit':save(file,description,arrays)
     m,obs=read(file);assert m==description;same(arrays,obs)

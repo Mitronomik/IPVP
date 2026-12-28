@@ -1,0 +1,56 @@
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
+Traceback (most recent call last):
+  File "src/split.py", line 108, in <module>
+    if __name__=='__main__':execute2(int(sys.argv[1]),sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/split.py", line 102, in execute2
+    description=dict(**meta,modes=ALL,fit=g+7,exam=g+11,base_sha256=hashlib.sha256(path(i).read_bytes()).hexdigest())
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'modes'
