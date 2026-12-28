@@ -1,0 +1,87 @@
+../B-20261228-15/src/apparatus.py: OK
+../B-20261228-15/artifacts/fit_15100000.zip: OK
+../B-20261228-15/artifacts/fit_15100101.zip: OK
+../B-20261228-15/artifacts/fit_15100202.zip: OK
+../B-20261228-15/artifacts/fit_15100303.zip: OK
+../B-20261228-15/artifacts/fit_15100404.zip: OK
+../B-20261228-15/artifacts/fit_15200000.zip: OK
+../B-20261228-15/artifacts/fit_15200101.zip: OK
+../B-20261228-15/artifacts/fit_15200202.zip: OK
+../B-20261228-15/artifacts/fit_15200303.zip: OK
+../B-20261228-15/artifacts/fit_15200404.zip: OK
+../B-20261228-15/artifacts/fit_15200505.zip: OK
+../B-20261228-15/artifacts/fit_15200606.zip: OK
+../B-20261228-15/artifacts/fit_15200707.zip: OK
+../B-20261228-15/artifacts/fit_15200808.zip: OK
+../B-20261228-15/artifacts/fit_15200909.zip: OK
+../B-20261228-15/artifacts/fit_15201010.zip: OK
+../B-20261228-15/artifacts/fit_15201111.zip: OK
+../B-20261228-15/artifacts/fit_15201212.zip: OK
+../B-20261228-15/artifacts/fit_15201313.zip: OK
+../B-20261228-15/artifacts/fit_15201414.zip: OK
+../B-20261228-15/artifacts/fit_15201515.zip: OK
+protocol.md: OK
+src/experiment.py: OK
+audit/exam_initial.py: OK
+tests/numeric.py: OK
+src/exam.py: OK
+audit/exam_initial.py: OK
+tests/recover.py: OK
+free.md: OK
+audit/free_initial.py: OK
+src/contrast.py: OK
+src/report.py: OK
+src/free.py: OK
+audit/free_initial.py: OK
+selector W 0.0
+selector b 0.0
+selector V 1.495059458178627e-11
+selector v 8.502198944881911e-12
+actor W 2.6461597357752e-09
+actor b 1.0792228222200606e-10
+actor V 3.265987480460808e-11
+actor v 3.4640290635934434e-11
+decoder W 5.387612578289236e-10
+decoder b 8.78802863812922e-11
+decoder V 6.587175249705979e-12
+decoder v 2.041894084370277e-11
+policy score derivative 2.085337132140541e-09
+All 21 parent routes and endpoint inferences OK. All 20 triples satisfy sensitivity tests.
+Verified raw archives
+pilot {'group': 'pilot', 'n': 5, 'counts': {'detection': 1, 'new_method': 4, 'causal': 5, 'limits': 3, 'all_pass': 1}, 'passed': None, 'wilson_95': [np.float64(0.03622410863243013), np.float64(0.6244653702374747)], 'paired_gain': {'n': 5, 'mean': 0.80087890625, 'low': 0.7304635738647799, 'high': 0.8712942386352202, 'minimum': 0.70703125, 'maximum': 0.84716796875}, 'failed': [16100101, 16100202, 16100303, 16100404]}
+change old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.00000 new_late=1.00000 deployed_joint=0.81016 amplitude=1.77532 deployed_unsure=0.09453 same_joint=0.00000 shuffle_joint=0.20059 early_old_est=0.38671
+stable old_before=1.00000 old_early=1.00000 old_late=1.00000 abstain_late=0.00000 new_late=0.00000 deployed_joint=1.00000 amplitude=0.28937 deployed_unsure=0.00000 same_joint=1.00000 shuffle_joint=1.00000 early_old_est=0.09228
+repaired old_before=1.00000 old_early=0.68750 old_late=0.86562 abstain_late=0.00000 new_late=0.13437 amplitude=0.11340 deployed_unsure=0.00000 early_old_est=0.09540
+blocked old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=1.00000 new_late=0.00000 deployed_joint=0.00000 amplitude=0.32117 deployed_unsure=1.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.38683
+greedy old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=1.00000 new_late=0.00000 deployed_joint=0.00000 amplitude=0.53019 deployed_unsure=1.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.40374
+fixed old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.45000 new_late=0.55000 deployed_joint=0.00928 amplitude=0.45386 deployed_unsure=0.77744 same_joint=0.00000 shuffle_joint=0.02393 early_old_est=0.38666
+pilot {'group': 'pilot', 'n': 5, 'counts': {'detection': 5, 'new_method': 3, 'causal': 3, 'limits': 2, 'all_pass': 0}, 'passed': None, 'wilson_95': [0, np.float64(0.43448246478317476)], 'paired_gain': {'n': 5, 'mean': 0.51865234375, 'low': -0.07086107538664677, 'high': 1.1081657628866468, 'minimum': 0.0, 'maximum': 0.90478515625}, 'failed': [16300000, 16300101, 16300202, 16300303, 16300404]}
+change old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.40000 new_late=0.60000 deployed_joint=0.51865 amplitude=1.38208 deployed_unsure=0.44067 same_joint=0.00000 shuffle_joint=0.12852 early_old_est=0.42293
+stable old_before=1.00000 old_early=1.00000 old_late=1.00000 abstain_late=0.00000 new_late=0.00000 deployed_joint=1.00000 amplitude=0.29488 deployed_unsure=0.00000 same_joint=1.00000 shuffle_joint=1.00000 early_old_est=0.08868
+repaired old_before=1.00000 old_early=1.00000 old_late=1.00000 abstain_late=0.00000 new_late=0.00000 amplitude=0.29488 deployed_unsure=0.00000 early_old_est=0.08863
+blocked old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.40000 new_late=0.60000 deployed_joint=0.00000 amplitude=0.41333 deployed_unsure=1.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.42790
+misleading old_before=1.00000 old_early=1.00000 old_late=1.00000 abstain_late=0.00000 new_late=0.00000 deployed_joint=0.00000 amplitude=0.29488 deployed_unsure=0.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.08863
+fixed old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.40000 new_late=0.60000 deployed_joint=0.00000 amplitude=0.29488 deployed_unsure=0.99990 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.42773
+main {'group': 'main', 'n': 16, 'counts': {'detection': 8, 'new_method': 13, 'causal': 13, 'limits': 14, 'all_pass': 5}, 'passed': False, 'wilson_95': [np.float64(0.14164643854782036), np.float64(0.5559564416525933)], 'paired_gain': {'n': 16, 'mean': 0.70611572265625, 'low': 0.5477837848651531, 'high': 0.8644476604473469, 'minimum': 0.0, 'maximum': 0.87353515625}, 'failed': [16200101, 16200202, 16200303, 16200404, 16200505, 16200707, 16201010, 16201111, 16201212, 16201414, 16201515]}
+change old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.11426 new_late=0.88574 deployed_joint=0.70831 amplitude=1.57207 deployed_unsure=0.20641 same_joint=0.00000 shuffle_joint=0.17856 early_old_est=0.40874
+stable old_before=1.00000 old_early=1.00000 old_late=1.00000 abstain_late=0.00000 new_late=0.00000 deployed_joint=1.00000 amplitude=0.12038 deployed_unsure=0.00000 same_joint=1.00000 shuffle_joint=1.00000 early_old_est=0.08966
+repaired old_before=1.00000 old_early=0.77832 old_late=0.95312 abstain_late=0.00000 new_late=0.04688 amplitude=0.13842 deployed_unsure=0.00000 early_old_est=0.09025
+blocked old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=1.00000 new_late=0.00000 deployed_joint=0.00000 amplitude=0.15170 deployed_unsure=1.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.40890
+greedy old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.68750 new_late=0.31250 deployed_joint=0.26694 amplitude=0.84639 deployed_unsure=0.71021 same_joint=0.00000 shuffle_joint=0.06616 early_old_est=0.41016
+fixed old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.62598 new_late=0.37402 deployed_joint=0.00220 amplitude=0.30350 deployed_unsure=0.87277 same_joint=0.00000 shuffle_joint=0.00980 early_old_est=0.40865
+main {'group': 'main', 'n': 16, 'counts': {'detection': 16, 'new_method': 4, 'causal': 4, 'limits': 12, 'all_pass': 0}, 'passed': False, 'wilson_95': [0, np.float64(0.1936076805344365)], 'paired_gain': {'n': 16, 'mean': 0.213348388671875, 'low': 0.009425835815857736, 'high': 0.41727094152789224, 'minimum': 0.0, 'maximum': 0.9189453125}, 'failed': [16400000, 16400101, 16400202, 16400303, 16400404, 16400505, 16400606, 16400707, 16400808, 16400909, 16401010, 16401111, 16401212, 16401313, 16401414, 16401515]}
+change old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.75000 new_late=0.25000 deployed_joint=0.21335 amplitude=0.63182 deployed_unsure=0.76828 same_joint=0.00000 shuffle_joint=0.05157 early_old_est=0.42225
+stable old_before=1.00000 old_early=1.00000 old_late=0.99805 abstain_late=0.00098 new_late=0.00098 deployed_joint=1.00000 amplitude=0.18060 deployed_unsure=0.00000 same_joint=1.00000 shuffle_joint=1.00000 early_old_est=0.09021
+repaired old_before=1.00000 old_early=1.00000 old_late=0.99805 abstain_late=0.00098 new_late=0.00098 amplitude=0.18736 deployed_unsure=0.00000 early_old_est=0.09022
+blocked old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.75000 new_late=0.25000 deployed_joint=0.00000 amplitude=0.19535 deployed_unsure=1.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.42684
+misleading old_before=1.00000 old_early=1.00000 old_late=0.99805 abstain_late=0.00098 new_late=0.00098 deployed_joint=0.00000 amplitude=0.18873 deployed_unsure=0.00000 same_joint=0.00000 shuffle_joint=0.00000 early_old_est=0.09022
+fixed old_before=1.00000 old_early=0.00000 old_late=0.00000 abstain_late=0.75000 new_late=0.25000 deployed_joint=0.00000 amplitude=0.19159 deployed_unsure=0.98663 same_joint=0.00000 shuffle_joint=0.00082 early_old_est=0.42630
+pilot observations 10
+main observations 32
+pilot primary tried 5 found 4 first probe 0 always same actions as blocked 0
+pilot greedy tried 3 found 0 first probe 3 always same actions as blocked -
+pilot free tried 5 found 3 first probe 4 always same actions as blocked 5
+main primary tried 16 found 13 first probe 9 always same actions as blocked 0
+main greedy tried 10 found 5 first probe 8 always same actions as blocked -
+main free tried 12 found 4 first probe 10 always same actions as blocked 16
+Verified reports
