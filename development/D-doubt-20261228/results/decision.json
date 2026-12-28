@@ -1,0 +1,23 @@
+{
+  "11": {
+    "initiative": true,
+    "useful": true,
+    "timing": true,
+    "late_best": 0.94384765625,
+    "late_accuracy": 0.81732177734375
+  },
+  "23": {
+    "initiative": true,
+    "useful": true,
+    "timing": true,
+    "late_best": 0.91668701171875,
+    "late_accuracy": 0.7996826171875
+  },
+  "37": {
+    "initiative": true,
+    "useful": true,
+    "timing": true,
+    "late_best": 0.9444580078125,
+    "late_accuracy": 0.81744384765625
+  }
+}
