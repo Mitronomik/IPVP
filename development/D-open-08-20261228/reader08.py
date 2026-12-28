@@ -112,7 +112,7 @@ def learn(seed, trace):
     a = r.normal(0, len(mu) ** -0.5, (len(mu), 32))
     b = np.zeros(32)
     c = r.normal(0, 32**-0.5, 32)
-    opt = Adam([a, b, c])
+    opt = Adam([a, b, c], 0.005)
     s = dict(mu=mu, sd=sd, a=a, b=b, c=c)
     snapshots = [np.r_[a.ravel(), b, c]]
     loss = []
