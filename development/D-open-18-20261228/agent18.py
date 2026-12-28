@@ -146,6 +146,18 @@ class Search(Strong):
                 cost += H + 7 + sum(g.cost() for g in self.probe["pair"])
         return cost
 
+    def choose(self, audit, estimate, fee, best):
+        initial = audit
+        opening = {
+            "learn": audit or estimate > fee,
+            "full": True,
+            "narrow": False,
+            "frozen": initial,
+            "shuffled": audit or estimate > fee,
+            "heuristic": best > np.log(0.035),
+        }[self.rule]
+        return opening, initial
+
     def adapt(self):
         data = np.asarray(self.buf)
         x, y = data[:, :4], data[:, 4:]
@@ -178,15 +190,7 @@ class Search(Strong):
         z = self.monitor.project(f)
         estimate = float(z @ self.monitor.w)
         audit = bool(rng(self.seed, 312, self.t).random() < 0.16)
-        initial = audit
-        opening = {
-            "learn": audit or estimate > fee,
-            "full": True,
-            "narrow": False,
-            "frozen": initial,
-            "shuffled": audit or estimate > fee,
-            "heuristic": best > np.log(0.035),
-        }[self.rule]
+        opening, initial = self.choose(audit, estimate, fee, best)
         chosen, op = short, act
         if opening:
             try:
