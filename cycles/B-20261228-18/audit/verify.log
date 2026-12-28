@@ -1,0 +1,74 @@
+../B-20261228-17/audit/cohort.csv: OK
+../B-20261228-17/src/policy.py: OK
+../B-20261228-15/src/apparatus.py: OK
+../B-20261228-17/artifacts/run_17100000.zip: OK
+../B-20261228-17/artifacts/run_17100101.zip: OK
+../B-20261228-17/artifacts/run_17100303.zip: OK
+../B-20261228-17/artifacts/run_17100404.zip: OK
+../B-20261228-17/artifacts/run_17300000.zip: OK
+../B-20261228-17/artifacts/run_17300101.zip: OK
+../B-20261228-17/artifacts/run_17300303.zip: OK
+../B-20261228-17/artifacts/run_17200000.zip: OK
+../B-20261228-17/artifacts/run_17200202.zip: OK
+../B-20261228-17/artifacts/run_17200303.zip: OK
+../B-20261228-17/artifacts/run_17200505.zip: OK
+../B-20261228-17/artifacts/run_17200606.zip: OK
+../B-20261228-17/artifacts/run_17200707.zip: OK
+../B-20261228-17/artifacts/run_17200808.zip: OK
+../B-20261228-17/artifacts/run_17200909.zip: OK
+../B-20261228-17/artifacts/run_17201010.zip: OK
+../B-20261228-17/artifacts/run_17201111.zip: OK
+../B-20261228-17/artifacts/run_17201212.zip: OK
+../B-20261228-17/artifacts/run_17201313.zip: OK
+../B-20261228-17/artifacts/run_17201414.zip: OK
+../B-20261228-17/artifacts/run_17400404.zip: OK
+../B-20261228-17/artifacts/run_17400606.zip: OK
+../B-20261228-17/artifacts/run_17401212.zip: OK
+../B-20261228-17/artifacts/run_17401414.zip: OK
+src/cohort.py: OK
+src/monitor.py: OK
+tests/numeric.py: OK
+audit/cohort.csv: OK
+protocol.md: OK
+design.md: OK
+src/split.py: OK
+audit/split-initial.py: OK
+cold.md: OK
+src/cold.py: OK
+src/cold_report.py: OK
+split.md: OK
+audit/split-initial.py: OK
+src/split_report.py: OK
+tests/split_numeric.py: OK
+OK: 24 exact parent mappings to 1e-12 tolerance, all-stale, clear and insufficient-credit synthetic traces.
+OK: both component maps, never-inspect, all-inspect and hard budget.
+Verified raw archives
+pilot 16 frozen 4 4 4 4 0 0
+pilot 16 learned 4 4 4 4 0 0
+pilot 16F frozen 3 3 3 3 0 0
+pilot 16F learned 3 3 3 3 0 0
+main 16 frozen 13 13 13 13 0 0
+main 16 learned 13 13 11 13 0 0
+main 16F frozen 4 4 4 4 0 0
+main 16F learned 4 4 4 4 1 1
+pilot 16 frozen 4 4 4 4 0 0
+pilot 16 learned 4 4 4 4 0 0
+pilot 16 split 4 4 4 4 4 4
+pilot 16F frozen 3 3 3 3 0 0
+pilot 16F learned 3 3 3 3 0 0
+pilot 16F split 3 3 3 3 3 3
+main 16 frozen 13 13 13 13 0 0
+main 16 learned 13 13 11 13 0 0
+main 16 split 13 13 13 13 13 13
+main 16F frozen 4 4 4 4 0 0
+main 16F learned 4 4 4 4 0 0
+main 16F split 4 4 4 4 4 4
+pilot 16 stable passed 4 of 4
+pilot 16 switch passed 0 of 4
+pilot 16F stable passed 3 of 3
+pilot 16F switch passed 0 of 3
+main 16 stable passed 12 of 13
+main 16 switch passed 0 of 13
+main 16F stable passed 4 of 4
+main 16F switch passed 0 of 4
+Verified reports

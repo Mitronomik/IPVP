@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1000" viewBox="0 0 1280 1000">
+<title>ИПВП 18. Как сеть распределяет перепроверки между четырьмя приборами</title>
+<rect width="1280" height="1000" fill="#fafcfc"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="54" y="44" text-anchor="start" font-weight="700" font-size="17" fill="#00786d">ИПВП     /     ЦИКЛ 18     •     28 ДЕКАБРЯ 2026</text>
+<text x="54" y="98" text-anchor="start" font-weight="700" font-size="40" fill="#162f42">На что сеть потратила 24 проверки</text>
+<text x="54" y="143" text-anchor="start" font-weight="400" font-size="19" fill="#52677c">Без готового журнала. Первая история системы 18200000. Все приборы исправны в начале опыта.</text>
+<circle cx="65" cy="186" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<text x="86" y="193" text-anchor="start" font-weight="700" font-size="18" fill="#00786d">Обнаружено изменение</text>
+<circle cx="393" cy="186" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<text x="415" y="193" text-anchor="start" font-weight="400" font-size="18" fill="#52677c">Показание подтвердилось</text>
+<text x="1218" y="192" text-anchor="end" font-weight="400" font-size="17" fill="#52677c">Всего</text>
+<text x="55" y="248" text-anchor="start" font-weight="700" font-size="20" fill="#28577d">Прибор 1</text>
+<path d="M223.0 241L1142.68 241" stroke="#dbe4ea" stroke-width="2"/>
+<circle cx="261.32" cy="241" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<circle cx="567.88" cy="241" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<circle cx="836.12" cy="241" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<circle cx="1094.78" cy="241" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<text x="1218" y="248" text-anchor="end" font-weight="700" font-size="23" fill="#28577d">4</text>
+<text x="55" y="301" text-anchor="start" font-weight="700" font-size="20" fill="#28577d">Прибор 2</text>
+<path d="M223.0 294L1142.68 294" stroke="#dbe4ea" stroke-width="2"/>
+<circle cx="299.64" cy="294" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<circle cx="721.1600000000001" cy="294" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<circle cx="989.4" cy="294" r="8" fill="#fafcfc" stroke="#28577d" stroke-width="2.8"/>
+<text x="1218" y="301" text-anchor="end" font-weight="700" font-size="23" fill="#28577d">3</text>
+<text x="55" y="354" text-anchor="start" font-weight="700" font-size="20" fill="#00786d">Прибор 3</text>
+<path d="M223.0 347L1142.68 347" stroke="#dbe4ea" stroke-width="2"/>
+<circle cx="337.96000000000004" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="376.28" cy="347" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="452.92" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="529.56" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="606.2" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="682.84" cy="347" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="797.8" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="874.44" cy="347" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="951.08" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="1056.46" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="1123.52" cy="347" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<text x="1218" y="354" text-anchor="end" font-weight="700" font-size="23" fill="#00786d">11</text>
+<text x="55" y="407" text-anchor="start" font-weight="700" font-size="20" fill="#00786d">Прибор 4</text>
+<path d="M223.0 400L1142.68 400" stroke="#dbe4ea" stroke-width="2"/>
+<circle cx="414.6" cy="400" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="491.24" cy="400" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="644.52" cy="400" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="759.48" cy="400" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="912.76" cy="400" r="8" fill="#00786d" stroke="#00786d" stroke-width="2.8"/>
+<circle cx="1027.72" cy="400" r="8" fill="#fafcfc" stroke="#00786d" stroke-width="2.8"/>
+<text x="1218" y="407" text-anchor="end" font-weight="700" font-size="23" fill="#00786d">6</text>
+<text x="223.0" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">0</text>
+<text x="337.96000000000004" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">12</text>
+<text x="452.92" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">24</text>
+<text x="567.88" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">36</text>
+<text x="682.84" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">48</text>
+<text x="797.8" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">60</text>
+<text x="912.76" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">72</text>
+<text x="1027.72" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">84</text>
+<text x="1142.68" y="443" text-anchor="middle" font-weight="400" font-size="16" fill="#52677c">96</text>
+<text x="56" y="443" text-anchor="start" font-weight="400" font-size="16" fill="#52677c">Такт</text>
+<text x="54" y="494" text-anchor="start" font-weight="400" font-size="19" fill="#162f42">На третьей пробе обнаружилось изменение у прибора 3. Следующую проверку сеть тоже отдала ему.</text>
+<path d="M54 533L1224 533" stroke="#dbe4ea" stroke-width="1"/>
+<text x="54" y="586" text-anchor="start" font-weight="700" font-size="30" fill="#162f42">Когда накопленный опыт помогает</text>
+<text x="54" y="624" text-anchor="start" font-weight="400" font-size="18" fill="#52677c">Доля устаревших показаний за весь опыт. Чем меньше, тем лучше. В каждом варианте 13 систем × 48 миров.</text>
+<text x="54" y="684" text-anchor="start" font-weight="700" font-size="21" fill="#162f42">Свойства постоянны</text>
+<text x="54" y="745" text-anchor="start" font-weight="400" font-size="17" fill="#52677c">С опытом</text>
+<rect x="185" y="725" width="266.88952323717945" height="28" rx="3" fill="#00786d"/>
+<text x="460.88952323717945" y="746" text-anchor="start" font-weight="700" font-size="19" fill="#00786d">17,79%</text>
+<text x="54" y="802" text-anchor="start" font-weight="400" font-size="17" fill="#52677c">Без записи</text>
+<rect x="185" y="782" width="278.78355368589746" height="28" rx="3" fill="#28577d"/>
+<text x="472.78355368589746" y="803" text-anchor="start" font-weight="700" font-size="19" fill="#28577d">18,59%</text>
+<text x="54" y="855" text-anchor="start" font-weight="700" font-size="25" fill="#00786d">−0,79 п. п.</text>
+<text x="656" y="684" text-anchor="start" font-weight="700" font-size="21" fill="#162f42">Роли сменились на 49-м такте</text>
+<text x="656" y="745" text-anchor="start" font-weight="400" font-size="17" fill="#52677c">С опытом</text>
+<rect x="787" y="725" width="306.0897435897436" height="28" rx="3" fill="#b44825"/>
+<text x="1102.0897435897436" y="746" text-anchor="start" font-weight="700" font-size="19" fill="#b44825">20,41%</text>
+<text x="656" y="802" text-anchor="start" font-weight="400" font-size="17" fill="#52677c">Без записи</text>
+<rect x="787" y="782" width="285.08112980769226" height="28" rx="3" fill="#28577d"/>
+<text x="1081.0811298076924" y="803" text-anchor="start" font-weight="700" font-size="19" fill="#28577d">19,01%</text>
+<text x="656" y="855" text-anchor="start" font-weight="700" font-size="25" fill="#b44825">+1,40 п. п.</text>
+<path d="M54 897L1224 897" stroke="#dbe4ea" stroke-width="1"/>
+<text x="54" y="939" text-anchor="start" font-weight="400" font-size="18" fill="#52677c">Обе копии сети проверяли приборы в одни и те же моменты. Во второй копии результаты проверок</text>
+<text x="54" y="967" text-anchor="start" font-weight="400" font-size="18" fill="#52677c">не записывались в память. После смены ролей вчерашние приоритеты мешали обнаружить новые ошибки.</text>
+</g></svg>
