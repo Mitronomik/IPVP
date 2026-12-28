@@ -15,9 +15,10 @@ def trial(seed,rep,mode,base,gate,arm):
     channel,world,select,_=base
     u,_,old,original,f,o,probe,judge,init,_=simulate(seed,rep,False,mode,channel,world)
     h=o['condition']
-    physical=(original-h*o['shift'])%3
-    assert np.array_equal(physical,old)
-    t=((physical+2*h-1)%3).astype(np.int8)
+    # Fixed environment relative to the frozen habitual response, before either intervention.
+    # This enforces the registered always-wrong condition even on rare parent errors.
+    t=((old+2*h-1)%3).astype(np.int8)
+    assert np.all(t!=old)
     diagnostic=(old[:B]+arm)%3
     x=u.copy()
     x[:,4:7]=np.eye(3)[(old+arm)%3]

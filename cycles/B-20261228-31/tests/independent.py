@@ -35,6 +35,7 @@ def audit(r):
     _,prior=load(parent,'select_')
     def check(k,v):
         assert abs(float(r[k])-v)<1e-9,(r['seed'],k,v,r[k])
+    mistakes=[]
     for phase in ('practice','exam'):
         d={k[len(phase)+1:]:v for k,v in data.items() if k.startswith(phase+'_')}
         n=8 if phase=='practice' else 10
@@ -50,9 +51,15 @@ def audit(r):
             eq(d[k][idx['L']],d[k][idx['T']])
         eq(d['condition'][idx['T'],3072:],0)
         eq(d['condition'][idx['S']],0)
-        expected=(d['old']+d['shift'][:,None]*d['condition'])%3
-        # The old policy is exact on this linear stream. Check against stored physical targets.
-        eq(expected,d['truth'])
+        # Reconstruct the physical condition independently of the fallible policy.
+        number=8 if phase=='practice' else 10
+        phys=[]
+        for j in range(number):
+            seed=np.random.SeedSequence([meta['seed'],j,int(phase=='practice'),31]).spawn(1)[0]
+            phys.append(2-np.random.default_rng(seed).integers(3,size=4608))
+        baseline=np.stack(phys)[d['rep']]
+        eq((baseline+d['shift'][:,None]*d['condition'])%3,d['truth'])
+        mistakes.append(int(np.count_nonzero(baseline[idx['L']]!=d['old'][idx['L']])))
         def response(a,start):
             end=start+a.shape[1]
             return (a==d['truth'][:,start:end])^d['flip'][:,start:end].astype(bool)
@@ -138,7 +145,7 @@ def audit(r):
     flags=[notice,choose,quality,control,controls,net>=.04]
     for k,v in zip(('build','choice','class','model','ablation','utility'),flags): check(k+'_pass',int(v))
     check('pass',int(all(flags)))
-    print(r['seed'],*[int(v) for v in flags],int(all(flags)),'OK')
+    print(r['seed'],*[int(v) for v in flags],int(all(flags)),*mistakes,'OK')
 
 
 for r in rows: audit(r)
