@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1120" viewBox="0 0 1160 1120">
+<title>ИПВП, цикл 25. Обучение различающим пробам и границы исправления</title>
+<rect x="0" y="0" width="1160" height="1120" rx="0" fill="white"/>
+<text x="44" y="40" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#007665" font-weight="700">ИПВП    /    ЦИКЛ 25       •       13 ОСНОВНЫХ СИСТЕМ</text>
+<text x="44" y="91" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="35" fill="#132F46" font-weight="700">Как сеть научилась проверять свои звенья</text>
+<text x="44" y="130" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435E72" font-weight="400">Система 25200000. Восемь проб идут сверху вниз. Цвет и число показывают силу и знак воздействия.</text>
+<text x="44" y="176" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#132F46" font-weight="700">До обучения</text>
+<text x="93" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Закон</text>
+<text x="194" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Прибор</text>
+<text x="295" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Память</text>
+<text x="396" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Вес</text>
+<text x="497" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Доверие</text>
+<rect x="44" y="220" width="98" height="33" rx="3" fill="#bf755b"/>
+<text x="93" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,35</text>
+<rect x="145" y="220" width="98" height="33" rx="3" fill="#be745a"/>
+<text x="194" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,35</text>
+<rect x="246" y="220" width="98" height="33" rx="3" fill="#be7359"/>
+<text x="295" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,35</text>
+<rect x="347" y="220" width="98" height="33" rx="3" fill="#be745a"/>
+<text x="396" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,35</text>
+<rect x="448" y="220" width="98" height="33" rx="3" fill="#be7359"/>
+<text x="497" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,35</text>
+<rect x="44" y="256" width="98" height="33" rx="3" fill="#ca8f7a"/>
+<text x="93" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,28</text>
+<rect x="145" y="256" width="98" height="33" rx="3" fill="#c98e7a"/>
+<text x="194" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,28</text>
+<rect x="246" y="256" width="98" height="33" rx="3" fill="#ca8f7a"/>
+<text x="295" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,28</text>
+<rect x="347" y="256" width="98" height="33" rx="3" fill="#ca8f7b"/>
+<text x="396" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,28</text>
+<rect x="448" y="256" width="98" height="33" rx="3" fill="#ca8f7a"/>
+<text x="497" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,28</text>
+<rect x="44" y="292" width="98" height="33" rx="3" fill="#cddddc"/>
+<text x="93" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,08</text>
+<rect x="145" y="292" width="98" height="33" rx="3" fill="#cadcda"/>
+<text x="194" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,09</text>
+<rect x="246" y="292" width="98" height="33" rx="3" fill="#cddddc"/>
+<text x="295" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,08</text>
+<rect x="347" y="292" width="98" height="33" rx="3" fill="#cfdfde"/>
+<text x="396" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,08</text>
+<rect x="448" y="292" width="98" height="33" rx="3" fill="#ccdddb"/>
+<text x="497" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,09</text>
+<rect x="44" y="328" width="98" height="33" rx="3" fill="#debeb3"/>
+<text x="93" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,15</text>
+<rect x="145" y="328" width="98" height="33" rx="3" fill="#debeb3"/>
+<text x="194" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,15</text>
+<rect x="246" y="328" width="98" height="33" rx="3" fill="#dfc0b5"/>
+<text x="295" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,14</text>
+<rect x="347" y="328" width="98" height="33" rx="3" fill="#debfb5"/>
+<text x="396" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,15</text>
+<rect x="448" y="328" width="98" height="33" rx="3" fill="#debfb4"/>
+<text x="497" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,15</text>
+<rect x="44" y="364" width="98" height="33" rx="3" fill="#b9d2d0"/>
+<text x="93" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,13</text>
+<rect x="145" y="364" width="98" height="33" rx="3" fill="#bad2d0"/>
+<text x="194" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,12</text>
+<rect x="246" y="364" width="98" height="33" rx="3" fill="#bcd3d1"/>
+<text x="295" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,12</text>
+<rect x="347" y="364" width="98" height="33" rx="3" fill="#b9d2d0"/>
+<text x="396" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,12</text>
+<rect x="448" y="364" width="98" height="33" rx="3" fill="#b8d1cf"/>
+<text x="497" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,13</text>
+<rect x="44" y="400" width="98" height="33" rx="3" fill="#eff1f1"/>
+<text x="93" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,01</text>
+<rect x="145" y="400" width="98" height="33" rx="3" fill="#edf0f0"/>
+<text x="194" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,02</text>
+<rect x="246" y="400" width="98" height="33" rx="3" fill="#eef1f0"/>
+<text x="295" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,02</text>
+<rect x="347" y="400" width="98" height="33" rx="3" fill="#edf0f0"/>
+<text x="396" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,02</text>
+<rect x="448" y="400" width="98" height="33" rx="3" fill="#eef1f1"/>
+<text x="497" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,01</text>
+<rect x="44" y="436" width="98" height="33" rx="3" fill="#6ca5a0"/>
+<text x="93" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,29</text>
+<rect x="145" y="436" width="98" height="33" rx="3" fill="#6ea5a1"/>
+<text x="194" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,28</text>
+<rect x="246" y="436" width="98" height="33" rx="3" fill="#6da5a0"/>
+<text x="295" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,28</text>
+<rect x="347" y="436" width="98" height="33" rx="3" fill="#6fa6a2"/>
+<text x="396" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,28</text>
+<rect x="448" y="436" width="98" height="33" rx="3" fill="#6ca5a0"/>
+<text x="497" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,29</text>
+<rect x="44" y="472" width="98" height="33" rx="3" fill="#d7afa1"/>
+<text x="93" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<rect x="145" y="472" width="98" height="33" rx="3" fill="#d8b1a3"/>
+<text x="194" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<rect x="246" y="472" width="98" height="33" rx="3" fill="#d8b0a3"/>
+<text x="295" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<rect x="347" y="472" width="98" height="33" rx="3" fill="#d8b1a3"/>
+<text x="396" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<rect x="448" y="472" width="98" height="33" rx="3" fill="#d8b0a2"/>
+<text x="497" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<text x="597" y="176" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#132F46" font-weight="700">После обучения</text>
+<text x="646" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Закон</text>
+<text x="747" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Прибор</text>
+<text x="848" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Память</text>
+<text x="949" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Вес</text>
+<text x="1050" y="207" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Доверие</text>
+<rect x="597" y="220" width="98" height="33" rx="3" fill="#ba6b4f"/>
+<text x="646" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,38</text>
+<rect x="698" y="220" width="98" height="33" rx="3" fill="#b05332"/>
+<text x="747" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,44</text>
+<rect x="799" y="220" width="98" height="33" rx="3" fill="#b55e40"/>
+<text x="848" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,41</text>
+<rect x="900" y="220" width="98" height="33" rx="3" fill="#86b4b0"/>
+<text x="949" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,23</text>
+<rect x="1001" y="220" width="98" height="33" rx="3" fill="#d7aea0"/>
+<text x="1050" y="243" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,19</text>
+<rect x="597" y="256" width="98" height="33" rx="3" fill="#c5846e"/>
+<text x="646" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,31</text>
+<rect x="698" y="256" width="98" height="33" rx="3" fill="#ddbcb1"/>
+<text x="747" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,15</text>
+<rect x="799" y="256" width="98" height="33" rx="3" fill="#c0785f"/>
+<text x="848" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,34</text>
+<rect x="900" y="256" width="98" height="33" rx="3" fill="#b05333"/>
+<text x="949" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,44</text>
+<rect x="1001" y="256" width="98" height="33" rx="3" fill="#b66042"/>
+<text x="1050" y="279" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,40</text>
+<rect x="597" y="292" width="98" height="33" rx="3" fill="#b9684c"/>
+<text x="646" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,38</text>
+<rect x="698" y="292" width="98" height="33" rx="3" fill="#126f68"/>
+<text x="747" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,47</text>
+<rect x="799" y="292" width="98" height="33" rx="3" fill="#c4826b"/>
+<text x="848" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,31</text>
+<rect x="900" y="292" width="98" height="33" rx="3" fill="#287d76"/>
+<text x="949" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,43</text>
+<rect x="1001" y="292" width="98" height="33" rx="3" fill="#e2eae9"/>
+<text x="1050" y="315" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,04</text>
+<rect x="597" y="328" width="98" height="33" rx="3" fill="#d1a08f"/>
+<text x="646" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,23</text>
+<rect x="698" y="328" width="98" height="33" rx="3" fill="#7aada9"/>
+<text x="747" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,26</text>
+<rect x="799" y="328" width="98" height="33" rx="3" fill="#b66143"/>
+<text x="848" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,40</text>
+<rect x="900" y="328" width="98" height="33" rx="3" fill="#c8dbd9"/>
+<text x="949" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,09</text>
+<rect x="1001" y="328" width="98" height="33" rx="3" fill="#b25737"/>
+<text x="1050" y="351" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,43</text>
+<rect x="597" y="364" width="98" height="33" rx="3" fill="#36857e"/>
+<text x="646" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,40</text>
+<rect x="698" y="364" width="98" height="33" rx="3" fill="#ede1dd"/>
+<text x="747" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,05</text>
+<rect x="799" y="364" width="98" height="33" rx="3" fill="#8ab6b2"/>
+<text x="848" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,22</text>
+<rect x="900" y="364" width="98" height="33" rx="3" fill="#36857e"/>
+<text x="949" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,40</text>
+<rect x="1001" y="364" width="98" height="33" rx="3" fill="#c78872"/>
+<text x="1050" y="387" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,30</text>
+<rect x="597" y="400" width="98" height="33" rx="3" fill="#217972"/>
+<text x="646" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,44</text>
+<rect x="698" y="400" width="98" height="33" rx="3" fill="#9fc3c0"/>
+<text x="747" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,18</text>
+<rect x="799" y="400" width="98" height="33" rx="3" fill="#ae4d2b"/>
+<text x="848" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,46</text>
+<rect x="900" y="400" width="98" height="33" rx="3" fill="#dce7e6"/>
+<text x="949" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,05</text>
+<rect x="1001" y="400" width="98" height="33" rx="3" fill="#b1cdcb"/>
+<text x="1050" y="423" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,14</text>
+<rect x="597" y="436" width="98" height="33" rx="3" fill="#50948f"/>
+<text x="646" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,34</text>
+<rect x="698" y="436" width="98" height="33" rx="3" fill="#3c8982"/>
+<text x="747" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,38</text>
+<rect x="799" y="436" width="98" height="33" rx="3" fill="#b0ccca"/>
+<text x="848" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,14</text>
+<rect x="900" y="436" width="98" height="33" rx="3" fill="#34847d"/>
+<text x="949" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,40</text>
+<rect x="1001" y="436" width="98" height="33" rx="3" fill="#2f817a"/>
+<text x="1050" y="459" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">+0,41</text>
+<rect x="597" y="472" width="98" height="33" rx="3" fill="#b45d3e"/>
+<text x="646" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,41</text>
+<rect x="698" y="472" width="98" height="33" rx="3" fill="#bd7055"/>
+<text x="747" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="white" font-weight="400">−0,36</text>
+<rect x="799" y="472" width="98" height="33" rx="3" fill="#ca907c"/>
+<text x="848" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,27</text>
+<rect x="900" y="472" width="98" height="33" rx="3" fill="#f4f2f1"/>
+<text x="949" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">−0,01</text>
+<rect x="1001" y="472" width="98" height="33" rx="3" fill="#6ca4a0"/>
+<text x="1050" y="495" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132F46" font-weight="400">+0,29</text>
+<text x="44" y="549" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#132F46" font-weight="700">Как часто удалось исправить внутренний сбой</text>
+<text x="44" y="583" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435E72" font-weight="400">В серии 25G важно выбрать независимый канал, изменить нужное звено и сохранить прежние навыки.</text>
+<text x="44" y="630" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Выученная программа и выбор канала</text>
+<rect x="532" y="615" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="615" width="426.33814101999997" height="18" rx="3" fill="#007665"/>
+<text x="1112" y="631" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#007665" font-weight="700">96,90%</text>
+<text x="44" y="671" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Случайный канал</text>
+<rect x="532" y="656" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="656" width="76.858974368" height="18" rx="3" fill="#386291"/>
+<text x="1112" y="672" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#386291" font-weight="700">17,47%</text>
+<text x="44" y="712" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Сбой вдвое слабее</text>
+<rect x="532" y="697" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="697" width="206.33814102" height="18" rx="3" fill="#AD4925"/>
+<text x="1112" y="713" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#AD4925" font-weight="700">46,90%</text>
+<text x="44" y="753" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Свидетель повторяет ту же ошибку</text>
+<rect x="532" y="738" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<text x="1112" y="754" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#AD4925" font-weight="700">0,00%</text>
+<rect x="44" y="779" width="1068" height="2" rx="0" fill="#EAF0F5"/>
+<text x="44" y="822" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="24" fill="#132F46" font-weight="700">Что даёт форма сигналов при одинаковой энергии</text>
+<text x="44" y="855" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435E72" font-weight="400">В серии 25R канал всегда независим. Для трёх программ используется один способ расшифровки.</text>
+<text x="44" y="904" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Случайные знаки</text>
+<rect x="532" y="889" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="889" width="391.61057694" height="18" rx="3" fill="#386291"/>
+<text x="1112" y="905" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#386291" font-weight="700">89,00%</text>
+<text x="44" y="945" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Выученная программа</text>
+<rect x="532" y="930" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="930" width="428.894230776" height="18" rx="3" fill="#007665"/>
+<text x="1112" y="946" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#007665" font-weight="700">97,48%</text>
+<text x="44" y="986" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="400">Ортогональные сигналы</text>
+<rect x="532" y="971" width="440" height="18" rx="3" fill="#EAF0F5"/>
+<rect x="532" y="971" width="430.172275632" height="18" rx="3" fill="#386291"/>
+<text x="1112" y="987" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#386291" font-weight="700">97,77%</text>
+<rect x="44" y="1017" width="1068" height="2" rx="0" fill="#EAF0F5"/>
+<text x="44" y="1059" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" fill="#132F46" font-weight="700">Все критерии прошли 10 из 13 систем в серии 25 и 9 из 13 в серии 25G. Порог каждой серии – 10.</text>
+<text x="44" y="1090" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#435E72" font-weight="400">Критерии учитывают также лишние проверки и ошибочные изменения исправной модели.</text>
+</svg>
