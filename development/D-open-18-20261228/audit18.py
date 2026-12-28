@@ -16,7 +16,7 @@ from verify import verify  # noqa: E402
 SNAP = Path("session.json")
 
 
-def inspect(z, w):
+def inspect(z, w, learning=True):
     m = z["metrics"]
     assert np.isfinite(m).all()
     assert (m[:, FIELDS.index("peak")] <= SPACE).all()
@@ -39,7 +39,8 @@ def inspect(z, w):
         [err[t : t + 32].mean() for t in w.cuts[:-1]], z["early"][0], rtol=1e-10
     )
     opened = z["check"][z["check"][:, 3] == 1]
-    assert len(opened) == len(z["feedback"]) == m[0, FIELDS.index("updates")]
+    assert len(opened) == len(z["feedback"])
+    assert (len(opened) if learning else 0) == m[0, FIELDS.index("updates")]
     if len(opened):
         np.testing.assert_array_equal(opened[:, 0], z["feedback"][:, 0])
         np.testing.assert_allclose(
@@ -98,6 +99,30 @@ def audit():
     print("verified arrays", count)
     assert report() == Path("summary.json").read_text()
     replay()
+    from transfer18 import report as second
+    from details18 import detail
+    from chart18 import chart
+    from agent18 import D, H
+
+    count = 0
+    for seed in SEEDS:
+        with np.load(f"transfer/mixed{seed}.npz") as f, np.load(
+            f"raw/mixed{seed}.npz"
+        ) as src:
+            count += len(f.files)
+            for i in range(10):
+                z = {k.split("_", 1)[1]: f[k] for k in f.files if k.startswith(f"{i}_")}
+                inspect(z, World(seed + 500 + i, "mixed"), False)
+                np.testing.assert_array_equal(
+                    src[f"{i}_monitor"][: D * H + H], z["monitor"][: D * H + H]
+                )
+    print("verified transfer", count)
+    assert second() == Path("transfer/summary.json").read_text()
+    assert detail() == (
+        Path("lives.csv").read_text(),
+        Path("diagnostics.json").read_text(),
+    )
+    assert chart() == Path("effects.svg").read_text()
 
 
 if __name__ == "__main__":
