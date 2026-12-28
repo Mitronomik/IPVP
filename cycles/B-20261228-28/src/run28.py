@@ -26,7 +26,7 @@ def panel28(seed,c):
         wflip=rng.random((N,2,7))<.1,path_coin=rng.random((N,37)),random_wave=unit(rng.normal(size=(N,8))))
     return d
 
-def run_arm(d,c,config,snap,arm):
+def run_arm(d,c,config,snap,arm,rating=proposals):
     net,w=snap['final']
     if arm in ('before','shuffle'):
         net,w=snap[arm]
@@ -57,7 +57,7 @@ def run_arm(d,c,config,snap,arm):
         if arm=='false':
             raw[:,:,1]=d['polarity'][:,None,None]^d['wflip'][:,None,1]
         x=features(raw)
-        value=proposals(net,x)
+        value=rating(net,x)
         method=policy(value,valid)
         if arm=='legacy':
             method=valid.astype('i1')
@@ -100,7 +100,7 @@ def run_arm(d,c,config,snap,arm):
             npair[:,0]=(role==0)*d['normal_base']
             npair[:,1]=suppression(r,signal,config['profile'])*d['normal_base']
             nraw=np.stack([witness(npair[:,j],d['polarity'],d['coin'],d['wflip']) for j in (0,1)],1)
-            nmethod=policy(proposals(net,features(nraw)),d['normal_plan']>=0)
+            nmethod=policy(rating(net,features(nraw)),d['normal_plan']>=0)
             nanswer=(~success(d['probe_amp'][k,normal_slot],d['probe_step'][k,normal_slot],False))^(d['probe_draw'][k,normal_slot]==0)
             nv=action_values(c[1],d['normal_x'],features(nanswer))
             z.update(normal_action=np.where(nmethod>0,1+nv.argmax(1),np.where(normal_loc<5,WAIT,0)).astype('i1'))
