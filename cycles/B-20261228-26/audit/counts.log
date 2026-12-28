@@ -1,0 +1,8 @@
+loop active N (cases, checked, edits) by max failures 0 to 4 [(399, 0, 0), (2148, 0, 0), (732, 621, 0), (48, 48, 0), (1, 1, 0)]
+loop active I (cases, checked, edits) by max failures 0 to 4 [(0, 0, 0), (7, 0, 0), (178, 156, 131), (949, 949, 917), (2194, 2194, 2181)]
+single active N (cases, checked, edits) by max failures 0 to 4 [(378, 0, 0), (2129, 0, 0), (770, 360, 0), (50, 50, 0), (1, 1, 0)]
+single active I (cases, checked, edits) by max failures 0 to 4 [(0, 0, 0), (10, 0, 0), (179, 93, 77), (1027, 1027, 983), (2112, 2112, 2094)]
+single frozen_active N (cases, checked, edits) by max failures 0 to 4 [(378, 0, 0), (2129, 0, 0), (770, 665, 0), (50, 50, 0), (1, 1, 0)]
+single frozen_active I (cases, checked, edits) by max failures 0 to 4 [(0, 0, 0), (10, 0, 0), (179, 150, 122), (1027, 1027, 991), (2112, 2112, 2094)]
+single rule N (cases, checked, edits) by max failures 0 to 4 [(378, 0, 0), (2129, 0, 0), (770, 0, 0), (50, 50, 0), (1, 1, 0)]
+single rule I (cases, checked, edits) by max failures 0 to 4 [(0, 0, 0), (10, 0, 0), (179, 0, 0), (1027, 1027, 1009), (2112, 2112, 2094)]
