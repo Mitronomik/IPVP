@@ -51,7 +51,9 @@ def run_arm(d,c,config,snap,arm):
         p=np.stack([suppression(r,s,config['profile']) for s in (np.zeros_like(signal),signal)],1)*d['base'][:,None]
         raw=np.stack([witness(p[:,j],d['polarity'],d['coin'],d['wflip']) for j in (0,1)],1)
         if arm=='blind':
-            raw[:,:,:,::2]=raw[:,:,::-1,::2].copy()
+            # Swap the same four positions inside each block of seven.
+            cols=np.arange(raw.shape[-1])%7%2==0
+            raw[:,:,:,cols]=raw[:,:,::-1,cols].copy()
         if arm=='false':
             raw[:,:,1]=d['polarity'][:,None,None]^d['wflip'][:,None,1]
         x=features(raw)
@@ -63,7 +65,7 @@ def run_arm(d,c,config,snap,arm):
             method=valid.astype('i1')*2
         if arm=='rule':
             delta=abs(raw.sum(-1)[:,:,0]-raw.sum(-1)[:,:,1])
-            method=np.where(valid,np.where(delta[:,0]<=2,1,np.where(delta[:,1]<=2,2,0)),0).astype('i1')
+            method=np.where(valid,np.where(7*delta[:,0]<=2*raw.shape[-1],1,np.where(7*delta[:,1]<=2*raw.shape[-1],2,0)),0).astype('i1')
         chosen=p[k,np.maximum(method-1,0)]
         blocked=d['path_coin']<chosen[:,None]
         queried=method!=0
