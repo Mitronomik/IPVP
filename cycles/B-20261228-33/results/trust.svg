@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="670" viewBox="0 0 1160 670">
+<title>Принятие модели при фиксированном фоне и перенос после дополнительного обучения</title>
+<rect width="1160" height="670" fill="#f7f8f6"/>
+<text x="40" y="42" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">ИПВП   /   33 + 33C      •      13 систем   /   512 повторов на режим и систему</text>
+<text x="40" y="91" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="32" fill="#17344a" font-weight="700">Как уровень успеха влияет на доверие к открытию</text>
+<path d="M558 132 L558 549" stroke="#d0dbdf" stroke-width="1"/>
+<text x="40" y="160" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#17344a" font-weight="700">Как часто принята замена</text>
+<text x="40" y="192" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">При успехе привычного действия в 50% случаев</text>
+<text x="40" y="238" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="600">Шум</text>
+<path d="M40 254 L405 254" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 254 L112.71484375 254" stroke="#b45028" stroke-width="9"/>
+<text x="513" y="259" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">19,92%</text>
+<path d="M40 272 L405 272" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 272 L44.332181496 272" stroke="#00776a" stroke-width="9"/>
+<text x="513" y="277" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">1,19%</text>
+<text x="40" y="316" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="600">Временный эффект</text>
+<path d="M40 332 L405 332" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 332 L188.44576323799998 332" stroke="#b45028" stroke-width="9"/>
+<text x="513" y="337" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">40,67%</text>
+<path d="M40 350 L405 350" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 350 L44.112830512 350" stroke="#00776a" stroke-width="9"/>
+<text x="513" y="355" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">1,13%</text>
+<text x="40" y="394" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="600">Слабый устойчивый эффект</text>
+<path d="M40 410 L405 410" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 410 L188.44576323799998 410" stroke="#b45028" stroke-width="9"/>
+<text x="513" y="415" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">40,67%</text>
+<path d="M40 428 L405 428" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 428 L397.37755407249995 428" stroke="#00776a" stroke-width="9"/>
+<text x="513" y="433" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">97,91%</text>
+<text x="40" y="472" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17344a" font-weight="600">Поздний эффект</text>
+<path d="M40 488 L405 488" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 488 L112.71484375 488" stroke="#b45028" stroke-width="9"/>
+<text x="513" y="493" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#b45028" font-weight="700">19,92%</text>
+<path d="M40 506 L405 506" stroke="#e1e8e9" stroke-width="9"/>
+<path d="M40 506 L398.14528244350004 506" stroke="#00776a" stroke-width="9"/>
+<text x="513" y="511" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#00776a" font-weight="700">98,12%</text>
+<text x="602" y="160" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#17344a" font-weight="700">Перенос на другой уровень успеха</text>
+<text x="602" y="192" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">Сбалансированная точность различения шума</text>
+<text x="602" y="214" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">и слабого устойчивого эффекта в новых испытаниях</text>
+<path d="M662 506.0 L1096 506.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="512.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">40%</text>
+<path d="M662 463.0 L1096 463.0" stroke="#bacbd0" stroke-width="1"/>
+<text x="650" y="469.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">50%</text>
+<path d="M662 420.0 L1096 420.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="426.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">60%</text>
+<path d="M662 377.0 L1096 377.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="383.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">70%</text>
+<path d="M662 334.0 L1096 334.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="340.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">80%</text>
+<path d="M662 291.0 L1096 291.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="297.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">90%</text>
+<path d="M662 248.0 L1096 248.0" stroke="#dce4e5" stroke-width="1"/>
+<text x="650" y="254.0" text-anchor="end" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#49677b" font-weight="400">100%</text>
+<text x="670" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">42%</text>
+<text x="774" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">46%</text>
+<text x="878" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">50%</text>
+<text x="982" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">54%</text>
+<text x="1086" y="532" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#49677b" font-weight="400">58%</text>
+<path d="M670 463.0 L774 458.671574506" stroke="#b45028" stroke-width="3"/>
+<path d="M774 458.671574506 L878 254.71875" stroke="#b45028" stroke-width="3"/>
+<path d="M878 254.71875 L982 457.670222369" stroke="#b45028" stroke-width="3"/>
+<path d="M982 457.670222369 L1086 463.0" stroke="#b45028" stroke-width="3"/>
+<circle cx="670" cy="463.0" r="5" fill="#b45028"/>
+<circle cx="774" cy="458.671574506" r="5" fill="#b45028"/>
+<circle cx="878" cy="254.71875" r="5" fill="#b45028"/>
+<circle cx="982" cy="457.670222369" r="5" fill="#b45028"/>
+<circle cx="1086" cy="463.0" r="5" fill="#b45028"/>
+<path d="M670 342.256310116 L774 292.576322122" stroke="#00776a" stroke-width="3"/>
+<path d="M774 292.576322122 L878 269.44831731100004" stroke="#00776a" stroke-width="3"/>
+<path d="M878 269.44831731100004 L982 278.97731369200005" stroke="#00776a" stroke-width="3"/>
+<path d="M982 278.97731369200005 L1086 320.937199506" stroke="#00776a" stroke-width="3"/>
+<circle cx="670" cy="342.256310116" r="5" fill="#00776a"/>
+<circle cx="774" cy="292.576322122" r="5" fill="#00776a"/>
+<circle cx="878" cy="269.44831731100004" r="5" fill="#00776a"/>
+<circle cx="982" cy="278.97731369200005" r="5" fill="#00776a"/>
+<circle cx="1086" cy="320.937199506" r="5" fill="#00776a"/>
+<path d="M40 571 L58 571" stroke="#b45028" stroke-width="5"/>
+<text x="66" y="576" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#b45028" font-weight="600">Прежний критерий</text>
+<path d="M249 571 L267 571" stroke="#00776a" stroke-width="5"/>
+<text x="275" y="576" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#00776a" font-weight="600">Обновлённый критерий</text>
+<path d="M602 571 L620 571" stroke="#b45028" stroke-width="5"/>
+<text x="628" y="576" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#b45028" font-weight="600">После опыта 33</text>
+<path d="M811 571 L829 571" stroke="#00776a" stroke-width="5"/>
+<text x="837" y="576" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#00776a" font-weight="600">После смены фона в практике</text>
+<path d="M40 603 L1120 603" stroke="#cbd8db" stroke-width="1"/>
+<text x="40" y="638" text-anchor="start" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#49677b" font-weight="400">Справа по горизонтали – успех привычного действия. В практике 33C он менялся от 47% до 53%.</text>
+</svg>
