@@ -1,0 +1,16 @@
+pilot 16 continued 4 parents 4 0 0 0 stories 16 3 0 0
+pilot 16 memory 4 parents 4 4 2 1 stories 16 15 9 8
+pilot 16 no_age 4 parents 4 0 0 0 stories 16 0 0 0
+pilot 16 periodic 4 parents 4 4 1 1 stories 16 16 6 6
+pilot 16F continued 3 parents 3 0 0 0 stories 12 1 0 0
+pilot 16F memory 3 parents 3 3 1 1 stories 12 11 4 4
+pilot 16F no_age 3 parents 3 0 0 0 stories 12 0 0 0
+pilot 16F periodic 3 parents 3 3 0 0 stories 12 11 4 3
+main 16 continued 13 parents 13 2 0 0 stories 52 16 0 0
+main 16 memory 13 parents 13 13 4 3 stories 52 50 23 22
+main 16 no_age 13 parents 13 0 0 0 stories 52 0 0 0
+main 16 periodic 13 parents 13 13 0 0 stories 51 52 10 10
+main 16F continued 4 parents 4 0 0 0 stories 16 2 0 0
+main 16F memory 4 parents 4 4 0 0 stories 16 15 1 1
+main 16F no_age 4 parents 4 0 0 0 stories 16 0 0 0
+main 16F periodic 4 parents 4 4 2 2 stories 16 16 8 8
