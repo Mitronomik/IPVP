@@ -1,0 +1,11 @@
+test_features (test_design.Design.test_features) ... ok
+test_hidden (test_design.Design.test_hidden) ... ok
+test_short_rule (test_design.Design.test_short_rule) ... ok
+test_windows (test_design.Design.test_windows) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.143s
+
+OK
+first 884736 choices verified, all score pairs, accuracy, primary lower bounds and silent control OK
+second 1769472 choices verified, all score pairs, accuracy, primary lower bounds and silent control OK
