@@ -1,0 +1,6 @@
+case,old_truth,alternate_truth,probability_difference,alternate_error_covariance
+0,16/17,49/68,15/68,9/200
+4,88/101,277/404,75/404,9/200
+6,92/109,293/436,75/436,9/200
+8,32/39,103/156,25/156,9/200
+10,4/5,13/20,3/20,9/200
