@@ -1,0 +1,12 @@
+{
+  "n": 16,
+  "single": 16,
+  "deep": 0,
+  "gap": {
+    "mean": 1.0,
+    "low": 1.0,
+    "high": 1.0,
+    "minimum": 1.0,
+    "maximum": 1.0
+  }
+}
