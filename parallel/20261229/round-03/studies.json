@@ -1,0 +1,59 @@
+[
+  {
+    "id": "D-routing-03",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-03-20261229",
+    "base": "af3891eb31d8ceb137c2dfd06eaacada9a973ea8",
+    "protocol": "6673650f218bcae5939178f44c005a159bcfede0",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "4474813b993b41fa144227258cc1b63487fd0c44",
+    "code_files": [
+      "value03.py",
+      "run_value.py",
+      "test_value.py",
+      "sources.sha256"
+    ],
+    "results": "03967660322d2fc7e0fde89fcff9ba907cfbf335",
+    "report": "4713a760e643b8d9ef9cca0800fe87de68c533e0",
+    "manifest_sha256": "5faed20230b1a64935b140d3e9c0019eb16f28f17fef4b79a557342e0c4822f7",
+    "files": 27
+  },
+  {
+    "id": "D-temporal-03",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-03-20261229",
+    "base": "62757d102cddd5bfab21af2ebc2f77fe90d86186",
+    "protocol": "51f9d3fb71b3edc8a14f0609d1039d581e067f9b",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "2f6d7d5907b7c03549f5cc9bec1d6aa757966cbf",
+    "code_files": [
+      "time3.py"
+    ],
+    "results": "e69e884d938d854f20c390849a90c77f6e09d495",
+    "report": "19e93378cc80c1ac6a91cede85689527fd17b2b0",
+    "manifest_sha256": "4ee37e45cd7a71bf638d27983738fe8c7fb4138e94cb8ca5812761169ee7465d",
+    "files": 32
+  },
+  {
+    "id": "B-depth-03",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-03-20261229",
+    "base": "aa480f33577ab55edc3d753fb6bacbe987ab0891",
+    "protocol": "2b5e8d6885f10b26182c0828f4e7ff308ca5806d",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "19d6992badd8239a1f7de186c7410e232736bb0f",
+    "code_files": [
+      "depth3.py"
+    ],
+    "results": "57162488d08a9ae33df186c16c0123043da9b823",
+    "report": "7c5d0693f34fa693d393f84198efe40600f6764a",
+    "manifest_sha256": "34ebcbfae2497d87421cf4cc6a0c356ce99efc4cbd5ffc4995fa825f84ccd68b",
+    "files": 28
+  }
+]

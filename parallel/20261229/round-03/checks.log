@@ -1,0 +1,21 @@
+SHA256SUMS 26 files OK
+D-routing-03 27
+SHA256SUMS 31 files OK
+D-temporal-03 32
+SHA256SUMS 27 files OK
+B-depth-03 28
+Ran 2 tests in 4.642s
+
+OK
+Ran 5 tests in 0.422s
+
+OK
+Ran 7 tests in 0.640s
+
+OK
+round-03 10 files verified
+D-routing-03 26 files verified
+D-temporal-03 31 files verified
+B-depth-03 27 files verified
+Primary arrays reproduce summary.json
+Git reader passed on the staged tree

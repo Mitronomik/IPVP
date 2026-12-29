@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="465" viewBox="0 0 1040 465" role="img">
+<title>Число проходов при потере и восстановлении связи с исходом</title>
+<desc>В начале сбоя оранжевая линия дольше сохраняет прежнюю глубину, чем синяя. При восстановлении она медленнее возвращается к большой глубине. Без ответов глубина почти не меняется.</desc>
+<rect width="1040" height="465" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="37" text-anchor="start" font-size="26" fill="#1a2e44" font-weight="700">Как быстро сеть меняет число проходов</text>
+<text x="34" y="65" text-anchor="start" font-size="16" fill="#465c71" font-weight="400">B-depth-03   /   Средняя глубина по 624 семействам эпизодов. Окно оценки с 17-го по 24-й ход выделено.</text>
+<text x="78" y="105" text-anchor="start" font-size="20" fill="#1a2e44" font-weight="700">После потери связи с ответом</text>
+<rect x="350.8" y="131" width="132.0" height="198" fill="#eaf3f8"/>
+<text x="66" y="334" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">1</text>
+<line x1="78" y1="329" x2="482.8" y2="329" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="66" y="284.5" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">1,5</text>
+<line x1="78" y1="279.5" x2="482.8" y2="279.5" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="66" y="235" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">2</text>
+<line x1="78" y1="230" x2="482.8" y2="230" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="66" y="185.5" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">2,5</text>
+<line x1="78" y1="180.5" x2="482.8" y2="180.5" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="66" y="136" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">3</text>
+<line x1="78" y1="131" x2="482.8" y2="131" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="78.0" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">1</text>
+<text x="130.8" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">4</text>
+<text x="201.20000000000002" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">8</text>
+<text x="271.6" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">12</text>
+<text x="342.0" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">16</text>
+<text x="412.40000000000003" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">20</text>
+<text x="482.8" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">24</text>
+<polyline points="78.0,276.01 95.6,277.75 113.2,277.60 130.8,276.64 148.4,276.80 166.0,275.38 183.6,278.55 201.2,277.75 218.8,276.96 236.4,274.11 254.0,278.55 271.6,273.95 289.2,277.75 306.8,279.66 324.4,280.29 342.0,278.23 359.6,277.60 377.2,279.34 394.8,273.95 412.4,277.12 430.0,279.18 447.6,276.96 465.2,275.69 482.8,278.07" stroke="#647387" stroke-width="3.5" stroke-dasharray="4 5" stroke-linejoin="round" fill="none"/>
+<circle cx="78.0" cy="276.0096153846154" r="4" fill="#647387"/>
+<circle cx="482.8" cy="278.0721153846154" r="4" fill="#647387"/>
+<polyline points="78.0,151.78 95.6,167.17 113.2,188.43 130.8,205.09 148.4,222.38 166.0,241.26 183.6,250.62 201.2,263.32 218.8,273.95 236.4,273.47 254.0,279.98 271.6,283.62 289.2,288.86 306.8,287.59 324.4,292.51 342.0,295.84 359.6,296.00 377.2,301.24 394.8,302.66 412.4,304.25 430.0,303.93 447.6,306.15 465.2,310.91 482.8,311.39" stroke="#145ea7" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<circle cx="78.0" cy="151.78365384615384" r="4" fill="#145ea7"/>
+<circle cx="482.8" cy="311.3894230769231" r="4" fill="#145ea7"/>
+<polyline points="78.0,177.64 95.6,180.66 113.2,178.60 130.8,182.88 148.4,175.11 166.0,179.55 183.6,176.38 201.2,190.02 218.8,194.62 236.4,207.00 254.0,218.26 271.6,213.82 289.2,223.18 306.8,236.82 324.4,251.74 342.0,251.10 359.6,254.12 377.2,256.65 394.8,253.32 412.4,261.41 430.0,264.59 447.6,264.75 465.2,267.28 482.8,272.20" stroke="#b44616" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<circle cx="78.0" cy="177.64423076923077" r="4" fill="#b44616"/>
+<circle cx="482.8" cy="272.2019230769231" r="4" fill="#b44616"/>
+<text x="585" y="105" text-anchor="start" font-size="20" fill="#1a2e44" font-weight="700">После восстановления связи</text>
+<rect x="857.8" y="131" width="132.0" height="198" fill="#eaf3f8"/>
+<text x="573" y="334" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">1</text>
+<line x1="585" y1="329" x2="989.8" y2="329" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="573" y="284.5" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">1,5</text>
+<line x1="585" y1="279.5" x2="989.8" y2="279.5" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="573" y="235" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">2</text>
+<line x1="585" y1="230" x2="989.8" y2="230" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="573" y="185.5" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">2,5</text>
+<line x1="585" y1="180.5" x2="989.8" y2="180.5" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="573" y="136" text-anchor="end" font-size="14" fill="#465c71" font-weight="400">3</text>
+<line x1="585" y1="131" x2="989.8" y2="131" stroke="#d9e3ea" stroke-width="1" stroke-dasharray="none"/>
+<text x="585.0" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">1</text>
+<text x="637.8" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">4</text>
+<text x="708.2" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">8</text>
+<text x="778.6" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">12</text>
+<text x="849.0" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">16</text>
+<text x="919.4000000000001" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">20</text>
+<text x="989.8" y="353" text-anchor="middle" font-size="14" fill="#465c71" font-weight="400">24</text>
+<polyline points="585.0,277.91 602.6,276.17 620.2,278.23 637.8,279.66 655.4,275.85 673.0,275.22 690.6,278.39 708.2,274.58 725.8,279.82 743.4,279.66 761.0,273.95 778.6,278.71 796.2,276.64 813.8,277.44 831.4,279.02 849.0,275.06 866.6,281.56 884.2,281.56 901.8,273.31 919.4,275.22 937.0,275.85 954.6,274.26 972.2,274.11 989.8,279.18" stroke="#647387" stroke-width="3.5" stroke-dasharray="4 5" stroke-linejoin="round" fill="none"/>
+<circle cx="585.0" cy="277.91346153846155" r="4" fill="#647387"/>
+<circle cx="989.8" cy="279.1826923076923" r="4" fill="#647387"/>
+<polyline points="585.0,310.91 602.6,304.73 620.2,304.57 637.8,294.57 655.4,290.29 673.0,272.36 690.6,264.43 708.2,250.15 725.8,233.65 743.4,237.77 761.0,227.46 778.6,221.75 796.2,218.42 813.8,209.69 831.4,203.66 849.0,195.10 866.6,191.13 884.2,184.94 901.8,175.11 919.4,179.23 937.0,169.71 954.6,169.24 972.2,162.89 989.8,150.20" stroke="#145ea7" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<circle cx="585.0" cy="310.91346153846155" r="4" fill="#145ea7"/>
+<circle cx="989.8" cy="150.19711538461547" r="4" fill="#145ea7"/>
+<polyline points="585.0,288.23 602.6,287.91 620.2,284.89 637.8,281.56 655.4,285.05 673.0,282.20 690.6,285.37 708.2,278.07 725.8,272.68 743.4,265.86 761.0,254.59 778.6,255.07 796.2,246.02 813.8,237.93 831.4,232.70 849.0,236.35 866.6,231.11 884.2,224.76 901.8,216.20 919.4,220.32 937.0,218.26 954.6,208.74 972.2,198.43 989.8,196.84" stroke="#b44616" stroke-width="3.5" stroke-dasharray="none" stroke-linejoin="round" fill="none"/>
+<circle cx="585.0" cy="288.22596153846155" r="4" fill="#b44616"/>
+<circle cx="989.8" cy="196.84134615384616" r="4" fill="#b44616"/>
+<text x="520" y="387" text-anchor="middle" font-size="15" fill="#465c71" font-weight="400">Ход с начала перемены. Первый ответ по новым условиям доступен не раньше следующего хода.</text>
+<line x1="69" y1="423" x2="103" y2="423" stroke="#145ea7" stroke-width="4" stroke-dasharray="none"/>
+<text x="114" y="429" text-anchor="start" font-size="16" fill="#1a2e44" font-weight="400">Все ответы на следующем ходу</text>
+<line x1="405" y1="423" x2="439" y2="423" stroke="#b44616" stroke-width="4" stroke-dasharray="none"/>
+<text x="450" y="429" text-anchor="start" font-size="16" fill="#1a2e44" font-weight="400">25% ответов через семь ходов</text>
+<line x1="759" y1="423" x2="793" y2="423" stroke="#647387" stroke-width="4" stroke-dasharray="5 4"/>
+<text x="804" y="429" text-anchor="start" font-size="16" fill="#1a2e44" font-weight="400">Ответов нет</text>
+</g></svg>
