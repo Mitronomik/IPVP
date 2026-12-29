@@ -1,0 +1,56 @@
+C401 ok
+R401 ok
+B401 ok
+U401 ok
+C402 ok
+R402 ok
+B402 ok
+U402 ok
+C403 ok
+R403 ok
+B403 ok
+U403 ok
+C404 ok
+R404 ok
+B404 ok
+U404 ok
+C405 ok
+R405 ok
+B405 ok
+U405 ok
+C406 ok
+R406 ok
+B406 ok
+U406 ok
+C407 ok
+R407 ok
+B407 ok
+U407 ok
+C408 ok
+R408 ok
+B408 ok
+U408 ok
+C409 ok
+R409 ok
+B409 ok
+U409 ok
+C410 ok
+R410 ok
+B410 ok
+U410 ok
+C411 ok
+R411 ok
+B411 ok
+U411 ok
+C412 ok
+R412 ok
+B412 ok
+U412 ok
+3.774758283725532e-15 [{'pair': 'CR', 'win': 9, 'tie': 0, 'loss': 3, 'adaptive_J': 0.3424792827645111, 'random_J': 0.2575713690142052, 'delta': 0.08490791375030587, 'median_delta': 0.13786008651064283, 'growth': 8, 'advantage': False, 'accumulation': False, 'both': False}, {'pair': 'BU', 'win': 10, 'tie': 0, 'loss': 2, 'adaptive_J': 0.6310341747169155, 'random_J': 0.40386485830971164, 'delta': 0.2271693164072039, 'median_delta': 0.30744024074515436, 'growth': 10, 'advantage': True, 'accumulation': True, 'both': True}]
+Saved 128
+Saved 28
+Saved 52
+Saved 84
+48 independent selections verified on 12 shared sets of worlds. All ranks, payoffs, and matched starts OK.
+Exact tournament objectives, paired counts and evaluation returns OK.
+done
