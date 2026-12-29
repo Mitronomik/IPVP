@@ -1,0 +1,9 @@
+test_calibration (test_route5.Selective.test_calibration) ... ok
+test_candidate (test_route5.Selective.test_candidate) ... ok
+test_equal_budget (test_route5.Selective.test_equal_budget) ... ok
+test_smoke (test_route5.Selective.test_smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 7.269s
+
+OK
