@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-10 · Калибровка порога оплаты](cycles/B-depth-10-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-10)
+
 **[B-depth-09 · Раздельный выбор оплаты и ресурса](cycles/B-depth-09-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-09)
 
 **[B-depth-08 · Цена ошибки при остановке](cycles/B-depth-08-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-08)
