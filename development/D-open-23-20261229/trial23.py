@@ -25,8 +25,8 @@ def archive(out, name, a):
     out["maps" + name] = np.stack(a.maps)
     out["born" + name] = np.array(a.born)
     out["sealed" + name] = np.array(getattr(a, "sealed", a.born))
-    out["w" + name] = a.judge.w
-    out["p" + name] = a.judge.p
+    out["w" + name] = a.judge.w.copy()
+    out["p" + name] = a.judge.p.copy()
     out["pool" + name] = np.array(getattr(a, "pool", range(len(a.maps))))
 
 
