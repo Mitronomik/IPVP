@@ -1,5 +1,5 @@
 """Exact policy values for the discrete sign tables, never used in search."""
-from learn import *
+from operators17 import *
 import hashlib,gzip,json
 from math import comb
 from fractions import Fraction as Q
