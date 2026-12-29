@@ -1,0 +1,6 @@
+  world     trained  retuned_opt   fixed_opt  fixed_depth     known_m
+uniform 0.003401993  0.003403872 0.003099645            2 0.005004126
+ uneven 0.000099071  0.002227132 0.001835181            2 0.005004126
+changed     0.104763
+net_loss    0.000690
+dtype: float64
