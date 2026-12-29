@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/duration/audit.py", line 82, in <module>
+    b=d['b'][good.astype(int),np.arange(512)[:,None],col]
+      ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: index 48 is out of bounds for axis 2 with size 48
