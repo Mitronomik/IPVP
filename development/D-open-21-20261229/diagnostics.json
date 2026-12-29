@@ -1,0 +1,125 @@
+{
+  "routing": {
+    "counts": {
+      "exact_links": 155,
+      "prefix_links": 21,
+      "all_six": 15,
+      "exact": 3079,
+      "low_error": 3572,
+      "longer": 395,
+      "other": 126
+    },
+    "examples": [
+      {
+        "seed": 1610901,
+        "words": [
+          "MSC",
+          "SC",
+          "CMC",
+          "CSC",
+          "MCQ",
+          "QMC"
+        ],
+        "permutation": [
+          1,
+          2,
+          0,
+          4,
+          5,
+          3
+        ],
+        "retrieved": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "seed": 1610902,
+        "words": [
+          "SCQCCC",
+          "SCQCCQMC",
+          "SQCC",
+          "QCCQCC",
+          "SQCCQMC",
+          "SQCCS"
+        ],
+        "permutation": [
+          5,
+          3,
+          0,
+          2,
+          1,
+          4
+        ],
+        "retrieved": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "timing": {
+    "stable_window": {
+      "n": 1931,
+      "opportunity": 544,
+      "alert": 560,
+      "correct_alert": 465,
+      "fixed": 456,
+      "harm": 137,
+      "blocked": 89,
+      "help": 1236,
+      "retained": 1197,
+      "missed": 23,
+      "empty": 490,
+      "residual_harm": 328,
+      "avoid": 229,
+      "worse": 92,
+      "audit_retained": 1212,
+      "audit_blocked": 98
+    },
+    "future_switch": {
+      "n": 628,
+      "opportunity": 85,
+      "alert": 174,
+      "correct_alert": 65,
+      "fixed": 63,
+      "harm": 188,
+      "blocked": 30,
+      "help": 221,
+      "retained": 191,
+      "missed": 15,
+      "empty": 165,
+      "residual_harm": 267,
+      "avoid": 82,
+      "worse": 199,
+      "audit_retained": 195,
+      "audit_blocked": 38
+    },
+    "mixed_history": {
+      "n": 3172,
+      "opportunity": 576,
+      "alert": 669,
+      "correct_alert": 378,
+      "fixed": 355,
+      "harm": 941,
+      "blocked": 676,
+      "help": 1183,
+      "retained": 977,
+      "missed": 137,
+      "empty": 1512,
+      "residual_harm": 1312,
+      "avoid": 934,
+      "worse": 407,
+      "audit_blocked": 624,
+      "audit_retained": 1001
+    }
+  }
+}
