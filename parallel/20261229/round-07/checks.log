@@ -1,0 +1,35 @@
+SHA256SUMS 35 files OK
+D-routing-07 36
+SHA256SUMS 43 files OK
+D-temporal-07 44
+SHA256SUMS 27 files OK
+B-depth-07 28
+Ran 7 tests in 7.024s
+
+OK
+Ran 9 tests in 0.315s
+
+OK
+Ran 10 tests in 0.905s
+
+OK
+Hub tests
+test_budget_strata (test_recheck.Records.test_budget_strata) ... ok
+test_exact_budget_control (test_recheck.Records.test_exact_budget_control) ... ok
+test_line_count (test_recheck.Records.test_line_count) ... ok
+test_no_use_of_wrong_identity (test_recheck.Records.test_no_use_of_wrong_identity) ... ok
+test_observation_threshold (test_recheck.Records.test_observation_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK
+Git reader test in a temporary tree with local test references
+round-07 12 files verified
+D-routing-07 35 files verified
+D-temporal-07 43 files verified
+B-depth-07 27 files verified
+Primary arrays reproduce summary.json
+Branch verdicts and specified comparisons match
+Paired source selections reproduce recovery.svg
+Git reader passed on the staged tree
