@@ -1,0 +1,4 @@
+Observed means above 0.1 by one ULP, no changes to any inputs:
+d0 81 0.10000000000000002
+b0 27 0.10000000000000002
+{'primary': False, 'practical': False, 'passed': False, 'forecast': False, 'choice': False}
