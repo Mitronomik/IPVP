@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="650" viewBox="0 0 1020 650">
+<title>Выбор источника A до и после скрытой смены адресов</title>
+<desc>После смены адресов доля выбора полезного датчика у полной сети падает до 16,87 процента и к концу восстанавливается до 89,62 процента.</desc>
+<rect width="1020" height="650" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#192d3c">
+<text x="32" y="40" text-anchor="start" font-size="27" font-weight="bold">Как меняется выбор источника после скрытой перестановки</text>
+<text x="32" y="74" text-anchor="start" font-size="19" >Доля оплаченных проверок, в которых сеть выбрала датчик A</text>
+<circle cx="40" cy="112" r="6" fill="#516984" stroke="white" stroke-width="1"/>
+<text x="55" y="118" text-anchor="start" font-size="17" >Без истории уверенности</text>
+<circle cx="325" cy="112" r="6" fill="#b4511b" stroke="white" stroke-width="1"/>
+<text x="340" y="118" text-anchor="start" font-size="17" >Дополнительное правило</text>
+<circle cx="623" cy="112" r="6" fill="#00766d" stroke="white" stroke-width="1"/>
+<text x="638" y="118" text-anchor="start" font-size="17" >С историей уверенности</text>
+<rect x="22" y="172" width="970" height="104" fill="#f3f6f7"/>
+<text x="36" y="230" text-anchor="start" font-size="17" font-weight="bold">48 шагов до смены</text>
+<text x="36" y="334" text-anchor="start" font-size="17" font-weight="bold">Шаги 1–16 после</text>
+<rect x="22" y="380" width="970" height="104" fill="#f3f6f7"/>
+<text x="36" y="438" text-anchor="start" font-size="17" font-weight="bold">Шаги 17–32 после</text>
+<text x="36" y="542" text-anchor="start" font-size="17" font-weight="bold">Последние 48 шагов</text>
+<text x="249.0" y="157" text-anchor="middle" font-size="16" >0%</text>
+<line x1="249.0" y1="172" x2="249.0" y2="588" stroke="#d3dde2" stroke-width="1" />
+<text x="399.25" y="157" text-anchor="middle" font-size="16" >25%</text>
+<line x1="399.25" y1="172" x2="399.25" y2="588" stroke="#d3dde2" stroke-width="1" />
+<text x="549.5" y="157" text-anchor="middle" font-size="16" >50%</text>
+<line x1="549.5" y1="172" x2="549.5" y2="588" stroke="#9b6165" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="699.75" y="157" text-anchor="middle" font-size="16" >75%</text>
+<line x1="699.75" y1="172" x2="699.75" y2="588" stroke="#d3dde2" stroke-width="1" />
+<text x="850.0" y="157" text-anchor="middle" font-size="16" >100%</text>
+<line x1="850.0" y1="172" x2="850.0" y2="588" stroke="#d3dde2" stroke-width="1" />
+<line x1="540.66" y1="196" x2="573.21" y2="196" stroke="#516984" stroke-width="3" />
+<line x1="540.66" y1="191" x2="540.66" y2="201" stroke="#516984" stroke-width="2" />
+<line x1="573.21" y1="191" x2="573.21" y2="201" stroke="#516984" stroke-width="2" />
+<circle cx="556.93" cy="196" r="6" fill="#516984" stroke="white" stroke-width="1"/>
+<text x="967" y="202" text-anchor="end" font-size="17" fill="#516984" font-weight="bold">51,24%</text>
+<line x1="732.82" y1="224" x2="747.28" y2="224" stroke="#b4511b" stroke-width="3" />
+<line x1="732.82" y1="219" x2="732.82" y2="229" stroke="#b4511b" stroke-width="2" />
+<line x1="747.28" y1="219" x2="747.28" y2="229" stroke="#b4511b" stroke-width="2" />
+<circle cx="740.05" cy="224" r="6" fill="#b4511b" stroke="white" stroke-width="1"/>
+<text x="967" y="230" text-anchor="end" font-size="17" fill="#b4511b" font-weight="bold">81,71%</text>
+<line x1="804.36" y1="252" x2="821.35" y2="252" stroke="#00766d" stroke-width="3" />
+<line x1="804.36" y1="247" x2="804.36" y2="257" stroke="#00766d" stroke-width="2" />
+<line x1="821.35" y1="247" x2="821.35" y2="257" stroke="#00766d" stroke-width="2" />
+<circle cx="812.86" cy="252" r="6" fill="#00766d" stroke="white" stroke-width="1"/>
+<text x="967" y="258" text-anchor="end" font-size="17" fill="#00766d" font-weight="bold">93,82%</text>
+<line x1="518.16" y1="300" x2="549.78" y2="300" stroke="#516984" stroke-width="3" />
+<line x1="518.16" y1="295" x2="518.16" y2="305" stroke="#516984" stroke-width="2" />
+<line x1="549.78" y1="295" x2="549.78" y2="305" stroke="#516984" stroke-width="2" />
+<circle cx="533.97" cy="300" r="6" fill="#516984" stroke="white" stroke-width="1"/>
+<text x="967" y="306" text-anchor="end" font-size="17" fill="#516984" font-weight="bold">47,42%</text>
+<line x1="475.92" y1="328" x2="493.78" y2="328" stroke="#b4511b" stroke-width="3" />
+<line x1="475.92" y1="323" x2="475.92" y2="333" stroke="#b4511b" stroke-width="2" />
+<line x1="493.78" y1="323" x2="493.78" y2="333" stroke="#b4511b" stroke-width="2" />
+<circle cx="484.85" cy="328" r="6" fill="#b4511b" stroke="white" stroke-width="1"/>
+<text x="967" y="334" text-anchor="end" font-size="17" fill="#b4511b" font-weight="bold">39,24%</text>
+<line x1="323.18" y1="356" x2="377.62" y2="356" stroke="#00766d" stroke-width="3" />
+<line x1="323.18" y1="351" x2="323.18" y2="361" stroke="#00766d" stroke-width="2" />
+<line x1="377.62" y1="351" x2="377.62" y2="361" stroke="#00766d" stroke-width="2" />
+<circle cx="350.4" cy="356" r="6" fill="#00766d" stroke="white" stroke-width="1"/>
+<text x="967" y="362" text-anchor="end" font-size="17" fill="#00766d" font-weight="bold">16,87%</text>
+<line x1="523.73" y1="404" x2="556.85" y2="404" stroke="#516984" stroke-width="3" />
+<line x1="523.73" y1="399" x2="523.73" y2="409" stroke="#516984" stroke-width="2" />
+<line x1="556.85" y1="399" x2="556.85" y2="409" stroke="#516984" stroke-width="2" />
+<circle cx="540.29" cy="404" r="6" fill="#516984" stroke="white" stroke-width="1"/>
+<text x="967" y="410" text-anchor="end" font-size="17" fill="#516984" font-weight="bold">48,47%</text>
+<line x1="704.55" y1="432" x2="728.72" y2="432" stroke="#b4511b" stroke-width="3" />
+<line x1="704.55" y1="427" x2="704.55" y2="437" stroke="#b4511b" stroke-width="2" />
+<line x1="728.72" y1="427" x2="728.72" y2="437" stroke="#b4511b" stroke-width="2" />
+<circle cx="716.64" cy="432" r="6" fill="#b4511b" stroke="white" stroke-width="1"/>
+<text x="967" y="438" text-anchor="end" font-size="17" fill="#b4511b" font-weight="bold">77,81%</text>
+<line x1="503.54" y1="460" x2="590.59" y2="460" stroke="#00766d" stroke-width="3" />
+<line x1="503.54" y1="455" x2="503.54" y2="465" stroke="#00766d" stroke-width="2" />
+<line x1="590.59" y1="455" x2="590.59" y2="465" stroke="#00766d" stroke-width="2" />
+<circle cx="547.06" cy="460" r="6" fill="#00766d" stroke="white" stroke-width="1"/>
+<text x="967" y="466" text-anchor="end" font-size="17" fill="#00766d" font-weight="bold">49,59%</text>
+<line x1="521.71" y1="508" x2="555.19" y2="508" stroke="#516984" stroke-width="3" />
+<line x1="521.71" y1="503" x2="521.71" y2="513" stroke="#516984" stroke-width="2" />
+<line x1="555.19" y1="503" x2="555.19" y2="513" stroke="#516984" stroke-width="2" />
+<circle cx="538.45" cy="508" r="6" fill="#516984" stroke="white" stroke-width="1"/>
+<text x="967" y="514" text-anchor="end" font-size="17" fill="#516984" font-weight="bold">48,16%</text>
+<line x1="729.02" y1="536" x2="745.36" y2="536" stroke="#b4511b" stroke-width="3" />
+<line x1="729.02" y1="531" x2="729.02" y2="541" stroke="#b4511b" stroke-width="2" />
+<line x1="745.36" y1="531" x2="745.36" y2="541" stroke="#b4511b" stroke-width="2" />
+<circle cx="737.19" cy="536" r="6" fill="#b4511b" stroke="white" stroke-width="1"/>
+<text x="967" y="542" text-anchor="end" font-size="17" fill="#b4511b" font-weight="bold">81,23%</text>
+<line x1="777.16" y1="564" x2="798.11" y2="564" stroke="#00766d" stroke-width="3" />
+<line x1="777.16" y1="559" x2="777.16" y2="569" stroke="#00766d" stroke-width="2" />
+<line x1="798.11" y1="559" x2="798.11" y2="569" stroke="#00766d" stroke-width="2" />
+<circle cx="787.64" cy="564" r="6" fill="#00766d" stroke="white" stroke-width="1"/>
+<text x="967" y="570" text-anchor="end" font-size="17" fill="#00766d" font-weight="bold">89,62%</text>
+<text x="32" y="620" text-anchor="start" font-size="16" >Средние по 13 сериям и отдельные 95% интервалы. Пунктир соответствует случайному выбору.</text>
+</g></svg>

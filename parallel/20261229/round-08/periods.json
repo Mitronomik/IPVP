@@ -1,0 +1,287 @@
+{
+  "estimates": {
+    "overall": {
+      "mean": 0.0006072215544871794,
+      "low": -0.0005714365993043307,
+      "high": 0.0017858797082786894
+    },
+    "before_rate": {
+      "mean": 0.00931401789150461,
+      "low": 0.007352037946662908,
+      "high": 0.011275997836346313
+    },
+    "before_contribution": {
+      "mean": 0.0023287259615384615,
+      "low": 0.0018065249610447309,
+      "high": 0.002850926962032192
+    },
+    "before_answers": {
+      "mean": 28.615384615384617,
+      "low": 22.198578721317656,
+      "high": 35.03219050945158
+    },
+    "first16_rate": {
+      "mean": -0.029146634615384616,
+      "low": -0.0367874284155463,
+      "high": -0.02150584081522293
+    },
+    "first16_contribution": {
+      "mean": -0.001214443108974359,
+      "low": -0.0015328095173144294,
+      "high": -0.0008960767006342886
+    },
+    "first16_answers": {
+      "mean": -14.923076923076923,
+      "low": -18.835163348759707,
+      "high": -11.01099049739414
+    },
+    "next16_rate": {
+      "mean": -0.03200120192307692,
+      "low": -0.04277049414330104,
+      "high": -0.021231909702852804
+    },
+    "next16_contribution": {
+      "mean": -0.0013333834134615387,
+      "low": -0.0017821039226375433,
+      "high": -0.000884662904285534
+    },
+    "next16_answers": {
+      "mean": -16.384615384615383,
+      "low": -21.89849300137013,
+      "high": -10.870737767860636
+    },
+    "rest_rate": {
+      "mean": 0.004869513402120435,
+      "low": 0.001527362706219291,
+      "high": 0.00821166409802158
+    },
+    "rest_contribution": {
+      "mean": 0.0008263221153846154,
+      "low": 0.00025710503566835465,
+      "high": 0.001395539195100876
+    },
+    "rest_answers": {
+      "mean": 10.153846153846153,
+      "low": 3.159306678292741,
+      "high": 17.148385629399566
+    }
+  },
+  "count": {
+    "before_answers": 372,
+    "first16_answers": -194,
+    "next16_answers": -213,
+    "rest_answers": 132
+  },
+  "seeds": [
+    880801,
+    880802,
+    880803,
+    880804,
+    880805,
+    880806,
+    880807,
+    880808,
+    880809,
+    880810,
+    880811,
+    880812,
+    880813
+  ],
+  "lines": [
+    {
+      "overall": -0.0025227864583333335,
+      "before_rate": 0.006907894736842105,
+      "before_contribution": 0.001708984375,
+      "before_answers": 21,
+      "first16_rate": -0.048828125,
+      "first16_contribution": -0.0020345052083333335,
+      "first16_answers": -25,
+      "next16_rate": -0.06640625,
+      "next16_contribution": -0.0027669270833333335,
+      "next16_answers": -34,
+      "rest_rate": 0.0033653846153846156,
+      "rest_contribution": 0.0005696614583333334,
+      "rest_answers": 7
+    },
+    {
+      "overall": 0.0028483072916666665,
+      "before_rate": 0.012235449735449735,
+      "before_contribution": 0.0030110677083333335,
+      "before_answers": 37,
+      "first16_rate": -0.03125,
+      "first16_contribution": -0.0013020833333333333,
+      "first16_answers": -16,
+      "next16_rate": -0.017578125,
+      "next16_contribution": -0.000732421875,
+      "next16_answers": -9,
+      "rest_rate": 0.01097328244274809,
+      "rest_contribution": 0.0018717447916666667,
+      "rest_answers": 23
+    },
+    {
+      "overall": -0.00146484375,
+      "before_rate": 0.0043969849246231155,
+      "before_contribution": 0.0011393229166666667,
+      "before_answers": 14,
+      "first16_rate": -0.03125,
+      "first16_contribution": -0.0013020833333333333,
+      "first16_answers": -16,
+      "next16_rate": -0.05859375,
+      "next16_contribution": -0.00244140625,
+      "next16_answers": -30,
+      "rest_rate": 0.007231404958677686,
+      "rest_contribution": 0.0011393229166666667,
+      "rest_answers": 14
+    },
+    {
+      "overall": 0.0018717447916666667,
+      "before_rate": 0.0087890625,
+      "before_contribution": 0.002197265625,
+      "before_answers": 27,
+      "first16_rate": -0.01953125,
+      "first16_contribution": -0.0008138020833333334,
+      "first16_answers": -10,
+      "next16_rate": -0.0078125,
+      "next16_contribution": -0.0003255208333333333,
+      "next16_answers": -4,
+      "rest_rate": 0.0048828125,
+      "rest_contribution": 0.0008138020833333334,
+      "rest_answers": 10
+    },
+    {
+      "overall": -0.0013020833333333333,
+      "before_rate": 0.007957559681697613,
+      "before_contribution": 0.001953125,
+      "before_answers": 24,
+      "first16_rate": -0.029296875,
+      "first16_contribution": -0.001220703125,
+      "first16_answers": -15,
+      "next16_rate": -0.033203125,
+      "next16_contribution": -0.0013834635416666667,
+      "next16_answers": -17,
+      "rest_rate": -0.0038022813688212928,
+      "rest_contribution": -0.0006510416666666666,
+      "rest_answers": -8
+    },
+    {
+      "overall": -0.0018717447916666667,
+      "before_rate": 0.006152849740932643,
+      "before_contribution": 0.0015462239583333333,
+      "before_answers": 19,
+      "first16_rate": -0.029296875,
+      "first16_contribution": -0.001220703125,
+      "first16_answers": -15,
+      "next16_rate": -0.03515625,
+      "next16_contribution": -0.00146484375,
+      "next16_answers": -18,
+      "rest_rate": -0.0044291338582677165,
+      "rest_contribution": -0.000732421875,
+      "rest_answers": -9
+    },
+    {
+      "overall": 0.0008138020833333334,
+      "before_rate": 0.013192612137203167,
+      "before_contribution": 0.0032552083333333335,
+      "before_answers": 40,
+      "first16_rate": -0.0390625,
+      "first16_contribution": -0.0016276041666666667,
+      "first16_answers": -20,
+      "next16_rate": -0.01953125,
+      "next16_contribution": -0.0008138020833333334,
+      "next16_answers": -10,
+      "rest_rate": 0.0,
+      "rest_contribution": 0.0,
+      "rest_answers": 0
+    },
+    {
+      "overall": 0.0035807291666666665,
+      "before_rate": 0.009485094850948509,
+      "before_contribution": 0.0022786458333333335,
+      "before_answers": 28,
+      "first16_rate": -0.005859375,
+      "first16_contribution": -0.000244140625,
+      "first16_answers": -3,
+      "next16_rate": -0.013671875,
+      "next16_contribution": -0.0005696614583333334,
+      "next16_answers": -7,
+      "rest_rate": 0.011992619926199263,
+      "rest_contribution": 0.0021158854166666665,
+      "rest_answers": 26
+    },
+    {
+      "overall": 0.0008951822916666666,
+      "before_rate": 0.011568123393316195,
+      "before_contribution": 0.0029296875,
+      "before_answers": 36,
+      "first16_rate": -0.044921875,
+      "first16_contribution": -0.0018717447916666667,
+      "first16_answers": -23,
+      "next16_rate": -0.04296875,
+      "next16_contribution": -0.0017903645833333333,
+      "next16_answers": -22,
+      "rest_rate": 0.0099601593625498,
+      "rest_contribution": 0.0016276041666666667,
+      "rest_answers": 20
+    },
+    {
+      "overall": 0.001953125,
+      "before_rate": 0.006597222222222222,
+      "before_contribution": 0.0015462239583333333,
+      "before_answers": 19,
+      "first16_rate": -0.017578125,
+      "first16_contribution": -0.000732421875,
+      "first16_answers": -9,
+      "next16_rate": -0.01171875,
+      "next16_contribution": -0.00048828125,
+      "next16_answers": -6,
+      "rest_rate": 0.008928571428571428,
+      "rest_contribution": 0.0016276041666666667,
+      "rest_answers": 20
+    },
+    {
+      "overall": 0.00048828125,
+      "before_rate": 0.013002364066193853,
+      "before_contribution": 0.0035807291666666665,
+      "before_answers": 44,
+      "first16_rate": -0.04296875,
+      "first16_contribution": -0.0017903645833333333,
+      "first16_answers": -22,
+      "next16_rate": -0.03515625,
+      "next16_contribution": -0.00146484375,
+      "next16_answers": -18,
+      "rest_rate": 0.001152073732718894,
+      "rest_contribution": 0.00016276041666666666,
+      "rest_answers": 2
+    },
+    {
+      "overall": 0.0026041666666666665,
+      "before_rate": 0.014423076923076924,
+      "before_contribution": 0.003662109375,
+      "before_answers": 45,
+      "first16_rate": -0.0234375,
+      "first16_contribution": -0.0009765625,
+      "first16_answers": -12,
+      "next16_rate": -0.041015625,
+      "next16_contribution": -0.001708984375,
+      "next16_answers": -21,
+      "rest_rate": 0.01,
+      "rest_contribution": 0.0016276041666666667,
+      "rest_answers": 20
+    },
+    {
+      "overall": 0.0,
+      "before_rate": 0.006373937677053824,
+      "before_contribution": 0.00146484375,
+      "before_answers": 18,
+      "first16_rate": -0.015625,
+      "first16_contribution": -0.0006510416666666666,
+      "first16_answers": -8,
+      "next16_rate": -0.033203125,
+      "next16_contribution": -0.0013834635416666667,
+      "next16_answers": -17,
+      "rest_rate": 0.003048780487804878,
+      "rest_contribution": 0.0005696614583333334,
+      "rest_answers": 7
+    }
+  ]
+}
