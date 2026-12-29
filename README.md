@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-routing-04 · Польза и риск смены поиска](development/D-routing-04-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-04)
+
 **[D-routing-03 · Польза и цена смены поиска](development/D-routing-03-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-03)
 
 **[D-routing-02 · Выбор способа поиска знаний](development/D-routing-02-20261229/)** · [Первый этап](development/D-routing-01-20261229/) · [Все три направления](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-02)
