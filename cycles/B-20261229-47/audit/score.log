@@ -1,0 +1,49 @@
+panel         16  16F  pilot
+before         2    0      0
+stable         0    0      0
+abandon       13    4      7
+new            0    0      0
+reject        13    4      7
+positions      0    0      0
+individual     0    0      0
+feedback       9    2      6
+replacement    4    4      3
+beats_old     13    4      7
+beats_skip    13    4      7
+beats_random  11    4      7
+whole         13    4      7
+passed         0    0      0
+stable_late_old         0.573186
+change_pre_old          0.650794
+change_late_skip        0.772545
+change_late_old         0.000394
+change_late_working     0.226722
+change_late_donor       0.000338
+change_late_bought      0.885761
+change_late_value       0.004285
+change_late_replaced    0.003069
+change_late_realized    0.004014
+change_late_observed    0.004135
+change_post_value       0.004215
+pos2                    0.261719
+pos3                    0.191726
+streams                 2.384615
+absent_late_skip        1.000000
+absent_late_old         0.000000
+absent_late_working     0.000000
+absent_late_donor       0.000000
+absent_late_bought      1.000000
+absent_late_value       0.003591
+absent_late_replaced    0.003591
+absent_late_realized    0.003321
+absent_late_observed    0.003437
+always_old              0.001759
+always_skip             0.003591
+always_working          0.006658
+feedback                0.559880
+substitution            0.001216
+vs_old_post             0.002456
+vs_always_old           0.002526
+vs_always_skip          0.000694
+vs_random_new           0.000308
+vs_always_working      -0.002373
