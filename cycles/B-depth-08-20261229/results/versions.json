@@ -1,0 +1,50 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "policies": [
+    "weighted",
+    "teacher",
+    "direct",
+    "rule",
+    "force_first",
+    "force_second",
+    "O",
+    "blind",
+    "full",
+    "flat"
+  ],
+  "tariffs": [
+    0.005,
+    0.03,
+    0.08
+  ],
+  "width": {
+    "weighted": 4,
+    "teacher": 24,
+    "direct": 4,
+    "rule": 0,
+    "O": 0,
+    "full": 4,
+    "flat": 4
+  },
+  "panels": [
+    [
+      "base",
+      11,
+      2048
+    ],
+    [
+      "new",
+      12,
+      2048
+    ],
+    [
+      "held",
+      13,
+      4096
+    ]
+  ]
+}

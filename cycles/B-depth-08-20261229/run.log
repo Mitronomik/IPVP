@@ -1,0 +1,14 @@
+48001 complete
+48002 complete
+48003 complete
+48004 complete
+48005 complete
+48006 complete
+48007 complete
+48008 complete
+48009 complete
+48010 complete
+48011 complete
+48012 complete
+48013 complete
+{'primary': True, 'checks': {'preserved': True, 'gain': True, 'less_excess': True, 'accuracy_guard': True, 'base_guard': True}, 'additional': {'vs_flat': False, 'vs_direct': False, 'charged_vs_rule': False}, 'weighting': False}
