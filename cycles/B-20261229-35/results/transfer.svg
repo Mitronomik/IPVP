@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="656" viewBox="0 0 1040 656">
+<title>ИПВП 35. Открытия на скрытых сочетаниях</title>
+<rect width="1040" height="656" fill="#F6F8FB"/>
+<text x="38" y="42" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#536A80" font-weight="400" text-anchor="start">ИПВП   /   35       •       13 систем, 208 испытаний с тремя и четырьмя входами</text>
+<text x="38" y="93" font-family="DejaVu Sans,sans-serif" font-size="34" fill="#172F46" font-weight="700" text-anchor="start">Где сеть теряет открытия</text>
+<text x="38" y="145" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Прежние методы не справились</text>
+<rect x="440" y="128" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="128" width="470.0" height="18" rx="3" fill="#536A80"/>
+<text x="997" y="145" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#536A80" font-weight="700" text-anchor="end">208</text>
+<text x="38" y="186" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Сеть запустила поиск</text>
+<rect x="440" y="169" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="169" width="277.93" height="18" rx="3" fill="#00786B"/>
+<text x="997" y="186" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#00786B" font-weight="700" text-anchor="end">123</text>
+<text x="38" y="227" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Собрала полезную схему</text>
+<rect x="440" y="210" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="210" width="255.34" height="18" rx="3" fill="#00786B"/>
+<text x="997" y="227" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#00786B" font-weight="700" text-anchor="end">113</text>
+<text x="38" y="268" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Приняла её после проверки</text>
+<rect x="440" y="251" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="251" width="237.26" height="18" rx="3" fill="#00786B"/>
+<text x="997" y="268" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#00786B" font-weight="700" text-anchor="end">105</text>
+<rect x="38" y="302" width="960" height="2" rx="3" fill="#D5DEE8"/>
+<text x="38" y="349" font-family="DejaVu Sans,sans-serif" font-size="24" fill="#172F46" font-weight="700" text-anchor="start">Сколько открытий дали разные способы поиска</text>
+<text x="38" y="395" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Исходные схемы без обучения</text>
+<rect x="440" y="378" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="378" width="2.26" height="18" rx="3" fill="#536A80"/>
+<text x="997" y="395" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#536A80" font-weight="700" text-anchor="end">1</text>
+<text x="38" y="436" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Случайный поиск, 2 304 схемы</text>
+<rect x="440" y="419" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="419" width="137.84" height="18" rx="3" fill="#536A80"/>
+<text x="997" y="436" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#536A80" font-weight="700" text-anchor="end">61</text>
+<text x="38" y="477" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Обучение с решением о запуске</text>
+<rect x="440" y="460" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="460" width="237.26" height="18" rx="3" fill="#00786B"/>
+<text x="997" y="477" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#00786B" font-weight="700" text-anchor="end">105</text>
+<text x="38" y="518" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Словарь из 63 произведений*</text>
+<rect x="440" y="501" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="501" width="257.6" height="18" rx="3" fill="#A94A15"/>
+<text x="997" y="518" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#A94A15" font-weight="700" text-anchor="end">114</text>
+<text x="38" y="559" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#172F46" font-weight="400" text-anchor="start">Обучение с обязательным запуском</text>
+<rect x="440" y="542" width="470" height="18" rx="3" fill="#DFE6EF"/>
+<rect x="440" y="542" width="408.99" height="18" rx="3" fill="#536A80"/>
+<text x="997" y="559" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#536A80" font-weight="700" text-anchor="end">181</text>
+<text x="38" y="613" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#A94A15" font-weight="400" text-anchor="start">* Дополнительный контроль после основного опыта. Словарь задан исследователем.</text>
+</svg>
