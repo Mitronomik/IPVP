@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-08 · Цена ошибки при остановке](cycles/B-depth-08-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-08)
+
 **[B-depth-07 · Остановка при незнакомом числе наблюдений](cycles/B-depth-07-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-07)
 
 **[B-depth-06 · Дистилляция контроллера расходов](cycles/B-depth-06-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-06)
