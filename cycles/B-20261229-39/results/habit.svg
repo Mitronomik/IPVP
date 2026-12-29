@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="814" viewBox="0 0 1060 814">
+<title>ИПВП 39А. Перенос наблюдения после изменения времени события</title>
+<rect width="1060" height="814" fill="#F8FAFC"/>
+<text x="38" y="40" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#516780" font-weight="400" text-anchor="start">ИПВП   /   39А       •       13 систем, 6 656 историй сдвига</text>
+<text x="38" y="88" font-family="DejaVu Sans,sans-serif" font-size="33" fill="#16324A" font-weight="700" text-anchor="start">Сколько времени занимает смена привычки</text>
+<text x="38" y="124" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#16324A" font-weight="400" text-anchor="start">Событие сместилось между блоками 20 и 21. В каждом блоке сеть выбирала одну проверку.</text>
+<rect x="92.0" y="171" width="346.4" height="235" fill="#E7EFF7"/>
+<rect x="92.0" y="406" width="909.3" height="1" fill="#C6D4E1"/>
+<text x="76" y="412" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">0%</text>
+<rect x="92.0" y="347.25" width="909.3" height="1" fill="#C6D4E1"/>
+<text x="76" y="353.25" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">25%</text>
+<rect x="92.0" y="288.5" width="909.3" height="1" fill="#C6D4E1"/>
+<text x="76" y="294.5" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">50%</text>
+<rect x="92.0" y="229.75" width="909.3" height="1" fill="#C6D4E1"/>
+<text x="76" y="235.75" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">75%</text>
+<rect x="92.0" y="171" width="909.3" height="1" fill="#C6D4E1"/>
+<text x="76" y="177" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">100%</text>
+<text x="92.0" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">21</text>
+<text x="178.6" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">23</text>
+<text x="265.2" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">25</text>
+<text x="351.8" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">27</text>
+<text x="438.4" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">29</text>
+<text x="525.0" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">31</text>
+<text x="611.6" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">33</text>
+<text x="698.2" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">35</text>
+<text x="784.8" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">37</text>
+<text x="871.4" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">39</text>
+<text x="1001.3" y="434" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="middle">42</text>
+<text x="265.2" y="271" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#516780" font-weight="700" text-anchor="middle">Первые восемь проверок</text>
+<rect x="438.4" y="164" width="2" height="242" fill="#516780"/>
+<circle cx="438.4" cy="189.36" r="5" fill="#AE511F"/>
+<circle cx="1001.3" cy="404.69" r="5" fill="#AE511F"/>
+<polyline points="92.0,181.49 135.3,182.12 178.6,182.62 221.9,183.6 265.2,183.64 308.5,185.76 351.8,186.15 395.1,187.88 438.4,189.36 481.7,192.89 525.0,202.49 568.3,230.35 611.6,288.32 654.9,360.63 698.2,392.87 741.5,401.69 784.8,404.2 828.1,404.41 871.4,404.66 914.7,404.69 958.0,404.66 1001.3,404.69" fill="none" stroke="#AE511F" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="438.4" cy="396.43" r="5" fill="#00796B"/>
+<circle cx="1001.3" cy="220.25" r="5" fill="#00796B"/>
+<polyline points="92.0,405.01 135.3,404.2 178.6,403.18 221.9,402.29 265.2,401.13 308.5,400.53 351.8,399.19 395.1,397.77 438.4,396.43 481.7,394.17 525.0,391.67 568.3,386.48 611.6,377.19 654.9,359.01 698.2,340.51 741.5,322.43 784.8,304.85 828.1,284.55 871.4,266.33 914.7,248.71 958.0,232.57 1001.3,220.25" fill="none" stroke="#00796B" stroke-width="4" stroke-linejoin="round"/>
+<rect x="94" y="466" width="32" height="5" fill="#AE511F"/>
+<text x="138" y="475" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#AE511F" font-weight="700" text-anchor="start">Проверка в прежнее время</text>
+<rect x="489" y="466" width="32" height="5" fill="#00796B"/>
+<text x="533" y="475" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#00796B" font-weight="700" text-anchor="start">Попадание в событие</text>
+<text x="1009" y="475" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="end">Блок</text>
+<rect x="38" y="500" width="980" height="2" fill="#D6E1EC"/>
+<text x="38" y="542" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#16324A" font-weight="700" text-anchor="start">Какая доля решений сохранила прежнее время в блоке 29</text>
+<text x="38" y="578" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#516780" font-weight="400" text-anchor="start">Меняем только доступ к прошлым ответам. Восемь последних наблюдений остаются теми же.</text>
+<text x="38" y="623" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#16324A" font-weight="400" text-anchor="start">Вся история из 20 наблюдений</text>
+<rect x="373" y="604" width="526" height="24" fill="#E2EAF2"/>
+<rect x="373" y="604" width="484.906" height="24" fill="#AE511F"/>
+<text x="1019" y="623" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#AE511F" font-weight="700" text-anchor="end">92,19%</text>
+<text x="38" y="669" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#16324A" font-weight="400" text-anchor="start">Скрыты прежние успехи</text>
+<rect x="373" y="650" width="526" height="24" fill="#E2EAF2"/>
+<rect x="373" y="650" width="1.66" height="24" fill="#00796B"/>
+<text x="1019" y="669" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#00796B" font-weight="700" text-anchor="end">0,32%</text>
+<text x="38" y="715" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#16324A" font-weight="400" text-anchor="start">Скрыты прежние неудачи</text>
+<rect x="373" y="696" width="526" height="24" fill="#E2EAF2"/>
+<rect x="373" y="696" width="490.596" height="24" fill="#AE511F"/>
+<text x="1019" y="715" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#AE511F" font-weight="700" text-anchor="end">93,27%</text>
+<text x="38" y="774" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#516780" font-weight="400" text-anchor="start">Внизу показан дополнительный расчёт одного решения. Самостоятельное забывание здесь не проверялось.</text>
+</svg>
