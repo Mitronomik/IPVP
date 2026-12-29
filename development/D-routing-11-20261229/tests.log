@@ -1,0 +1,18 @@
+test_adjusted_percentiles (test_route11.Replication.test_adjusted_percentiles) ... ok
+test_adjusted_strict_cutoff (test_route11.Replication.test_adjusted_strict_cutoff) ... ok
+test_bootstrap_seed (test_route11.Replication.test_bootstrap_seed) ... ok
+test_conditional_denominator (test_route11.Replication.test_conditional_denominator) ... ok
+test_direction (test_route11.Replication.test_direction) ... ok
+test_duplicate_lists (test_route11.Replication.test_duplicate_lists) ... ok
+test_fresh_pairs (test_route11.Replication.test_fresh_pairs) ... ok
+test_match_exact (test_route11.Replication.test_match_exact) ... ok
+test_orientation_and_missing_direction (test_route11.Replication.test_orientation_and_missing_direction) ... ok
+test_previous_policy_and_isolated_action (test_route11.Replication.test_previous_policy_and_isolated_action) ... ok
+test_stratified (test_route11.Replication.test_stratified) ... ok
+test_strict_cutoff (test_route11.Replication.test_strict_cutoff) ... ok
+test_threshold (test_route11.Replication.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.099s
+
+OK
