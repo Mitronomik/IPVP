@@ -91,7 +91,7 @@ def historical(m, known):
     a, b = out["all"]["global"], out["all"]["frozen"]
     out["criteria"] = dict(
         hits=out["known"]["learned"]["hits"] - out["known"]["global"]["hits"]
-        >= 0.15 * known.sum(),
+        >= 0.15 * int(known.sum()),
         gain=a["relative"] >= 0.1 and a["gain"][1] > 0,
         stable=b["relative"] >= -0.05,
     )
