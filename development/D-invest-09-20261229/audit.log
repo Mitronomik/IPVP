@@ -1,0 +1,4 @@
+A: all 72 onsets including 9 previous masks and all first hits OK
+B: 109 282 route sets verified; criteria True False False False
+B: 127 282 route sets verified; criteria True False False True
+B: 149 282 route sets verified; criteria True False False False
