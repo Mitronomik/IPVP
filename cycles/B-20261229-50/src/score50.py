@@ -1,11 +1,13 @@
 """Frozen decisions and exact transfer under the known simulator, outside fitting."""
+import sys
 import numpy as np
 import pandas as pd
 from scipy.stats import t as student
 from run50 import ROOT,ARMS,COHORT,ag,adapt,read,parent
 from reference49 import true_gain,integrate
 
-OUT = ROOT/'results'
+DEST = ROOT/'A' if sys.argv[1:]==['A'] else ROOT
+OUT = DEST/'results'
 CODES = np.linspace(0,1,101)
 SIZES = [1,2,3,4,6,8,12,16,24,32,64,100]
 
@@ -76,7 +78,7 @@ def evaluate(nets,train_g,g,arm,transform):
 def analyze(row,tables):
     seed = int(row['seed'])
     ident = dict(panel=panel(row),seed=seed)
-    h,d = read(ROOT/f'artifacts/repair_{seed}.zip')
+    h,d = read(DEST/f'artifacts/repair_{seed}.zip')
     nets,train_g,sha = parent(seed)
     assert h['base']==sha and np.array_equal(train_g,d['gain'])
     g = true_gain(seed)

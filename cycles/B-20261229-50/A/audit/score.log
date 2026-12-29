@@ -1,0 +1,19 @@
+                  locate  compress  correct  preserve  transfer  signal  passed
+panel   arm                                                                    
+main16  delayed       13         3       13        13        13    13.0       3
+        selected      13         0        1        13        13     NaN       0
+main16F delayed        4         1        4         4         4     4.0       1
+        selected       4         0        0         4         4     NaN       0
+pilot   delayed        7         2        7         7         7     7.0       2
+        selected       7         0        1         7         7     NaN       0
+panel    arm       choice
+main16   delayed    0.0      13
+         selected   0.0      13
+         signal    -1.0      13
+main16F  delayed    0.0       4
+         selected   0.0       4
+         signal    -1.0       4
+pilot    delayed    0.0       7
+         selected   0.0       7
+         signal    -1.0       7
+dtype: int64

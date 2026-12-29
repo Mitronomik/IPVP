@@ -7,7 +7,7 @@ import pandas as pd
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 from run50 import ROOT,B49,ARMS,COHORT,ag,adapt,read,parent,generate,observed,digest
-from score50 import OUT,model,true_gain
+from score50 import DEST,OUT,model,true_gain
 
 
 def check_gradient(rate):
@@ -62,17 +62,23 @@ def enumerate_cash(nets,g,gt,trans,code):
 def main():
     empty = pd.read_csv(OUT/'empty.csv.gz')
     old = pd.read_csv(B49/'results/encoding.csv').query("agent=='full'")
-    fit = (ROOT/'audit/fit.log').read_text()
-    assert fit.replace(' fit ',' replay ')==(ROOT/'audit/replay.log').read_text()
+    fit = (DEST/'audit/fit.log').read_text()
+    assert fit.replace(' fit ',' replay ')==(DEST/'audit/replay.log').read_text()
     assert len(empty)==24*6*101 and len(fit.splitlines())==24
     assert not empty.duplicated(['arm','seed','code']).any()
     for i,(row,line) in enumerate(zip(COHORT,fit.splitlines(),strict=True)):
         seed = int(row['seed'])
-        file = ROOT/f'artifacts/repair_{seed}.zip'
+        file = DEST/f'artifacts/repair_{seed}.zip'
         nets,g,sha = parent(seed)
         if not i:
             check_gradient(nets[0])
         h,d = read(file)
+        if DEST!=ROOT:
+            base,original = read(ROOT/f'artifacts/repair_{seed}.zip')
+            assert h['lr']==.04 and {k:v for k,v in h.items() if k!='lr'}==base
+            for key in original:
+                if key.endswith(('_seen','_raw','_rows')) or key=='gain':
+                    np.testing.assert_array_equal(original[key],d[key])
         assert h['row']==row and h['base']==sha and len(d)==52
         assert line.split()[0]==row['seed'] and line.split()[-1]==hashlib.sha256(file.read_bytes()).hexdigest()
         assert all(np.isfinite(v).all() for v in d.values())
