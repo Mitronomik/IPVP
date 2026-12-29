@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Одиннадцатый этап · D-routing-11, D-temporal-11 и B-depth-11](parallel/20261229/round-11/)** · [План трёх опытов](parallel/20261229/round-11/DESIGN.md)
+
 **[Десятый этап · D-routing-10, D-temporal-10 и B-depth-10](parallel/20261229/round-10/)** · [План трёх опытов](parallel/20261229/round-10/DESIGN.md)
 
 **[Девятый этап · D-routing-09, D-temporal-09 и B-depth-09](parallel/20261229/round-09/)** · [План трёх опытов](parallel/20261229/round-09/DESIGN.md)
