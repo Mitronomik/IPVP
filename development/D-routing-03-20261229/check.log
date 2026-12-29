@@ -1,0 +1,11 @@
+324 unique unordered libraries
+independently checked 10368 isolated V calls x 61 graphs, forecast loss, three tariffs
+seen program pairs 26 of 3456
+post hoc net V R cheap blind shuffled on remaining pairs [0.00721789 0.00732952 0.00777113 0.00731769 0.00789429]
+post hoc nonzero predictions at 1e-10 1990 of 6912
+pair candidate true nonzero differences 223
+forecast MSE and zero MSE on differences alone 0.006740838380137358 0.007438177578759922
+price response: changed V at first to middle, first to high 103 324
+middle price relative to cheapest: changed route, improved, worsened 931 44 23
+middle price relative to R: MSE gain, price saving, net 0.0001769452203195649 -6.713364670138889e-05 0.00010981157361817601
+both CSV tables verified

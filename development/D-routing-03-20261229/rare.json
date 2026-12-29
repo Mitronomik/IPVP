@@ -1,0 +1,284 @@
+{
+  "could_improve_R": {
+    "count": 59,
+    "distinct_trajectories": 27,
+    "hindsight_mse": 0.03535833982654928,
+    "available_gain_sum": 3.3313746391248786,
+    "zero_forecast_error": 0.006160232109527732,
+    "estimated_forecast_error": 0.006257435210468334,
+    "policies": {
+      "V": {
+        "routes": [
+          22,
+          19,
+          18
+        ],
+        "improved": 33,
+        "hurt": 1,
+        "mse": 0.060788300446966294,
+        "loss_with_price": 0.06280150912493242,
+        "raw_gain_sum": 1.8310069625202743
+      },
+      "R": {
+        "routes": [
+          59,
+          0,
+          0
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.09182231676086926,
+        "loss_with_price": 0.09376875748968282,
+        "raw_gain_sum": 0.0
+      },
+      "J": {
+        "routes": [
+          0,
+          59,
+          0
+        ],
+        "improved": 55,
+        "hurt": 3,
+        "mse": 0.04131476449708151,
+        "loss_with_price": 0.043440846446234055,
+        "raw_gain_sum": 2.9799455835634765
+      },
+      "S": {
+        "routes": [
+          0,
+          0,
+          59
+        ],
+        "improved": 29,
+        "hurt": 1,
+        "mse": 0.0628933383064318,
+        "loss_with_price": 0.064955419882703,
+        "raw_gain_sum": 1.7068097288118098
+      },
+      "cheap": {
+        "routes": [
+          42,
+          14,
+          3
+        ],
+        "improved": 16,
+        "hurt": 1,
+        "mse": 0.08485512837479947,
+        "loss_with_price": 0.0867339959341215,
+        "raw_gain_sum": 0.41106411477811794
+      },
+      "blind": {
+        "routes": [
+          23,
+          19,
+          17
+        ],
+        "improved": 32,
+        "hurt": 1,
+        "mse": 0.06290680209047034,
+        "loss_with_price": 0.06496612987013137,
+        "raw_gain_sum": 1.7060153655535357
+      },
+      "shuffled": {
+        "routes": [
+          27,
+          21,
+          11
+        ],
+        "improved": 30,
+        "hurt": 0,
+        "mse": 0.06343545470339389,
+        "loss_with_price": 0.0654207264152583,
+        "raw_gain_sum": 1.6748248613910466
+      }
+    }
+  },
+  "could_only_tie_or_hurt_R": {
+    "count": 116,
+    "distinct_trajectories": 34,
+    "hindsight_mse": 0.014435729662411082,
+    "available_gain_sum": 0.0,
+    "zero_forecast_error": 0.004016406082496509,
+    "estimated_forecast_error": 0.0032999394576184154,
+    "policies": {
+      "V": {
+        "routes": [
+          54,
+          16,
+          46
+        ],
+        "improved": 0,
+        "hurt": 25,
+        "mse": 0.024948525189099513,
+        "loss_with_price": 0.027073738637375375,
+        "raw_gain_sum": -1.2194842810958582
+      },
+      "R": {
+        "routes": [
+          116,
+          0,
+          0
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.014435729662411082,
+        "loss_with_price": 0.01648911744689384,
+        "raw_gain_sum": 0.0
+      },
+      "J": {
+        "routes": [
+          0,
+          116,
+          0
+        ],
+        "improved": 0,
+        "hurt": 113,
+        "mse": 0.07794794984039925,
+        "loss_with_price": 0.08017930251281306,
+        "raw_gain_sum": -7.367417540646629
+      },
+      "S": {
+        "routes": [
+          0,
+          0,
+          116
+        ],
+        "improved": 0,
+        "hurt": 22,
+        "mse": 0.020969388156400263,
+        "loss_with_price": 0.023132828897779574,
+        "raw_gain_sum": -0.7579043853027454
+      },
+      "cheap": {
+        "routes": [
+          81,
+          29,
+          6
+        ],
+        "improved": 0,
+        "hurt": 29,
+        "mse": 0.03110008207712801,
+        "loss_with_price": 0.03306837540471422,
+        "raw_gain_sum": -1.9330648801071635
+      },
+      "blind": {
+        "routes": [
+          47,
+          17,
+          52
+        ],
+        "improved": 0,
+        "hurt": 28,
+        "mse": 0.026414265600669454,
+        "loss_with_price": 0.02858479521273842,
+        "raw_gain_sum": -1.389510168837971
+      },
+      "shuffled": {
+        "routes": [
+          40,
+          50,
+          26
+        ],
+        "improved": 0,
+        "hurt": 55,
+        "mse": 0.04386454227898438,
+        "loss_with_price": 0.046026177460018865,
+        "raw_gain_sum": -3.4137422635225034
+      }
+    }
+  },
+  "indistinguishable": {
+    "count": 3281,
+    "distinct_trajectories": 36,
+    "hindsight_mse": 0.0033963348373382074,
+    "available_gain_sum": 8.315830662963819e-17,
+    "zero_forecast_error": 1.8850364986692853e-36,
+    "estimated_forecast_error": 2.4567746124132493e-06,
+    "policies": {
+      "V": {
+        "routes": [
+          2464,
+          797,
+          20
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.005499173855015745,
+        "raw_gain_sum": 0.0
+      },
+      "R": {
+        "routes": [
+          3281,
+          0,
+          0
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.00543219951883775,
+        "raw_gain_sum": 0.0
+      },
+      "J": {
+        "routes": [
+          0,
+          3281,
+          0
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.0055194524935405845,
+        "raw_gain_sum": 5.5402731014009277e-17
+      },
+      "S": {
+        "routes": [
+          0,
+          0,
+          3281
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.0054704579665671,
+        "raw_gain_sum": 5.5402731014009277e-17
+      },
+      "cheap": {
+        "routes": [
+          2972,
+          309,
+          0
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.0054342620613552755,
+        "raw_gain_sum": 0.0
+      },
+      "blind": {
+        "routes": [
+          2435,
+          825,
+          21
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.005511153968700598,
+        "raw_gain_sum": 0.0
+      },
+      "shuffled": {
+        "routes": [
+          2560,
+          712,
+          9
+        ],
+        "improved": 0,
+        "hurt": 0,
+        "mse": 0.0033963348373382074,
+        "loss_with_price": 0.005488968244531137,
+        "raw_gain_sum": 0.0
+      }
+    }
+  }
+}
