@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 538" role="img">
+  <title>Пропуски v0.10 и проверка новых сочетаний в 20C</title>
+  <rect x="0" y="0" width="920" height="538" fill="#f7fafb" rx="4" />
+  <text x="26" y="41" fill="#18314b" style="font:700 26px Arial,sans-serif">Когда поиск находит нужную программу</text>
+  <text x="26" y="85" fill="#18314b" style="font:700 20px Arial,sans-serif">20B   Сколько из 101 прежнего пропуска удалось исправить</text>
+  <text x="27" y="129" fill="#18314b" style="font:400 17px Arial,sans-serif">Глобальный рейтинг</text>
+  <rect x="320" y="115" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <text x="790" y="129" fill="#18314b" style="font:700 17px Arial,sans-serif">0 / 101</text>
+  <text x="27" y="165" fill="#18314b" style="font:400 17px Arial,sans-serif">Обученный рейтинг</text>
+  <rect x="320" y="151" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="151" width="365.6930693069307" height="15" fill="#04756c" rx="4" />
+  <text x="790" y="165" fill="#18314b" style="font:700 17px Arial,sans-serif">83 / 101</text>
+  <text x="27" y="201" fill="#18314b" style="font:400 17px Arial,sans-serif">Обычная корреляция</text>
+  <rect x="320" y="187" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="187" width="440.5940594059406" height="15" fill="#597593" rx="4" />
+  <text x="790" y="201" fill="#18314b" style="font:700 17px Arial,sans-serif">100 / 101</text>
+  <text x="26" y="243" fill="#18314b" style="font:700 20px Arial,sans-serif">20C   Строго подтверждённые комбинации на новых парах</text>
+  <text x="27" y="287" fill="#18314b" style="font:400 17px Arial,sans-serif">Обычная корреляция</text>
+  <rect x="320" y="273" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="273" width="229.91666666666666" height="15" fill="#597593" rx="4" />
+  <text x="790" y="287" fill="#18314b" style="font:700 17px Arial,sans-serif">372 / 720</text>
+  <text x="27" y="323" fill="#18314b" style="font:400 17px Arial,sans-serif">Перемешанное обучение</text>
+  <rect x="320" y="309" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="309" width="322.625" height="15" fill="#597593" rx="4" />
+  <text x="790" y="323" fill="#18314b" style="font:700 17px Arial,sans-serif">522 / 720</text>
+  <text x="27" y="359" fill="#18314b" style="font:400 17px Arial,sans-serif">Обучение по вкладу</text>
+  <rect x="320" y="345" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="345" width="367.125" height="15" fill="#04756c" rx="4" />
+  <text x="790" y="359" fill="#18314b" style="font:700 17px Arial,sans-serif">594 / 720</text>
+  <text x="27" y="395" fill="#18314b" style="font:400 17px Arial,sans-serif">Поиск по остатку</text>
+  <rect x="320" y="381" width="445" height="15" fill="#e0e8ef" rx="4" />
+  <rect x="320" y="381" width="373.9236111111111" height="15" fill="#597593" rx="4" />
+  <text x="790" y="395" fill="#18314b" style="font:700 17px Arial,sans-serif">605 / 720</text>
+  <text x="26" y="446" fill="#18314b" style="font:400 16px Arial,sans-serif">В 20B проверялось попадание точной записи в тройку при известном начале окна.</text>
+  <text x="26" y="475" fill="#18314b" style="font:400 16px Arial,sans-serif">В 20C требовались обе записи с верными входами и снижение ошибки минимум на 0,02</text>
+  <text x="26" y="501" fill="#18314b" style="font:400 16px Arial,sans-serif">относительно лучшего одиночного графа тройки. Итоги объединяют три серии.</text>
+</svg>
