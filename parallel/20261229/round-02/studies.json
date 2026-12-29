@@ -1,0 +1,61 @@
+[
+  {
+    "id": "D-routing-02",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-02-20261229",
+    "base": "d6b17331961f401a65609f0cf325dad31d7f6d2d",
+    "protocol": "decbdd6feb915c774fd6567e9900c7dc2a525afe",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "05a643b5d463a28f1d7cbfbabb46911cefcfc0d8",
+    "code_files": [
+      "acquire.py",
+      "run_acquire.py",
+      "score_acquire.py",
+      "test_acquire.py",
+      "sources.sha256"
+    ],
+    "results": "090c4f838c6211379a63d99f4c566fc35f60450c",
+    "report": "af3891eb31d8ceb137c2dfd06eaacada9a973ea8",
+    "manifest_sha256": "b386621f3b973bcf869d31fcb12adfd9de900ebb122d42e492c7d0791b0c9a96",
+    "files": 26
+  },
+  {
+    "id": "D-temporal-02",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-02-20261229",
+    "base": "4f4d551dd2ce8636f0c0b8a3448127d58fe2efed",
+    "protocol": "c10b8f8fb52bfb732fd86c7e8e876858a3177cd4",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "c918380aa0a558038be06928e381ec43f94d9a9f",
+    "code_files": [
+      "time2.py",
+      "test_time2.py"
+    ],
+    "results": "d64119c25e261a4fd7e51ae5cf16b542c58813c4",
+    "report": "62757d102cddd5bfab21af2ebc2f77fe90d86186",
+    "manifest_sha256": "ea265e3bdb7f5ee3bc65f11f0d933ed45d34dd8b02fefc846d2efc992a79726a",
+    "files": 30
+  },
+  {
+    "id": "B-depth-02",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-02-20261229",
+    "base": "df28f2bbade0eab650051ccf3b97afb0560d317d",
+    "protocol": "14cf62cd4fabb6a14219b3a933979a40c6b82c3b",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "757671155da7b75d3ee573a9ee754a0c86fa1d41",
+    "code_files": [
+      "depth2.py"
+    ],
+    "results": "abff12769e01961ff685c7803a3dbde37a6542b1",
+    "report": "aa480f33577ab55edc3d753fb6bacbe987ab0891",
+    "manifest_sha256": "2332fb73db7c8d09ea0e033898aa6eb86e47bebeb10e264fdb10540898a6965f",
+    "files": 28
+  }
+]
