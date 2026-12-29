@@ -1,0 +1,14 @@
+test_address_precedes_current_data (test_time7.Cases.test_address_precedes_current_data) ... ok
+test_advice_from_hidden_address_never_read (test_time7.Cases.test_advice_from_hidden_address_never_read) ... ok
+test_empty_memory_ties (test_time7.Cases.test_empty_memory_ties) ... ok
+test_equal_counts_and_no_wrong_match (test_time7.Cases.test_equal_counts_and_no_wrong_match) ... ok
+test_no_cross_trajectory_memory (test_time7.Cases.test_no_cross_trajectory_memory) ... ok
+test_no_current_confidence (test_time7.Cases.test_no_current_confidence) ... ok
+test_rule_uses_successful_repairs (test_time7.Cases.test_rule_uses_successful_repairs) ... ok
+test_target_uses_only_fixed_threshold (test_time7.Cases.test_target_uses_only_fixed_threshold) ... ok
+test_threshold_and_price (test_time7.Cases.test_threshold_and_price) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.303s
+
+OK
