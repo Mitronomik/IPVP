@@ -1,0 +1,1336 @@
+{
+  "scope": "Exploratory sensitivity on the reused G panel, not an independent replication",
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.1.3",
+    "torch": "2.6.0",
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "input_sha256": {
+    "GRU-20.zip": "f17e31fef45ff1a19a76a8fc3d5781fdc03ee2b51f5e46fe512b2ae4e46be34e",
+    "paper/IPVP_GRU_package.zip": "b48919b07907dfd459c0552578324148d1967aef49a03ce97515fb2b29627651",
+    "weights.csv": "88705e7ed594d4c772c8240293a7d11efd8eb8fb5b8471555b01b816e97cdfa8"
+  },
+  "verified_weight_tensors": 140,
+  "baseline_max_abs_delta_p": 1.6653345369377348e-16,
+  "baseline_tolerance": 1e-07,
+  "baseline_forecasts": 20480,
+  "margin_G": 0.0001,
+  "summary": [
+    {
+      "method": "fp32",
+      "bits": 32,
+      "scale": "none",
+      "median_J": 0.0048498875715297955,
+      "median_delta_J_vs_fp32": 0.0,
+      "max_delta_J_vs_fp32": 0.0,
+      "worse_than_fp32": 0,
+      "paired_wins": 10,
+      "min_advantage": 0.00034236957968473807,
+      "max_advantage": 0.0054089338963452666
+    },
+    {
+      "method": "w8_row",
+      "bits": 8,
+      "scale": "row",
+      "median_J": 0.004843060062426614,
+      "median_delta_J_vs_fp32": 6.67704887422722e-06,
+      "max_delta_J_vs_fp32": 0.0002769079873880887,
+      "worse_than_fp32": 12,
+      "paired_wins": 10,
+      "min_advantage": 0.0003351277545435563,
+      "max_advantage": 0.005202945285015407
+    },
+    {
+      "method": "w4_row",
+      "bits": 4,
+      "scale": "row",
+      "median_J": 0.005140019618501733,
+      "median_delta_J_vs_fp32": 0.0007164941509111801,
+      "max_delta_J_vs_fp32": 0.0826926429416683,
+      "worse_than_fp32": 19,
+      "paired_wins": 9,
+      "min_advantage": -0.00022487750776255169,
+      "max_advantage": 0.08423128799796584
+    },
+    {
+      "method": "w8_tensor",
+      "bits": 8,
+      "scale": "tensor",
+      "median_J": 0.004829660379950286,
+      "median_delta_J_vs_fp32": 2.9568004258326112e-05,
+      "max_delta_J_vs_fp32": 0.0007258507704825026,
+      "worse_than_fp32": 12,
+      "paired_wins": 10,
+      "min_advantage": 0.0003531835180283138,
+      "max_advantage": 0.005521013972430834
+    },
+    {
+      "method": "w4_tensor",
+      "bits": 4,
+      "scale": "tensor",
+      "median_J": 0.008388983095363442,
+      "median_delta_J_vs_fp32": 0.0034020829396940963,
+      "max_delta_J_vs_fp32": 0.10655679967978865,
+      "worse_than_fp32": 17,
+      "paired_wins": 7,
+      "min_advantage": -0.006663451017485916,
+      "max_advantage": 0.08748896762724256
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "method": "fp32",
+      "seed": 11,
+      "N": 0,
+      "J_0n": 0.008640171286179079,
+      "J_1n": 0.004384187445317666,
+      "advantage": 0.004255983840861413,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 23,
+      "N": 0,
+      "J_0n": 0.007776318402552065,
+      "J_1n": 0.002367384506206799,
+      "advantage": 0.0054089338963452666,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 37,
+      "N": 0,
+      "J_0n": 0.007019908079002679,
+      "J_1n": 0.004118164034138672,
+      "advantage": 0.002901744044864007,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 41,
+      "N": 0,
+      "J_0n": 0.008005862975911023,
+      "J_1n": 0.004531388535874167,
+      "advantage": 0.003474474440036856,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 53,
+      "N": 0,
+      "J_0n": 0.009774422911582219,
+      "J_1n": 0.004749495894562764,
+      "advantage": 0.005024927017019455,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 11,
+      "N": 1,
+      "J_0n": 0.00524903030510191,
+      "J_1n": 0.004128198412738843,
+      "advantage": 0.0011208318923630672,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 23,
+      "N": 1,
+      "J_0n": 0.0049502792484968266,
+      "J_1n": 0.0005054356432080708,
+      "advantage": 0.004444843605288755,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 37,
+      "N": 1,
+      "J_0n": 0.0052590611572958254,
+      "J_1n": 0.0029003435787116052,
+      "advantage": 0.0023587175785842202,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 41,
+      "N": 1,
+      "J_0n": 0.005057108733727604,
+      "J_1n": 0.004714739154042866,
+      "advantage": 0.00034236957968473807,
+      "above_G_margin": true
+    },
+    {
+      "method": "fp32",
+      "seed": 53,
+      "N": 1,
+      "J_0n": 0.005026436831523496,
+      "J_1n": 0.001228680887442437,
+      "advantage": 0.0037977559440810593,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 11,
+      "N": 0,
+      "J_0n": 0.00857202798402272,
+      "J_1n": 0.0043776110921507775,
+      "advantage": 0.004194416891871943,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 23,
+      "N": 0,
+      "J_0n": 0.007664617503367971,
+      "J_1n": 0.002461672218352564,
+      "advantage": 0.005202945285015407,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 37,
+      "N": 0,
+      "J_0n": 0.007296816066390767,
+      "J_1n": 0.004152790006798022,
+      "advantage": 0.003144026059592745,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 41,
+      "N": 0,
+      "J_0n": 0.008123883171754411,
+      "J_1n": 0.004551315574565111,
+      "advantage": 0.0035725675971893,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 53,
+      "N": 0,
+      "J_0n": 0.009783132079226584,
+      "J_1n": 0.004739667569018408,
+      "advantage": 0.005043464510208175,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 11,
+      "N": 1,
+      "J_0n": 0.005254215598940832,
+      "J_1n": 0.004124226384260947,
+      "advantage": 0.0011299892146798855,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 23,
+      "N": 1,
+      "J_0n": 0.00494645255583482,
+      "J_1n": 0.0004974697777520006,
+      "advantage": 0.004448982778082819,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 37,
+      "N": 1,
+      "J_0n": 0.005280189856440081,
+      "J_1n": 0.0028779174368096195,
+      "advantage": 0.002402272419630462,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 41,
+      "N": 1,
+      "J_0n": 0.005058291169918886,
+      "J_1n": 0.0047231634153753295,
+      "advantage": 0.0003351277545435563,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_row",
+      "seed": 53,
+      "N": 1,
+      "J_0n": 0.005034605635433028,
+      "J_1n": 0.0012469293790082717,
+      "advantage": 0.0037876762564247567,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 11,
+      "N": 0,
+      "J_0n": 0.01494688474230166,
+      "J_1n": 0.004822289926066986,
+      "advantage": 0.010124594816234674,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 23,
+      "N": 0,
+      "J_0n": 0.09046896134422036,
+      "J_1n": 0.006237673346254525,
+      "advantage": 0.08423128799796584,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 37,
+      "N": 0,
+      "J_0n": 0.05760292041151691,
+      "J_1n": 0.004482365533545556,
+      "advantage": 0.053120554877971356,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 41,
+      "N": 0,
+      "J_0n": 0.05665430116642763,
+      "J_1n": 0.004644901633932855,
+      "advantage": 0.052009399532494775,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 53,
+      "N": 0,
+      "J_0n": 0.020006868995714563,
+      "J_1n": 0.0048156286409156476,
+      "advantage": 0.015191240354798916,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 11,
+      "N": 1,
+      "J_0n": 0.005343528584337559,
+      "J_1n": 0.004883713993342099,
+      "advantage": 0.00045981459099546027,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 23,
+      "N": 1,
+      "J_0n": 0.005111065570260048,
+      "J_1n": 0.0009843434691358289,
+      "advantage": 0.0041267221011242194,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 37,
+      "N": 1,
+      "J_0n": 0.005000269839545908,
+      "J_1n": 0.003654219860070861,
+      "advantage": 0.0013460499794750473,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_row",
+      "seed": 41,
+      "N": 1,
+      "J_0n": 0.005168973666743419,
+      "J_1n": 0.00539385117450597,
+      "advantage": -0.00022487750776255169,
+      "above_G_margin": false
+    },
+    {
+      "method": "w4_row",
+      "seed": 53,
+      "N": 1,
+      "J_0n": 0.009848774871727233,
+      "J_1n": 0.0029369471009006018,
+      "advantage": 0.006911827770826631,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 11,
+      "N": 0,
+      "J_0n": 0.00915788294132627,
+      "J_1n": 0.004323205353813913,
+      "advantage": 0.004834677587512356,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 23,
+      "N": 0,
+      "J_0n": 0.008502169173034568,
+      "J_1n": 0.0029811552006037347,
+      "advantage": 0.005521013972430834,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 37,
+      "N": 0,
+      "J_0n": 0.007243637041160082,
+      "J_1n": 0.004178390001320587,
+      "advantage": 0.0030652470398394955,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 41,
+      "N": 0,
+      "J_0n": 0.007936240781257344,
+      "J_1n": 0.004580992157918543,
+      "advantage": 0.0033552486233388015,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 53,
+      "N": 0,
+      "J_0n": 0.010004723133688071,
+      "J_1n": 0.004708787312536421,
+      "advantage": 0.00529593582115165,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 11,
+      "N": 1,
+      "J_0n": 0.0052337481877576236,
+      "J_1n": 0.004110478691558861,
+      "advantage": 0.0011232694961987623,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 23,
+      "N": 1,
+      "J_0n": 0.004950533447364151,
+      "J_1n": 0.0005551455038140961,
+      "advantage": 0.004395387943550055,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 37,
+      "N": 1,
+      "J_0n": 0.005243673754967185,
+      "J_1n": 0.0030612166964407205,
+      "advantage": 0.0021824570585264646,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 41,
+      "N": 1,
+      "J_0n": 0.005055549410173439,
+      "J_1n": 0.004702365892145125,
+      "advantage": 0.0003531835180283138,
+      "above_G_margin": true
+    },
+    {
+      "method": "w8_tensor",
+      "seed": 53,
+      "N": 1,
+      "J_0n": 0.005035969217995773,
+      "J_1n": 0.0014123576582619098,
+      "advantage": 0.003623611559733863,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 11,
+      "N": 0,
+      "J_0n": 0.028528990598686105,
+      "J_1n": 0.004345015775695132,
+      "advantage": 0.02418397482299097,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 23,
+      "N": 0,
+      "J_0n": 0.11433311808234072,
+      "J_1n": 0.026844150455098147,
+      "advantage": 0.08748896762724256,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 37,
+      "N": 0,
+      "J_0n": 0.0472803555382876,
+      "J_1n": 0.022392815206202225,
+      "advantage": 0.024887540332085373,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 41,
+      "N": 0,
+      "J_0n": 0.053115970162705375,
+      "J_1n": 0.023399451142840616,
+      "advantage": 0.02971651901986476,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 53,
+      "N": 0,
+      "J_0n": 0.010216598148070945,
+      "J_1n": 0.006421229549493715,
+      "advantage": 0.00379536859857723,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 11,
+      "N": 1,
+      "J_0n": 0.005090576212789524,
+      "J_1n": 0.0038442434639225998,
+      "advantage": 0.0012463327488669244,
+      "above_G_margin": true
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 23,
+      "N": 1,
+      "J_0n": 0.004996200409179408,
+      "J_1n": 0.007660225778892342,
+      "advantage": -0.0026640253697129334,
+      "above_G_margin": false
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 37,
+      "N": 1,
+      "J_0n": 0.008220804269310631,
+      "J_1n": 0.014884255286796547,
+      "advantage": -0.006663451017485916,
+      "above_G_margin": false
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 41,
+      "N": 1,
+      "J_0n": 0.0051631423033039366,
+      "J_1n": 0.008557161921416253,
+      "advantage": -0.0033940196181123164,
+      "above_G_margin": false
+    },
+    {
+      "method": "w4_tensor",
+      "seed": 53,
+      "N": 1,
+      "J_0n": 0.005535717020759511,
+      "J_1n": 0.002862683701662651,
+      "advantage": 0.00267303331909686,
+      "above_G_margin": true
+    }
+  ],
+  "configurations": [
+    {
+      "seed": 11,
+      "arm": "00",
+      "method": "fp32",
+      "J": 0.008640171286179079,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 11,
+      "arm": "00",
+      "method": "w8_row",
+      "J": 0.00857202798402272,
+      "delta_J_vs_fp32": -6.814330215635864e-05,
+      "max_abs_delta_p_vs_published": 0.0034579154447054172
+    },
+    {
+      "seed": 11,
+      "arm": "00",
+      "method": "w4_row",
+      "J": 0.01494688474230166,
+      "delta_J_vs_fp32": 0.006306713456122581,
+      "max_abs_delta_p_vs_published": 0.019956277526938793
+    },
+    {
+      "seed": 11,
+      "arm": "00",
+      "method": "w8_tensor",
+      "J": 0.00915788294132627,
+      "delta_J_vs_fp32": 0.0005177116551471905,
+      "max_abs_delta_p_vs_published": 0.004514532512834402
+    },
+    {
+      "seed": 11,
+      "arm": "00",
+      "method": "w4_tensor",
+      "J": 0.028528990598686105,
+      "delta_J_vs_fp32": 0.019888819312507026,
+      "max_abs_delta_p_vs_published": 0.04840075610522199
+    },
+    {
+      "seed": 23,
+      "arm": "00",
+      "method": "fp32",
+      "J": 0.007776318402552065,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 23,
+      "arm": "00",
+      "method": "w8_row",
+      "J": 0.007664617503367971,
+      "delta_J_vs_fp32": -0.00011170089918409454,
+      "max_abs_delta_p_vs_published": 0.0012984841584388063
+    },
+    {
+      "seed": 23,
+      "arm": "00",
+      "method": "w4_row",
+      "J": 0.09046896134422036,
+      "delta_J_vs_fp32": 0.0826926429416683,
+      "max_abs_delta_p_vs_published": 0.1246162665322127
+    },
+    {
+      "seed": 23,
+      "arm": "00",
+      "method": "w8_tensor",
+      "J": 0.008502169173034568,
+      "delta_J_vs_fp32": 0.0007258507704825026,
+      "max_abs_delta_p_vs_published": 0.003635085158379625
+    },
+    {
+      "seed": 23,
+      "arm": "00",
+      "method": "w4_tensor",
+      "J": 0.11433311808234072,
+      "delta_J_vs_fp32": 0.10655679967978865,
+      "max_abs_delta_p_vs_published": 0.13492847097079858
+    },
+    {
+      "seed": 37,
+      "arm": "00",
+      "method": "fp32",
+      "J": 0.007019908079002679,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 37,
+      "arm": "00",
+      "method": "w8_row",
+      "J": 0.007296816066390767,
+      "delta_J_vs_fp32": 0.0002769079873880887,
+      "max_abs_delta_p_vs_published": 0.002956007074248368
+    },
+    {
+      "seed": 37,
+      "arm": "00",
+      "method": "w4_row",
+      "J": 0.05760292041151691,
+      "delta_J_vs_fp32": 0.050583012332514235,
+      "max_abs_delta_p_vs_published": 0.0866093037559803
+    },
+    {
+      "seed": 37,
+      "arm": "00",
+      "method": "w8_tensor",
+      "J": 0.007243637041160082,
+      "delta_J_vs_fp32": 0.00022372896215740352,
+      "max_abs_delta_p_vs_published": 0.003370135966630383
+    },
+    {
+      "seed": 37,
+      "arm": "00",
+      "method": "w4_tensor",
+      "J": 0.0472803555382876,
+      "delta_J_vs_fp32": 0.04026044745928492,
+      "max_abs_delta_p_vs_published": 0.06673624394701583
+    },
+    {
+      "seed": 41,
+      "arm": "00",
+      "method": "fp32",
+      "J": 0.008005862975911023,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 41,
+      "arm": "00",
+      "method": "w8_row",
+      "J": 0.008123883171754411,
+      "delta_J_vs_fp32": 0.00011802019584338831,
+      "max_abs_delta_p_vs_published": 0.004589024433263922
+    },
+    {
+      "seed": 41,
+      "arm": "00",
+      "method": "w4_row",
+      "J": 0.05665430116642763,
+      "delta_J_vs_fp32": 0.04864843819051661,
+      "max_abs_delta_p_vs_published": 0.07137092764105957
+    },
+    {
+      "seed": 41,
+      "arm": "00",
+      "method": "w8_tensor",
+      "J": 0.007936240781257344,
+      "delta_J_vs_fp32": -6.962219465367868e-05,
+      "max_abs_delta_p_vs_published": 0.002827385310003039
+    },
+    {
+      "seed": 41,
+      "arm": "00",
+      "method": "w4_tensor",
+      "J": 0.053115970162705375,
+      "delta_J_vs_fp32": 0.045110107186794354,
+      "max_abs_delta_p_vs_published": 0.05921612653495589
+    },
+    {
+      "seed": 53,
+      "arm": "00",
+      "method": "fp32",
+      "J": 0.009774422911582219,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 53,
+      "arm": "00",
+      "method": "w8_row",
+      "J": 0.009783132079226584,
+      "delta_J_vs_fp32": 8.70916764436451e-06,
+      "max_abs_delta_p_vs_published": 0.00021497261861652683
+    },
+    {
+      "seed": 53,
+      "arm": "00",
+      "method": "w4_row",
+      "J": 0.020006868995714563,
+      "delta_J_vs_fp32": 0.010232446084132344,
+      "max_abs_delta_p_vs_published": 0.03082492112320767
+    },
+    {
+      "seed": 53,
+      "arm": "00",
+      "method": "w8_tensor",
+      "J": 0.010004723133688071,
+      "delta_J_vs_fp32": 0.00023030022210585206,
+      "max_abs_delta_p_vs_published": 0.0027488373447438486
+    },
+    {
+      "seed": 53,
+      "arm": "00",
+      "method": "w4_tensor",
+      "J": 0.010216598148070945,
+      "delta_J_vs_fp32": 0.0004421752364887257,
+      "max_abs_delta_p_vs_published": 0.010286925915295786
+    },
+    {
+      "seed": 11,
+      "arm": "10",
+      "method": "fp32",
+      "J": 0.004384187445317666,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.6653345369377348e-16
+    },
+    {
+      "seed": 11,
+      "arm": "10",
+      "method": "w8_row",
+      "J": 0.0043776110921507775,
+      "delta_J_vs_fp32": -6.57635316688842e-06,
+      "max_abs_delta_p_vs_published": 0.0004021874201353137
+    },
+    {
+      "seed": 11,
+      "arm": "10",
+      "method": "w4_row",
+      "J": 0.004822289926066986,
+      "delta_J_vs_fp32": 0.0004381024807493198,
+      "max_abs_delta_p_vs_published": 0.006176262956425316
+    },
+    {
+      "seed": 11,
+      "arm": "10",
+      "method": "w8_tensor",
+      "J": 0.004323205353813913,
+      "delta_J_vs_fp32": -6.0982091503752715e-05,
+      "max_abs_delta_p_vs_published": 0.001118747649154872
+    },
+    {
+      "seed": 11,
+      "arm": "10",
+      "method": "w4_tensor",
+      "J": 0.004345015775695132,
+      "delta_J_vs_fp32": -3.917166962253381e-05,
+      "max_abs_delta_p_vs_published": 0.004378465856533009
+    },
+    {
+      "seed": 23,
+      "arm": "10",
+      "method": "fp32",
+      "J": 0.002367384506206799,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 23,
+      "arm": "10",
+      "method": "w8_row",
+      "J": 0.002461672218352564,
+      "delta_J_vs_fp32": 9.428771214576529e-05,
+      "max_abs_delta_p_vs_published": 0.0007414661178924975
+    },
+    {
+      "seed": 23,
+      "arm": "10",
+      "method": "w4_row",
+      "J": 0.006237673346254525,
+      "delta_J_vs_fp32": 0.003870288840047726,
+      "max_abs_delta_p_vs_published": 0.010726736181694951
+    },
+    {
+      "seed": 23,
+      "arm": "10",
+      "method": "w8_tensor",
+      "J": 0.0029811552006037347,
+      "delta_J_vs_fp32": 0.0006137706943969358,
+      "max_abs_delta_p_vs_published": 0.002648684541138535
+    },
+    {
+      "seed": 23,
+      "arm": "10",
+      "method": "w4_tensor",
+      "J": 0.026844150455098147,
+      "delta_J_vs_fp32": 0.02447676594889135,
+      "max_abs_delta_p_vs_published": 0.03793609061452885
+    },
+    {
+      "seed": 37,
+      "arm": "10",
+      "method": "fp32",
+      "J": 0.004118164034138672,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 37,
+      "arm": "10",
+      "method": "w8_row",
+      "J": 0.004152790006798022,
+      "delta_J_vs_fp32": 3.4625972659350565e-05,
+      "max_abs_delta_p_vs_published": 0.0007026031630938956
+    },
+    {
+      "seed": 37,
+      "arm": "10",
+      "method": "w4_row",
+      "J": 0.004482365533545556,
+      "delta_J_vs_fp32": 0.00036420149940688453,
+      "max_abs_delta_p_vs_published": 0.0032128001799828776
+    },
+    {
+      "seed": 37,
+      "arm": "10",
+      "method": "w8_tensor",
+      "J": 0.004178390001320587,
+      "delta_J_vs_fp32": 6.0225967181914974e-05,
+      "max_abs_delta_p_vs_published": 0.002387871772832062
+    },
+    {
+      "seed": 37,
+      "arm": "10",
+      "method": "w4_tensor",
+      "J": 0.022392815206202225,
+      "delta_J_vs_fp32": 0.018274651172063554,
+      "max_abs_delta_p_vs_published": 0.0346450121676265
+    },
+    {
+      "seed": 41,
+      "arm": "10",
+      "method": "fp32",
+      "J": 0.004531388535874167,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 41,
+      "arm": "10",
+      "method": "w8_row",
+      "J": 0.004551315574565111,
+      "delta_J_vs_fp32": 1.992703869094399e-05,
+      "max_abs_delta_p_vs_published": 0.000433936183569128
+    },
+    {
+      "seed": 41,
+      "arm": "10",
+      "method": "w4_row",
+      "J": 0.004644901633932855,
+      "delta_J_vs_fp32": 0.00011351309805868789,
+      "max_abs_delta_p_vs_published": 0.003472892222878887
+    },
+    {
+      "seed": 41,
+      "arm": "10",
+      "method": "w8_tensor",
+      "J": 0.004580992157918543,
+      "delta_J_vs_fp32": 4.9603622044375704e-05,
+      "max_abs_delta_p_vs_published": 0.000940073923963336
+    },
+    {
+      "seed": 41,
+      "arm": "10",
+      "method": "w4_tensor",
+      "J": 0.023399451142840616,
+      "delta_J_vs_fp32": 0.018868062606966447,
+      "max_abs_delta_p_vs_published": 0.050422021005324114
+    },
+    {
+      "seed": 53,
+      "arm": "10",
+      "method": "fp32",
+      "J": 0.004749495894562764,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.6653345369377348e-16
+    },
+    {
+      "seed": 53,
+      "arm": "10",
+      "method": "w8_row",
+      "J": 0.004739667569018408,
+      "delta_J_vs_fp32": -9.82832554435615e-06,
+      "max_abs_delta_p_vs_published": 0.00047084386267637335
+    },
+    {
+      "seed": 53,
+      "arm": "10",
+      "method": "w4_row",
+      "J": 0.0048156286409156476,
+      "delta_J_vs_fp32": 6.613274635288314e-05,
+      "max_abs_delta_p_vs_published": 0.0022975974121908216
+    },
+    {
+      "seed": 53,
+      "arm": "10",
+      "method": "w8_tensor",
+      "J": 0.004708787312536421,
+      "delta_J_vs_fp32": -4.070858202634333e-05,
+      "max_abs_delta_p_vs_published": 0.0019325562575064348
+    },
+    {
+      "seed": 53,
+      "arm": "10",
+      "method": "w4_tensor",
+      "J": 0.006421229549493715,
+      "delta_J_vs_fp32": 0.0016717336549309505,
+      "max_abs_delta_p_vs_published": 0.012272066724352437
+    },
+    {
+      "seed": 11,
+      "arm": "01",
+      "method": "fp32",
+      "J": 0.00524903030510191,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 11,
+      "arm": "01",
+      "method": "w8_row",
+      "J": 0.005254215598940832,
+      "delta_J_vs_fp32": 5.1852938389223766e-06,
+      "max_abs_delta_p_vs_published": 6.813311530740052e-05
+    },
+    {
+      "seed": 11,
+      "arm": "01",
+      "method": "w4_row",
+      "J": 0.005343528584337559,
+      "delta_J_vs_fp32": 9.449827923564951e-05,
+      "max_abs_delta_p_vs_published": 0.0013485208338811505
+    },
+    {
+      "seed": 11,
+      "arm": "01",
+      "method": "w8_tensor",
+      "J": 0.0052337481877576236,
+      "delta_J_vs_fp32": -1.528211734428634e-05,
+      "max_abs_delta_p_vs_published": 0.00020885477062826396
+    },
+    {
+      "seed": 11,
+      "arm": "01",
+      "method": "w4_tensor",
+      "J": 0.005090576212789524,
+      "delta_J_vs_fp32": -0.00015845409231238575,
+      "max_abs_delta_p_vs_published": 0.0016894501864000988
+    },
+    {
+      "seed": 23,
+      "arm": "01",
+      "method": "fp32",
+      "J": 0.0049502792484968266,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 23,
+      "arm": "01",
+      "method": "w8_row",
+      "J": 0.00494645255583482,
+      "delta_J_vs_fp32": -3.826692662006921e-06,
+      "max_abs_delta_p_vs_published": 8.000091374682494e-05
+    },
+    {
+      "seed": 23,
+      "arm": "01",
+      "method": "w4_row",
+      "J": 0.005111065570260048,
+      "delta_J_vs_fp32": 0.00016078632176322154,
+      "max_abs_delta_p_vs_published": 0.0017896044053752336
+    },
+    {
+      "seed": 23,
+      "arm": "01",
+      "method": "w8_tensor",
+      "J": 0.004950533447364151,
+      "delta_J_vs_fp32": 2.5419886732439695e-07,
+      "max_abs_delta_p_vs_published": 0.00019454279296016175
+    },
+    {
+      "seed": 23,
+      "arm": "01",
+      "method": "w4_tensor",
+      "J": 0.004996200409179408,
+      "delta_J_vs_fp32": 4.5921160682581806e-05,
+      "max_abs_delta_p_vs_published": 0.001291238446577414
+    },
+    {
+      "seed": 37,
+      "arm": "01",
+      "method": "fp32",
+      "J": 0.0052590611572958254,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 37,
+      "arm": "01",
+      "method": "w8_row",
+      "J": 0.005280189856440081,
+      "delta_J_vs_fp32": 2.1128699144255976e-05,
+      "max_abs_delta_p_vs_published": 0.0003541448258970181
+    },
+    {
+      "seed": 37,
+      "arm": "01",
+      "method": "w4_row",
+      "J": 0.005000269839545908,
+      "delta_J_vs_fp32": -0.00025879131774991706,
+      "max_abs_delta_p_vs_published": 0.00794496728685501
+    },
+    {
+      "seed": 37,
+      "arm": "01",
+      "method": "w8_tensor",
+      "J": 0.005243673754967185,
+      "delta_J_vs_fp32": -1.5387402328640408e-05,
+      "max_abs_delta_p_vs_published": 0.0006275239835399349
+    },
+    {
+      "seed": 37,
+      "arm": "01",
+      "method": "w4_tensor",
+      "J": 0.008220804269310631,
+      "delta_J_vs_fp32": 0.0029617431120148056,
+      "max_abs_delta_p_vs_published": 0.015931329208857203
+    },
+    {
+      "seed": 41,
+      "arm": "01",
+      "method": "fp32",
+      "J": 0.005057108733727604,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 41,
+      "arm": "01",
+      "method": "w8_row",
+      "J": 0.005058291169918886,
+      "delta_J_vs_fp32": 1.1824361912816245e-06,
+      "max_abs_delta_p_vs_published": 3.7083227109269146e-05
+    },
+    {
+      "seed": 41,
+      "arm": "01",
+      "method": "w4_row",
+      "J": 0.005168973666743419,
+      "delta_J_vs_fp32": 0.0001118649330158145,
+      "max_abs_delta_p_vs_published": 0.0013598588708487735
+    },
+    {
+      "seed": 41,
+      "arm": "01",
+      "method": "w8_tensor",
+      "J": 0.005055549410173439,
+      "delta_J_vs_fp32": -1.5593235541651665e-06,
+      "max_abs_delta_p_vs_published": 0.00018989955312753715
+    },
+    {
+      "seed": 41,
+      "arm": "01",
+      "method": "w4_tensor",
+      "J": 0.0051631423033039366,
+      "delta_J_vs_fp32": 0.00010603356957633245,
+      "max_abs_delta_p_vs_published": 0.0012681562353943354
+    },
+    {
+      "seed": 53,
+      "arm": "01",
+      "method": "fp32",
+      "J": 0.005026436831523496,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 53,
+      "arm": "01",
+      "method": "w8_row",
+      "J": 0.005034605635433028,
+      "delta_J_vs_fp32": 8.168803909532063e-06,
+      "max_abs_delta_p_vs_published": 0.0003635552041897361
+    },
+    {
+      "seed": 53,
+      "arm": "01",
+      "method": "w4_row",
+      "J": 0.009848774871727233,
+      "delta_J_vs_fp32": 0.004822338040203737,
+      "max_abs_delta_p_vs_published": 0.012366613935367643
+    },
+    {
+      "seed": 53,
+      "arm": "01",
+      "method": "w8_tensor",
+      "J": 0.005035969217995773,
+      "delta_J_vs_fp32": 9.53238647227652e-06,
+      "max_abs_delta_p_vs_published": 0.00018652394416301954
+    },
+    {
+      "seed": 53,
+      "arm": "01",
+      "method": "w4_tensor",
+      "J": 0.005535717020759511,
+      "delta_J_vs_fp32": 0.0005092801892360149,
+      "max_abs_delta_p_vs_published": 0.017474659112853175
+    },
+    {
+      "seed": 11,
+      "arm": "11",
+      "method": "fp32",
+      "J": 0.004128198412738843,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 11,
+      "arm": "11",
+      "method": "w8_row",
+      "J": 0.004124226384260947,
+      "delta_J_vs_fp32": -3.972028477895913e-06,
+      "max_abs_delta_p_vs_published": 0.0003888019805925458
+    },
+    {
+      "seed": 11,
+      "arm": "11",
+      "method": "w4_row",
+      "J": 0.004883713993342099,
+      "delta_J_vs_fp32": 0.0007555155806032565,
+      "max_abs_delta_p_vs_published": 0.0035821971607167824
+    },
+    {
+      "seed": 11,
+      "arm": "11",
+      "method": "w8_tensor",
+      "J": 0.004110478691558861,
+      "delta_J_vs_fp32": -1.7719721179981426e-05,
+      "max_abs_delta_p_vs_published": 0.00045689476941401796
+    },
+    {
+      "seed": 11,
+      "arm": "11",
+      "method": "w4_tensor",
+      "J": 0.0038442434639225998,
+      "delta_J_vs_fp32": -0.0002839549488162429,
+      "max_abs_delta_p_vs_published": 0.00987984987381546
+    },
+    {
+      "seed": 23,
+      "arm": "11",
+      "method": "fp32",
+      "J": 0.0005054356432080708,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 23,
+      "arm": "11",
+      "method": "w8_row",
+      "J": 0.0004974697777520006,
+      "delta_J_vs_fp32": -7.965865456070276e-06,
+      "max_abs_delta_p_vs_published": 0.0004501936058364242
+    },
+    {
+      "seed": 23,
+      "arm": "11",
+      "method": "w4_row",
+      "J": 0.0009843434691358289,
+      "delta_J_vs_fp32": 0.00047890782592775803,
+      "max_abs_delta_p_vs_published": 0.0027944908928824175
+    },
+    {
+      "seed": 23,
+      "arm": "11",
+      "method": "w8_tensor",
+      "J": 0.0005551455038140961,
+      "delta_J_vs_fp32": 4.970986060602524e-05,
+      "max_abs_delta_p_vs_published": 0.0009642700410712468
+    },
+    {
+      "seed": 23,
+      "arm": "11",
+      "method": "w4_tensor",
+      "J": 0.007660225778892342,
+      "delta_J_vs_fp32": 0.0071547901356842705,
+      "max_abs_delta_p_vs_published": 0.022388615867669936
+    },
+    {
+      "seed": 37,
+      "arm": "11",
+      "method": "fp32",
+      "J": 0.0029003435787116052,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 37,
+      "arm": "11",
+      "method": "w8_row",
+      "J": 0.0028779174368096195,
+      "delta_J_vs_fp32": -2.242614190198569e-05,
+      "max_abs_delta_p_vs_published": 0.0009197444802058752
+    },
+    {
+      "seed": 37,
+      "arm": "11",
+      "method": "w4_row",
+      "J": 0.003654219860070861,
+      "delta_J_vs_fp32": 0.0007538762813592559,
+      "max_abs_delta_p_vs_published": 0.006655958414502727
+    },
+    {
+      "seed": 37,
+      "arm": "11",
+      "method": "w8_tensor",
+      "J": 0.0030612166964407205,
+      "delta_J_vs_fp32": 0.00016087311772911526,
+      "max_abs_delta_p_vs_published": 0.0014225464930983645
+    },
+    {
+      "seed": 37,
+      "arm": "11",
+      "method": "w4_tensor",
+      "J": 0.014884255286796547,
+      "delta_J_vs_fp32": 0.011983911708084941,
+      "max_abs_delta_p_vs_published": 0.04645798223065051
+    },
+    {
+      "seed": 41,
+      "arm": "11",
+      "method": "fp32",
+      "J": 0.004714739154042866,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.6653345369377348e-16
+    },
+    {
+      "seed": 41,
+      "arm": "11",
+      "method": "w8_row",
+      "J": 0.0047231634153753295,
+      "delta_J_vs_fp32": 8.424261332463413e-06,
+      "max_abs_delta_p_vs_published": 0.00013251789713175643
+    },
+    {
+      "seed": 41,
+      "arm": "11",
+      "method": "w4_row",
+      "J": 0.00539385117450597,
+      "delta_J_vs_fp32": 0.0006791120204631042,
+      "max_abs_delta_p_vs_published": 0.004643032537601011
+    },
+    {
+      "seed": 41,
+      "arm": "11",
+      "method": "w8_tensor",
+      "J": 0.004702365892145125,
+      "delta_J_vs_fp32": -1.2373261897740892e-05,
+      "max_abs_delta_p_vs_published": 0.0002973950498658118
+    },
+    {
+      "seed": 41,
+      "arm": "11",
+      "method": "w4_tensor",
+      "J": 0.008557161921416253,
+      "delta_J_vs_fp32": 0.003842422767373387,
+      "max_abs_delta_p_vs_published": 0.010914531654726445
+    },
+    {
+      "seed": 53,
+      "arm": "11",
+      "method": "fp32",
+      "J": 0.001228680887442437,
+      "delta_J_vs_fp32": 0.0,
+      "max_abs_delta_p_vs_published": 1.1102230246251565e-16
+    },
+    {
+      "seed": 53,
+      "arm": "11",
+      "method": "w8_row",
+      "J": 0.0012469293790082717,
+      "delta_J_vs_fp32": 1.82484915658347e-05,
+      "max_abs_delta_p_vs_published": 0.00014593163028625566
+    },
+    {
+      "seed": 53,
+      "arm": "11",
+      "method": "w4_row",
+      "J": 0.0029369471009006018,
+      "delta_J_vs_fp32": 0.0017082662134581647,
+      "max_abs_delta_p_vs_published": 0.005356530534659676
+    },
+    {
+      "seed": 53,
+      "arm": "11",
+      "method": "w8_tensor",
+      "J": 0.0014123576582619098,
+      "delta_J_vs_fp32": 0.00018367677081947273,
+      "max_abs_delta_p_vs_published": 0.0009613564560522203
+    },
+    {
+      "seed": 53,
+      "arm": "11",
+      "method": "w4_tensor",
+      "J": 0.002862683701662651,
+      "delta_J_vs_fp32": 0.001634002814220214,
+      "max_abs_delta_p_vs_published": 0.008561250187780312
+    }
+  ]
+}
