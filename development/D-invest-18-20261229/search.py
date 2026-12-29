@@ -23,12 +23,12 @@ def play(p,k,genes=None):
     gaps=np.where(hits.any(3),hits.argmax(3)+1,H+1).astype('u1')
     return dict(params=p,reward=money,actions=np.packbits(acts,axis=-1),rank=rank.astype('u1'),
                 gaps=gaps,bins=bins.astype('u1'))
-def search(s,a,worlds,valid):
+def search(s,a,worlds,valid,shared_first=None):
     g=stream(s,2);src=stream(s,3);reproduce=stream(s,4)
     mu=np.zeros(65);sd=np.full(65,.65)
-    pool=[np.zeros(65)];history=[]
+    pool=[np.zeros(65)];history=[];x=None
     for n,k in enumerate(worlds):
-        extra={};x=None
+        extra={}
         if a in 'CR':
             p=g.normal(mu,sd,(64,65))
             extra=dict(before=mu,sd=sd)
@@ -40,7 +40,11 @@ def search(s,a,worlds,valid):
                 x[56:]=fresh[56:]
             p=np.stack(list(map(compile_net,x)))
             extra=dict(genes=x.astype('u1'))
-        t=play(p,k,x)
+        if n==0 and shared_first is not None:
+            assert s==401 and a=='B'
+            t={name:shared_first[name][0] for name in ('params','reward','actions','rank','gaps','bins')}
+            assert np.array_equal(p,t['params']) and np.array_equal(x,shared_first['genes'][0])
+        else:t=play(p,k,x)
         elite=choose(t['rank'],t['bins']) if a=='C' else t['rank'][:8]
         history.append(dict(**t,**extra,elite=elite.astype('u1')))
         pool.append(p[t['rank'][0]])
