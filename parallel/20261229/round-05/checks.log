@@ -1,0 +1,32 @@
+SHA256SUMS 23 files OK
+D-routing-05 24
+SHA256SUMS 43 files OK
+D-temporal-05 44
+SHA256SUMS 27 files OK
+B-depth-05 28
+Ran 4 tests in 4.938s
+
+OK
+Ran 8 tests in 0.233s
+
+OK
+Ran 7 tests in 0.758s
+
+OK
+Hub tests
+test_hidden_sensor_and_irrelevant_fields (test_baselines.Baselines.test_hidden_sensor_and_irrelevant_fields) ... ok
+test_no_future_or_instant_feedback (test_baselines.Baselines.test_no_future_or_instant_feedback) ... ok
+test_ties (test_baselines.Baselines.test_ties) ... ok
+test_window (test_baselines.Baselines.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.090s
+
+OK
+Git reader test in a temporary tree with local test references
+round-05 14 files verified
+D-routing-05 23 files verified
+D-temporal-05 43 files verified
+B-depth-05 27 files verified
+Primary arrays reproduce summary.json
+Git reader passed on the staged tree
