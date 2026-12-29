@@ -1,0 +1,69 @@
+[
+  {
+    "id": "D-routing-10",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-10-20261229",
+    "base": "b9ef851452b5023c2f0a62f5f9a8c747180705b1",
+    "protocol": "1da7cddfcf35adbba6eefb14ed5ea7abfaa0b03c",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "eb0e5a57057933486b110f22b621297a2047cad0",
+    "code_files": [
+      "route10.py",
+      "sources.sha256"
+    ],
+    "results": "a2976c699e83d9b241ae9b8630cff4e154acf33d",
+    "report": "475dd8ae3c06c7e836273ecfc818193739d7e8ac",
+    "manifest_sha256": "6dd1e35f4dacce8c16d85936ce7afd483105ab94b93d3ef1b61c45f85087a598",
+    "files": 69
+  },
+  {
+    "id": "D-temporal-10",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-10-20261229",
+    "base": "facc13f42b17c90d91022bf52d73f160a50040b8",
+    "protocol": "339aa2d91cce0d71b40cf0f72128fc7f982a3eb2",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "d5b0e7e82e8c6688b85f9f60e3ea2f268a0c1a6e",
+    "code_files": [
+      "time10.py"
+    ],
+    "evidence": "450629f3e57968258000aeb388ea8500421251fb",
+    "evidence_files": [
+      "registered/time10.py",
+      "before-recovery.sha256",
+      "run.log"
+    ],
+    "repair": "50975bfa3f885f0d271aaca671019634fd4d253a",
+    "repair_files": [
+      "time10.py",
+      "recovery.py",
+      "recovery.log"
+    ],
+    "results": "1e3b4fb9d87833e1d93981b1ef02d20e2b7cedae",
+    "report": "f0405f7b03fca974498926091a078ca25dcc1705",
+    "manifest_sha256": "53c30fee3578937bf26aba3ef3ad24d130974e93426498976869f58e1c1c3eba",
+    "files": 47
+  },
+  {
+    "id": "B-depth-10",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-10-20261229",
+    "base": "3b5b10892ac7e9eebbe1d792ea45bae5d1ca76f3",
+    "protocol": "f09545ea7fa484f2c09905919f8062c9c66d544a",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "303117e0d202f83ba207921b9fd77fee5e994f57",
+    "code_files": [
+      "depth10.py"
+    ],
+    "results": "1bffd10b1e7d080de955c5fdba01049c992ca3a0",
+    "report": "72a4dd3df615499e0e56b2f051eb8be7f6670ed8",
+    "manifest_sha256": "5baf32cfef25562db2fc5ff53156f48d9cf8866669b27535c351addbbcf007af",
+    "files": 45
+  }
+]
