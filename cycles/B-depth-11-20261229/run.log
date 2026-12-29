@@ -1,0 +1,14 @@
+51001 complete
+51002 complete
+51003 complete
+51004 complete
+51005 complete
+51006 complete
+51007 complete
+51008 complete
+51009 complete
+51010 complete
+51011 complete
+51012 complete
+51013 complete
+{'primary': False, 'practical': False, 'checks': {'detection': False, 'profit': False, 'duration': True, 'practical': False}, 'both': 1, 'drift': [0.20673076923076922, 0.09383887301991034, 0.3196226654416281], 'length': [0.344551282051282, 0.2387679406104759, 0.4503346234920881]}
