@@ -1,0 +1,60 @@
+{
+  "margins": {
+    "low": {
+      "A": {
+        "paid": 45028,
+        "right": 37664,
+        "clash": 30280,
+        "L_right": 14931
+      },
+      "B": {
+        "paid": 45028,
+        "right": 28183,
+        "clash": 38971,
+        "L_right": 14931
+      }
+    },
+    "high": {
+      "A": {
+        "paid": 34844,
+        "right": 22240,
+        "clash": 12950,
+        "L_right": 33686
+      },
+      "B": {
+        "paid": 34844,
+        "right": 31721,
+        "clash": 4259,
+        "L_right": 33686
+      }
+    },
+    "total": {
+      "A": {
+        "paid": 79872,
+        "right": 59904,
+        "clash": 43230,
+        "L_right": 48617
+      },
+      "B": {
+        "paid": 79872,
+        "right": 59904,
+        "clash": 43230,
+        "L_right": 48617
+      }
+    }
+  },
+  "numerical": {
+    "seed": 880801,
+    "world": "null",
+    "mode": "change",
+    "tag": "blind",
+    "trajectory": 53,
+    "step": 157,
+    "logits": [
+      1.6163588762283325,
+      1.616358757019043
+    ],
+    "tie_bit": 1,
+    "paid_address": 0
+  }
+}

@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-08 · Выбор совета по истории уверенности](development/D-temporal-08-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-08)
+
 **[D-temporal-07 · Выбор источника без совпадающих ошибок](development/D-temporal-07-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-07)
 
 **[D-temporal-06 · Выбор источника и отказ от совета](development/D-temporal-06-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-06)
