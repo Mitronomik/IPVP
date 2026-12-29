@@ -1,0 +1,28 @@
+OK 72 full B35 comparisons, 24 masked refits, 2304 test decisions, 24 verdicts
+EXACT 36100000 384 paired episodes 28 arrays
+EXACT 36100101 384 paired episodes 28 arrays
+EXACT 36100303 384 paired episodes 28 arrays
+EXACT 36100404 384 paired episodes 28 arrays
+EXACT 36300000 384 paired episodes 28 arrays
+EXACT 36300101 384 paired episodes 28 arrays
+EXACT 36300303 384 paired episodes 28 arrays
+EXACT 36200000 384 paired episodes 28 arrays
+EXACT 36200202 384 paired episodes 28 arrays
+EXACT 36200303 384 paired episodes 28 arrays
+EXACT 36200505 384 paired episodes 28 arrays
+EXACT 36200606 384 paired episodes 28 arrays
+EXACT 36200707 384 paired episodes 28 arrays
+EXACT 36200808 384 paired episodes 28 arrays
+EXACT 36200909 384 paired episodes 28 arrays
+EXACT 36201010 384 paired episodes 28 arrays
+EXACT 36201111 384 paired episodes 28 arrays
+EXACT 36201212 384 paired episodes 28 arrays
+EXACT 36201313 384 paired episodes 28 arrays
+EXACT 36201414 384 paired episodes 28 arrays
+EXACT 36400404 384 paired episodes 28 arrays
+EXACT 36400606 384 paired episodes 28 arrays
+EXACT 36401212 384 paired episodes 28 arrays
+EXACT 36401414 384 paired episodes 28 arrays
+replay 24 systems, 64 permutations each
+OK all CSV reproduced byte for byte
+OK SVG reproduced byte for byte

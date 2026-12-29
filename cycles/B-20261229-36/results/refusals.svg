@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="700" viewBox="0 0 1040 700">
+<title>ИПВП 36. Результаты пересмотра отказов</title>
+<rect width="1040" height="700" fill="#F6F8FB"/>
+<text x="38" y="42" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#506578" font-weight="400" text-anchor="start">ИПВП   /   36       •       13 систем, 416 сложных задач T и F</text>
+<text x="38" y="90" font-family="DejaVu Sans,sans-serif" font-size="32" fill="#183449" font-weight="700" text-anchor="start">Сколько правил удалось открыть</text>
+<text x="38" y="142" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Прежний критерий</text>
+<rect x="458" y="125" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="125" width="196.59" height="18" rx="3" fill="#506578"/>
+<text x="997" y="142" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">188</text>
+<text x="38" y="182" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Случайная отмена при том же бюджете</text>
+<rect x="458" y="165" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="165" width="289.68" height="18" rx="3" fill="#506578"/>
+<text x="997" y="182" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">277</text>
+<text x="38" y="222" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Выученный критерий</text>
+<rect x="458" y="205" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="205" width="340.89" height="18" rx="3" fill="#007567"/>
+<text x="997" y="222" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#007567" font-weight="700" text-anchor="end">326</text>
+<text x="38" y="262" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Поиск в каждой задаче</text>
+<rect x="458" y="245" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="245" width="368.08" height="18" rx="3" fill="#506578"/>
+<text x="997" y="262" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">352</text>
+<text x="38" y="309" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#AD491D" font-weight="700" text-anchor="start">На чистом шуме сеть добавила 67 запусков поиска в 208 задачах.</text>
+<rect x="38" y="334" width="962" height="2" rx="3" fill="#D5DEE8"/>
+<text x="38" y="380" font-family="DejaVu Sans,sans-serif" font-size="25" fill="#183449" font-weight="700" text-anchor="start">Сколько из 164 пропущенных правил удалось вернуть</text>
+<text x="38" y="417" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#506578" font-weight="400" text-anchor="start">Дополнительная проверка. У каждого способа по 439 отмен, порог решения отключён.</text>
+<text x="38" y="466" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Случайный выбор</text>
+<rect x="458" y="449" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="449" width="215.94" height="18" rx="3" fill="#506578"/>
+<text x="997" y="466" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">81,4</text>
+<text x="38" y="505" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Обучение только на запусках</text>
+<rect x="458" y="488" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="488" width="225.46" height="18" rx="3" fill="#506578"/>
+<text x="997" y="505" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">85</text>
+<text x="38" y="544" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Перемешанные последствия отказов</text>
+<rect x="458" y="527" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="527" width="271.0" height="18" rx="3" fill="#506578"/>
+<text x="997" y="544" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">102,2</text>
+<text x="38" y="583" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">По оценке таблицы из B35</text>
+<rect x="458" y="566" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="566" width="299.73" height="18" rx="3" fill="#506578"/>
+<text x="997" y="583" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#506578" font-weight="700" text-anchor="end">113</text>
+<text x="38" y="622" font-family="DejaVu Sans,sans-serif" font-size="18" fill="#183449" font-weight="400" text-anchor="start">Обучение на реальных последствиях</text>
+<rect x="458" y="605" width="435" height="18" rx="3" fill="#DEE7ED"/>
+<rect x="458" y="605" width="381.95" height="18" rx="3" fill="#007567"/>
+<text x="997" y="622" font-family="DejaVu Sans,sans-serif" font-size="20" fill="#007567" font-weight="700" text-anchor="end">144</text>
+<text x="38" y="671" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#506578" font-weight="400" text-anchor="start">Для случайного выбора дано ожидание, для перемешивания — среднее по 64 повторам.</text>
+</svg>
