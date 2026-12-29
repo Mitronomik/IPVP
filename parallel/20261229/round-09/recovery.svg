@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-labelledby="t d">
+<title id="t">Разность точности сети и сбалансированного правила</title>
+<desc id="d">При сильной связи сеть опережает правило в стабильной среде и уступает ему при трёх сменах.</desc>
+<rect width="100%" height="100%" fill="#fbfcfd"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#162c46">
+<text x="32" y="40" text-anchor="start" font-size="25" fill="#162c46" font-weight="700">Как меняется преимущество сети при смене источников</text>
+<text x="32" y="74" text-anchor="start" font-size="18" fill="#475d72" font-weight="400">Точность сети минус точность сбалансированного правила, п. п.</text>
+<circle cx="42" cy="110" r="6.5" fill="#006960"/>
+<text x="60" y="116" text-anchor="start" font-size="16" fill="#006960" font-weight="600">Сильная связь</text>
+<path d="M 242 102 l 8 8 -8 8 -8 -8 Z" fill="#854394"/>
+<text x="260" y="116" text-anchor="start" font-size="16" fill="#854394" font-weight="600">Ослабленная связь</text>
+<text x="966" y="116" text-anchor="end" font-size="15" fill="#475d72" font-weight="400">Уверенность и полезность совета</text>
+<line x1="289.0" x2="289.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="289.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">−0,6</text>
+<line x1="366.0" x2="366.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="366.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">−0,4</text>
+<line x1="443.0" x2="443.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="443.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">−0,2</text>
+<line x1="520.0" x2="520.0" y1="150" y2="440" stroke="#73899d" stroke-width="2"/>
+<text x="520.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">0</text>
+<line x1="597.0" x2="597.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="597.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">+0,2</text>
+<line x1="674.0" x2="674.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="674.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">+0,4</text>
+<line x1="751.0" x2="751.0" y1="150" y2="440" stroke="#d6dfe7" stroke-width="1"/>
+<text x="751.0" y="466" text-anchor="middle" font-size="15" fill="#475d72" font-weight="400">+0,6</text>
+<text x="32" y="202" text-anchor="start" font-size="18" fill="#162c46" font-weight="600">Без смен</text>
+<line x1="701.83" x2="785.97" y1="179" y2="179" stroke="#006960" stroke-width="3"/>
+<line x1="701.83" x2="701.83" y1="173" y2="185" stroke="#006960" stroke-width="2"/>
+<line x1="785.97" x2="785.97" y1="173" y2="185" stroke="#006960" stroke-width="2"/>
+<circle cx="743.9" cy="179" r="6.5" fill="#006960"/>
+<text x="966" y="185" text-anchor="end" font-size="18" fill="#006960" font-weight="600">+0,582</text>
+<line x1="596.86" x2="675.0" y1="213" y2="213" stroke="#854394" stroke-width="3"/>
+<line x1="596.86" x2="596.86" y1="207" y2="219" stroke="#854394" stroke-width="2"/>
+<line x1="675.0" x2="675.0" y1="207" y2="219" stroke="#854394" stroke-width="2"/>
+<path d="M 635.93 205 l 8 8 -8 8 -8 -8 Z" fill="#854394"/>
+<text x="966" y="219" text-anchor="end" font-size="18" fill="#854394" font-weight="600">+0,301</text>
+<text x="32" y="300" text-anchor="start" font-size="18" fill="#162c46" font-weight="600">Одна смена</text>
+<line x1="32" x2="966" y1="245" y2="245" stroke="#dfe6ed" stroke-width="1"/>
+<line x1="521.66" x2="577.15" y1="277" y2="277" stroke="#006960" stroke-width="3"/>
+<line x1="521.66" x2="521.66" y1="271" y2="283" stroke="#006960" stroke-width="2"/>
+<line x1="577.15" x2="577.15" y1="271" y2="283" stroke="#006960" stroke-width="2"/>
+<circle cx="549.4" cy="277" r="6.5" fill="#006960"/>
+<text x="966" y="283" text-anchor="end" font-size="18" fill="#006960" font-weight="600">+0,076</text>
+<line x1="483.51" x2="555.04" y1="311" y2="311" stroke="#854394" stroke-width="3"/>
+<line x1="483.51" x2="483.51" y1="305" y2="317" stroke="#854394" stroke-width="2"/>
+<line x1="555.04" x2="555.04" y1="305" y2="317" stroke="#854394" stroke-width="2"/>
+<path d="M 519.28 303 l 8 8 -8 8 -8 -8 Z" fill="#854394"/>
+<text x="966" y="317" text-anchor="end" font-size="18" fill="#854394" font-weight="600">−0,002</text>
+<text x="32" y="398" text-anchor="start" font-size="18" fill="#162c46" font-weight="600">Три смены</text>
+<line x1="32" x2="966" y1="343" y2="343" stroke="#dfe6ed" stroke-width="1"/>
+<line x1="300.02" x2="379.91" y1="375" y2="375" stroke="#006960" stroke-width="3"/>
+<line x1="300.02" x2="300.02" y1="369" y2="381" stroke="#006960" stroke-width="2"/>
+<line x1="379.91" x2="379.91" y1="369" y2="381" stroke="#006960" stroke-width="2"/>
+<circle cx="339.97" cy="375" r="6.5" fill="#006960"/>
+<text x="966" y="381" text-anchor="end" font-size="18" fill="#006960" font-weight="600">−0,468</text>
+<line x1="421.05" x2="526.4" y1="409" y2="409" stroke="#854394" stroke-width="3"/>
+<line x1="421.05" x2="421.05" y1="403" y2="415" stroke="#854394" stroke-width="2"/>
+<line x1="526.4" x2="526.4" y1="403" y2="415" stroke="#854394" stroke-width="2"/>
+<path d="M 473.73 401 l 8 8 -8 8 -8 -8 Z" fill="#854394"/>
+<text x="966" y="415" text-anchor="end" font-size="18" fill="#854394" font-weight="600">−0,120</text>
+<text x="32" y="505" text-anchor="start" font-size="16" fill="#475d72" font-weight="400">Точки показывают среднюю парную разность по 13 линиям, отрезки — 95% интервалы.</text>
+<text x="32" y="531" text-anchor="start" font-size="16" fill="#475d72" font-weight="400">Обе стратегии платят одинаково. Выше нуля выигрывает сеть, ниже — правило.</text>
+</g></svg>
