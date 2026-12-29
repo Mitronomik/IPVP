@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-07 · Остановка при незнакомом числе наблюдений](cycles/B-depth-07-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-07)
+
 **[B-depth-06 · Дистилляция контроллера расходов](cycles/B-depth-06-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-06)
 
 **[B-depth-05 · Когда выгодно остановиться](cycles/B-depth-05-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-05)
