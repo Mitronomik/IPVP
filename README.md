@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-04 · Независимая проверка при согласии памяти](development/D-temporal-04-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-04)
+
 **[D-temporal-03 · Поиск за пределами двух рекомендаций](development/D-temporal-03-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-03)
 
 **[D-temporal-02 · Отказ от устаревшей памяти](development/D-temporal-02-20261229/)** · [Первый этап](development/D-temporal-01-20261229/) · [Все три направления](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-02)
