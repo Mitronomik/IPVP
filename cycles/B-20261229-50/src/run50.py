@@ -53,12 +53,16 @@ def digest(*arrays):
 
 
 def job(args):
-    row,mode = args
+    row,mode,extra = args
     seed = int(row['seed'])
     (rate,_),g,base = parent(seed)
     meta = dict(row=row,base=base,n=N,arms=ARMS,steps=adapt.STEPS,
                 stats=['brier_gain','brier_se','cash_gain','cash_se'],
                 actions=['frequency','size'],keep=-1)
+    dest = ROOT/'A' if extra else ROOT
+    lr = .04 if extra else .007
+    if extra:
+        meta['lr'] = lr
     data = dict(gain=g)
     for arm in ARMS:
         logs = []
@@ -68,10 +72,10 @@ def job(args):
             data[f'{arm}_{stream}_raw'] = digest(*raw)
             data[f'{arm}_{stream}_seen'] = digest(*obs)
             logs.append(obs)
-        result = adapt.learn(seed,rate,g,*logs)
+        result = adapt.learn(seed,rate,g,*logs,lr=lr)
         data[arm+'_rows'] = np.array([len(y) for x,y in logs])
         data.update({arm+'_'+k:v for k,v in result.items()})
-    file = ROOT/f'artifacts/repair_{seed}.zip'
+    file = dest/f'artifacts/repair_{seed}.zip'
     if mode=='fit':
         save(file,meta,data)
     h,d = read(file)
@@ -82,7 +86,7 @@ def job(args):
 
 if __name__=='__main__':
     mode = sys.argv[1]
-    assert mode in ('fit','replay')
+    assert mode in ('fit','replay') and sys.argv[3:] in ([],['A'])
     with ProcessPoolExecutor(int(sys.argv[2])) as pool:
-        for report in pool.map(job,[(row,mode) for row in COHORT]):
+        for report in pool.map(job,[(row,mode,sys.argv[3:]==['A']) for row in COHORT]):
             print(report,flush=True)

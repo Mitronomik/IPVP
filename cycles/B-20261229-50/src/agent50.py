@@ -37,14 +37,14 @@ def gradient(model,rate,x,y,j):
     return loss,dict(u=z.T @ dh,b=dh.sum(0),v=h.T @ dc,d=dc.sum(0))
 
 
-def fit(seed,rate,x,y,j):
+def fit(seed,rate,x,y,j,lr):
     rng = np.random.default_rng([seed,502])
     model,opt = initialize(rng),Adam()
     curve = []
     for i in range(STEPS):
         ix = rng.integers(len(y),size=BATCH)
         loss,grad = gradient(model,rate,x[ix],y[ix],j)
-        opt.step(model,grad,.007*(1-.98*i/STEPS))
+        opt.step(model,grad,lr*(1-.98*i/STEPS))
         if i%10==0 or i==STEPS-1:
             curve.append([i,loss])
     return model,np.array(curve)
@@ -62,13 +62,13 @@ def select(stats):
     return int(np.argmax(np.where(ok,stats[:,0],-np.inf))) if ok.any() else -1
 
 
-def learn(seed,rate,g,train,validation):
+def learn(seed,rate,g,train,validation,lr=.007):
     x,y = validation
     old = forecast(rate,x)
     result = {}
     stats = []
     for j in (0,1):
-        model,curve = fit(seed,rate,*train,j)
+        model,curve = fit(seed,rate,*train,j,lr)
         new = forecast(rate,encode(model,x,j))
         stats.append(paired(old,new,y,g))
         result.update({str(j)+'_'+k:v for k,v in dict(**model,curve=curve).items()})
