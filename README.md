@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-03 · Редкая и отложенная обратная связь](cycles/B-depth-03-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-03)
+
 **[B-depth-02 · Затраты на вычисления при недостоверных данных](cycles/B-depth-02-20261229/)** · [Первый этап](cycles/B-depth-01-20261229/) · [Все три направления](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-02)
 
 **[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Состав и проверка](research/STATUS.md)
