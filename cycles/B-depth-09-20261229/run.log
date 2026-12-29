@@ -1,0 +1,14 @@
+49001 complete
+49002 complete
+49003 complete
+49004 complete
+49005 complete
+49006 complete
+49007 complete
+49008 complete
+49009 complete
+49010 complete
+49011 complete
+49012 complete
+49013 complete
+{'primary': False, 'separation': False, 'checks': {'preserved': False, 'paid_both': False, 'useful_C': True, 'useful_I': False, 'gain': False, 'less_excess': False, 'accuracy_guard': True, 'base_guard': True}, 'additional': {'vs_flat': False, 'vs_weighted': False, 'vs_direct': False, 'charged_vs_rule': False}}

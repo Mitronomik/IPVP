@@ -1,0 +1,58 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "policies": [
+    "split",
+    "teacher",
+    "direct",
+    "rule",
+    "force_first",
+    "force_second",
+    "O",
+    "blind",
+    "joint",
+    "flat",
+    "weighted",
+    "full",
+    "force_C",
+    "force_I",
+    "joint_pay",
+    "joint_offer"
+  ],
+  "tariffs": [
+    0.005,
+    0.03,
+    0.08
+  ],
+  "width": {
+    "split": 4,
+    "teacher": 24,
+    "direct": 4,
+    "rule": 0,
+    "O": 0,
+    "joint": 4,
+    "flat": 4,
+    "weighted": 4,
+    "full": 4
+  },
+  "panels": [
+    [
+      "base",
+      11,
+      2048
+    ],
+    [
+      "new",
+      12,
+      2048
+    ],
+    [
+      "held",
+      13,
+      4096
+    ]
+  ]
+}
