@@ -23,7 +23,7 @@ def summarize(pl,d,b,t,s,j,values,observed):
     improved=values[a]>values[im]
     hurt=values[a]<values[im]
     nsave=int(ask and im==lead and a==c and viable(c) and dup==lead)
-    rec=dict(block=b,panel=t,seed=s,leader_id=lead,challenger_id=c,runner_id=r,random_id=random,
+    rec=dict(block=b,panel=t,seed=s,leader_id=lead,challenger_id=c,runner_candidate_id=r,random_candidate_id=random,
         initial_leader=observed[lead],initial_challenger=observed[c],predict_leader=pl['pred'][j,t,lead],
         predict_challenger=pl['pred'][j,t,c],predicted_gain=pl['gain'][j,t],candidate_J=float(values[c]),
         leader_J=float(values[lead]),post_leader=d['post'][j,t,0],post_challenger=d['post'][j,t,1],

@@ -1,0 +1,15 @@
+D19 X, frozen 80 -> 120, new 40, all historical rows
+only superior: False
+strict 305 61
+chosen 23 11
+saved 23 11
+adopted 17 8
+rescued 0 0
+equivalent_challenger 32 14
+only superior: True
+strict 225 45
+chosen 13 7
+saved 13 7
+adopted 13 7
+rescued 0 0
+equivalent_challenger 22 10

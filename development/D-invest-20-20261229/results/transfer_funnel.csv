@@ -1,0 +1,7 @@
+seed,n,available,available_panels,opportunity,opportunity_panels,recognize,recognize_panels,nearest_good,nearest_good_panels,random_good,random_good_panels,asked,asked_panels,kept_good,kept_good_panels,switch,switch_panels,help,help_panels,harm,harm_panels,rescued,rescued_panels,wrong_reversal,wrong_reversal_panels,blocked_bad,blocked_bad_panels,retained_gain,retained_gain_panels
+11,120,120,120,71,71,45,45,36,36,12,12,93,93,42,42,17,17,12,12,5,5,3,3,4,4,9,9,38,38
+23,120,120,120,71,71,44,44,36,36,12,12,106,106,43,43,20,20,11,11,9,9,2,2,4,4,9,9,35,35
+37,120,120,120,71,71,41,41,36,36,12,12,93,93,41,41,13,13,10,10,3,3,2,2,3,3,8,8,37,37
+41,120,120,120,71,71,49,49,36,36,12,12,92,92,47,47,10,10,8,8,2,2,2,2,1,1,6,6,42,42
+53,120,120,120,71,71,56,56,36,36,12,12,103,103,55,55,12,12,8,8,4,4,0,0,1,1,8,8,47,47
+all,600,600,120,355,71,235,60,180,36,60,12,487,116,228,60,72,47,49,33,23,17,9,8,13,11,40,27,199,52
