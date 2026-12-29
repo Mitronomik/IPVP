@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Сверка семи веток перед этапом 12](parallel/20261229/review-12/)** · [Что меняется в плане трёх опытов](parallel/20261229/review-12/DESIGN.md) · [Пересчёт по архивам 08 и 11](parallel/20261229/review-12/audit.json)
+
 **[Одиннадцатый этап · D-routing-11, D-temporal-11 и B-depth-11](parallel/20261229/round-11/)** · [План трёх опытов](parallel/20261229/round-11/DESIGN.md)
 
 **[Десятый этап · D-routing-10, D-temporal-10 и B-depth-10](parallel/20261229/round-10/)** · [План трёх опытов](parallel/20261229/round-10/DESIGN.md)

@@ -1,0 +1,112 @@
+{
+  "D-routing-11": {
+    "pair_windows": 32256,
+    "no_candidate": 15880,
+    "accepted": {
+      "total": 4268,
+      "better": 144,
+      "worse": 139,
+      "unchanged": 3985
+    },
+    "rejected": {
+      "total": 12108,
+      "better": 348,
+      "worse": 523,
+      "unchanged": 11237
+    },
+    "brier_accepted_changed": {
+      "model": 0.2823892022970802,
+      "frequency": 0.3016598921895326,
+      "half": 0.25
+    }
+  },
+  "D-temporal-11": {
+    "steps": 19968,
+    "paid": 9984,
+    "different_width": 4609,
+    "different_address": 2012,
+    "different_address_advice_used": 1136,
+    "different_answer": 509,
+    "fixed": 289,
+    "spoiled": 178
+  },
+  "B-depth-11": {
+    "base_128": {
+      "cases": 624,
+      "bought": 26,
+      "realized_positive_bought": 2,
+      "realized_negative_bought": 24,
+      "realized_positive_skipped": 47,
+      "realized_equal_bought": 0,
+      "probe_batches_all_equal_lines": 6,
+      "net": -0.00028319122797984704,
+      "within": -7.028664222371646e-06
+    },
+    "base_4096": {
+      "cases": 624,
+      "bought": 93,
+      "realized_positive_bought": 16,
+      "realized_negative_bought": 77,
+      "realized_positive_skipped": 66,
+      "realized_equal_bought": 0,
+      "probe_batches_all_equal_lines": 0,
+      "net": -0.0002837192255031103,
+      "within": 2.7749550594834548e-05
+    },
+    "held_128": {
+      "cases": 624,
+      "bought": 7,
+      "realized_positive_bought": 0,
+      "realized_negative_bought": 7,
+      "realized_positive_skipped": 7,
+      "realized_equal_bought": 0,
+      "probe_batches_all_equal_lines": 8,
+      "net": -0.00010883086295975738,
+      "within": -5.933659321883605e-06
+    },
+    "held_4096": {
+      "cases": 624,
+      "bought": 222,
+      "realized_positive_bought": 118,
+      "realized_negative_bought": 104,
+      "realized_positive_skipped": 148,
+      "realized_equal_bought": 0,
+      "probe_batches_all_equal_lines": 0,
+      "net": -5.11957709374618e-05,
+      "within": 3.1166431646674334e-06
+    },
+    "mean_net": -0.00018173427184504413,
+    "mean_within": 4.475967553811683e-06
+  },
+  "D-routing-08": {
+    "pair_windows": 16128,
+    "no_candidate": 8161,
+    "accepted": {
+      "total": 2119,
+      "better": 80,
+      "worse": 73,
+      "unchanged": 1966
+    },
+    "rejected": {
+      "total": 5848,
+      "better": 158,
+      "worse": 275,
+      "unchanged": 5415
+    },
+    "brier_accepted_changed": {
+      "model": 0.27897086292739937,
+      "frequency": 0.30965506927638803,
+      "half": 0.25
+    },
+    "brier_all_candidates_changed": {
+      "model": 0.24598650456932336,
+      "frequency": 0.2794408761589826,
+      "half": 0.25
+    },
+    "brier_rejected_changed": {
+      "model": 0.23433152344048822,
+      "frequency": 0.2687647293992527,
+      "half": 0.25
+    }
+  }
+}
