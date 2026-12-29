@@ -1,0 +1,10 @@
+D-routing-06 started
+D-temporal-06 started
+B-depth-06 started
+D-temporal-06 exit 0
+B-depth-06 exit 0
+D-routing-06 exit 0
+D-routing-06 216 arrays verified, all tables and reports identical
+D-temporal-06 351 arrays verified, all tables and reports identical
+B-depth-06 572 arrays verified, all tables and reports identical
+Isolated parallel launch reproduced summary.json byte for byte

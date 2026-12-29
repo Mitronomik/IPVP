@@ -1,0 +1,60 @@
+[
+  {
+    "id": "D-routing-06",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-06-20261229",
+    "base": "5a6653f2e4e452c3645ac549dfd3045afb041b40",
+    "protocol": "3f10704e6969e47ff1705bfda083a5cb3b9c1878",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "ef32be13556f24b21b2d9e64a3ebbb3776eb0f7c",
+    "code_files": [
+      "route6.py",
+      "test_route6.py",
+      "sources.sha256"
+    ],
+    "results": "a19b87362d3a5795f62dcbafcc3d1f9c4abaef7c",
+    "report": "a5f27832997e40c65dd97b9c7dd8bf7ba402ccaf",
+    "manifest_sha256": "c3a60fcb8ab641390f2f77fd73db520ab57d2f70ec0ee2f4ec438116c36f3c5d",
+    "files": 29
+  },
+  {
+    "id": "D-temporal-06",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-06-20261229",
+    "base": "2ec47c68948688c30402a3288f5f256d1f04acc0",
+    "protocol": "69eea9c0cf413f8d3a38817d4a76464dadf190ba",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "23fa5e46a3f094822cb8e60c74778a9f346c40cc",
+    "code_files": [
+      "time6.py"
+    ],
+    "results": "bc908f909653207cbe6ab5cf100aa4dd153c5059",
+    "report": "6220974e5d50347daee728eb8ed6d2253b13fc6e",
+    "manifest_sha256": "b205e790ecba6ec083386a536263922ac63664141d9d5a4ecc53e9055160de75",
+    "files": 44
+  },
+  {
+    "id": "B-depth-06",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-06-20261229",
+    "base": "af069056d0c31a5e1c4749f517adf1e641b288f6",
+    "protocol": "809ffbe503eeea04a88c0d638f731ee9753ac77d",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "ed289c7a202372f81edaa41d5d23f111cdba0ae0",
+    "code_files": [
+      "depth6.py",
+      "latency.py"
+    ],
+    "training_code": "5e58c85c1dd5d54584377659389ac3e977acb72e",
+    "results": "f6729f5fce9755cdcc94a37e7b060d3a1659026b",
+    "report": "9a3816b8182895a0458767814d5154818d9cce0f",
+    "manifest_sha256": "8b655a33ecc69d333d865b128b41e8573add0a96f6cf675ceaba66d61af88ae3",
+    "files": 31
+  }
+]

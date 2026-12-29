@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
+<title>Выбор источника с независимыми ошибками среди оплаченных проверок</title>
+<desc>В момент смены адресов доля выбора резко падает и затем восстанавливается. Без смены она остаётся высокой.</desc>
+<rect width="1000" height="510" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#16293a">
+<text x="32" y="38" text-anchor="start" font-size="27" font-weight="bold">Как сеть возвращается к нужному источнику</text>
+<text x="32" y="68" text-anchor="start" font-size="18" >Доля выбора датчика I среди оплаченных проверок, среднее по 13 обучениям</text>
+<line x1="32" y1="101" x2="74" y2="101" stroke="#56647e" stroke-width="4" stroke-dasharray="7 4"/>
+<text x="85" y="107" text-anchor="start" font-size="17" >Сеть без смены</text>
+<line x1="314" y1="101" x2="356" y2="101" stroke="#b65b0f" stroke-width="4" />
+<text x="367" y="107" text-anchor="start" font-size="17" >Правило при смене</text>
+<line x1="640" y1="101" x2="682" y2="101" stroke="#00756d" stroke-width="4" />
+<text x="693" y="107" text-anchor="start" font-size="17" >Сеть при смене</text>
+<line x1="86" y1="414.0" x2="950" y2="414.0" stroke="#ced8e1" stroke-width="1" />
+<text x="74" y="420.0" text-anchor="end" font-size="16" >0%</text>
+<line x1="86" y1="346.5" x2="950" y2="346.5" stroke="#ced8e1" stroke-width="1" />
+<text x="74" y="352.5" text-anchor="end" font-size="16" >25%</text>
+<line x1="86" y1="279.0" x2="950" y2="279.0" stroke="#ced8e1" stroke-width="1" />
+<text x="74" y="285.0" text-anchor="end" font-size="16" >50%</text>
+<line x1="86" y1="211.5" x2="950" y2="211.5" stroke="#ced8e1" stroke-width="1" />
+<text x="74" y="217.5" text-anchor="end" font-size="16" >75%</text>
+<line x1="86" y1="144.0" x2="950" y2="144.0" stroke="#ced8e1" stroke-width="1" />
+<text x="74" y="150.0" text-anchor="end" font-size="16" >100%</text>
+<line x1="86" y1="415" x2="86" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="86" y="444" text-anchor="middle" font-size="16" >-64</text>
+<line x1="182" y1="415" x2="182" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="182" y="444" text-anchor="middle" font-size="16" >-48</text>
+<line x1="278" y1="415" x2="278" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="278" y="444" text-anchor="middle" font-size="16" >-32</text>
+<line x1="374" y1="415" x2="374" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="374" y="444" text-anchor="middle" font-size="16" >-16</text>
+<line x1="470" y1="415" x2="470" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="470" y="444" text-anchor="middle" font-size="16" >0</text>
+<line x1="566" y1="415" x2="566" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="566" y="444" text-anchor="middle" font-size="16" >+16</text>
+<line x1="662" y1="415" x2="662" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="662" y="444" text-anchor="middle" font-size="16" >+32</text>
+<line x1="758" y1="415" x2="758" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="758" y="444" text-anchor="middle" font-size="16" >+48</text>
+<line x1="854" y1="415" x2="854" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="854" y="444" text-anchor="middle" font-size="16" >+64</text>
+<line x1="950" y1="415" x2="950" y2="421" stroke="#56647e" stroke-width="1" />
+<text x="950" y="444" text-anchor="middle" font-size="16" >+80</text>
+<line x1="470" y1="129" x2="470" y2="414" stroke="#7a344e" stroke-width="2" stroke-dasharray="5 6"/>
+<text x="459" y="275" text-anchor="end" font-size="16" fill="#7a344e">Смена адресов</text>
+<polyline points="86,162.74 134,162.74 134,158.68 182,158.68 182,155.36 230,155.36 230,154.22 278,154.22 278,154.14 326,154.14 326,151.87 374,151.87 374,153.82 422,153.82 422,153.25 470,153.25 470,151.46 518,151.46 518,152.28 566,152.28 566,150.73 614,150.73 614,150.73 662,150.73 662,152.60 710,152.60 710,154.30 758,154.30 758,150.98 806,150.98 806,150.49 854,150.49 854,154.22 902,154.22 902,152.60 950,152.60" stroke="#56647e" stroke-width="3.5" fill="none" stroke-dasharray="7 4"/>
+<polyline points="86,189.19 134,189.19 134,189.11 182,189.11 182,187.89 230,187.89 230,185.38 278,185.38 278,180.43 326,180.43 326,184.73 374,184.73 374,183.10 422,183.10 422,188.05 470,188.05 470,337.01 518,337.01 518,264.64 566,264.64 566,210.93 614,210.93 614,187.40 662,187.40 662,191.95 710,191.95 710,190.08 758,190.08 758,186.76 806,186.76 806,185.94 854,185.94 854,187.32 902,187.32 902,188.95 950,188.95" stroke="#b65b0f" stroke-width="3.5" fill="none" />
+<polyline points="86,162.74 134,162.74 134,158.68 182,158.68 182,155.36 230,155.36 230,154.22 278,154.22 278,154.14 326,154.14 326,151.87 374,151.87 374,153.82 422,153.82 422,153.25 470,153.25 470,385.85 518,385.85 518,324.11 566,324.11 566,254.82 614,254.82 614,208.42 662,208.42 662,189.76 710,189.76 710,176.78 758,176.78 758,160.96 806,160.96 806,155.84 854,155.84 854,155.03 902,155.03 902,153.65 950,153.65" stroke="#00756d" stroke-width="3.5" fill="none" />
+<text x="518" y="482" text-anchor="middle" font-size="17" >Шаги относительно смены адресов. Одна ступень охватывает восемь шагов.</text>
+</g></svg>

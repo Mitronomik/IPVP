@@ -1,0 +1,780 @@
+{
+  "temporal": {
+    "estimates": {
+      "exact_random_auto": {
+        "mean": 0.602928435496795,
+        "low": 0.6002661358117114,
+        "high": 0.6055907351818786
+      },
+      "net_paid_hits": {
+        "mean": 4609.461538461538,
+        "low": 4603.578767236373,
+        "high": 4615.344309686703
+      },
+      "net_auto": {
+        "mean": 0.6030473758012821,
+        "low": 0.6000522607534435,
+        "high": 0.6060424908491207
+      },
+      "net_threshold": {
+        "mean": 0.6423978365384617,
+        "low": 0.6397001177528141,
+        "high": 0.6450955553241093
+      },
+      "net_as_run": {
+        "mean": 0.6415402143429486,
+        "low": 0.6386441712629755,
+        "high": 0.6444362574229218
+      },
+      "saved": {
+        "mean": 564.6153846153846,
+        "low": 546.0592970165976,
+        "high": 583.1714722141717
+      },
+      "lost": {
+        "mean": 91.61538461538461,
+        "low": 71.62561304091953,
+        "high": 111.6051561898497
+      },
+      "neither": {
+        "mean": 19.076923076923077,
+        "low": 13.994254071385434,
+        "high": 24.15959208246072
+      },
+      "coin_paid_hits": {
+        "mean": 4590.2307692307695,
+        "low": 4578.334836398911,
+        "high": 4602.126702062628
+      },
+      "coin_auto": {
+        "mean": 0.6014823717948719,
+        "low": 0.5983982976879477,
+        "high": 0.604566445901796
+      },
+      "coin_threshold": {
+        "mean": 0.6269481169871796,
+        "low": 0.6237338685409438,
+        "high": 0.6301623654334153
+      },
+      "coin_as_run": {
+        "mean": 0.6271046173878205,
+        "low": 0.6238921877810176,
+        "high": 0.6303170469946234
+      },
+      "empty_paid_hits": {
+        "mean": 4590.2307692307695,
+        "low": 4578.334836398911,
+        "high": 4602.126702062628
+      },
+      "empty_auto": {
+        "mean": 0.6014823717948719,
+        "low": 0.5983982976879477,
+        "high": 0.604566445901796
+      },
+      "empty_threshold": {
+        "mean": 0.6269481169871796,
+        "low": 0.6237338685409438,
+        "high": 0.6301623654334153
+      },
+      "empty_as_run": {
+        "mean": 0.6238681891025641,
+        "low": 0.6206265461890932,
+        "high": 0.6271098320160351
+      },
+      "I_paid_hits": {
+        "mean": 4608.0,
+        "low": 4608.0,
+        "high": 4608.0
+      },
+      "I_auto": {
+        "mean": 0.602928435496795,
+        "low": 0.6002661358117114,
+        "high": 0.6055907351818786
+      },
+      "I_threshold": {
+        "mean": 0.6492525540865385,
+        "low": 0.6467914194191543,
+        "high": 0.6517136887539227
+      },
+      "I_as_run": {
+        "mean": 0.6483135516826923,
+        "low": 0.6456757459012231,
+        "high": 0.6509513574641616
+      },
+      "C_paid_hits": {
+        "mean": 4608.0,
+        "low": 4608.0,
+        "high": 4608.0
+      },
+      "C_auto": {
+        "mean": 0.602928435496795,
+        "low": 0.6002661358117114,
+        "high": 0.6055907351818786
+      },
+      "C_threshold": {
+        "mean": 0.6056390224358975,
+        "low": 0.602883952798471,
+        "high": 0.6083940920733241
+      },
+      "C_as_run": {
+        "mean": 0.6060459234775643,
+        "low": 0.6033594455236796,
+        "high": 0.6087324014314489
+      },
+      "rule_paid_hits": {
+        "mean": 4603.153846153846,
+        "low": 4594.1539689595675,
+        "high": 4612.153723348124
+      },
+      "rule_auto": {
+        "mean": 0.6025340544871797,
+        "low": 0.5995946494654042,
+        "high": 0.6054734595089551
+      },
+      "rule_threshold": {
+        "mean": 0.6399877303685899,
+        "low": 0.6373183534042776,
+        "high": 0.6426571073329023
+      },
+      "rule_as_run": {
+        "mean": 0.6399877303685899,
+        "low": 0.6373183534042776,
+        "high": 0.6426571073329023
+      },
+      "exact_random_threshold": {
+        "mean": 0.627445788261218,
+        "low": 0.6248792642329779,
+        "high": 0.6300123122894581
+      },
+      "threshold_vs_expected_random": {
+        "mean": 0.014952048277243613,
+        "low": 0.014180492078871789,
+        "high": 0.015723604475615438
+      },
+      "auto_vs_expected_random": {
+        "mean": 0.00011894030448719087,
+        "low": -0.00035980084339410517,
+        "high": 0.0005976814523684869
+      },
+      "auto_coin_vs_expected_random": {
+        "mean": -0.0014460637019230599,
+        "low": -0.002414157194099103,
+        "high": -0.00047797020974701704
+      },
+      "net_address_gain_same_threshold": {
+        "mean": 0.015449719551282057,
+        "low": 0.01439005106631785,
+        "high": 0.016509388036246263
+      },
+      "threshold_on_net_vs_on_rule": {
+        "mean": 0.0024101061698718063,
+        "low": 0.0012723530958483953,
+        "high": 0.003547859243895217
+      },
+      "threshold_on_net_vs_net": {
+        "mean": 0.0008576221955128347,
+        "low": 0.0001754246951387574,
+        "high": 0.001539819695886912
+      }
+    },
+    "counts": {
+      "saved": 7340,
+      "lost": 1191,
+      "neither": 248
+    },
+    "lines": [
+      {
+        "seed": 860601,
+        "exact_random_auto": 0.6028157552083334,
+        "net_paid_hits": 4617,
+        "net_auto": 0.6035481770833334,
+        "net_threshold": 0.6447265625,
+        "net_as_run": 0.64375,
+        "saved": 597,
+        "lost": 103,
+        "neither": 27,
+        "coin_paid_hits": 4588,
+        "coin_auto": 0.6011881510416667,
+        "coin_threshold": 0.6265787760416667,
+        "coin_as_run": 0.6268229166666667,
+        "empty_paid_hits": 4588,
+        "empty_auto": 0.6011881510416667,
+        "empty_threshold": 0.6265787760416667,
+        "empty_as_run": 0.6255208333333334,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6028157552083334,
+        "I_threshold": 0.6497721354166667,
+        "I_as_run": 0.6495279947916667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6028157552083334,
+        "C_threshold": 0.6055826822916667,
+        "C_as_run": 0.605908203125,
+        "rule_paid_hits": 4592,
+        "rule_auto": 0.601513671875,
+        "rule_threshold": 0.640087890625,
+        "rule_as_run": 0.640087890625,
+        "exact_random_threshold": 0.6276774088541667,
+        "threshold_vs_expected_random": 0.01704915364583337,
+        "auto_vs_expected_random": 0.000732421875,
+        "auto_coin_vs_expected_random": -0.0016276041666667407,
+        "net_address_gain_same_threshold": 0.01814778645833337,
+        "threshold_on_net_vs_on_rule": 0.004638671875,
+        "threshold_on_net_vs_net": 0.0009765625
+      },
+      {
+        "seed": 860602,
+        "exact_random_auto": 0.5954915364583334,
+        "net_paid_hits": 4600,
+        "net_auto": 0.5948404947916667,
+        "net_threshold": 0.6338216145833334,
+        "net_as_run": 0.633984375,
+        "saved": 554,
+        "lost": 73,
+        "neither": 12,
+        "coin_paid_hits": 4583,
+        "coin_auto": 0.59345703125,
+        "coin_threshold": 0.618359375,
+        "coin_as_run": 0.6180338541666667,
+        "empty_paid_hits": 4583,
+        "empty_auto": 0.59345703125,
+        "empty_threshold": 0.618359375,
+        "empty_as_run": 0.61396484375,
+        "I_paid_hits": 4608,
+        "I_auto": 0.5954915364583334,
+        "I_threshold": 0.6413899739583334,
+        "I_as_run": 0.6412272135416667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.5954915364583334,
+        "C_threshold": 0.5976888020833334,
+        "C_as_run": 0.5985026041666667,
+        "rule_paid_hits": 4591,
+        "rule_auto": 0.5941080729166667,
+        "rule_threshold": 0.6312174479166667,
+        "rule_as_run": 0.6312174479166667,
+        "exact_random_threshold": 0.6195393880208334,
+        "threshold_vs_expected_random": 0.0142822265625,
+        "auto_vs_expected_random": -0.0006510416666667407,
+        "auto_coin_vs_expected_random": -0.0020345052083333703,
+        "net_address_gain_same_threshold": 0.01546223958333337,
+        "threshold_on_net_vs_on_rule": 0.0026041666666667407,
+        "threshold_on_net_vs_net": -0.00016276041666662966
+      },
+      {
+        "seed": 860603,
+        "exact_random_auto": 0.6068033854166667,
+        "net_paid_hits": 4608,
+        "net_auto": 0.6068033854166667,
+        "net_threshold": 0.6458658854166667,
+        "net_as_run": 0.6448893229166667,
+        "saved": 580,
+        "lost": 112,
+        "neither": 28,
+        "coin_paid_hits": 4612,
+        "coin_auto": 0.60712890625,
+        "coin_threshold": 0.63203125,
+        "coin_as_run": 0.6317057291666667,
+        "empty_paid_hits": 4612,
+        "empty_auto": 0.60712890625,
+        "empty_threshold": 0.63203125,
+        "empty_as_run": 0.621533203125,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6068033854166667,
+        "I_threshold": 0.65205078125,
+        "I_as_run": 0.6504231770833334,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6068033854166667,
+        "C_threshold": 0.6094889322916667,
+        "C_as_run": 0.609326171875,
+        "rule_paid_hits": 4600,
+        "rule_auto": 0.60615234375,
+        "rule_threshold": 0.64423828125,
+        "rule_as_run": 0.64423828125,
+        "exact_random_threshold": 0.6307698567708333,
+        "threshold_vs_expected_random": 0.01509602864583337,
+        "auto_vs_expected_random": 0.0,
+        "auto_coin_vs_expected_random": 0.00032552083333337034,
+        "net_address_gain_same_threshold": 0.01383463541666663,
+        "threshold_on_net_vs_on_rule": 0.0016276041666666297,
+        "threshold_on_net_vs_net": 0.0009765625
+      },
+      {
+        "seed": 860604,
+        "exact_random_auto": 0.6033854166666667,
+        "net_paid_hits": 4627,
+        "net_auto": 0.604931640625,
+        "net_threshold": 0.6426106770833334,
+        "net_as_run": 0.6424479166666667,
+        "saved": 553,
+        "lost": 92,
+        "neither": 23,
+        "coin_paid_hits": 4586,
+        "coin_auto": 0.6015950520833334,
+        "coin_threshold": 0.625927734375,
+        "coin_as_run": 0.6265787760416667,
+        "empty_paid_hits": 4586,
+        "empty_auto": 0.6015950520833334,
+        "empty_threshold": 0.625927734375,
+        "empty_as_run": 0.6251139322916667,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6033854166666667,
+        "I_threshold": 0.64814453125,
+        "I_as_run": 0.6479817708333334,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6033854166666667,
+        "C_threshold": 0.6053385416666667,
+        "C_as_run": 0.605419921875,
+        "rule_paid_hits": 4634,
+        "rule_auto": 0.6055013020833334,
+        "rule_threshold": 0.6407389322916667,
+        "rule_as_run": 0.6407389322916667,
+        "exact_random_threshold": 0.6267415364583333,
+        "threshold_vs_expected_random": 0.01586914062500011,
+        "auto_vs_expected_random": 0.0015462239583333703,
+        "auto_coin_vs_expected_random": -0.0017903645833332593,
+        "net_address_gain_same_threshold": 0.01668294270833337,
+        "threshold_on_net_vs_on_rule": 0.0018717447916667407,
+        "threshold_on_net_vs_net": 0.00016276041666674068
+      },
+      {
+        "seed": 860605,
+        "exact_random_auto": 0.6055826822916667,
+        "net_paid_hits": 4603,
+        "net_auto": 0.60517578125,
+        "net_threshold": 0.6436686197916667,
+        "net_as_run": 0.64423828125,
+        "saved": 552,
+        "lost": 72,
+        "neither": 11,
+        "coin_paid_hits": 4615,
+        "coin_auto": 0.60615234375,
+        "coin_threshold": 0.63154296875,
+        "coin_as_run": 0.6317057291666667,
+        "empty_paid_hits": 4615,
+        "empty_auto": 0.60615234375,
+        "empty_threshold": 0.63154296875,
+        "empty_as_run": 0.62958984375,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6055826822916667,
+        "I_threshold": 0.6500162760416667,
+        "I_as_run": 0.650341796875,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6055826822916667,
+        "C_threshold": 0.6091634114583334,
+        "C_as_run": 0.609326171875,
+        "rule_paid_hits": 4610,
+        "rule_auto": 0.6057454427083334,
+        "rule_threshold": 0.6418782552083334,
+        "rule_as_run": 0.6418782552083334,
+        "exact_random_threshold": 0.62958984375,
+        "threshold_vs_expected_random": 0.01407877604166663,
+        "auto_vs_expected_random": -0.00040690104166662966,
+        "auto_coin_vs_expected_random": 0.0005696614583333703,
+        "net_address_gain_same_threshold": 0.01212565104166663,
+        "threshold_on_net_vs_on_rule": 0.0017903645833332593,
+        "threshold_on_net_vs_net": -0.0005696614583333703
+      },
+      {
+        "seed": 860606,
+        "exact_random_auto": 0.603466796875,
+        "net_paid_hits": 4608,
+        "net_auto": 0.603466796875,
+        "net_threshold": 0.64375,
+        "net_as_run": 0.6427734375,
+        "saved": 539,
+        "lost": 56,
+        "neither": 8,
+        "coin_paid_hits": 4577,
+        "coin_auto": 0.6009440104166667,
+        "coin_threshold": 0.6273111979166667,
+        "coin_as_run": 0.6274739583333334,
+        "empty_paid_hits": 4577,
+        "empty_auto": 0.6009440104166667,
+        "empty_threshold": 0.6273111979166667,
+        "empty_as_run": 0.6240559895833334,
+        "I_paid_hits": 4608,
+        "I_auto": 0.603466796875,
+        "I_threshold": 0.6504231770833334,
+        "I_as_run": 0.6487955729166667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.603466796875,
+        "C_threshold": 0.6072102864583334,
+        "C_as_run": 0.607861328125,
+        "rule_paid_hits": 4576,
+        "rule_auto": 0.6008626302083334,
+        "rule_threshold": 0.638134765625,
+        "rule_as_run": 0.638134765625,
+        "exact_random_threshold": 0.6288167317708334,
+        "threshold_vs_expected_random": 0.01493326822916663,
+        "auto_vs_expected_random": 0.0,
+        "auto_coin_vs_expected_random": -0.0025227864583333703,
+        "net_address_gain_same_threshold": 0.01643880208333337,
+        "threshold_on_net_vs_on_rule": 0.005615234375,
+        "threshold_on_net_vs_net": 0.0009765625
+      },
+      {
+        "seed": 860607,
+        "exact_random_auto": 0.602490234375,
+        "net_paid_hits": 4608,
+        "net_auto": 0.602490234375,
+        "net_threshold": 0.643017578125,
+        "net_as_run": 0.6411458333333334,
+        "saved": 557,
+        "lost": 82,
+        "neither": 15,
+        "coin_paid_hits": 4599,
+        "coin_auto": 0.6017578125,
+        "coin_threshold": 0.6275553385416667,
+        "coin_as_run": 0.6275553385416667,
+        "empty_paid_hits": 4599,
+        "empty_auto": 0.6017578125,
+        "empty_threshold": 0.6275553385416667,
+        "empty_as_run": 0.6251953125,
+        "I_paid_hits": 4608,
+        "I_auto": 0.602490234375,
+        "I_threshold": 0.650830078125,
+        "I_as_run": 0.6484700520833334,
+        "C_paid_hits": 4608,
+        "C_auto": 0.602490234375,
+        "C_threshold": 0.6060709635416667,
+        "C_as_run": 0.606396484375,
+        "rule_paid_hits": 4602,
+        "rule_auto": 0.602001953125,
+        "rule_threshold": 0.640576171875,
+        "rule_as_run": 0.640576171875,
+        "exact_random_threshold": 0.6284505208333333,
+        "threshold_vs_expected_random": 0.01456705729166674,
+        "auto_vs_expected_random": 0.0,
+        "auto_coin_vs_expected_random": -0.000732421875,
+        "net_address_gain_same_threshold": 0.01546223958333337,
+        "threshold_on_net_vs_on_rule": 0.00244140625,
+        "threshold_on_net_vs_net": 0.0018717447916666297
+      },
+      {
+        "seed": 860608,
+        "exact_random_auto": 0.6068033854166667,
+        "net_paid_hits": 4620,
+        "net_auto": 0.6077799479166667,
+        "net_threshold": 0.6465169270833334,
+        "net_as_run": 0.6466796875,
+        "saved": 535,
+        "lost": 57,
+        "neither": 13,
+        "coin_paid_hits": 4596,
+        "coin_auto": 0.6058268229166667,
+        "coin_threshold": 0.6306477864583334,
+        "coin_as_run": 0.6304850260416667,
+        "empty_paid_hits": 4596,
+        "empty_auto": 0.6058268229166667,
+        "empty_threshold": 0.6306477864583334,
+        "empty_as_run": 0.630322265625,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6068033854166667,
+        "I_threshold": 0.6511555989583334,
+        "I_as_run": 0.6515625,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6068033854166667,
+        "C_threshold": 0.61005859375,
+        "C_as_run": 0.6104654947916667,
+        "rule_paid_hits": 4594,
+        "rule_auto": 0.6056640625,
+        "rule_threshold": 0.6414713541666667,
+        "rule_as_run": 0.6414713541666667,
+        "exact_random_threshold": 0.6306070963541668,
+        "threshold_vs_expected_random": 0.01590983072916663,
+        "auto_vs_expected_random": 0.0009765625,
+        "auto_coin_vs_expected_random": -0.0009765625,
+        "net_address_gain_same_threshold": 0.015869140625,
+        "threshold_on_net_vs_on_rule": 0.005045572916666741,
+        "threshold_on_net_vs_net": -0.00016276041666662966
+      },
+      {
+        "seed": 860609,
+        "exact_random_auto": 0.5977701822916667,
+        "net_paid_hits": 4594,
+        "net_auto": 0.596630859375,
+        "net_threshold": 0.638134765625,
+        "net_as_run": 0.6343098958333334,
+        "saved": 639,
+        "lost": 176,
+        "neither": 37,
+        "coin_paid_hits": 4573,
+        "coin_auto": 0.594921875,
+        "coin_threshold": 0.6216145833333334,
+        "coin_as_run": 0.6212890625,
+        "empty_paid_hits": 4573,
+        "empty_auto": 0.594921875,
+        "empty_threshold": 0.6216145833333334,
+        "empty_as_run": 0.619580078125,
+        "I_paid_hits": 4608,
+        "I_auto": 0.5977701822916667,
+        "I_threshold": 0.6456217447916667,
+        "I_as_run": 0.6417154947916667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.5977701822916667,
+        "C_threshold": 0.5998860677083334,
+        "C_as_run": 0.5996419270833334,
+        "rule_paid_hits": 4610,
+        "rule_auto": 0.5979329427083334,
+        "rule_threshold": 0.6368326822916667,
+        "rule_as_run": 0.6368326822916667,
+        "exact_random_threshold": 0.62275390625,
+        "threshold_vs_expected_random": 0.015380859375,
+        "auto_vs_expected_random": -0.0011393229166666297,
+        "auto_coin_vs_expected_random": -0.0028483072916666297,
+        "net_address_gain_same_threshold": 0.01652018229166663,
+        "threshold_on_net_vs_on_rule": 0.0013020833333333703,
+        "threshold_on_net_vs_net": 0.0038248697916666297
+      },
+      {
+        "seed": 860610,
+        "exact_random_auto": 0.6097330729166667,
+        "net_paid_hits": 4619,
+        "net_auto": 0.6106282552083334,
+        "net_threshold": 0.6484700520833334,
+        "net_as_run": 0.6473307291666667,
+        "saved": 568,
+        "lost": 117,
+        "neither": 21,
+        "coin_paid_hits": 4573,
+        "coin_auto": 0.606884765625,
+        "coin_threshold": 0.6335774739583334,
+        "coin_as_run": 0.6336588541666667,
+        "empty_paid_hits": 4573,
+        "empty_auto": 0.606884765625,
+        "empty_threshold": 0.6335774739583334,
+        "empty_as_run": 0.6291015625,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6097330729166667,
+        "I_threshold": 0.655712890625,
+        "I_as_run": 0.65498046875,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6097330729166667,
+        "C_threshold": 0.6126627604166667,
+        "C_as_run": 0.6123372395833334,
+        "rule_paid_hits": 4610,
+        "rule_auto": 0.6098958333333334,
+        "rule_threshold": 0.6472493489583334,
+        "rule_as_run": 0.6472493489583334,
+        "exact_random_threshold": 0.6341878255208333,
+        "threshold_vs_expected_random": 0.014282226562500111,
+        "auto_vs_expected_random": 0.0008951822916667407,
+        "auto_coin_vs_expected_random": -0.0028483072916666297,
+        "net_address_gain_same_threshold": 0.014892578125,
+        "threshold_on_net_vs_on_rule": 0.001220703125,
+        "threshold_on_net_vs_net": 0.0011393229166667407
+      },
+      {
+        "seed": 860611,
+        "exact_random_auto": 0.6043619791666667,
+        "net_paid_hits": 4616,
+        "net_auto": 0.6050130208333334,
+        "net_threshold": 0.639111328125,
+        "net_as_run": 0.637890625,
+        "saved": 517,
+        "lost": 113,
+        "neither": 22,
+        "coin_paid_hits": 4562,
+        "coin_auto": 0.6006184895833334,
+        "coin_threshold": 0.6238932291666667,
+        "coin_as_run": 0.62568359375,
+        "empty_paid_hits": 4562,
+        "empty_auto": 0.6006184895833334,
+        "empty_threshold": 0.6238932291666667,
+        "empty_as_run": 0.6218587239583334,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6043619791666667,
+        "I_threshold": 0.649853515625,
+        "I_as_run": 0.6483072916666667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6043619791666667,
+        "C_threshold": 0.6048502604166667,
+        "C_as_run": 0.6065592447916667,
+        "rule_paid_hits": 4618,
+        "rule_auto": 0.60517578125,
+        "rule_threshold": 0.6407389322916667,
+        "rule_as_run": 0.6407389322916667,
+        "exact_random_threshold": 0.6273518880208333,
+        "threshold_vs_expected_random": 0.01175944010416674,
+        "auto_vs_expected_random": 0.0006510416666667407,
+        "auto_coin_vs_expected_random": -0.0037434895833332593,
+        "net_address_gain_same_threshold": 0.01521809895833337,
+        "threshold_on_net_vs_on_rule": -0.0016276041666666297,
+        "threshold_on_net_vs_net": 0.001220703125
+      },
+      {
+        "seed": 860612,
+        "exact_random_auto": 0.6043619791666667,
+        "net_paid_hits": 4605,
+        "net_auto": 0.6041178385416667,
+        "net_threshold": 0.6460286458333334,
+        "net_as_run": 0.645947265625,
+        "saved": 578,
+        "lost": 64,
+        "neither": 20,
+        "coin_paid_hits": 4631,
+        "coin_auto": 0.6062337239583334,
+        "coin_threshold": 0.6333333333333334,
+        "coin_as_run": 0.6334147135416667,
+        "empty_paid_hits": 4631,
+        "empty_auto": 0.6062337239583334,
+        "empty_threshold": 0.6333333333333334,
+        "empty_as_run": 0.6295084635416667,
+        "I_paid_hits": 4608,
+        "I_auto": 0.6043619791666667,
+        "I_threshold": 0.6531087239583334,
+        "I_as_run": 0.6531901041666667,
+        "C_paid_hits": 4608,
+        "C_auto": 0.6043619791666667,
+        "C_threshold": 0.606884765625,
+        "C_as_run": 0.6079427083333334,
+        "rule_paid_hits": 4613,
+        "rule_auto": 0.6047688802083334,
+        "rule_threshold": 0.6438313802083334,
+        "rule_as_run": 0.6438313802083334,
+        "exact_random_threshold": 0.6299967447916668,
+        "threshold_vs_expected_random": 0.01603190104166663,
+        "auto_vs_expected_random": -0.000244140625,
+        "auto_coin_vs_expected_random": 0.0018717447916667407,
+        "net_address_gain_same_threshold": 0.0126953125,
+        "threshold_on_net_vs_on_rule": 0.002197265625,
+        "threshold_on_net_vs_net": 8.138020833337034e-05
+      },
+      {
+        "seed": 860613,
+        "exact_random_auto": 0.5950032552083334,
+        "net_paid_hits": 4598,
+        "net_auto": 0.594189453125,
+        "net_threshold": 0.63544921875,
+        "net_as_run": 0.6346354166666667,
+        "saved": 571,
+        "lost": 74,
+        "neither": 11,
+        "coin_paid_hits": 4578,
+        "coin_auto": 0.5925618489583334,
+        "coin_threshold": 0.6179524739583334,
+        "coin_as_run": 0.6179524739583334,
+        "empty_paid_hits": 4578,
+        "empty_auto": 0.5925618489583334,
+        "empty_threshold": 0.6179524739583334,
+        "empty_as_run": 0.61494140625,
+        "I_paid_hits": 4608,
+        "I_auto": 0.5950032552083334,
+        "I_threshold": 0.6422037760416667,
+        "I_as_run": 0.641552734375,
+        "C_paid_hits": 4608,
+        "C_auto": 0.5950032552083334,
+        "C_threshold": 0.5984212239583334,
+        "C_as_run": 0.5989095052083334,
+        "rule_paid_hits": 4591,
+        "rule_auto": 0.5936197916666667,
+        "rule_threshold": 0.6328450520833334,
+        "rule_as_run": 0.6328450520833334,
+        "exact_random_threshold": 0.6203125,
+        "threshold_vs_expected_random": 0.01513671875,
+        "auto_vs_expected_random": -0.0008138020833333703,
+        "auto_coin_vs_expected_random": -0.00244140625,
+        "net_address_gain_same_threshold": 0.01749674479166663,
+        "threshold_on_net_vs_on_rule": 0.0026041666666666297,
+        "threshold_on_net_vs_net": 0.0008138020833333703
+      }
+    ]
+  },
+  "cpu": {
+    "decision_mismatch_max": 0,
+    "results": {
+      "1": {
+        "teacher": {
+          "ns_per_case": 10813.802083333334,
+          "speedup": 1.0,
+          "faster": 0
+        },
+        "student": {
+          "ns_per_case": 11004.333333333334,
+          "speedup": 0.9943703832654678,
+          "faster": 6
+        },
+        "direct": {
+          "ns_per_case": 10599.395833333334,
+          "speedup": 1.0037657381004605,
+          "faster": 8
+        },
+        "rule": {
+          "ns_per_case": 8707.03125,
+          "speedup": 1.2324955645767552,
+          "faster": 13
+        }
+      },
+      "256": {
+        "teacher": {
+          "ns_per_case": 209.47265625,
+          "speedup": 1.0,
+          "faster": 0
+        },
+        "student": {
+          "ns_per_case": 127.27864583333333,
+          "speedup": 1.6466393861892583,
+          "faster": 13
+        },
+        "direct": {
+          "ns_per_case": 124.45703125,
+          "speedup": 1.686907856124759,
+          "faster": 13
+        },
+        "rule": {
+          "ns_per_case": 49.20703125,
+          "speedup": 4.230636191895272,
+          "faster": 13
+        }
+      }
+    }
+  },
+  "cpu_repeat": {
+    "decision_mismatch_max": 0,
+    "results": {
+      "1": {
+        "teacher": {
+          "ns_per_case": 10299.90625,
+          "speedup": 1.0,
+          "faster": 0
+        },
+        "student": {
+          "ns_per_case": 10339.84375,
+          "speedup": 1.0004902543221057,
+          "faster": 7
+        },
+        "direct": {
+          "ns_per_case": 10320.739583333334,
+          "speedup": 1.0068975192548175,
+          "faster": 7
+        },
+        "rule": {
+          "ns_per_case": 8201.395833333334,
+          "speedup": 1.2584958239043855,
+          "faster": 13
+        }
+      },
+      "256": {
+        "teacher": {
+          "ns_per_case": 203.9921875,
+          "speedup": 1.0,
+          "faster": 0
+        },
+        "student": {
+          "ns_per_case": 120.66015625,
+          "speedup": 1.6906342063517756,
+          "faster": 13
+        },
+        "direct": {
+          "ns_per_case": 119.95442708333333,
+          "speedup": 1.7005807327001357,
+          "faster": 13
+        },
+        "rule": {
+          "ns_per_case": 48.231770833333336,
+          "speedup": 4.213676367366772,
+          "faster": 13
+        }
+      }
+    }
+  }
+}
