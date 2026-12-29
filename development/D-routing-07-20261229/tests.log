@@ -1,0 +1,12 @@
+test_bootstrap_seed (test_route7.Replication.test_bootstrap_seed) ... ok
+test_empty_fit_and_constant (test_route7.Replication.test_empty_fit_and_constant) ... ok
+test_match_exact (test_route7.Replication.test_match_exact) ... ok
+test_orientation_threshold_and_equal_menus (test_route7.Replication.test_orientation_threshold_and_equal_menus) ... ok
+test_previous_policy_and_isolated_action (test_route7.Replication.test_previous_policy_and_isolated_action) ... ok
+test_stratified (test_route7.Replication.test_stratified) ... ok
+test_strict_cutoff (test_route7.Replication.test_strict_cutoff) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 7.687s
+
+OK
