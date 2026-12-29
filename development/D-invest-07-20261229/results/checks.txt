@@ -1,0 +1,2 @@
+Gradient error max 6.44661407589453e-12
+All 6 bindings, memory and time accounting OK
