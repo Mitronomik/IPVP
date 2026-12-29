@@ -1,0 +1,31 @@
+{
+  "A_vs_H": {
+    "windows": 32256,
+    "changes": 649,
+    "improvements": 34,
+    "harms": 17,
+    "gross_benefit": 5.343809054082765e-05,
+    "gross_harm": 2.8757086339456512e-05,
+    "mse_gain": 2.4681004201371144e-05,
+    "search_fee_saved": 1.706995814732143e-06,
+    "overhead_saved": -9.09e-07,
+    "net": 2.5479000016103287e-05
+  },
+  "X_vs_A": {
+    "windows": 32256,
+    "changes": 382,
+    "improvements": 15,
+    "harms": 12,
+    "gross_benefit": 1.2246183172647373e-05,
+    "gross_harm": 2.5491861745415715e-05,
+    "mse_gain": -1.3245678572768343e-05,
+    "search_fee_saved": 1.5791465773809526e-06,
+    "overhead_saved": 0.0,
+    "net": -1.166653199538739e-05
+  },
+  "X_all_types": {
+    "additional": 1800,
+    "full_quota_libraries": 319,
+    "libraries": 1344
+  }
+}

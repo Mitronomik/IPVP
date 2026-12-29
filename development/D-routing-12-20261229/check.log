@@ -1,0 +1,52 @@
+48100001 0 checked
+48100001 8 checked
+48100001 16 checked
+48100001 24 checked
+50100001 0 checked
+50100001 8 checked
+50100001 16 checked
+50100001 24 checked
+50100001 32 checked
+50100001 40 checked
+50100001 48 checked
+50100001 56 checked
+50100001 64 checked
+50100001 72 checked
+50100001 80 checked
+50100001 88 checked
+50100001 96 checked
+50100001 104 checked
+51100001 0 checked
+51100001 8 checked
+51100001 16 checked
+51100001 24 checked
+51100001 32 checked
+51100001 40 checked
+51100001 48 checked
+51100001 56 checked
+51100001 64 checked
+51100001 72 checked
+51100001 80 checked
+51100001 88 checked
+51100001 96 checked
+51100001 104 checked
+52100001 0 checked
+52100001 8 checked
+52100001 16 checked
+52100001 24 checked
+52100001 32 checked
+52100001 40 checked
+52100001 48 checked
+52100001 56 checked
+52100001 64 checked
+52100001 72 checked
+52100001 80 checked
+52100001 88 checked
+52100001 96 checked
+52100001 104 checked
+Independent scoring: 32 calibration and 336 held-out trajectories.
+Calibration, selection states, forecast orientation and ten decisions verified.
+X isolated search checked in 105984 windows at 61 graphs each.
+Distinct libraries in calibration and exam: 288 3024
+Shared libraries with round 11: 0
+Policy losses, paired intervals and exact budget-matched means agree.

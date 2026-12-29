@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-routing-12 · Отбор альтернатив и прогноз направления ошибки](development/D-routing-12-20261229/)** · [Сводка этапа 12](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-12)
+
 **[D-routing-11 · Факт, направление и величина изменения ошибки](development/D-routing-11-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-11)
 
 **[D-routing-10 · Проверка порогов вмешательства](development/D-routing-10-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-10)
