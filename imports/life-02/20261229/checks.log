@@ -1,0 +1,20 @@
+test_archives (test_life02.Checks.test_archives) ... ok
+test_gate (test_life02.Checks.test_gate) ... ok
+test_hidden (test_life02.Checks.test_hidden) ... ok
+test_same_prefix_and_accounting (test_life02.Checks.test_same_prefix_and_accounting) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.437s
+
+OK
+test_exam_not_inherited (test_life.Pilot.test_exam_not_inherited) ... ok
+test_gates (test_life.Pilot.test_gates) ... ok
+test_growth (test_life.Pilot.test_growth) ... ok
+test_no_growth_when_rejected (test_life.Pilot.test_no_growth_when_rejected) ... ok
+test_resume (test_life.Pilot.test_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.315s
+
+OK
+48 lines, 4800 generations, 76800 exam losses and 384 transfer losses verified.

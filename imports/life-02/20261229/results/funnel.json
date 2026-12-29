@@ -1,0 +1,30 @@
+{
+  "delay": {
+    "accepted": 79,
+    "archive_fail": 3,
+    "closed": 576,
+    "full": 468,
+    "other": 2496,
+    "screen_fail": 1178
+  },
+  "open": {
+    "accepted": 133,
+    "full": 2811,
+    "other": 1287,
+    "screen_fail": 569
+  },
+  "pooled": {
+    "accepted": 72,
+    "closed": 2216,
+    "full": 400,
+    "other": 1359,
+    "screen_fail": 753
+  },
+  "v02": {
+    "accepted": 73,
+    "closed": 2221,
+    "full": 422,
+    "other": 1323,
+    "screen_fail": 761
+  }
+}
