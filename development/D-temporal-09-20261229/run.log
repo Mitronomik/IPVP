@@ -1,0 +1,14 @@
+890901 complete
+890902 complete
+890903 complete
+890904 complete
+890905 complete
+890906 complete
+890907 complete
+890908 complete
+890909 complete
+890910 complete
+890911 complete
+890912 complete
+890913 complete
+{'null_ok': True, 'primary': False, 'replication': True, 'adaptation': {'strong': False, 'weak': False}, 'comparison': {'strong': {'stable': 'full', 'single': 'full', 'triple': 'balanced'}, 'weak': {'stable': 'full', 'single': 'uncertain', 'triple': 'uncertain'}}, 'uniform': False, 'declines': {'strong': True, 'weak': True}}
