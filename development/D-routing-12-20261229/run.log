@@ -1,0 +1,58 @@
+48100001 0 36 arrays
+48100001 8 36 arrays
+48100001 16 36 arrays
+48100001 24 36 arrays
+50100001 0 36 arrays
+50100001 8 36 arrays
+50100001 16 36 arrays
+50100001 24 36 arrays
+50100001 32 36 arrays
+50100001 40 36 arrays
+50100001 48 36 arrays
+50100001 56 36 arrays
+50100001 64 36 arrays
+50100001 72 36 arrays
+50100001 80 36 arrays
+50100001 88 36 arrays
+50100001 96 36 arrays
+50100001 104 36 arrays
+51100001 0 36 arrays
+51100001 8 36 arrays
+51100001 16 36 arrays
+51100001 24 36 arrays
+51100001 32 36 arrays
+51100001 40 36 arrays
+51100001 48 36 arrays
+51100001 56 36 arrays
+51100001 64 36 arrays
+51100001 72 36 arrays
+51100001 80 36 arrays
+51100001 88 36 arrays
+51100001 96 36 arrays
+51100001 104 36 arrays
+52100001 0 36 arrays
+52100001 8 36 arrays
+52100001 16 36 arrays
+52100001 24 36 arrays
+52100001 32 36 arrays
+52100001 40 36 arrays
+52100001 48 36 arrays
+52100001 56 36 arrays
+52100001 64 36 arrays
+52100001 72 36 arrays
+52100001 80 36 arrays
+52100001 88 36 arrays
+52100001 96 36 arrays
+52100001 104 36 arrays
+Traceback (most recent call last):
+  File "route12.py", line 371, in <module>
+    run(args.folder,args.verify,args.workers)
+  File "route12.py", line 358, in run
+    stats = aggregate(data,cal)
+            ^^^^^^^^^^^^^^^^^^^
+  File "route12.py", line 252, in aggregate
+    validate(z,np.array(cal['accepted']['prob']))
+  File "route12.py", line 159, in validate
+    assert np.all((0<=z[k])&(z[k]<=(.1 if k in ('b','d','b0','d0') else 1.)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
