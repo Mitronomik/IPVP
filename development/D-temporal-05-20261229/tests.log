@@ -1,0 +1,13 @@
+test_empty_is_coin (test_time5.SelectorTests.test_empty_is_coin) ... ok
+test_equal_precision (test_time5.SelectorTests.test_equal_precision) ... ok
+test_hidden_eval_sensor_and_relabeling (test_time5.SelectorTests.test_hidden_eval_sensor_and_relabeling) ... ok
+test_hidden_training_sensor (test_time5.SelectorTests.test_hidden_training_sensor) ... ok
+test_memory_by_hand (test_time5.SelectorTests.test_memory_by_hand) ... ok
+test_no_current_or_future_feedback (test_time5.SelectorTests.test_no_current_or_future_feedback) ... ok
+test_recovery_horizon (test_time5.SelectorTests.test_recovery_horizon) ... ok
+test_stable_prefix (test_time5.SelectorTests.test_stable_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.189s
+
+OK

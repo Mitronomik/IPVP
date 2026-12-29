@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-05 · Зависимость ошибок источников от памяти](development/D-temporal-05-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-05)
+
 **[D-temporal-04 · Независимая проверка при согласии памяти](development/D-temporal-04-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-04)
 
 **[D-temporal-03 · Поиск за пределами двух рекомендаций](development/D-temporal-03-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-03)
