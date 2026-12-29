@@ -1,0 +1,31 @@
+SHA256SUMS 25 files OK
+D-routing-04 26
+SHA256SUMS 56 files OK
+D-temporal-04 57
+SHA256SUMS 27 files OK
+B-depth-04 28
+Ran 3 tests in 4.783s
+
+OK
+Ran 6 tests in 0.609s
+
+OK
+Ran 7 tests in 0.423s
+
+OK
+Hub tests
+test_explicit_mixture (test_benchmark.Benchmark.test_explicit_mixture) ... ok
+test_persistent_hit (test_benchmark.Benchmark.test_persistent_hit) ... ok
+test_rotation (test_benchmark.Benchmark.test_rotation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.032s
+
+OK
+Git reader test in a temporary tree with local test references
+round-04 12 files verified
+D-routing-04 25 files verified
+D-temporal-04 56 files verified
+B-depth-04 27 files verified
+Primary arrays reproduce summary.json
+Git reader passed on the staged tree

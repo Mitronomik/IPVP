@@ -1,0 +1,30 @@
+{
+  "threads": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "python": "3.12.10",
+  "runs": {
+    "D-routing-04": {
+      "script": "route4.py",
+      "started_utc": "2026-12-29T10:36:54.601+00:00",
+      "ended_utc": "2026-12-29T10:38:04.752+00:00",
+      "exit_code": 0
+    },
+    "D-temporal-04": {
+      "script": "time4.py",
+      "started_utc": "2026-12-29T10:36:54.602+00:00",
+      "ended_utc": "2026-12-29T10:37:14.585+00:00",
+      "exit_code": 0
+    },
+    "B-depth-04": {
+      "script": "depth4.py",
+      "started_utc": "2026-12-29T10:36:54.603+00:00",
+      "ended_utc": "2026-12-29T10:37:05.205+00:00",
+      "exit_code": 0
+    }
+  },
+  "elapsed_seconds": 70.36
+}

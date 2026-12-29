@@ -1,0 +1,1175 @@
+{
+  "D-routing-04": {
+    "observations": 10368,
+    "pairs": 3456,
+    "signs": {
+      "benefit": {
+        "pairs": 73,
+        "events": 101,
+        "brier": 0.013194304454884977,
+        "prior": 0.014124377405280927,
+        "improvement": 0.06584877504393272,
+        "vs_prior": {
+          "mean": 0.0009300729503959492,
+          "low": 0.0005014894626925435,
+          "high": 0.001407960962978452,
+          "series": [
+            0.0011019896778882432,
+            0.0002523241245862827,
+            0.0014359050487133217
+          ]
+        },
+        "vs_shuffled": {
+          "mean": 0.001173663312953845,
+          "low": 0.0006864554565735019,
+          "high": 0.0016987711062761588,
+          "series": [
+            0.0014985558105541103,
+            0.00022516492554821858,
+            0.0017972692027592066
+          ]
+        }
+      },
+      "harm": {
+        "pairs": 104,
+        "events": 119,
+        "brier": 0.015078219355003926,
+        "prior": 0.016606805704351864,
+        "improvement": 0.0920457778913718,
+        "vs_prior": {
+          "mean": 0.001528586349347936,
+          "low": 0.0009302267512048958,
+          "high": 0.002177317274572154,
+          "series": [
+            0.0020384790628324456,
+            0.0011670439794717864,
+            0.0013802360057395763
+          ]
+        },
+        "vs_shuffled": {
+          "mean": 0.0014792797209758697,
+          "low": 0.0008539682894354683,
+          "high": 0.0021425653531712417,
+          "series": [
+            0.0019762640777308354,
+            0.0009787086343628856,
+            0.001482866450833888
+          ]
+        }
+      }
+    },
+    "direction": {
+      "mean": 0.0003279503250399191,
+      "low": 0.00012418194075925317,
+      "high": 0.0005483389343526405,
+      "series": [
+        0.0005717485283632731,
+        0.000117810911391254,
+        0.00029429153536523025
+      ]
+    },
+    "tariff": 0.003,
+    "paired_net_gain": {
+      "V": {
+        "mean": -9.870100208854544e-05,
+        "low": -0.00028661027734644493,
+        "high": 3.547548064368428e-05,
+        "series": [
+          1.129925260416663e-05,
+          -4.889797729193494e-05,
+          -0.000258504281577868
+        ]
+      },
+      "R": {
+        "mean": 0.0005008347604971235,
+        "low": 0.00012444476204777967,
+        "high": 0.0009087590279607353,
+        "series": [
+          0.0006268665391186783,
+          6.035603344024511e-05,
+          0.0008152817089324476
+        ]
+      },
+      "J": {
+        "mean": 0.0011810279964072296,
+        "low": 0.0004670940596205986,
+        "high": 0.001973506836762949,
+        "series": [
+          0.000902431880476603,
+          0.0015244742235048393,
+          0.0011161778852402473
+        ]
+      },
+      "S": {
+        "mean": 7.770165459212259e-05,
+        "low": -0.00026040444890387674,
+        "high": 0.0004294464768690568,
+        "series": [
+          2.9310965920165303e-05,
+          -7.450249486555819e-05,
+          0.0002782964927217607
+        ]
+      },
+      "cheap": {
+        "mean": 0.0008003548221013844,
+        "low": 0.00039679186409305727,
+        "high": 0.0012232841753022578,
+        "series": [
+          0.0008015997698486697,
+          0.0006637083473825749,
+          0.0009357563490729083
+        ]
+      },
+      "shuffled": {
+        "mean": 0.00047814696956991924,
+        "low": 0.00010077864542621833,
+        "high": 0.0008837018735892819,
+        "series": [
+          0.00048503576682481484,
+          0.0005254064588716185,
+          0.00042399868301332464
+        ]
+      },
+      "benefit": {
+        "mean": 0.0007649079860271818,
+        "low": 0.00024260538544654278,
+        "high": 0.0013945684214734392,
+        "series": [
+          0.0006148057008195093,
+          0.0004663971289066381,
+          0.0012135211283553977
+        ]
+      },
+      "safety": {
+        "mean": 0.0003983788284066896,
+        "low": 6.0647345000239616e-05,
+        "high": 0.0007671259735902576,
+        "series": [
+          0.0005433031045966731,
+          4.1575783623578584e-05,
+          0.0006102575969998172
+        ]
+      }
+    },
+    "different_decisions_vs_V": 192,
+    "different_mse_vs_V": 10,
+    "improved_vs_R": 44,
+    "worsened_vs_R": 29
+  },
+  "D-temporal-04": {
+    "observations": 212992,
+    "false_agreement": 15182,
+    "true_agreement": 107253,
+    "passing": 12,
+    "estimates": {
+      "net_agree_rate": {
+        "mean": 0.2108253970828518,
+        "low": 0.19152505817113077,
+        "high": 0.23012573599457284
+      },
+      "net_agree_accuracy": {
+        "mean": 0.9321974319529557,
+        "low": 0.928214009778774,
+        "high": 0.9361808541271374
+      },
+      "net_agree_reward": {
+        "mean": 0.900573622390528,
+        "low": 0.8979405505520799,
+        "high": 0.903206694228976
+      },
+      "net_agree_gain_keep": {
+        "mean": 0.024556477202840005,
+        "low": 0.022445338748102367,
+        "high": 0.026667615657577644
+      },
+      "net_agree_expected_gain_keep": {
+        "mean": 0.024417336103913723,
+        "low": 0.023739572062613127,
+        "high": 0.02509510014521432
+      },
+      "net_all_rate": {
+        "mean": 0.5338510366586539,
+        "low": 0.5201798635475133,
+        "high": 0.5475222097697944
+      },
+      "net_all_accuracy": {
+        "mean": 0.8957707331730769,
+        "low": 0.893382546897805,
+        "high": 0.8981589194483487
+      },
+      "net_all_reward": {
+        "mean": 0.8156930776742788,
+        "low": 0.8139518267897102,
+        "high": 0.8174343285588473
+      },
+      "net_all_gain_keep": {
+        "mean": 0.20926185021033647,
+        "low": 0.20756249328225415,
+        "high": 0.2109612071384188
+      },
+      "net_all_expected_gain_keep": {
+        "mean": 0.2088545418688586,
+        "low": 0.20757166311211495,
+        "high": 0.21013742062560226
+      },
+      "net_false_request": {
+        "mean": 0.7036530843491018,
+        "low": 0.6583876962452021,
+        "high": 0.7489184724530015
+      },
+      "net_true_request": {
+        "mean": 0.14111779480840322,
+        "low": 0.12505115791856428,
+        "high": 0.15718443169824217
+      },
+      "bayes_agree_rate": {
+        "mean": 0.18257861909461484,
+        "low": 0.1800526385357462,
+        "high": 0.18510459965348347
+      },
+      "bayes_agree_accuracy": {
+        "mean": 0.9325271528979138,
+        "low": 0.9303269831443071,
+        "high": 0.9347273226515205
+      },
+      "bayes_agree_reward": {
+        "mean": 0.9051403600337214,
+        "low": 0.9027378469600823,
+        "high": 0.9075428731073606
+      },
+      "bayes_agree_gain_keep": {
+        "mean": 0.029123214846033498,
+        "low": 0.027063121352306596,
+        "high": 0.0311833083397604
+      },
+      "bayes_agree_expected_gain_keep": {
+        "mean": 0.029250839589710274,
+        "low": 0.028808613315280583,
+        "high": 0.029693065864139966
+      },
+      "bayes_all_rate": {
+        "mean": 0.5181978665865384,
+        "low": 0.5157283527158779,
+        "high": 0.520667380457199
+      },
+      "bayes_all_accuracy": {
+        "mean": 0.8973247821514423,
+        "low": 0.8957691779695801,
+        "high": 0.8988803863333045
+      },
+      "bayes_all_reward": {
+        "mean": 0.8195951021634613,
+        "low": 0.8178887660259783,
+        "high": 0.8213014383009444
+      },
+      "bayes_all_gain_keep": {
+        "mean": 0.21316387469951914,
+        "low": 0.21156839465099067,
+        "high": 0.2147593547480476
+      },
+      "bayes_all_expected_gain_keep": {
+        "mean": 0.21274516944430594,
+        "low": 0.21151082482206593,
+        "high": 0.21397951406654594
+      },
+      "bayes_false_request": {
+        "mean": 0.6742591563988228,
+        "low": 0.6649354743416885,
+        "high": 0.6835828384559571
+      },
+      "bayes_true_request": {
+        "mean": 0.1129687049430551,
+        "low": 0.11015800673509715,
+        "high": 0.11577940315101304
+      },
+      "agree_keep": {
+        "mean": 0.876017145187688,
+        "low": 0.8737446234673342,
+        "high": 0.8782896669080419
+      },
+      "agree_mean_p": {
+        "mean": 0.8758479942431942,
+        "low": 0.8745951000906774,
+        "high": 0.8771008883957109
+      },
+      "agree_bayes_minus_net": {
+        "mean": 0.004566737643193492,
+        "low": 0.0038957514582203933,
+        "high": 0.0052377238281665905
+      },
+      "agree_expected_regret": {
+        "mean": 0.004833503485796555,
+        "low": 0.0043475902499537,
+        "high": 0.00531941672163941
+      },
+      "agree_excess_rate": {
+        "mean": 0.04315089110046015,
+        "low": 0.02805760413986843,
+        "high": 0.05824417806105187
+      },
+      "agree_missed_rate": {
+        "mean": 0.014904113112223191,
+        "low": 0.008772073661103528,
+        "high": 0.021036152563342854
+      },
+      "agree_excess_loss": {
+        "mean": 0.00344198458926735,
+        "low": 0.002613764511709125,
+        "high": 0.004270204666825575
+      },
+      "agree_missed_loss": {
+        "mean": 0.001391518896529205,
+        "low": 0.0008298532410790771,
+        "high": 0.001953184551979333
+      },
+      "agree_disagreement_with_bayes": {
+        "mean": 0.05805500421268335,
+        "low": 0.046927205846818226,
+        "high": 0.06918280257854847
+      },
+      "agree_gain_always": {
+        "mean": 0.20007398191113096,
+        "low": 0.19760979168971765,
+        "high": 0.20253817213254427
+      },
+      "agree_gain_random": {
+        "mean": 0.061589214543695765,
+        "low": 0.05793059684581665,
+        "high": 0.06524783224157489
+      },
+      "agree_gain_permuted": {
+        "mean": 0.13209237155375494,
+        "low": 0.11896261827674415,
+        "high": 0.14522212483076574
+      },
+      "all_gain_ablated": {
+        "mean": -3.333458533653848e-05,
+        "low": -0.00038208015663495503,
+        "high": 0.000315410985961878
+      },
+      "all_gain_rule": {
+        "mean": 0.01009404109074519,
+        "low": 0.008972845404575531,
+        "high": 0.01121523677691485
+      },
+      "force_conflict_minus_agree_wrong": {
+        "mean": -0.007452196048317025,
+        "low": -0.01778652694486752,
+        "high": 0.0028821348482334728
+      },
+      "force_conflict_minus_agree_correct": {
+        "mean": -0.007152978838560712,
+        "low": -0.02108729794732876,
+        "high": 0.006781340270207335
+      }
+    },
+    "lines": [
+      {
+        "seed": 840301,
+        "passed": true,
+        "net_agree_rate": 0.22062248570823628,
+        "net_agree_accuracy": 0.9416684310819394,
+        "net_agree_reward": 0.908575058225704,
+        "net_agree_gain_keep": 0.030425576963794197,
+        "net_agree_expected_gain_keep": 0.02323782098445942,
+        "net_all_rate": 0.53204345703125,
+        "net_all_accuracy": 0.901123046875,
+        "net_all_reward": 0.8213165283203123,
+        "net_all_gain_keep": 0.21090393066406243,
+        "net_all_expected_gain_keep": 0.20627617604459764,
+        "net_false_request": 0.7515204170286707,
+        "net_true_request": 0.14695599758890898,
+        "bayes_agree_rate": 0.18028795257251748,
+        "bayes_agree_accuracy": 0.9406097819182723,
+        "bayes_agree_reward": 0.9135665890323946,
+        "bayes_agree_gain_keep": 0.03541710777048486,
+        "bayes_agree_expected_gain_keep": 0.028593527510246356,
+        "bayes_all_rate": 0.5159912109375,
+        "bayes_all_accuracy": 0.90313720703125,
+        "bayes_all_reward": 0.8257385253906249,
+        "bayes_all_gain_keep": 0.21532592773437492,
+        "bayes_all_expected_gain_keep": 0.21084555892282375,
+        "bayes_false_request": 0.7019982623805386,
+        "bayes_true_request": 0.10789632308619651,
+        "agree_keep": 0.8781494812619098,
+        "agree_mean_p": 0.8781340541569927,
+        "agree_bayes_minus_net": 0.004991530806690663,
+        "agree_expected_regret": 0.005355706525786937,
+        "agree_excess_rate": 0.053250052932458186,
+        "agree_missed_rate": 0.01291551979673936,
+        "agree_excess_loss": 0.00409862177399489,
+        "agree_missed_loss": 0.0012570847517920478,
+        "agree_disagreement_with_bayes": 0.06616557272919754,
+        "agree_gain_always": 0.1991636671607029,
+        "agree_gain_random": 0.06765299385669678,
+        "agree_gain_permuted": 0.14185898793139953,
+        "all_gain_ablated": -0.00036315917968749996,
+        "all_gain_rule": 0.013208007812499999,
+        "force_conflict_minus_agree_wrong": -0.00908663637787874,
+        "force_conflict_minus_agree_correct": -0.008599140085991401
+      },
+      {
+        "seed": 840302,
+        "passed": true,
+        "net_agree_rate": 0.18915261295023944,
+        "net_agree_accuracy": 0.9237976264834479,
+        "net_agree_reward": 0.895424734540912,
+        "net_agree_gain_keep": 0.026072246512596292,
+        "net_agree_expected_gain_keep": 0.024836039853188333,
+        "net_all_rate": 0.50482177734375,
+        "net_all_accuracy": 0.89031982421875,
+        "net_all_reward": 0.8145965576171874,
+        "net_all_gain_keep": 0.20564880371093744,
+        "net_all_expected_gain_keep": 0.2053797341522765,
+        "net_false_request": 0.648605577689243,
+        "net_true_request": 0.1201053766016046,
+        "bayes_agree_rate": 0.18051217988757026,
+        "bayes_agree_accuracy": 0.9270247761815532,
+        "bayes_agree_reward": 0.8999479491984176,
+        "bayes_agree_gain_keep": 0.030595461170102024,
+        "bayes_agree_expected_gain_keep": 0.029119804740960473,
+        "bayes_all_rate": 0.50909423828125,
+        "bayes_all_accuracy": 0.89532470703125,
+        "bayes_all_reward": 0.8189605712890624,
+        "bayes_all_gain_keep": 0.21001281738281247,
+        "bayes_all_expected_gain_keep": 0.2091495158784011,
+        "bayes_false_request": 0.6780876494023904,
+        "bayes_true_request": 0.10573584001915938,
+        "agree_keep": 0.8693524880283157,
+        "agree_mean_p": 0.8760443267839324,
+        "agree_bayes_minus_net": 0.0045232146575057254,
+        "agree_expected_regret": 0.004283764887772148,
+        "agree_excess_rate": 0.025921299188007497,
+        "agree_missed_rate": 0.01728086612533833,
+        "agree_excess_loss": 0.0024338740354327725,
+        "agree_missed_loss": 0.0018498908523393758,
+        "agree_disagreement_with_bayes": 0.04320216531334582,
+        "agree_gain_always": 0.19741307516135745,
+        "agree_gain_random": 0.05848181195656871,
+        "agree_gain_permuted": 0.11565688111596918,
+        "all_gain_ablated": -0.0009338378906249998,
+        "all_gain_rule": 0.010424804687499999,
+        "force_conflict_minus_agree_wrong": -0.029967223349461527,
+        "force_conflict_minus_agree_correct": -0.03237446126090007
+      },
+      {
+        "seed": 840303,
+        "passed": true,
+        "net_agree_rate": 0.19152970922882429,
+        "net_agree_accuracy": 0.9287821323219553,
+        "net_agree_reward": 0.9000526759376316,
+        "net_agree_gain_keep": 0.024999999999999994,
+        "net_agree_expected_gain_keep": 0.02559025167063264,
+        "net_all_rate": 0.51544189453125,
+        "net_all_accuracy": 0.89215087890625,
+        "net_all_reward": 0.8148345947265624,
+        "net_all_gain_keep": 0.20674133300781244,
+        "net_all_expected_gain_keep": 0.20840334116470416,
+        "net_false_request": 0.6677908937605397,
+        "net_true_request": 0.12352516253310859,
+        "bayes_agree_rate": 0.18436578171091444,
+        "bayes_agree_accuracy": 0.9335229667088074,
+        "bayes_agree_reward": 0.9058680994521703,
+        "bayes_agree_gain_keep": 0.03081542351453856,
+        "bayes_agree_expected_gain_keep": 0.030010651729997128,
+        "bayes_all_rate": 0.516357421875,
+        "bayes_all_accuracy": 0.8975830078125,
+        "bayes_all_reward": 0.8201293945312498,
+        "bayes_all_gain_keep": 0.21203613281249994,
+        "bayes_all_expected_gain_keep": 0.21230606834200913,
+        "bayes_false_request": 0.6930860033726813,
+        "bayes_true_request": 0.11172646279797736,
+        "agree_keep": 0.8750526759376317,
+        "agree_mean_p": 0.8749893198815443,
+        "agree_bayes_minus_net": 0.0058154235145385594,
+        "agree_expected_regret": 0.004420400059364485,
+        "agree_excess_rate": 0.026232616940581543,
+        "agree_missed_rate": 0.019068689422671724,
+        "agree_excess_loss": 0.0025518377761843984,
+        "agree_missed_loss": 0.0018685622831800866,
+        "agree_disagreement_with_bayes": 0.04530130636325327,
+        "agree_gain_always": 0.20049515381373784,
+        "agree_gain_random": 0.058612535781013,
+        "agree_gain_permuted": 0.11915297092288243,
+        "all_gain_ablated": -0.00035705566406250003,
+        "all_gain_rule": 0.009326171875,
+        "force_conflict_minus_agree_wrong": -0.027877277682603955,
+        "force_conflict_minus_agree_correct": -0.031014754591990365
+      },
+      {
+        "seed": 840304,
+        "passed": true,
+        "net_agree_rate": 0.21845694799658993,
+        "net_agree_accuracy": 0.9328644501278772,
+        "net_agree_reward": 0.9000959079283886,
+        "net_agree_gain_keep": 0.024136828644501278,
+        "net_agree_expected_gain_keep": 0.025280218795039496,
+        "net_all_rate": 0.54132080078125,
+        "net_all_accuracy": 0.897216796875,
+        "net_all_reward": 0.8160186767578124,
+        "net_all_gain_keep": 0.21329650878906245,
+        "net_all_expected_gain_keep": 0.21151389055126935,
+        "net_false_request": 0.7225085910652921,
+        "net_true_request": 0.1470802919708029,
+        "bayes_agree_rate": 0.18424978687127025,
+        "bayes_agree_accuracy": 0.9305200341005968,
+        "bayes_agree_reward": 0.9028825660699061,
+        "bayes_agree_gain_keep": 0.026923486786018754,
+        "bayes_agree_expected_gain_keep": 0.029501789912675488,
+        "bayes_all_rate": 0.5198974609375,
+        "bayes_all_accuracy": 0.89715576171875,
+        "bayes_all_reward": 0.819171142578125,
+        "bayes_all_gain_keep": 0.21644897460937496,
+        "bayes_all_expected_gain_keep": 0.21510832123403603,
+        "bayes_false_request": 0.6597938144329897,
+        "bayes_true_request": 0.11690997566909976,
+        "agree_keep": 0.8759590792838875,
+        "agree_mean_p": 0.8747228697130132,
+        "agree_bayes_minus_net": 0.0027866581415174766,
+        "agree_expected_regret": 0.004221571117635998,
+        "agree_excess_rate": 0.04156010230179028,
+        "agree_missed_rate": 0.007352941176470588,
+        "agree_excess_loss": 0.0035959907337346185,
+        "agree_missed_loss": 0.0006255803839013788,
+        "agree_disagreement_with_bayes": 0.04891304347826087,
+        "agree_gain_always": 0.20365515771526,
+        "agree_gain_random": 0.06335385492274673,
+        "agree_gain_permuted": 0.1350170502983802,
+        "all_gain_ablated": -2.4414062499999967e-05,
+        "all_gain_rule": 0.00999755859375,
+        "force_conflict_minus_agree_wrong": -0.004609002919035182,
+        "force_conflict_minus_agree_correct": -0.006784810126582278
+      },
+      {
+        "seed": 840305,
+        "passed": true,
+        "net_agree_rate": 0.2608415629025333,
+        "net_agree_accuracy": 0.9430012881064834,
+        "net_agree_reward": 0.9038750536711033,
+        "net_agree_gain_keep": 0.02044869042507514,
+        "net_agree_expected_gain_keep": 0.02183812968678956,
+        "net_all_rate": 0.5745849609375,
+        "net_all_accuracy": 0.90203857421875,
+        "net_all_reward": 0.8158508300781249,
+        "net_all_gain_keep": 0.20995483398437495,
+        "net_all_expected_gain_keep": 0.211120798599858,
+        "net_false_request": 0.8314917127071824,
+        "net_true_request": 0.18554070473876064,
+        "bayes_agree_rate": 0.17303563761270932,
+        "bayes_agree_accuracy": 0.9344139115500215,
+        "bayes_agree_reward": 0.9084585659081151,
+        "bayes_agree_gain_keep": 0.025032202662086733,
+        "bayes_agree_expected_gain_keep": 0.027802676083008515,
+        "bayes_all_rate": 0.518798828125,
+        "bayes_all_accuracy": 0.8973388671875,
+        "bayes_all_reward": 0.81951904296875,
+        "bayes_all_gain_keep": 0.21362304687499994,
+        "bayes_all_expected_gain_keep": 0.215135126654559,
+        "bayes_false_request": 0.6537753222836096,
+        "bayes_true_request": 0.10959902794653706,
+        "agree_keep": 0.8834263632460283,
+        "agree_mean_p": 0.8806524292367478,
+        "agree_bayes_minus_net": 0.004583512237011593,
+        "agree_expected_regret": 0.0059645463962189555,
+        "agree_excess_rate": 0.08909403177329325,
+        "agree_missed_rate": 0.0012881064834693002,
+        "agree_excess_loss": 0.005764163769262416,
+        "agree_missed_loss": 0.00020038262695653902,
+        "agree_disagreement_with_bayes": 0.09038213825676256,
+        "agree_gain_always": 0.2043688278231,
+        "agree_gain_random": 0.06842270651322462,
+        "agree_gain_permuted": 0.16552168312580506,
+        "all_gain_ablated": 0.00024108886718749996,
+        "all_gain_rule": 0.008468627929687498,
+        "force_conflict_minus_agree_wrong": 0.0054204739042899176,
+        "force_conflict_minus_agree_correct": 0.01249118565528357
+      },
+      {
+        "seed": 840306,
+        "passed": true,
+        "net_agree_rate": 0.19257118390066366,
+        "net_agree_accuracy": 0.9336330550203382,
+        "net_agree_reward": 0.9047473774352387,
+        "net_agree_gain_keep": 0.026883964889745236,
+        "net_agree_expected_gain_keep": 0.02445745537700441,
+        "net_all_rate": 0.52606201171875,
+        "net_all_accuracy": 0.8955078125,
+        "net_all_reward": 0.8165985107421874,
+        "net_all_gain_keep": 0.21253356933593745,
+        "net_all_expected_gain_keep": 0.20980006369712628,
+        "net_false_request": 0.6783523225241017,
+        "net_true_request": 0.12498475795634678,
+        "bayes_agree_rate": 0.18283022907300364,
+        "bayes_agree_accuracy": 0.9354527938342967,
+        "bayes_agree_reward": 0.9080282594733461,
+        "bayes_agree_gain_keep": 0.030164846927852703,
+        "bayes_agree_expected_gain_keep": 0.029075904170078288,
+        "bayes_all_rate": 0.520751953125,
+        "bayes_all_accuracy": 0.89697265625,
+        "bayes_all_reward": 0.8188598632812499,
+        "bayes_all_gain_keep": 0.21479492187499993,
+        "bayes_all_expected_gain_keep": 0.213442661477744,
+        "bayes_false_request": 0.684487291849255,
+        "bayes_true_request": 0.11303499573222778,
+        "agree_keep": 0.8778634125454935,
+        "agree_mean_p": 0.8763336832368366,
+        "agree_bayes_minus_net": 0.003280882038107472,
+        "agree_expected_regret": 0.004618448793073878,
+        "agree_excess_rate": 0.03040034253907086,
+        "agree_missed_rate": 0.020659387711410834,
+        "agree_excess_loss": 0.002611481188568866,
+        "agree_missed_loss": 0.0020069676045050126,
+        "agree_disagreement_with_bayes": 0.051059730250481696,
+        "agree_gain_always": 0.20428709055876682,
+        "agree_gain_random": 0.06104669482750694,
+        "agree_gain_permuted": 0.12160137015628344,
+        "all_gain_ablated": 0.0007202148437499999,
+        "all_gain_rule": 0.013214111328124998,
+        "force_conflict_minus_agree_wrong": -0.0023123169415754587,
+        "force_conflict_minus_agree_correct": -0.0008083257552793776
+      },
+      {
+        "seed": 840307,
+        "passed": false,
+        "net_agree_rate": 0.2676568009402714,
+        "net_agree_accuracy": 0.9343947002884924,
+        "net_agree_reward": 0.8942461801474516,
+        "net_agree_gain_keep": 0.019259536275243083,
+        "net_agree_expected_gain_keep": 0.02468632181921433,
+        "net_all_rate": 0.56866455078125,
+        "net_all_accuracy": 0.89666748046875,
+        "net_all_reward": 0.8113677978515623,
+        "net_all_gain_keep": 0.20754699707031243,
+        "net_all_expected_gain_keep": 0.2103455797610348,
+        "net_false_request": 0.8042735042735043,
+        "net_true_request": 0.19098791061179632,
+        "bayes_agree_rate": 0.18848167539267016,
+        "bayes_agree_accuracy": 0.9290522491719201,
+        "bayes_agree_reward": 0.9007799978630195,
+        "bayes_agree_gain_keep": 0.025793353990810983,
+        "bayes_agree_expected_gain_keep": 0.030770324371605325,
+        "bayes_all_rate": 0.5224609375,
+        "bayes_all_accuracy": 0.89483642578125,
+        "bayes_all_reward": 0.8164672851562499,
+        "bayes_all_gain_keep": 0.21264648437499994,
+        "bayes_all_expected_gain_keep": 0.21502133800879336,
+        "bayes_false_request": 0.6658119658119658,
+        "bayes_true_request": 0.12028330687507632,
+        "agree_keep": 0.8749866438722086,
+        "agree_mean_p": 0.8724050468446402,
+        "agree_bayes_minus_net": 0.006533817715567903,
+        "agree_expected_regret": 0.006084002552391001,
+        "agree_excess_rate": 0.08398333155251629,
+        "agree_missed_rate": 0.004808206004915055,
+        "agree_excess_loss": 0.005514830757183607,
+        "agree_missed_loss": 0.0005691717952073939,
+        "agree_disagreement_with_bayes": 0.08879153755743135,
+        "agree_gain_always": 0.19949780959504215,
+        "agree_gain_random": 0.06750153591901878,
+        "agree_gain_permuted": 0.1689283043060156,
+        "all_gain_ablated": -0.0009063720703125,
+        "all_gain_rule": 0.0071350097656249995,
+        "force_conflict_minus_agree_wrong": -0.0434447696810969,
+        "force_conflict_minus_agree_correct": -0.06145759628019812
+      },
+      {
+        "seed": 840308,
+        "passed": true,
+        "net_agree_rate": 0.1779238680945817,
+        "net_agree_accuracy": 0.9243982610539709,
+        "net_agree_reward": 0.8977096808397836,
+        "net_agree_gain_keep": 0.02240483511822712,
+        "net_agree_expected_gain_keep": 0.025465123356086677,
+        "net_all_rate": 0.51416015625,
+        "net_all_accuracy": 0.89031982421875,
+        "net_all_reward": 0.8131958007812499,
+        "net_all_gain_keep": 0.20894775390624995,
+        "net_all_expected_gain_keep": 0.20961212925056577,
+        "net_false_request": 0.6147959183673469,
+        "net_true_request": 0.11568746214415505,
+        "bayes_agree_rate": 0.18672463153430177,
+        "bayes_agree_accuracy": 0.9305481921323295,
+        "bayes_agree_reward": 0.9025394974021841,
+        "bayes_agree_gain_keep": 0.027234651680627713,
+        "bayes_agree_expected_gain_keep": 0.0295411264842132,
+        "bayes_all_rate": 0.52105712890625,
+        "bayes_all_accuracy": 0.89569091796875,
+        "bayes_all_reward": 0.8175323486328123,
+        "bayes_all_gain_keep": 0.21328430175781243,
+        "bayes_all_expected_gain_keep": 0.21325142779556835,
+        "bayes_false_request": 0.6700680272108843,
+        "bayes_true_request": 0.1178679588128407,
+        "agree_keep": 0.8753048457215565,
+        "agree_mean_p": 0.8744312005126735,
+        "agree_bayes_minus_net": 0.004829816562400595,
+        "agree_expected_regret": 0.004076003128126522,
+        "agree_excess_rate": 0.01632912734598664,
+        "agree_missed_rate": 0.025129890785706713,
+        "agree_excess_loss": 0.0020966371138303893,
+        "agree_missed_loss": 0.001979366014296133,
+        "agree_disagreement_with_bayes": 0.04145901813169335,
+        "agree_gain_always": 0.19573215989820797,
+        "agree_gain_random": 0.053243903189567156,
+        "agree_gain_permuted": 0.10921429328809246,
+        "all_gain_ablated": -5.4931640624999995e-05,
+        "all_gain_rule": 0.007571411132812499,
+        "force_conflict_minus_agree_wrong": 0.0046267735965453425,
+        "force_conflict_minus_agree_correct": 0.008282828282828282
+      },
+      {
+        "seed": 840309,
+        "passed": true,
+        "net_agree_rate": 0.2073713196356704,
+        "net_agree_accuracy": 0.925333615759373,
+        "net_agree_reward": 0.8942279178140223,
+        "net_agree_gain_keep": 0.021849184494810422,
+        "net_agree_expected_gain_keep": 0.025159119716751034,
+        "net_all_rate": 0.53271484375,
+        "net_all_accuracy": 0.8931884765625,
+        "net_all_reward": 0.8132812499999998,
+        "net_all_gain_keep": 0.20451660156249996,
+        "net_all_expected_gain_keep": 0.20659159815033323,
+        "net_false_request": 0.6780082987551868,
+        "net_true_request": 0.13852130630083767,
+        "bayes_agree_rate": 0.1870366447786486,
+        "bayes_agree_accuracy": 0.9275577208218597,
+        "bayes_agree_reward": 0.8995022241050625,
+        "bayes_agree_gain_keep": 0.02712349078585045,
+        "bayes_agree_expected_gain_keep": 0.029684319677644004,
+        "bayes_all_rate": 0.5208740234375,
+        "bayes_all_accuracy": 0.8946533203125,
+        "bayes_all_reward": 0.8165222167968749,
+        "bayes_all_gain_keep": 0.20775756835937498,
+        "bayes_all_expected_gain_keep": 0.2102102025715719,
+        "bayes_false_request": 0.6680497925311203,
+        "bayes_true_request": 0.11666869005705961,
+        "agree_keep": 0.872378733319212,
+        "agree_mean_p": 0.8742134407783241,
+        "agree_bayes_minus_net": 0.005274306291040034,
+        "agree_expected_regret": 0.004525199960892966,
+        "agree_excess_rate": 0.03177292946409659,
+        "agree_missed_rate": 0.011438254607074773,
+        "agree_excess_loss": 0.0034428122029479635,
+        "agree_missed_loss": 0.0010823877579450023,
+        "agree_disagreement_with_bayes": 0.04321118407117136,
+        "agree_gain_always": 0.19800889642024994,
+        "agree_gain_random": 0.05837965642342836,
+        "agree_gain_permuted": 0.12762126668078796,
+        "all_gain_ablated": 0.00052490234375,
+        "all_gain_rule": 0.011566162109375,
+        "force_conflict_minus_agree_wrong": 0.012324492979719189,
+        "force_conflict_minus_agree_correct": 0.017645879286143973
+      },
+      {
+        "seed": 840310,
+        "passed": true,
+        "net_agree_rate": 0.20731059398576135,
+        "net_agree_accuracy": 0.9344384231218786,
+        "net_agree_reward": 0.9033418340240142,
+        "net_agree_gain_keep": 0.02352034852831792,
+        "net_agree_expected_gain_keep": 0.024797514149455184,
+        "net_all_rate": 0.53192138671875,
+        "net_all_accuracy": 0.89703369140625,
+        "net_all_reward": 0.8172454833984374,
+        "net_all_gain_keep": 0.20890808105468744,
+        "net_all_expected_gain_keep": 0.20818311703685904,
+        "net_false_request": 0.7046861184792219,
+        "net_true_request": 0.1393719806763285,
+        "bayes_agree_rate": 0.18000212517267028,
+        "bayes_agree_accuracy": 0.933269578153225,
+        "bayes_agree_reward": 0.9062692593773244,
+        "bayes_agree_gain_keep": 0.02644777388162788,
+        "bayes_agree_expected_gain_keep": 0.028974175233035703,
+        "bayes_all_rate": 0.5162353515625,
+        "bayes_all_accuracy": 0.89739990234375,
+        "bayes_all_reward": 0.8199645996093748,
+        "bayes_all_gain_keep": 0.21162719726562493,
+        "bayes_all_expected_gain_keep": 0.21172581149216327,
+        "bayes_false_request": 0.6613616268788682,
+        "bayes_true_request": 0.1142512077294686,
+        "agree_keep": 0.8798214854956965,
+        "agree_mean_p": 0.8775996964632389,
+        "agree_bayes_minus_net": 0.002927425353309956,
+        "agree_expected_regret": 0.004176661083580518,
+        "agree_excess_rate": 0.0374030389969185,
+        "agree_missed_rate": 0.010094570183827437,
+        "agree_excess_loss": 0.0033559954449759698,
+        "agree_missed_loss": 0.0008206656386045491,
+        "agree_disagreement_with_bayes": 0.047497609180745935,
+        "agree_gain_always": 0.20614174901710758,
+        "agree_gain_random": 0.06137969953816051,
+        "agree_gain_permuted": 0.12995430878758898,
+        "all_gain_ablated": 2.441406250000002e-05,
+        "all_gain_rule": 0.009631347656249999,
+        "force_conflict_minus_agree_wrong": -0.0009350163627863488,
+        "force_conflict_minus_agree_correct": -0.0011036420186615833
+      },
+      {
+        "seed": 840311,
+        "passed": true,
+        "net_agree_rate": 0.18395366298401802,
+        "net_agree_accuracy": 0.9269548428617398,
+        "net_agree_reward": 0.8993617934141371,
+        "net_agree_gain_keep": 0.02432157030998605,
+        "net_agree_expected_gain_keep": 0.02519833168723128,
+        "net_all_rate": 0.5238037109375,
+        "net_all_accuracy": 0.8919677734375,
+        "net_all_reward": 0.8133972167968748,
+        "net_all_gain_keep": 0.20963745117187496,
+        "net_all_expected_gain_keep": 0.21210701115980254,
+        "net_false_request": 0.6463519313304721,
+        "net_true_request": 0.11792105908310861,
+        "bayes_agree_rate": 0.1857771103721978,
+        "bayes_agree_accuracy": 0.9326397082484179,
+        "bayes_agree_reward": 0.9047731416925882,
+        "bayes_agree_gain_keep": 0.0297329185884372,
+        "bayes_agree_expected_gain_keep": 0.028937576303979945,
+        "bayes_all_rate": 0.5247802734375,
+        "bayes_all_accuracy": 0.8963623046875,
+        "bayes_all_reward": 0.817645263671875,
+        "bayes_all_gain_keep": 0.21388549804687496,
+        "bayes_all_expected_gain_keep": 0.21537345068454813,
+        "bayes_false_request": 0.6944206008583691,
+        "bayes_true_request": 0.11314047560676636,
+        "agree_keep": 0.875040223104151,
+        "agree_mean_p": 0.8747294514091145,
+        "agree_bayes_minus_net": 0.005411348278451143,
+        "agree_expected_regret": 0.003739244616748666,
+        "agree_excess_rate": 0.01984339804783868,
+        "agree_missed_rate": 0.021666845436018448,
+        "agree_excess_loss": 0.001841323523671221,
+        "agree_missed_loss": 0.0018979210930774454,
+        "agree_disagreement_with_bayes": 0.04151024348385713,
+        "agree_gain_always": 0.20371125174300114,
+        "agree_gain_random": 0.05732095931112526,
+        "agree_gain_permuted": 0.11005041295720262,
+        "all_gain_ablated": -0.00012512207031249996,
+        "all_gain_rule": 0.0096954345703125,
+        "force_conflict_minus_agree_wrong": 0.009396179913739987,
+        "force_conflict_minus_agree_correct": 0.013647391831783259
+      },
+      {
+        "seed": 840312,
+        "passed": true,
+        "net_agree_rate": 0.17074462451011546,
+        "net_agree_accuracy": 0.9286092574939095,
+        "net_agree_reward": 0.9029975638173922,
+        "net_agree_gain_keep": 0.023641563393708293,
+        "net_agree_expected_gain_keep": 0.023010959712078612,
+        "net_all_rate": 0.51031494140625,
+        "net_all_accuracy": 0.89739990234375,
+        "net_all_reward": 0.8208526611328124,
+        "net_all_gain_keep": 0.21355285644531247,
+        "net_all_expected_gain_keep": 0.20710106814563695,
+        "net_false_request": 0.5961369622475856,
+        "net_true_request": 0.11238255841965791,
+        "bayes_agree_rate": 0.1811248808388942,
+        "bayes_agree_accuracy": 0.9341171486071391,
+        "bayes_agree_reward": 0.906948416481305,
+        "bayes_agree_gain_keep": 0.027592416057621014,
+        "bayes_agree_expected_gain_keep": 0.028665393431085918,
+        "bayes_all_rate": 0.51495361328125,
+        "bayes_all_accuracy": 0.9022216796875,
+        "bayes_all_reward": 0.8249786376953124,
+        "bayes_all_gain_keep": 0.21767883300781243,
+        "bayes_all_expected_gain_keep": 0.21142543090172067,
+        "bayes_false_request": 0.6575943810359964,
+        "bayes_true_request": 0.1157552397012768,
+        "agree_keep": 0.8793560004236839,
+        "agree_mean_p": 0.8756174599027731,
+        "agree_bayes_minus_net": 0.003950852663912721,
+        "agree_expected_regret": 0.0056544337190073115,
+        "agree_excess_rate": 0.027539455566147654,
+        "agree_missed_rate": 0.037919711894926385,
+        "agree_excess_loss": 0.0020811900333169947,
+        "agree_missed_loss": 0.003573243685690317,
+        "agree_disagreement_with_bayes": 0.06545916746107404,
+        "agree_gain_always": 0.19355470818769194,
+        "agree_gain_random": 0.05265331950088991,
+        "agree_gain_permuted": 0.10920453341807013,
+        "all_gain_ablated": 0.00106201171875,
+        "all_gain_rule": 0.011016845703125,
+        "force_conflict_minus_agree_wrong": -0.015542430836182779,
+        "force_conflict_minus_agree_correct": -0.015778894472361808
+      },
+      {
+        "seed": 840313,
+        "passed": true,
+        "net_agree_rate": 0.2525947892395679,
+        "net_agree_accuracy": 0.9406905316670197,
+        "net_agree_reward": 0.9028013132810844,
+        "net_agree_gain_keep": 0.03126985808091506,
+        "net_agree_expected_gain_keep": 0.02386808254294741,
+        "net_all_rate": 0.564208984375,
+        "net_all_accuracy": 0.90008544921875,
+        "net_all_reward": 0.8154541015624999,
+        "net_all_gain_keep": 0.20821533203124992,
+        "net_all_expected_gain_keep": 0.20867453658109753,
+        "net_false_request": 0.8029678483099753,
+        "net_true_request": 0.1714667638838255,
+        "bayes_agree_rate": 0.17909341241262444,
+        "bayes_agree_accuracy": 0.9341241262444397,
+        "bayes_agree_reward": 0.9072601143825461,
+        "bayes_agree_gain_keep": 0.03572865918237661,
+        "bayes_agree_expected_gain_keep": 0.029583645017703247,
+        "bayes_all_rate": 0.51531982421875,
+        "bayes_all_accuracy": 0.89654541015625,
+        "bayes_all_reward": 0.8192474365234375,
+        "bayes_all_gain_keep": 0.21200866699218746,
+        "bayes_all_expected_gain_keep": 0.2126922888120384,
+        "bayes_false_request": 0.6768342951360263,
+        "bayes_true_request": 0.1057236602260299,
+        "agree_keep": 0.8715314552001695,
+        "agree_mean_p": 0.8761509462416918,
+        "agree_bayes_minus_net": 0.0044588011014615545,
+        "agree_expected_regret": 0.005715562474755835,
+        "agree_excess_rate": 0.077631857657276,
+        "agree_missed_rate": 0.004130480830332557,
+        "agree_excess_loss": 0.005357041307371449,
+        "agree_missed_loss": 0.000358521167384386,
+        "agree_disagreement_with_bayes": 0.08176233848760855,
+        "agree_gain_always": 0.19493221775047656,
+        "agree_gain_random": 0.0726101173280983,
+        "agree_gain_permuted": 0.1634187672103368,
+        "all_gain_ablated": -0.00024108886718750004,
+        "all_gain_rule": 0.009967041015624999,
+        "force_conflict_minus_agree_wrong": 0.005128205128205128,
+        "force_conflict_minus_agree_correct": 0.012865614634636646
+      }
+    ]
+  },
+  "B-depth-04": {
+    "base": {
+      "observations": 106496,
+      "passing": 9,
+      "failed": [
+        {
+          "seed": 44005,
+          "below": {
+            "stop": 0.0975341796875
+          }
+        },
+        {
+          "seed": 44006,
+          "below": {
+            "stop": 0.0767822265625
+          }
+        },
+        {
+          "seed": 44008,
+          "below": {
+            "stop": 0.0977783203125
+          }
+        },
+        {
+          "seed": 44012,
+          "below": {
+            "stop": 0.017822265625
+          }
+        }
+      ],
+      "estimates": {
+        "stop": {
+          "mean": 0.1277137169471154,
+          "low": 0.095489100182487,
+          "high": 0.15993833371174376
+        },
+        "compute": {
+          "mean": 0.3164532001201923,
+          "low": 0.26540846618161884,
+          "high": 0.36749793405876574
+        },
+        "measure": {
+          "mean": 0.5558330829326923,
+          "low": 0.5071712806802493,
+          "high": 0.6044948851851353
+        },
+        "rule_pay": {
+          "mean": 0.745361328125,
+          "low": 0.7418986281366636,
+          "high": 0.7488240281133364
+        },
+        "net": {
+          "mean": 0.17004955787874435,
+          "low": 0.1689882735746581,
+          "high": 0.1711108421828306
+        },
+        "rule": {
+          "mean": 0.17125497058055203,
+          "low": 0.16997448594517853,
+          "high": 0.17253545521592553
+        },
+        "vs_rule": {
+          "mean": -0.00120541270180765,
+          "low": -0.0019236823820343134,
+          "high": -0.00048714302158098667
+        },
+        "vs_no_C": {
+          "mean": 0.01758033459718505,
+          "low": 0.016610675369441087,
+          "high": 0.018549993824929015
+        },
+        "vs_no_I": {
+          "mean": 0.029325580408633763,
+          "low": 0.027780962795180365,
+          "high": 0.03087019802208716
+        },
+        "vs_shuffled": {
+          "mean": 0.02272435726035391,
+          "low": 0.021384249904681664,
+          "high": 0.024064464616026154
+        },
+        "measure_one": {
+          "mean": 0.39754544771634615,
+          "low": 0.33338616180461417,
+          "high": 0.4617047336280781
+        },
+        "measure_three": {
+          "mean": 0.7153038611778846,
+          "low": 0.6755924527318463,
+          "high": 0.7550152696239228
+        },
+        "I_over_C": {
+          "mean": 0.05757392421871621,
+          "low": 0.05216655460447037,
+          "high": 0.06298129383296205
+        },
+        "C_over_I": {
+          "mean": 0.060313499935890906,
+          "low": 0.04921191329591599,
+          "high": 0.07141508657586582
+        },
+        "I_over_fake": {
+          "mean": 0.176675721386538,
+          "low": 0.16828387291974525,
+          "high": 0.18506756985333075
+        },
+        "offer_effect": {
+          "mean": 0.31775841346153844,
+          "low": 0.27262788453759584,
+          "high": 0.36288894238548103
+        },
+        "excess_payment": {
+          "mean": 0.0012692495492788462,
+          "low": 0.0009515416713167496,
+          "high": 0.0015869574272409429
+        },
+        "unpriced_vs_rule": {
+          "mean": 6.383684747119598e-05,
+          "low": -0.0006560027549705443,
+          "high": 0.0007836764499129362
+        }
+      }
+    },
+    "new": {
+      "observations": 53248,
+      "passing": 11,
+      "failed": [
+        {
+          "seed": 44005,
+          "below": {
+            "stop": 0.072998046875
+          }
+        },
+        {
+          "seed": 44012,
+          "below": {
+            "stop": 0.01171875
+          }
+        }
+      ],
+      "estimates": {
+        "stop": {
+          "mean": 0.17354642427884615,
+          "low": 0.1259527788338629,
+          "high": 0.22114006972382938
+        },
+        "compute": {
+          "mean": 0.3684833233173077,
+          "low": 0.31847994733004403,
+          "high": 0.4184866993045714
+        },
+        "measure": {
+          "mean": 0.45797025240384615,
+          "low": 0.3976762278370676,
+          "high": 0.5182642769706247
+        },
+        "rule_pay": {
+          "mean": 0.4427020733173077,
+          "low": 0.4375551812587389,
+          "high": 0.44784896537587654
+        },
+        "net": {
+          "mean": 0.18609019830000417,
+          "low": 0.18406141254301359,
+          "high": 0.18811898405699476
+        },
+        "rule": {
+          "mean": 0.1827750598888666,
+          "low": 0.18080587816243784,
+          "high": 0.18474424161529537
+        },
+        "vs_rule": {
+          "mean": 0.003315138411137553,
+          "low": 0.0019777284460965943,
+          "high": 0.004652548376178511
+        },
+        "vs_no_C": {
+          "mean": 0.024035254543821275,
+          "low": 0.022573679527956667,
+          "high": 0.025496829559685883
+        },
+        "vs_no_I": {
+          "mean": 0.023716933949052815,
+          "low": 0.022200717174972986,
+          "high": 0.025233150723132643
+        },
+        "vs_shuffled": {
+          "mean": 0.02497277244824028,
+          "low": 0.023690792630182058,
+          "high": 0.0262547522662985
+        },
+        "measure_one": {
+          "mean": 0.26200045072115385,
+          "low": 0.20443839690701995,
+          "high": 0.3195625045352878
+        },
+        "measure_three": {
+          "mean": 0.6573204627403846,
+          "low": 0.5716127262764418,
+          "high": 0.7430281992043274
+        },
+        "I_over_C": {
+          "mean": 0.05962473163935714,
+          "low": 0.048321594188491634,
+          "high": 0.07092786909022264
+        },
+        "C_over_I": {
+          "mean": 0.0688839898890829,
+          "low": 0.06129986692889361,
+          "high": 0.07646811284927219
+        },
+        "I_over_fake": {
+          "mean": 0.1728165852455426,
+          "low": 0.1560213832025729,
+          "high": 0.18961178728851233
+        },
+        "offer_effect": {
+          "mean": 0.3953200120192308,
+          "low": 0.3144987605683597,
+          "high": 0.4761412634701019
+        },
+        "excess_payment": {
+          "mean": 0.0038375150240384614,
+          "low": 0.0033566263201599738,
+          "high": 0.004318403727916949
+        },
+        "unpriced_vs_rule": {
+          "mean": 0.007152653435176014,
+          "low": 0.005711684743750421,
+          "high": 0.008593622126601606
+        }
+      }
+    }
+  }
+}

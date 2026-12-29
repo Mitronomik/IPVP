@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="510" viewBox="0 0 1040 510" role="img" aria-labelledby="heading desc">
+<title id="heading">D-temporal-04. Частота покупки независимой проверки</title>
+<desc id="desc">Сеть и байесовский ориентир чаще запрашивают проверку при ошибочном согласии. При верном согласии сеть чаще тратит ресурс, чем ориентир.</desc>
+<rect width="1040" height="510" rx="14" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="36" y="46" text-anchor="start" font-size="25" font-weight="700" fill="#142f43">Когда два совета совпали, как часто агент платил за проверку?</text>
+<text x="36" y="81" text-anchor="start" font-size="17" font-weight="400" fill="#496076">D-temporal-04   ·   122 435 совпадений   ·   цена проверки 0,15</text>
+<circle cx="43" cy="118" r="6" fill="#00776a" stroke="#f7fafb" stroke-width="1"/>
+<text x="59" y="124" text-anchor="start" font-size="17" font-weight="700" fill="#00776a">Обученная сеть</text>
+<circle cx="297" cy="118" r="6" fill="#a65313" stroke="#f7fafb" stroke-width="1"/>
+<text x="313" y="124" text-anchor="start" font-size="17" font-weight="700" fill="#a65313">Байесовский ориентир с полной историей</text>
+<line x1="340" y1="161" x2="340" y2="415" stroke="#d6e0e6" stroke-width="1"/>
+<text x="340" y="154" text-anchor="middle" font-size="15" font-weight="400" fill="#496076">0%</text>
+<line x1="480" y1="161" x2="480" y2="415" stroke="#d6e0e6" stroke-width="1"/>
+<text x="480" y="154" text-anchor="middle" font-size="15" font-weight="400" fill="#496076">20%</text>
+<line x1="620" y1="161" x2="620" y2="415" stroke="#d6e0e6" stroke-width="1"/>
+<text x="620" y="154" text-anchor="middle" font-size="15" font-weight="400" fill="#496076">40%</text>
+<line x1="760" y1="161" x2="760" y2="415" stroke="#d6e0e6" stroke-width="1"/>
+<text x="760" y="154" text-anchor="middle" font-size="15" font-weight="400" fill="#496076">60%</text>
+<line x1="900" y1="161" x2="900" y2="415" stroke="#d6e0e6" stroke-width="1"/>
+<text x="900" y="154" text-anchor="middle" font-size="15" font-weight="400" fill="#496076">80%</text>
+<text x="36" y="206" text-anchor="start" font-size="18" font-weight="400" fill="#142f43">Оба совета ошибочны</text>
+<line x1="36" y1="244" x2="1003" y2="244" stroke="#d6e0e6" stroke-width="1"/>
+<line x1="800.8713873716415" y1="187" x2="864.242930717101" y2="187" stroke="#00776a" stroke-width="3"/>
+<line x1="800.8713873716415" y1="182" x2="800.8713873716415" y2="192" stroke="#00776a" stroke-width="2"/>
+<line x1="864.242930717101" y1="182" x2="864.242930717101" y2="192" stroke="#00776a" stroke-width="2"/>
+<circle cx="832.5571590443712" cy="187" r="6" fill="#00776a" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="193" text-anchor="end" font-size="18" font-weight="700" fill="#00776a">70,37%</text>
+<line x1="805.454832039182" y1="215" x2="818.50798691917" y2="215" stroke="#a65313" stroke-width="3"/>
+<line x1="805.454832039182" y1="210" x2="805.454832039182" y2="220" stroke="#a65313" stroke-width="2"/>
+<line x1="818.50798691917" y1="210" x2="818.50798691917" y2="220" stroke="#a65313" stroke-width="2"/>
+<circle cx="811.9814094791759" cy="215" r="6" fill="#a65313" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="221" text-anchor="end" font-size="18" font-weight="700" fill="#a65313">67,43%</text>
+<text x="36" y="293" text-anchor="start" font-size="18" font-weight="400" fill="#142f43">Оба совета верны</text>
+<line x1="36" y1="331" x2="1003" y2="331" stroke="#d6e0e6" stroke-width="1"/>
+<line x1="427.535810542995" y1="274" x2="450.0291021887695" y2="274" stroke="#00776a" stroke-width="3"/>
+<line x1="427.535810542995" y1="269" x2="427.535810542995" y2="279" stroke="#00776a" stroke-width="2"/>
+<line x1="450.0291021887695" y1="269" x2="450.0291021887695" y2="279" stroke="#00776a" stroke-width="2"/>
+<circle cx="438.78245636588224" cy="274" r="6" fill="#00776a" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="280" text-anchor="end" font-size="18" font-weight="700" fill="#00776a">14,11%</text>
+<line x1="417.110604714568" y1="302" x2="421.04558220570914" y2="302" stroke="#a65313" stroke-width="3"/>
+<line x1="417.110604714568" y1="297" x2="417.110604714568" y2="307" stroke="#a65313" stroke-width="2"/>
+<line x1="421.04558220570914" y1="297" x2="421.04558220570914" y2="307" stroke="#a65313" stroke-width="2"/>
+<circle cx="419.0780934601386" cy="302" r="6" fill="#a65313" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="308" text-anchor="end" font-size="18" font-weight="700" fill="#a65313">11,30%</text>
+<text x="36" y="380" text-anchor="start" font-size="18" font-weight="700" fill="#142f43">Все совпадения</text>
+<line x1="474.0675407197915" y1="361" x2="501.088015196201" y2="361" stroke="#00776a" stroke-width="3"/>
+<line x1="474.0675407197915" y1="356" x2="474.0675407197915" y2="366" stroke="#00776a" stroke-width="2"/>
+<line x1="501.088015196201" y1="356" x2="501.088015196201" y2="366" stroke="#00776a" stroke-width="2"/>
+<circle cx="487.57777795799626" cy="361" r="6" fill="#00776a" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="367" text-anchor="end" font-size="18" font-weight="700" fill="#00776a">21,08%</text>
+<line x1="466.03684697502234" y1="389" x2="469.57321975743844" y2="389" stroke="#a65313" stroke-width="3"/>
+<line x1="466.03684697502234" y1="384" x2="466.03684697502234" y2="394" stroke="#a65313" stroke-width="2"/>
+<line x1="469.57321975743844" y1="384" x2="469.57321975743844" y2="394" stroke="#a65313" stroke-width="2"/>
+<circle cx="467.8050333662304" cy="389" r="6" fill="#a65313" stroke="#f7fafb" stroke-width="1"/>
+<text x="998" y="395" text-anchor="end" font-size="18" font-weight="700" fill="#a65313">18,26%</text>
+<text x="36" y="456" text-anchor="start" font-size="16" font-weight="400" fill="#496076">Точки показывают среднее по 13 обучениям. Отрезки показывают 95% интервалы.</text>
+<text x="36" y="483" text-anchor="start" font-size="16" font-weight="400" fill="#496076">Верность совета известна только при оценке. При выборе агент её не видит.</text>
+</g></svg>
