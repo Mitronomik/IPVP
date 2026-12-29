@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Третий этап · D-routing-03, D-temporal-03 и B-depth-03](parallel/20261229/round-03/)** · [План трёх опытов](parallel/20261229/round-03/DESIGN.md)
+
 **[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Состав и проверка](research/STATUS.md)
 
 **[Скачать данные до AM включительно, 3,49 ГБ](https://github.com/Mitronomik/IPVP/releases/tag/data-am-20261224)** · [Выбрать архив по эксперименту](research/DOWNLOADS.md) · [Опись 145 915 файлов](https://github.com/Mitronomik/IPVP/releases/download/data-am-20261224/files.csv.gz)
