@@ -1,0 +1,82 @@
+{
+  "first": [
+    18,
+    27.0
+  ],
+  "window_first": [
+    21,
+    31.0
+  ],
+  "against": [
+    23,
+    0.001619134268519639
+  ],
+  "comparison": [
+    12,
+    -0.001128488385281727
+  ],
+  "alt": [
+    24,
+    0.0016540838080262583
+  ],
+  "search_difference": [
+    30,
+    0.006863152860120103
+  ],
+  "search_now": [
+    21,
+    0.0018782091529712872
+  ],
+  "search_info": [
+    30,
+    0.0016616479023829384
+  ],
+  "blind_difference": [
+    29,
+    0.0048632687092466835
+  ],
+  "blind_now": [
+    0,
+    0.0
+  ],
+  "blind_info": [
+    29,
+    0.0016210895697488944
+  ],
+  "myopic_difference": [
+    21,
+    0.0018782091529712872
+  ],
+  "search_skip": 18,
+  "blind_skip": 23,
+  "myopic_skip": 27,
+  "midpoint": 11,
+  "returned": 28,
+  "both": 10,
+  "old_overlap": [
+    12,
+    6,
+    5
+  ],
+  "window_overlap": [
+    23,
+    10,
+    15
+  ],
+  "fork_disagreement_0": {
+    "n": 9,
+    "correct": 3,
+    "changed": 7,
+    "cycles": 5,
+    "gain": -0.016163457403058995,
+    "extra": -44
+  },
+  "fork_disagreement_1": {
+    "n": 5,
+    "correct": 5,
+    "changed": 3,
+    "cycles": 5,
+    "gain": 0.006851030084693288,
+    "extra": 13
+  }
+}
