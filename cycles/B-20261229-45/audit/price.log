@@ -1,0 +1,12 @@
+mode                   gap   natural    origin
+ask               0.000000  1.000000  1.000000
+net               0.001307  0.007296  0.007296
+advantage         0.000000  0.005481  0.005373
+always            0.007297  0.007296  0.007296
+always_advantage  0.005990  0.005481  0.005373
+95% half-width of always_advantage at 0.005
+mode
+gap        0.000488
+natural    0.000192
+origin     0.000231
+Name: always_advantage, dtype: float64

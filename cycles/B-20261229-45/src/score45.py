@@ -21,8 +21,10 @@ def known(m):
     return (betabinom.pmf(x,24,3+.75*m,1+.25*m)*(x-18)).sum()/(m+28)
 
 
-def analyze(row):
+def analyze(row, extension=None):
     h, d = read(ROOT/f"artifacts/origin_{row['seed']}.zip")
+    if extension is not None:
+        d.update(extension)
     group = 'pilot' if row['group']=='pilot' else row['origin']
     key = dict(panel=group, seed=row['seed'])
     vals = {}
@@ -93,21 +95,22 @@ def analyze(row):
                             copies=(d['mix_m'][take]==4).sum()))
 
 
-for row in COHORT:
-    analyze(row)
-for name,rows in [('criteria',gates),('outcomes',metrics),('transfer',transfer),('profile',profile)]:
-    pd.DataFrame(rows).to_csv(OUT/(name+'.csv'),index=False,float_format='%.10g')
-intervals = []
-for name, rows, keys in [('outcomes',metrics,['panel']),('transfer',transfer,['panel','m'])]:
-    for group, part in pd.DataFrame(rows).groupby(keys):
-        for k in part.columns:
-            if k in keys+['seed']:
-                continue
-            x = part[k].astype(float)
-            mean = x.mean()
-            rad = t.ppf(.975,len(x)-1)*x.sem()
-            intervals.append(dict(table=name,**dict(zip(keys,group)),metric=k,n=len(x),
-                                  mean=mean,lo=mean-rad,hi=mean+rad))
-pd.DataFrame(intervals).to_csv(OUT/'intervals.csv',index=False,float_format='%.10g')
-print(pd.DataFrame(gates).drop(columns='seed').groupby('panel').sum().T)
-print('Primary count:',sum(g['passed'] for g in gates if g['panel']=='16'),'/ 13')
+if __name__ == '__main__':
+    for row in COHORT:
+        analyze(row)
+    for name,rows in [('criteria',gates),('outcomes',metrics),('transfer',transfer),('profile',profile)]:
+        pd.DataFrame(rows).to_csv(OUT/(name+'.csv'),index=False,float_format='%.10g')
+    intervals = []
+    for name, rows, keys in [('outcomes',metrics,['panel']),('transfer',transfer,['panel','m'])]:
+        for group, part in pd.DataFrame(rows).groupby(keys):
+            for k in part.columns:
+                if k in keys+['seed']:
+                    continue
+                x = part[k].astype(float)
+                mean = x.mean()
+                rad = t.ppf(.975,len(x)-1)*x.sem()
+                intervals.append(dict(table=name,**dict(zip(keys,group)),metric=k,n=len(x),
+                                      mean=mean,lo=mean-rad,hi=mean+rad))
+    pd.DataFrame(intervals).to_csv(OUT/'intervals.csv',index=False,float_format='%.10g')
+    print(pd.DataFrame(gates).drop(columns='seed').groupby('panel').sum().T)
+    print('Primary count:',sum(g['passed'] for g in gates if g['panel']=='16'),'/ 13')
