@@ -1,0 +1,13 @@
+test_cost_and_blind (test_depth6.Checks.test_cost_and_blind) ... ok
+test_distillation_not_affected_by_outcome_targets (test_depth6.Checks.test_distillation_not_affected_by_outcome_targets) ... ok
+test_equal_init_and_shape (test_depth6.Checks.test_equal_init_and_shape) ... ok
+test_identical_replay (test_depth6.Checks.test_identical_replay) ... ok
+test_no_access_to_hidden_observations (test_depth6.Checks.test_no_access_to_hidden_observations) ... ok
+test_quota_expectation_against_exhaustive_permutations (test_depth6.Checks.test_quota_expectation_against_exhaustive_permutations) ... ok
+test_student_responds_to_teacher_only (test_depth6.Checks.test_student_responds_to_teacher_only) ... ok
+test_timing_uses_same_policy (test_depth6.Checks.test_timing_uses_same_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.226s
+
+OK
