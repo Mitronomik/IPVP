@@ -1,0 +1,390 @@
+{
+  "train_queries": 234636,
+  "test_queries": 123017,
+  "auto_per_policy": 117882,
+  "train_pairs": 2550,
+  "test_pairs": 1257,
+  "shared_descriptors": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "better_than_progress": [
+    0,
+    13,
+    8,
+    3,
+    5,
+    19,
+    14,
+    22
+  ],
+  "equal_progress": [
+    30,
+    6,
+    1,
+    2,
+    2,
+    1,
+    0,
+    0
+  ],
+  "v17_failure_share_of_total_gain": 0.9005766291831573,
+  "without_v17_failures": [
+    0.027660807637272914,
+    0.029006280293906884,
+    0.040191095364362404,
+    0.033677703195820315,
+    0.0327358953635068,
+    0.026103825280507285,
+    0.03209201284497334,
+    0.024430184331673512
+  ],
+  "progress": {
+    "cap_paths": 7,
+    "maps": 714,
+    "check": {
+      "runs": 209,
+      "events": 599,
+      "reviews": 930,
+      "changed": 590,
+      "longest": 43
+    },
+    "recall": {
+      "runs": 146,
+      "events": 466,
+      "reviews": 469,
+      "changed": 179,
+      "longest": 12
+    },
+    "repair": {
+      "runs": 100,
+      "events": 269,
+      "reviews": 359,
+      "changed": 204,
+      "longest": 8
+    },
+    "grow": {
+      "runs": 86,
+      "events": 188,
+      "reviews": 229,
+      "changed": 55,
+      "longest": 5
+    }
+  },
+  "counts": {
+    "cap_paths": 6,
+    "maps": 711,
+    "check": {
+      "runs": 224,
+      "events": 1097,
+      "reviews": 1880,
+      "changed": 902,
+      "longest": 157
+    },
+    "recall": {
+      "runs": 505,
+      "events": 2309,
+      "reviews": 1873,
+      "changed": 18,
+      "longest": 22
+    },
+    "repair": {
+      "runs": 79,
+      "events": 241,
+      "reviews": 426,
+      "changed": 241,
+      "longest": 11
+    },
+    "grow": {
+      "runs": 92,
+      "events": 200,
+      "reviews": 232,
+      "changed": 38,
+      "longest": 5
+    }
+  },
+  "shuffle": {
+    "cap_paths": 0,
+    "maps": 675,
+    "check": {
+      "runs": 344,
+      "events": 3249,
+      "reviews": 3624,
+      "changed": 557,
+      "longest": 377
+    },
+    "recall": {
+      "runs": 151,
+      "events": 429,
+      "reviews": 302,
+      "changed": 101,
+      "longest": 30
+    },
+    "repair": {
+      "runs": 109,
+      "events": 329,
+      "reviews": 389,
+      "changed": 169,
+      "longest": 11
+    },
+    "grow": {
+      "runs": 50,
+      "events": 106,
+      "reviews": 222,
+      "changed": 116,
+      "longest": 3
+    }
+  },
+  "v17": {
+    "cap_paths": 3,
+    "maps": 614,
+    "check": {
+      "runs": 369,
+      "events": 14700,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 553
+    },
+    "recall": {
+      "runs": 550,
+      "events": 1556,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 12
+    },
+    "repair": {
+      "runs": 101,
+      "events": 393,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 17
+    },
+    "grow": {
+      "runs": 65,
+      "events": 146,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 5
+    }
+  },
+  "guard": {
+    "cap_paths": 6,
+    "maps": 683,
+    "check": {
+      "runs": 486,
+      "events": 2925,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 77
+    },
+    "recall": {
+      "runs": 570,
+      "events": 2007,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 56
+    },
+    "repair": {
+      "runs": 143,
+      "events": 506,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 17
+    },
+    "grow": {
+      "runs": 79,
+      "events": 174,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 5
+    }
+  },
+  "switch": {
+    "cap_paths": 0,
+    "maps": 653,
+    "check": {
+      "runs": 182,
+      "events": 414,
+      "reviews": 838,
+      "changed": 838,
+      "longest": 3
+    },
+    "recall": {
+      "runs": 132,
+      "events": 299,
+      "reviews": 263,
+      "changed": 263,
+      "longest": 3
+    },
+    "repair": {
+      "runs": 56,
+      "events": 120,
+      "reviews": 310,
+      "changed": 310,
+      "longest": 3
+    },
+    "grow": {
+      "runs": 18,
+      "events": 38,
+      "reviews": 237,
+      "changed": 237,
+      "longest": 3
+    }
+  },
+  "v16": {
+    "cap_paths": 0,
+    "maps": 671,
+    "check": {
+      "runs": 252,
+      "events": 2958,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 443
+    },
+    "recall": {
+      "runs": 158,
+      "events": 462,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 10
+    },
+    "repair": {
+      "runs": 119,
+      "events": 380,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 8
+    },
+    "grow": {
+      "runs": 65,
+      "events": 137,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 4
+    }
+  },
+  "wait": {
+    "cap_paths": 0,
+    "maps": 613,
+    "check": {
+      "runs": 665,
+      "events": 1897,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 59
+    },
+    "recall": {
+      "runs": 29,
+      "events": 73,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 9
+    },
+    "repair": {
+      "runs": 27,
+      "events": 54,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 2
+    },
+    "grow": {
+      "runs": 0,
+      "events": 0,
+      "reviews": 0,
+      "changed": 0,
+      "longest": 0
+    }
+  },
+  "train": {
+    "available": [
+      703,
+      688,
+      691,
+      468
+    ],
+    "harm": [
+      369,
+      265,
+      270,
+      183
+    ],
+    "help": [
+      150,
+      279,
+      207,
+      244
+    ],
+    "hurt_switched": [
+      350,
+      241,
+      253,
+      178
+    ],
+    "help_kept": [
+      150,
+      275,
+      203,
+      240
+    ]
+  },
+  "test": {
+    "available": [
+      351,
+      342,
+      345,
+      219
+    ],
+    "harm": [
+      204,
+      150,
+      126,
+      79
+    ],
+    "help": [
+      73,
+      138,
+      113,
+      113
+    ],
+    "hurt_switched": [
+      188,
+      137,
+      118,
+      74
+    ],
+    "help_kept": [
+      72,
+      136,
+      111,
+      112
+    ]
+  }
+}
