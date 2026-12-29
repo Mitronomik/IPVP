@@ -81,7 +81,7 @@ def block(b,genes):
     J=np.asarray([int(x[0]>0)-int(x[0]<0) for x in truth])
     out={};choice={}
     for n in NOBS:
-        a=obs[:,:n]
+        a=obs[:,:,:n]
         layout=layouts(b,n,a,J)
         out.update(layout)
         for k in SIZES:
