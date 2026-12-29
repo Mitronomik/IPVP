@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Четвёртый этап · D-routing-04, D-temporal-04 и B-depth-04](parallel/20261229/round-04/)** · [План трёх опытов](parallel/20261229/round-04/DESIGN.md)
+
 **[Третий этап · D-routing-03, D-temporal-03 и B-depth-03](parallel/20261229/round-03/)** · [План трёх опытов](parallel/20261229/round-03/DESIGN.md)
 
 **[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Состав и проверка](research/STATUS.md)
