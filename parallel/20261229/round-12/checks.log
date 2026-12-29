@@ -1,0 +1,39 @@
+SHA256SUMS 68 files OK
+D-routing-12 69
+SHA256SUMS 42 files OK
+D-temporal-12 43
+SHA256SUMS 93 files OK
+B-depth-12 94
+Ran 20 tests in 11.041s
+
+OK
+Ran 14 tests in 0.860s
+
+OK
+Ran 19 tests in 0.027s
+
+OK
+Hub tests
+test_direction_conditions_on_accepted_changes (test_recheck.Contrasts.test_direction_conditions_on_accepted_changes) ... ok
+test_family_and_direction (test_recheck.Contrasts.test_family_and_direction) ... ok
+test_no_pseudoreplication (test_recheck.Contrasts.test_no_pseudoreplication) ... ok
+test_permutation_preserves_cost_direction_and_trajectory (test_recheck.Contrasts.test_permutation_preserves_cost_direction_and_trajectory) ... ok
+test_zero_effect_is_not_a_win (test_recheck.Contrasts.test_zero_effect_is_not_a_win) ... ok
+test_manifest_rejects_replaced_and_repeated_entries (test_recheck.Integrity.test_manifest_rejects_replaced_and_repeated_entries) ... ok
+test_replay_rejects_dtype_or_table_change (test_recheck.Integrity.test_replay_rejects_dtype_or_table_change) ... ok
+test_svg_uses_all_seven_estimates (test_recheck.Integrity.test_svg_uses_all_seven_estimates) ... ok
+test_temporal_denominators_and_fork_delays (test_recheck.Integrity.test_temporal_denominators_and_fork_delays) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
+Git reader test in a temporary tree with local test references
+round-12 15 files verified
+D-routing-12 68 files verified
+D-temporal-12 42 files verified
+B-depth-12 93 files verified
+Primary arrays reproduce summary.json
+Branch verdicts and specified comparisons match
+Reported effects reproduce effects.svg
+Git reader passed on the staged tree
