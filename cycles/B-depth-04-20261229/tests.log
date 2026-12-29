@@ -1,0 +1,12 @@
+test_blind_before_packet (test_depth4.Checks.test_blind_before_packet) ... ok
+test_compute_and_acquisition_distinct (test_depth4.Checks.test_compute_and_acquisition_distinct) ... ok
+test_only_purchased_observations (test_depth4.Checks.test_only_purchased_observations) ... ok
+test_permutation_and_forced_counts (test_depth4.Checks.test_permutation_and_forced_counts) ... ok
+test_replay (test_depth4.Checks.test_replay) ... ok
+test_threshold_grid (test_depth4.Checks.test_threshold_grid) ... ok
+test_zero_and_ties (test_depth4.Checks.test_zero_and_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.708s
+
+OK

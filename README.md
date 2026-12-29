@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-04 · Дополнительные измерения или расчёт](cycles/B-depth-04-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-04)
+
 **[B-depth-03 · Редкая и отложенная обратная связь](cycles/B-depth-03-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-03)
 
 **[B-depth-02 · Затраты на вычисления при недостоверных данных](cycles/B-depth-02-20261229/)** · [Первый этап](cycles/B-depth-01-20261229/) · [Все три направления](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-02)
