@@ -1,0 +1,15 @@
+All biases frozen before test generation 14682284006da964edc0d0e2837ef3c76d6ef144c299a7f4bb60f2eaae29b25b
+50001 complete
+50002 complete
+50003 complete
+50004 complete
+50005 complete
+50006 complete
+50007 complete
+50008 complete
+50009 complete
+50010 complete
+50011 complete
+50012 complete
+50013 complete
+{'calibration': False, 'primary': False, 'practical': False, 'checks': {'calibration': {'high_gain': False, 'wins': False, 'mse_guard': True, 'overall_gain': True, 'base_guard': True, 'low_guard': True, 'mid_guard': True}, 'tariff': {'high_vs_global': False, 'overall_vs_global': False, 'permuted': False, 'different': True}, 'competitors': {'joint_all': True, 'joint_high': False, 'flat_all': True, 'flat_high': False, 'rule_all': False, 'rule_high': False}}}
