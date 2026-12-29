@@ -1,0 +1,115 @@
+{
+  "start": {
+    "risk_gap": 0.49679323689919225,
+    "risk_enough": 0.01855650804972996,
+    "difference": 0.47823672884946233,
+    "ranks": 1.0,
+    "best_q": 0.011221221382757014,
+    "balance1": 0.8883064689008181,
+    "balance5": 1.0,
+    "balance20": 0.8835153011450588,
+    "correct_direction": 30
+  },
+  "stable": {
+    "risk_gap": 0.5406738883788409,
+    "risk_enough": 0.02144638186069857,
+    "difference": 0.5192275065181423,
+    "ranks": 1.0,
+    "best_q": 0.004483485232984583,
+    "balance1": 0.7434535703868328,
+    "balance5": 0.9892771367854295,
+    "balance20": 0.9090701247652081,
+    "correct_direction": 30
+  },
+  "D_pre": {
+    "risk_gap": 0.023274013176867794,
+    "risk_enough": 0.4905563146618213,
+    "difference": -0.46728230148495337,
+    "ranks": 0.0,
+    "best_q": 0.00721590317295076,
+    "balance1": 0.2082858605788695,
+    "balance5": 0.021703119374626486,
+    "balance20": 0.12816445541877888,
+    "correct_direction": 0
+  },
+  "D_mid": {
+    "risk_gap": 0.1784373248692486,
+    "risk_enough": 0.19917911293427165,
+    "difference": -0.020741788065023015,
+    "ranks": 0.3333333333333333,
+    "best_q": 0.005271719686703107,
+    "balance1": 0.5,
+    "balance5": 0.4624440459945209,
+    "balance20": 0.47196236124658075,
+    "correct_direction": 10
+  },
+  "D_end": {
+    "risk_gap": 0.2922546894321413,
+    "risk_enough": 0.1137545329073561,
+    "difference": 0.1785001565247852,
+    "ranks": 0.9666666666666667,
+    "best_q": 0.0041102023018355065,
+    "balance1": 0.5,
+    "balance5": 0.652020723798442,
+    "balance20": 0.6854701831978962,
+    "correct_direction": 29
+  },
+  "R_end": {
+    "risk_gap": 0.3762633713607931,
+    "risk_enough": 0.06935079111434485,
+    "difference": 0.30691258024644824,
+    "ranks": 1.0,
+    "best_q": 0.21268407535995967,
+    "balance1": 0.6673002569611833,
+    "balance5": 0.7845367018371256,
+    "balance20": 0.6846956497969628,
+    "correct_direction": 30
+  },
+  "O_end": {
+    "risk_gap": 0.241685765563147,
+    "risk_enough": 0.14971510779034192,
+    "difference": 0.09197065777280512,
+    "ranks": 0.7666666666666667,
+    "best_q": 0.12070632027149819,
+    "balance1": 0.5,
+    "balance5": 0.5788406269524925,
+    "balance20": 0.5813871312638029,
+    "correct_direction": 23
+  },
+  "S": {
+    "ever": 30,
+    "by64": 8,
+    "final_good": 516,
+    "final_all": 532,
+    "median_conditional": 87.5,
+    "idle": 0,
+    "idle_money": 0
+  },
+  "B": {
+    "ever": 24,
+    "by64": 6,
+    "final_good": 521,
+    "final_all": 536,
+    "median_conditional": 100.5,
+    "idle": 2,
+    "idle_money": 2
+  },
+  "R": {
+    "ever": 20,
+    "by64": 16,
+    "final_good": 243,
+    "final_all": 285,
+    "median_conditional": 47.5,
+    "idle": 3,
+    "idle_money": 3
+  },
+  "O": {
+    "ever": 23,
+    "by64": 2,
+    "final_good": 527,
+    "final_all": 542,
+    "median_conditional": 127.0,
+    "idle": 4,
+    "idle_money": 4
+  }
+}
