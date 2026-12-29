@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 672" role="img">
+  <title>Динамика точности при возврате A и B в 30 жизнях</title>
+  <rect x="0" y="0" width="960" height="672" fill="#f7fafb" />
+  <text x="26" y="39" fill="#18314b" style="font:700 25px Arial,sans-serif">Как быстро восстанавливается точность первого чтения</text>
+  <polyline points="27.00,77.00 59.00,77.00" fill="none" stroke="#007567" stroke-width="4" stroke-dasharray="none" />
+  <text x="71" y="82" fill="#18314b" style="font:400 16px Arial,sans-serif">Нейронный выбор</text>
+  <polyline points="318.00,77.00 350.00,77.00" fill="none" stroke="#94502b" stroke-width="4" stroke-dasharray="6 4" />
+  <text x="362" y="82" fill="#18314b" style="font:400 16px Arial,sans-serif">Простой архив</text>
+  <polyline points="609.00,77.00 641.00,77.00" fill="none" stroke="#546f9b" stroke-width="4" stroke-dasharray="none" />
+  <text x="653" y="82" fill="#18314b" style="font:400 16px Arial,sans-serif">Дообучение</text>
+  <text x="32" y="130" fill="#18314b" style="font:700 19px Arial,sans-serif">Возврат исходной карты A</text>
+  <rect x="78" y="156" width="111" height="200" fill="#e0efed" />
+  <polyline points="78.00,356.00 448.00,356.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="31" y="361" fill="#18314b" style="font:400 14px Arial,sans-serif">0%</text>
+  <polyline points="78.00,306.00 448.00,306.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="31" y="311" fill="#18314b" style="font:400 14px Arial,sans-serif">25%</text>
+  <polyline points="78.00,256.00 448.00,256.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="31" y="261" fill="#18314b" style="font:400 14px Arial,sans-serif">50%</text>
+  <polyline points="78.00,206.00 448.00,206.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="31" y="211" fill="#18314b" style="font:400 14px Arial,sans-serif">75%</text>
+  <polyline points="78.00,156.00 448.00,156.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="31" y="161" fill="#18314b" style="font:400 14px Arial,sans-serif">100%</text>
+  <text x="72.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">0</text>
+  <text x="183.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">24</text>
+  <text x="294.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">48</text>
+  <text x="442.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">80</text>
+  <polyline points="96.50,338.50 133.50,309.33 170.50,277.67 207.50,263.50 244.50,252.67 281.50,236.00 318.50,225.17 355.50,210.17 392.50,219.33 429.50,213.50" fill="none" stroke="#546f9b" stroke-width="3" stroke-dasharray="none" />
+  <circle cx="96.5" cy="338.5" r="3" fill="#546f9b" />
+  <circle cx="133.5" cy="309.3333333333333" r="3" fill="#546f9b" />
+  <circle cx="170.5" cy="277.6666666666667" r="3" fill="#546f9b" />
+  <circle cx="207.5" cy="263.5" r="3" fill="#546f9b" />
+  <circle cx="244.5" cy="252.66666666666666" r="3" fill="#546f9b" />
+  <circle cx="281.5" cy="236.0" r="3" fill="#546f9b" />
+  <circle cx="318.5" cy="225.16666666666666" r="3" fill="#546f9b" />
+  <circle cx="355.5" cy="210.16666666666669" r="3" fill="#546f9b" />
+  <circle cx="392.5" cy="219.33333333333334" r="3" fill="#546f9b" />
+  <circle cx="429.5" cy="213.5" r="3" fill="#546f9b" />
+  <polyline points="96.50,256.83 133.50,161.00 170.50,166.83 207.50,161.83 244.50,164.33 281.50,166.83 318.50,162.67 355.50,164.33 392.50,158.50 429.50,163.50" fill="none" stroke="#94502b" stroke-width="3" stroke-dasharray="6 4" />
+  <circle cx="96.5" cy="256.8333333333333" r="3" fill="#94502b" />
+  <circle cx="133.5" cy="161.0" r="3" fill="#94502b" />
+  <circle cx="170.5" cy="166.83333333333334" r="3" fill="#94502b" />
+  <circle cx="207.5" cy="161.83333333333334" r="3" fill="#94502b" />
+  <circle cx="244.5" cy="164.33333333333331" r="3" fill="#94502b" />
+  <circle cx="281.5" cy="166.83333333333334" r="3" fill="#94502b" />
+  <circle cx="318.5" cy="162.66666666666666" r="3" fill="#94502b" />
+  <circle cx="355.5" cy="164.33333333333331" r="3" fill="#94502b" />
+  <circle cx="392.5" cy="158.5" r="3" fill="#94502b" />
+  <circle cx="429.5" cy="163.5" r="3" fill="#94502b" />
+  <polyline points="96.50,272.67 133.50,170.17 170.50,162.67 207.50,160.17 244.50,162.67 281.50,163.50 318.50,162.67 355.50,164.33 392.50,158.50 429.50,163.50" fill="none" stroke="#007567" stroke-width="3" stroke-dasharray="none" />
+  <circle cx="96.5" cy="272.66666666666663" r="3" fill="#007567" />
+  <circle cx="133.5" cy="170.16666666666666" r="3" fill="#007567" />
+  <circle cx="170.5" cy="162.66666666666666" r="3" fill="#007567" />
+  <circle cx="207.5" cy="160.16666666666669" r="3" fill="#007567" />
+  <circle cx="244.5" cy="162.66666666666666" r="3" fill="#007567" />
+  <circle cx="281.5" cy="163.5" r="3" fill="#007567" />
+  <circle cx="318.5" cy="162.66666666666666" r="3" fill="#007567" />
+  <circle cx="355.5" cy="164.33333333333331" r="3" fill="#007567" />
+  <circle cx="392.5" cy="158.5" r="3" fill="#007567" />
+  <circle cx="429.5" cy="163.5" r="3" fill="#007567" />
+  <text x="497" y="130" fill="#18314b" style="font:700 19px Arial,sans-serif">Возврат выученной карты B</text>
+  <rect x="543" y="156" width="111" height="200" fill="#e0efed" />
+  <polyline points="543.00,356.00 913.00,356.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="496" y="361" fill="#18314b" style="font:400 14px Arial,sans-serif">0%</text>
+  <polyline points="543.00,306.00 913.00,306.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="496" y="311" fill="#18314b" style="font:400 14px Arial,sans-serif">25%</text>
+  <polyline points="543.00,256.00 913.00,256.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="496" y="261" fill="#18314b" style="font:400 14px Arial,sans-serif">50%</text>
+  <polyline points="543.00,206.00 913.00,206.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="496" y="211" fill="#18314b" style="font:400 14px Arial,sans-serif">75%</text>
+  <polyline points="543.00,156.00 913.00,156.00" fill="none" stroke="#cbd8e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="496" y="161" fill="#18314b" style="font:400 14px Arial,sans-serif">100%</text>
+  <text x="537.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">0</text>
+  <text x="648.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">24</text>
+  <text x="759.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">48</text>
+  <text x="907.0" y="380" fill="#18314b" style="font:400 14px Arial,sans-serif">80</text>
+  <polyline points="561.50,335.17 598.50,307.67 635.50,266.00 672.50,262.67 709.50,236.00 746.50,230.17 783.50,218.50 820.50,212.67 857.50,206.00 894.50,205.17" fill="none" stroke="#546f9b" stroke-width="3" stroke-dasharray="none" />
+  <circle cx="561.5" cy="335.1666666666667" r="3" fill="#546f9b" />
+  <circle cx="598.5" cy="307.6666666666667" r="3" fill="#546f9b" />
+  <circle cx="635.5" cy="266.0" r="3" fill="#546f9b" />
+  <circle cx="672.5" cy="262.6666666666667" r="3" fill="#546f9b" />
+  <circle cx="709.5" cy="236.0" r="3" fill="#546f9b" />
+  <circle cx="746.5" cy="230.16666666666669" r="3" fill="#546f9b" />
+  <circle cx="783.5" cy="218.5" r="3" fill="#546f9b" />
+  <circle cx="820.5" cy="212.66666666666666" r="3" fill="#546f9b" />
+  <circle cx="857.5" cy="206.0" r="3" fill="#546f9b" />
+  <circle cx="894.5" cy="205.16666666666666" r="3" fill="#546f9b" />
+  <polyline points="561.50,286.83 598.50,227.67 635.50,212.67 672.50,217.67 709.50,207.67 746.50,202.67 783.50,216.83 820.50,211.83 857.50,206.00 894.50,206.00" fill="none" stroke="#94502b" stroke-width="3" stroke-dasharray="6 4" />
+  <circle cx="561.5" cy="286.8333333333333" r="3" fill="#94502b" />
+  <circle cx="598.5" cy="227.66666666666666" r="3" fill="#94502b" />
+  <circle cx="635.5" cy="212.66666666666666" r="3" fill="#94502b" />
+  <circle cx="672.5" cy="217.66666666666666" r="3" fill="#94502b" />
+  <circle cx="709.5" cy="207.66666666666666" r="3" fill="#94502b" />
+  <circle cx="746.5" cy="202.66666666666666" r="3" fill="#94502b" />
+  <circle cx="783.5" cy="216.83333333333334" r="3" fill="#94502b" />
+  <circle cx="820.5" cy="211.83333333333334" r="3" fill="#94502b" />
+  <circle cx="857.5" cy="206.0" r="3" fill="#94502b" />
+  <circle cx="894.5" cy="206.0" r="3" fill="#94502b" />
+  <polyline points="561.50,297.67 598.50,238.50 635.50,220.17 672.50,222.67 709.50,206.00 746.50,206.83 783.50,216.83 820.50,212.67 857.50,212.67 894.50,207.67" fill="none" stroke="#007567" stroke-width="3" stroke-dasharray="none" />
+  <circle cx="561.5" cy="297.6666666666667" r="3" fill="#007567" />
+  <circle cx="598.5" cy="238.5" r="3" fill="#007567" />
+  <circle cx="635.5" cy="220.16666666666666" r="3" fill="#007567" />
+  <circle cx="672.5" cy="222.66666666666669" r="3" fill="#007567" />
+  <circle cx="709.5" cy="206.0" r="3" fill="#007567" />
+  <circle cx="746.5" cy="206.83333333333334" r="3" fill="#007567" />
+  <circle cx="783.5" cy="216.83333333333334" r="3" fill="#007567" />
+  <circle cx="820.5" cy="212.66666666666666" r="3" fill="#007567" />
+  <circle cx="857.5" cy="212.66666666666666" r="3" fill="#007567" />
+  <circle cx="894.5" cy="207.66666666666666" r="3" fill="#007567" />
+  <text x="27" y="416" fill="#18314b" style="font:400 16px Arial,sans-serif">Каждая точка — 8 запросов. Заливка отмечает первые 24 запроса после скрытой смены.</text>
+  <text x="27" y="461" fill="#18314b" style="font:700 20px Arial,sans-serif">Когда веса заморожены</text>
+  <text x="27" y="489" fill="#18314b" style="font:400 16px Arial,sans-serif">Точность на первых 24 запросах</text>
+  <text x="435" y="489" fill="#18314b" style="font:700 16px Arial,sans-serif">Карта A</text>
+  <text x="690" y="489" fill="#18314b" style="font:700 16px Arial,sans-serif">Карта B</text>
+  <text x="27" y="529" fill="#18314b" style="font:400 16px Arial,sans-serif">Доступен весь архив</text>
+  <rect x="435" y="516" width="142" height="13" fill="#dbe6ea" />
+  <rect x="435" y="516" width="105.90833333333335" height="13" fill="#007567" />
+  <text x="586" y="529" fill="#18314b" style="font:700 16px Arial,sans-serif">74,6%</text>
+  <rect x="690" y="516" width="142" height="13" fill="#dbe6ea" />
+  <rect x="690" y="516" width="72.57777777777775" height="13" fill="#007567" />
+  <text x="841" y="529" fill="#18314b" style="font:700 16px Arial,sans-serif">51,1%</text>
+  <text x="27" y="567" fill="#18314b" style="font:400 16px Arial,sans-serif">Оставлена последняя активная карта</text>
+  <rect x="435" y="554" width="142" height="13" fill="#dbe6ea" />
+  <rect x="435" y="554" width="7.888888888888888" height="13" fill="#557299" />
+  <text x="586" y="567" fill="#18314b" style="font:700 16px Arial,sans-serif">5,6%</text>
+  <rect x="690" y="554" width="142" height="13" fill="#dbe6ea" />
+  <rect x="690" y="554" width="0.5916666666666667" height="13" fill="#557299" />
+  <text x="841" y="567" fill="#18314b" style="font:700 16px Arial,sans-serif">0,4%</text>
+  <text x="27" y="605" fill="#18314b" style="font:400 16px Arial,sans-serif">Удалены только снимки первого B</text>
+  <text x="435" y="605" fill="#18314b" style="font:400 16px Arial,sans-serif">—</text>
+  <rect x="690" y="592" width="142" height="13" fill="#dbe6ea" />
+  <rect x="690" y="592" width="34.90833333333334" height="13" fill="#557299" />
+  <text x="841" y="605" fill="#18314b" style="font:700 16px Arial,sans-serif">24,6%</text>
+  <text x="27" y="647" fill="#18314b" style="font:400 15px Arial,sans-serif">Средние по 30 жизням. В нижнем сравнении меняется только доступность карт и история чтений.</text>
+</svg>
