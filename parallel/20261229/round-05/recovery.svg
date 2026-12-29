@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="548" viewBox="0 0 1060 548" role="img" aria-labelledby="heading desc">
+<title id="heading">D-temporal-05. Скрытая смена ролей двух источников</title>
+<desc id="desc">Доля выбора независимого источника снижается после смены и восстанавливается к концу. У тех же траекторий без смены падения нет.</desc>
+<rect width="1060" height="548" rx="14" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="37" y="45" text-anchor="start" font-size="27" font-weight="700" fill="#132e43">Как часто сеть выбирала независимый источник?</text>
+<text x="37" y="78" text-anchor="start" font-size="17" font-weight="400" fill="#486476">D-temporal-05   ·   Доля среди оплаченных проверок, среднее по 13 обучениям</text>
+<circle cx="43" cy="115" r="6" fill="#006b63" stroke="#f7fafb" stroke-width="1"/>
+<text x="56" y="121" text-anchor="start" font-size="16" font-weight="700" fill="#006b63">Сеть со сменой ролей</text>
+<circle cx="305" cy="115" r="6" fill="#a44818" stroke="#f7fafb" stroke-width="1"/>
+<text x="318" y="121" text-anchor="start" font-size="16" font-weight="700" fill="#a44818">Сеть без смены ролей</text>
+<circle cx="622" cy="115" r="6" fill="#45618e" stroke="#f7fafb" stroke-width="1"/>
+<text x="635" y="121" text-anchor="start" font-size="16" font-weight="700" fill="#45618e">Правило расхождений со сменой</text>
+<line x1="299" y1="164" x2="299" y2="459" stroke="#c2d1da" stroke-width="1"/>
+<text x="299" y="152" text-anchor="middle" font-size="15" font-weight="400" fill="#486476">0%</text>
+<line x1="449" y1="164" x2="449" y2="459" stroke="#c2d1da" stroke-width="1"/>
+<text x="449" y="152" text-anchor="middle" font-size="15" font-weight="400" fill="#486476">25%</text>
+<line x1="599" y1="164" x2="599" y2="459" stroke="#c2d1da" stroke-width="1"/>
+<text x="599" y="152" text-anchor="middle" font-size="15" font-weight="400" fill="#486476">50%</text>
+<line x1="749" y1="164" x2="749" y2="459" stroke="#c2d1da" stroke-width="1"/>
+<text x="749" y="152" text-anchor="middle" font-size="15" font-weight="400" fill="#486476">75%</text>
+<line x1="899" y1="164" x2="899" y2="459" stroke="#c2d1da" stroke-width="1"/>
+<text x="899" y="152" text-anchor="middle" font-size="15" font-weight="400" fill="#486476">100%</text>
+<text x="37" y="206" text-anchor="start" font-size="18" font-weight="700" fill="#132e43">Перед сменой</text>
+<text x="37" y="229" text-anchor="start" font-size="16" font-weight="400" fill="#486476">48 шагов</text>
+<line x1="36" y1="259" x2="1024" y2="259" stroke="#d6e0e6" stroke-width="1"/>
+<line x1="869.4494139884913" y1="180" x2="885.5520937117745" y2="180" stroke="#006b63" stroke-width="3"/>
+<line x1="869.4494139884913" y1="175" x2="869.4494139884913" y2="185" stroke="#006b63" stroke-width="2"/>
+<line x1="885.5520937117745" y1="175" x2="885.5520937117745" y2="185" stroke="#006b63" stroke-width="2"/>
+<circle cx="877.5007538501329" cy="180" r="6" fill="#006b63" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="186" text-anchor="end" font-size="18" font-weight="700" fill="#006b63">96,42%</text>
+<line x1="869.4494139884913" y1="208" x2="885.5520937117745" y2="208" stroke="#a44818" stroke-width="3"/>
+<line x1="869.4494139884913" y1="203" x2="869.4494139884913" y2="213" stroke="#a44818" stroke-width="2"/>
+<line x1="885.5520937117745" y1="203" x2="885.5520937117745" y2="213" stroke="#a44818" stroke-width="2"/>
+<circle cx="877.5007538501329" cy="208" r="6" fill="#a44818" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="214" text-anchor="end" font-size="18" font-weight="700" fill="#a44818">96,42%</text>
+<line x1="817.4502235724013" y1="236" x2="839.9812833125966" y2="236" stroke="#45618e" stroke-width="3"/>
+<line x1="817.4502235724013" y1="231" x2="817.4502235724013" y2="241" stroke="#45618e" stroke-width="2"/>
+<line x1="839.9812833125966" y1="231" x2="839.9812833125966" y2="241" stroke="#45618e" stroke-width="2"/>
+<circle cx="828.715753442499" cy="236" r="6" fill="#45618e" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="242" text-anchor="end" font-size="18" font-weight="700" fill="#45618e">88,29%</text>
+<text x="37" y="308" text-anchor="start" font-size="18" font-weight="700" fill="#132e43">Сразу после</text>
+<text x="37" y="331" text-anchor="start" font-size="16" font-weight="400" fill="#486476">16 шагов</text>
+<line x1="36" y1="361" x2="1024" y2="361" stroke="#d6e0e6" stroke-width="1"/>
+<line x1="395.98034964084115" y1="282" x2="486.9908394867091" y2="282" stroke="#006b63" stroke-width="3"/>
+<line x1="395.98034964084115" y1="277" x2="395.98034964084115" y2="287" stroke="#006b63" stroke-width="2"/>
+<line x1="486.9908394867091" y1="277" x2="486.9908394867091" y2="287" stroke="#006b63" stroke-width="2"/>
+<circle cx="441.4855945637751" cy="282" r="6" fill="#006b63" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="288" text-anchor="end" font-size="18" font-weight="700" fill="#006b63">23,75%</text>
+<line x1="871.9551254553871" y1="310" x2="894.8027056426386" y2="310" stroke="#a44818" stroke-width="3"/>
+<line x1="871.9551254553871" y1="305" x2="871.9551254553871" y2="315" stroke="#a44818" stroke-width="2"/>
+<line x1="894.8027056426386" y1="305" x2="894.8027056426386" y2="315" stroke="#a44818" stroke-width="2"/>
+<circle cx="883.3789155490128" cy="310" r="6" fill="#a44818" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="316" text-anchor="end" font-size="18" font-weight="700" fill="#a44818">97,40%</text>
+<line x1="430.9217623947694" y1="338" x2="469.21064523174005" y2="338" stroke="#45618e" stroke-width="3"/>
+<line x1="430.9217623947694" y1="333" x2="430.9217623947694" y2="343" stroke="#45618e" stroke-width="2"/>
+<line x1="469.21064523174005" y1="333" x2="469.21064523174005" y2="343" stroke="#45618e" stroke-width="2"/>
+<circle cx="450.06620381325473" cy="338" r="6" fill="#45618e" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="344" text-anchor="end" font-size="18" font-weight="700" fill="#45618e">25,18%</text>
+<text x="37" y="410" text-anchor="start" font-size="18" font-weight="700" fill="#132e43">В конце</text>
+<text x="37" y="433" text-anchor="start" font-size="16" font-weight="400" fill="#486476">48 шагов</text>
+<line x1="853.1305471764285" y1="384" x2="874.0077969629575" y2="384" stroke="#006b63" stroke-width="3"/>
+<line x1="853.1305471764285" y1="379" x2="853.1305471764285" y2="389" stroke="#006b63" stroke-width="2"/>
+<line x1="874.0077969629575" y1="379" x2="874.0077969629575" y2="389" stroke="#006b63" stroke-width="2"/>
+<circle cx="863.5691720696931" cy="384" r="6" fill="#006b63" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="390" text-anchor="end" font-size="18" font-weight="700" fill="#006b63">94,09%</text>
+<line x1="867.9153000690306" y1="412" x2="890.0105138532019" y2="412" stroke="#a44818" stroke-width="3"/>
+<line x1="867.9153000690306" y1="407" x2="867.9153000690306" y2="417" stroke="#a44818" stroke-width="2"/>
+<line x1="890.0105138532019" y1="407" x2="890.0105138532019" y2="417" stroke="#a44818" stroke-width="2"/>
+<circle cx="878.9629069611163" cy="412" r="6" fill="#a44818" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="418" text-anchor="end" font-size="18" font-weight="700" fill="#a44818">96,66%</text>
+<line x1="800.2480258824307" y1="440" x2="820.9446417009061" y2="440" stroke="#45618e" stroke-width="3"/>
+<line x1="800.2480258824307" y1="435" x2="800.2480258824307" y2="445" stroke="#45618e" stroke-width="2"/>
+<line x1="820.9446417009061" y1="435" x2="820.9446417009061" y2="445" stroke="#45618e" stroke-width="2"/>
+<circle cx="810.5963337916685" cy="440" r="6" fill="#45618e" stroke="#f7fafb" stroke-width="1"/>
+<text x="1012" y="446" text-anchor="end" font-size="18" font-weight="700" fill="#45618e">85,27%</text>
+<text x="37" y="492" text-anchor="start" font-size="16" font-weight="400" fill="#486476">Отрезки показывают отдельные 95% интервалы. В контроле использованы те же окна.</text>
+<text x="37" y="519" text-anchor="start" font-size="16" font-weight="400" fill="#486476">Правило предпочитает источник, который чаще расходился с ответом памяти.</text>
+</g></svg>
