@@ -1,0 +1,80 @@
+{
+  "seeds": {
+    "41": {
+      "metrics": {
+        "first8": 0.9993489583333334,
+        "increase": 0.226318359375,
+        "cost": 0.1866472710503472,
+        "stable": 0.20302469889322916,
+        "evenK": 0.19058661566840276,
+        "randomK": 0.19050984700520834,
+        "sham": 0.19334669325086803,
+        "legacy": 0.19990220811631945,
+        "periodic": 0.1901828342013889,
+        "reactive": 0.19011827256944444,
+        "threshold": 0.19993476019965273
+      },
+      "tests": {
+        "early_probe": true,
+        "acceleration": true,
+        "improved": true,
+        "stable": true,
+        "evenK": true,
+        "randomK": true,
+        "sham": true
+      },
+      "ok": true
+    },
+    "53": {
+      "metrics": {
+        "first8": 0.6666666666666666,
+        "increase": 0.19523111979166666,
+        "cost": 0.18250623914930553,
+        "stable": 0.20276896158854166,
+        "evenK": 0.19036892361111113,
+        "randomK": 0.19054877387152777,
+        "sham": 0.191348876953125,
+        "legacy": 0.19993476019965273,
+        "periodic": 0.19038031684027779,
+        "reactive": 0.19037841796875002,
+        "threshold": 0.19993476019965273
+      },
+      "tests": {
+        "early_probe": false,
+        "acceleration": true,
+        "improved": true,
+        "stable": true,
+        "evenK": true,
+        "randomK": true,
+        "sham": true
+      },
+      "ok": false
+    },
+    "67": {
+      "metrics": {
+        "first8": 0.6666666666666666,
+        "increase": 0.25390625,
+        "cost": 0.18402587890625002,
+        "stable": 0.20200866699218753,
+        "evenK": 0.1901223415798611,
+        "randomK": 0.19089599609375,
+        "sham": 0.19422220865885417,
+        "legacy": 0.19990220811631945,
+        "periodic": 0.19051486545138888,
+        "reactive": 0.19049587673611112,
+        "threshold": 0.19993476019965273
+      },
+      "tests": {
+        "early_probe": false,
+        "acceleration": true,
+        "improved": true,
+        "stable": true,
+        "evenK": true,
+        "randomK": true,
+        "sham": true
+      },
+      "ok": false
+    }
+  },
+  "ok": false
+}
