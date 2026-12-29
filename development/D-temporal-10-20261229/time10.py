@@ -227,7 +227,7 @@ def combine(lines):
                       for k in ('gain','vs_shift','vs_w4','vs_w12','vs_w32')})
         check['stable_guard'] = cells[w]['stable']['estimates']['vs_w32']['low']>-.002
         check['shortening'] = changes[w]['low']>0
-        checks[w] = check
+        checks[w] = {k: bool(v) for k, v in check.items()}
     return dict(cells=cells,shortening=changes,null_ok=clean,checks=checks,
                 primary=all(checks['strong'].values()),transfer=all(checks['weak'].values()))
 
