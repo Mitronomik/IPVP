@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-routing-08 · Прогноз ущерба и отказ от замены](development/D-routing-08-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-08)
+
 **[D-routing-07 · Прогноз изменения ошибки до смены поиска](development/D-routing-07-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-07)
 
 **[D-routing-06 · Смена поиска без дополнительной калибровки](development/D-routing-06-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-06)
