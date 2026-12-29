@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-11 · Сокращение и восстановление глубины памяти](development/D-temporal-11-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-11)
+
 **[D-temporal-10 · Выбор глубины памяти](development/D-temporal-10-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-10)
 
 **[D-temporal-09 · Перенос без дообучения при смене условий](development/D-temporal-09-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-09)
