@@ -1,0 +1,2 @@
+Initial synthetic direct evaluation reference had two separate history axes (2,10,10,33), while lookup used (2,100,33). Flattened the two axes in the test only before training. No changes to network, algorithm, tolerance or protocol.
+Synthetic checks OK
