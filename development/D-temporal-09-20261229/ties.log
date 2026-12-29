@@ -1,0 +1,3 @@
+890906 null stable blind row 9 step 97 float32 logits 1.5150704383850098 1.5150704383850098 coin 0 chosen 0
+890906 null single blind row 9 step 97 float32 logits 1.5150704383850098 1.5150704383850098 coin 0 chosen 0
+All 288 decisions reproduced in float32 for this batch.

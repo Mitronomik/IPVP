@@ -1,0 +1,13 @@
+test_blind_invariant_to_confidence (test_time9.ProtocolTest.test_blind_invariant_to_confidence) ... ok
+test_no_current_data (test_time9.ProtocolTest.test_no_current_data) ... ok
+test_oracles_stable (test_time9.ProtocolTest.test_oracles_stable) ... ok
+test_paired_worlds (test_time9.ProtocolTest.test_paired_worlds) ... ok
+test_rule_matches_stage_08 (test_time9.ProtocolTest.test_rule_matches_stage_08) ... ok
+test_separate_decisions (test_time9.ProtocolTest.test_separate_decisions) ... ok
+test_switch_times_and_windows (test_time9.ProtocolTest.test_switch_times_and_windows) ... ok
+test_unchosen_observation_invisible (test_time9.ProtocolTest.test_unchosen_observation_invisible) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.411s
+
+OK
