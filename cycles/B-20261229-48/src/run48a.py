@@ -34,8 +34,8 @@ def act(pi,steps,reveal):
     return trace
 
 
-def simulate(net,seed,table):
-    rng = np.random.default_rng([seed,482])
+def simulate(net,seed,table,tag=482):
+    rng = np.random.default_rng([seed,tag])
     state = hidden(rng,N,0)
     cases0 = cases(rng,table,state.shape)
     probe = np.where(state,cases0['current'],cases0['donor'])
