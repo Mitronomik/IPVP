@@ -1,0 +1,10 @@
+5100001 0 39 arrays
+5100001 4 39 arrays
+5100001 8 39 arrays
+5200001 0 39 arrays
+5200001 4 39 arrays
+5200001 8 39 arrays
+5300001 0 39 arrays
+5300001 4 39 arrays
+5300001 8 39 arrays
+{'net_vs_R': False, 'net_vs_cheap': True, 'net_vs_blind': True, 'net_vs_shuffled': True, 'raw_single': True, 'raw_pair': True, 'raw_absent': True, 'raw_noise': True, 'forecast': True, 'sufficient': True, 'cost_response': True}
