@@ -1,0 +1,4 @@
+selected prior/posterior mismatch count 0
+post hoc unique relative to training 2577 MSE A U R [0.00502642 0.00503352 0.00498123]
+A vs U, improved / harmed / trajectories affected 17 15 18
+36 paired trajectories checked
