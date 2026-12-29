@@ -1,0 +1,5 @@
+B37 5b35ec9029b9833116a1cdbaa3d962d7e13a2c57
+fit 8 interrupted during exam, 0 archived systems, no aggregate outcomes.
+agent.py rollout, origin[rows,j]=s*p['choice'].shape[1]+ids
+OverflowError: Python integer 192 out of bounds for int8
+A diagnostic index used the narrow schedule dtype. Widen selected action indices to native int before computing offsets. No change to objectives, seeds, training, scoring or controls. Repeat from original seeds. No failed run counted as zero.

@@ -90,7 +90,7 @@ def rollout(p,t,policy,net=None,rng=None,schedule=None):
         payoff[rows,s]=.55*payoff[rows,s]+.45*np.clip(reward/.025,-2,2)
         # Reveal one chosen offer only. A refusal leaves existing knowledge in place.
         rows=row[get]
-        s=action[rows]
+        s=action[rows].astype(int)
         ids=t['jobs'][rows,j,s]
         ok=p['choice'][s,ids]!=0
         origin[rows,j]=s*p['choice'].shape[1]+ids
