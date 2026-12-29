@@ -18,6 +18,7 @@ python3 -B analyze.py
 python3 -B exam.py
 python3 -B audit.py
 python3 -B plot.py
+python3 -B behavior.py
 diff -r --exclude=inheritance.png "$origin/results" results
 ```
 
@@ -40,3 +41,5 @@ diff -r --exclude=inheritance.png "$origin/results" results
 3. 112eb073fb06aee7655bac9fac4cfa924ae74e4d — техническая коррекция, инцидент и завершённые C/R401.
 4. 12c010bcee8f49a1a38c8a5af915f7f50fa66abf — архив первых трёх полных повторов.
 5. 3fa98d9f86de2efa8d6f9f82b067c2f36e1ab4b4 — все 48 финалистов, полные популяции, результаты отбора и код расчёта до определения ожидаемой прибыли.
+
+После первичных оценок добавлена описательная проверка поведенческих повторов B/U. Она включена в последовательность команд выше. Результат в results/new_behaviors.csv. raw/first_appearance.npz содержит нулевые индексы первого появления на шкале 64×(поколение−1)+строка. Анализ использует только уже сохранённые интервалы и значения.
