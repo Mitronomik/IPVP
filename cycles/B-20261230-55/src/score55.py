@@ -40,12 +40,12 @@ def roles(theta,task):
     return rows
 
 
-def deploy(seed,ident,nets,g,actions,src,weights):
+def deploy(seed,ident,nets,g,actions,src,weights,stream=554):
     gt = true_gain(seed)
     assert actions.tolist()==[[1,0,1],[0,0,1]]
     rows = []
     for n in NOVEL:
-        ids,k,ans,fut = generate(seed,554,n,SIZE)
+        ids,k,ans,fut = generate(seed,stream,n,SIZE)
         tape = digest(ids,k,ans,fut).tobytes().hex()
         x = dictionary(n,nets,g,actions)
         gross = x[ids,k,4]
