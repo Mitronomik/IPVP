@@ -1,0 +1,15 @@
+test series 1 verified
+test series 2 verified
+test series 3 verified
+test series 4 verified
+test 128 snapshots, 128 trial choices, 384 deployment hashes and 128 full weights matched
+test 35072 working updates, 3072 continuation budgets and 6144 MSEs checked
+test maximum absolute gaps {'invariance': 2.220446049250313e-16, 'trial': 1.1102230246251565e-16, 'exam': 1.1102230246251565e-16}
+confirm series 1 verified
+confirm series 2 verified
+confirm series 3 verified
+confirm series 4 verified
+confirm 128 snapshots, 128 trial choices, 384 deployment hashes and 128 full weights matched
+confirm 35072 working updates, 3072 continuation budgets and 6144 MSEs checked
+confirm maximum absolute gaps {'invariance': 2.220446049250313e-16, 'trial': 1.1102230246251565e-16, 'exam': 1.1102230246251565e-16}
+PASS. D0 world, initialization and gradient update shared. Error tolerance 1e-12.

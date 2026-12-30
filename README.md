@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-17 · Перенос обученных весов](cycles/B-depth-17-20261230/)** · [Сводка этапа 17](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-17)
+
 **[B-depth-16 · Когда повторять эксперимент](cycles/B-depth-16-20261230/)** · [Сводка этапа 16](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-16)
 
 **[B-depth-15 · Когда стоит покупать дополнительные наблюдения](cycles/B-depth-15-20261230/)** · [Сводка этапа 15](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-15)
