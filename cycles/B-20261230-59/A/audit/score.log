@@ -1,0 +1,55 @@
+       weights  broken  initial  silent  train_hits
+group                                              
+fresh      810     458    16200   10975         0.0
+train     1052     636    21040   13925      2150.0
+group  subset              arm  lines  cases  hits   calls   pairs  confirmed    cost  utility
+fresh     all      force_first     11  10975  4037 0.40698 0.04657    0.35973 0.08605  0.27368
+fresh     all       force_last     11  10975  3823 0.40698 0.04657    0.34113 0.08605  0.25508
+fresh     all           greedy     11  10975  3692 0.34652 0.10483    0.33003 0.07979  0.25025
+fresh     all          learned     11  10975  4106 0.40698 0.04657    0.36568 0.08605  0.27962
+fresh     all       only_first     11  10975  4033 0.39946 0.03793    0.35939 0.08369  0.27571
+fresh     all        only_last     11  10975  3824 0.38209 0.01965    0.34126 0.07838  0.26288
+fresh     all           random     11  10975  1752 1.00000 0.52058    0.15698 0.25206 -0.09508
+fresh     all          reverse     11  10975  3754 0.40698 0.04657    0.33518 0.08605  0.24913
+fresh     all         shuffled     11  10975     2 0.00019 0.00000    0.00019 0.00004  0.00015
+fresh     all           single     11  10975  3676 0.36838 0.00000    0.32821 0.07368  0.25453
+fresh     all             stop     11  10975     0 0.00000 0.00000    0.00000 0.00000  0.00000
+fresh     all zero_force_first     11  10975  4020 0.42242 0.08302    0.35799 0.09279  0.26521
+fresh     all  zero_force_last     11  10975  3808 0.42242 0.08302    0.33956 0.09279  0.24677
+fresh     all     zero_learned     11  10975  4090 0.42242 0.08302    0.36403 0.09279  0.27124
+fresh     all  zero_only_first     11  10975  4019 0.42242 0.07573    0.35792 0.09206  0.26586
+fresh     all   zero_only_last     11  10975  3812 0.39835 0.05411    0.33994 0.08508  0.25486
+fresh     all     zero_reverse     11  10975  3738 0.42242 0.08302    0.33353 0.09279  0.24074
+fresh     all      zero_single     11  10975  3377 0.36653 0.00000    0.30125 0.07331  0.22794
+fresh blocked          learned     11    283     0 0.42061 0.13297    0.00000 0.09742 -0.09742
+fresh    both          learned      9     79    75 0.99259 0.95062    0.95062 0.29358  0.65704
+fresh   clean          learned     11   6502     0 0.04821 0.00557    0.00000 0.01020 -0.01020
+fresh   fault          learned     11   4473  4106 0.96162 0.09988    0.92659 0.20231  0.72428
+fresh   first          learned     11    319   284 0.96689 0.90830    0.89641 0.28421  0.61220
+fresh    last          learned     11     77    73 0.98778 0.97480    0.96181 0.29504  0.66677
+fresh ordered      force_first     11    396   288 0.96983 0.92391    0.73344 0.28636  0.44708
+fresh ordered       force_last     11    396    74 0.96983 0.92391    0.19048 0.28636 -0.09588
+fresh ordered           greedy     11    396   245 0.86765 0.65203    0.65203 0.23873  0.41330
+fresh ordered          learned     11    396   357 0.96983 0.92391    0.91196 0.28636  0.62560
+fresh ordered       only_first     11    396   284 0.80042 0.73073    0.72311 0.23316  0.48995
+fresh ordered        only_last     11    396    73 0.28381 0.20063    0.18885 0.07682  0.11203
+fresh ordered           random     11    396    74 1.00000 0.49893    0.18239 0.24989 -0.06750
+fresh ordered          reverse     11    396     5 0.96983 0.92391    0.01195 0.28636 -0.27441
+fresh ordered         shuffled     11    396     0 0.00000 0.00000    0.00000 0.00000  0.00000
+fresh ordered           single     11    396     0 0.10696 0.00000    0.00000 0.02139 -0.02139
+fresh ordered             stop     11    396     0 0.00000 0.00000    0.00000 0.00000  0.00000
+fresh ordered zero_force_first     11    396   285 0.97727 0.91310    0.72329 0.28676  0.43653
+fresh ordered  zero_force_last     11    396    73 0.97727 0.91310    0.18981 0.28676 -0.09696
+fresh ordered     zero_learned     11    396   355 0.97727 0.91310    0.90848 0.28676  0.62172
+fresh ordered  zero_only_first     11    396   284 0.97727 0.72365    0.72167 0.26782  0.45385
+fresh ordered   zero_only_last     11    396    73 0.32478 0.19245    0.18981 0.08420  0.10561
+fresh ordered     zero_reverse     11    396     3 0.97727 0.91310    0.00462 0.28676 -0.28214
+fresh ordered      zero_single     11    396     0 0.32375 0.00000    0.00000 0.06475 -0.06475
+fresh    pair          learned     11    475   432 0.97455 0.93279    0.92187 0.28819  0.63368
+fresh    solo          learned     11   3715  3674 0.99369 0.00552    0.98982 0.19929  0.79053
+fresh  strict          learned     11    426   391 0.97587 0.94195    0.92996 0.28937  0.64059
+identify True combine True single CI low 0.01183832533238108 order True flexible True
+Prior missed cases
+Empty DataFrame
+Columns: []
+Index: []

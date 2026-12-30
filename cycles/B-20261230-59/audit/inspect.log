@@ -1,0 +1,47 @@
+Same weights, opposite orders 54 across 11 lines
+learned any correct in both 50 all correct in both 47 mean paired 0.9037037037037037
+zero_learned any correct in both 50 all correct in both 45 mean paired 0.8851851851851852
+    seed  index  rep  target order  lag  coarse plan  m  j  code  selected  original
+39100000   6636    3      48 first    1       0    R -1 -1    -1         0         0
+39100000   6636    3      48 first    1       0    S 19  4     0         0         0
+39100000   6636    3      48 first    1       0    M 59 10     0         0         0
+39100000   6636    3      48 first    1       0   MR -1 -1    -1         0         0
+39100000   6636    3      48 first    1       0   RM -1 -1    -1         0         0
+39100000   6636    3      48 first    1       0   MS 48  8     2         1         1
+39100000   6636    3      48 first    1       0   SM 19  3     0         0         0
+39100000   6636   10      48 first    1       0    R -1 -1    -1         0         0
+39100000   6636   10      48 first    1       0    S 25  5     0         0         0
+39100000   6636   10      48 first    1       0    M 31  5     0         0         0
+39100000   6636   10      48 first    1       0   MR -1 -1    -1         0         0
+39100000   6636   10      48 first    1       0   RM -1 -1    -1         0         0
+39100000   6636   10      48 first    1       0   MS 48  8     2         1         1
+39100000   6636   10      48 first    1       0   SM 25  4     0         0         0
+39100000   6636   11      48  last    1       1    R -1 -1    -1         0         0
+39100000   6636   11      48  last    1       1    S 48  9     0         0         0
+39100000   6636   11      48  last    1       1    M 14  2     0         0         0
+39100000   6636   11      48  last    1       1   MR -1 -1    -1         0         0
+39100000   6636   11      48  last    1       1   RM -1 -1    -1         0         0
+39100000   6636   11      48  last    1       1   MS 36  6     0         0         0
+39100000   6636   11      48  last    1       1   SM 48  8     2         1         1
+39100000   6636   15      48 first    0       0    R -1 -1    -1         0         0
+39100000   6636   15      48 first    0       0    S 29  5     0         0         0
+39100000   6636   15      48 first    0       0    M 42  7     0         0         0
+39100000   6636   15      48 first    0       0   MR -1 -1    -1         0         0
+39100000   6636   15      48 first    0       0   RM -1 -1    -1         0         0
+39100000   6636   15      48 first    0       0   MS 48  8     2         1         1
+39100000   6636   15      48 first    0       0   SM 29  5     0         0         0
+series group         subset     arm     n  pairs  calls  hits  runner  expense
+    59 fresh            all learned  9581    170   3190  3064      54    655.0
+    59 fresh           solo learned  2912      2   2912  2899       0    582.6
+    59 fresh          clean learned  6477      3     88     0       0     17.9
+    59 fresh        ordered learned   171    163    169   163      35     50.1
+    59 fresh           pair learned   173    165    171   165      35     50.7
+    59 fresh strict_ordered learned   136    129    134   129       0     39.7
+    59 fresh        blocked learned    19      0     19     0      19      3.8
+   59A fresh            all learned 10975    532   4563  4106      99    965.8
+   59A fresh           solo learned  3715     21   3689  3674       0    739.9
+   59A fresh          clean learned  6502     34    285     0       0     60.4
+   59A fresh        ordered learned   396    362    381   357      49    112.4
+   59A fresh           pair learned   475    437    459   432      49    135.5
+   59A fresh strict_ordered learned   347    321    335   316       0     99.1
+   59A fresh        blocked learned   283     40    130     0      50     30.0
