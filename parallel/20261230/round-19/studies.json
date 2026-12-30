@@ -1,0 +1,117 @@
+[
+  {
+    "id": "Life-H19",
+    "branch": "ipvp-d-life-20261229",
+    "folder": "imports/life-h19/20261230",
+    "base": "1a5092694d430a4ca9841b872bfc6ab4835a5b57",
+    "protocol": "3e78bd93a7583783ebab9c8813a35c76e5a92752",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "c5cd8a8548ccb2c5fc02405045390c9021a436ce",
+    "code_files": [
+      "life19.py"
+    ],
+    "results": "065528fcddb596cfca991528cd27779217f33866",
+    "result_files": [
+      "results/cal-graph.npz",
+      "results/cal-weights.npz",
+      "results/cal.npz",
+      "results/confirm-graph.npz",
+      "results/confirm-moves.npz",
+      "results/confirm-signals.npz",
+      "results/confirm-weights.npz",
+      "results/confirm.npz",
+      "results/models.npz",
+      "results/prior-body.npz",
+      "results/prior-graph.npz",
+      "results/prior-weights.npz",
+      "results/prior.npz",
+      "results/summary.json",
+      "results/terminal-graph.npz",
+      "results/terminal-weights.npz",
+      "results/terminal.npz",
+      "results/test-graph.npz",
+      "results/test-moves.npz",
+      "results/test-signals.npz",
+      "results/test-weights.npz",
+      "results/test.npz",
+      "run.log"
+    ],
+    "report": "73d5d86c6c79c669d6b0f3ce712943a4f2546e3d",
+    "manifest_sha256": "48c373d6f42c3e7a4c4f50c1c2e2791ddd0410527eb64bade23b1c59898f6229",
+    "files": 33
+  },
+  {
+    "id": "D-routing-19",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-19-20261230",
+    "base": "e5e4756430e3331f832924531cb9eb6eb63bbd88",
+    "protocol": "ce352cc798813d67365af022ea0a722580af494a",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "5586375bcf17a2c29fd38b5ea676701fe9ba703c",
+    "code_files": [
+      "route19.py"
+    ],
+    "results": "021f2f9b561b7bc8d659fd89e58bc180c230c5bc",
+    "result_files": [
+      "results/paired.npz",
+      "results/summary.json",
+      "run.log"
+    ],
+    "report": "459df053acb0c90ca6b58ec6c3ebdc005138927e",
+    "manifest_sha256": "9e5c209cc689f029222dad8ef4d76c399482b28eeb12ebd1261c0536f2d5268e",
+    "files": 19
+  },
+  {
+    "id": "D-temporal-19",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-19-20261230",
+    "base": "94fef5e9771574f8d8960c345e120de0725b007a",
+    "protocol": "674444d6d71bb0f4301f1e06f464ce77c0341c71",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "eb329dc0e6e60f6cebbbc79c19ab5e3ccdd68b68",
+    "code_files": [
+      "time19.py"
+    ],
+    "results": "e2d2670f4e0d62a8dd33621fe2958d28db89a63a",
+    "result_files": [
+      "results/paired.npz",
+      "results/summary.json",
+      "run.log"
+    ],
+    "report": "7c92805ed6e62a0b64554e8bf426fb79c6f5c814",
+    "manifest_sha256": "9bbdae23f64ac6d329ea908a01de1fce562ae43d55cc5c64be1e5b230b8a52b0",
+    "files": 18
+  },
+  {
+    "id": "B-depth-19",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-19-20261230",
+    "base": "0532a0cd411cd4b0366de222e54f5c90d1569464",
+    "protocol": "403a120a3404c7f2ffb46ef90ceca9ab75674512",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "eca18faaa078a4d095c63d4a9e956a8c35dbe1c3",
+    "code_files": [
+      "depth19.py"
+    ],
+    "results": "324854ddcbe19d8fb4284aa6aec90c66abc18e40",
+    "result_files": [
+      "results/effects_confirm.npz",
+      "results/effects_test.npz",
+      "results/lines_confirm.csv",
+      "results/lines_test.csv",
+      "results/summary.json",
+      "run.log"
+    ],
+    "report": "84a02bc2536b96d6d1aa7b96b4d4a121ab11df2e",
+    "manifest_sha256": "ca2fbb06e372b532ea14b951a611da495f6afe5f9b5f4173f1b7608600e5e526",
+    "files": 19
+  }
+]

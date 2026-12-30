@@ -1,0 +1,92 @@
+SHA256SUMS 32 files OK 
+Life-H19
+ ----------------------------------------------------------------------
+Ran 12 tests in 0.306s
+
+OK
+SHA256SUMS 18 files OK 
+D-routing-19
+ ----------------------------------------------------------------------
+Ran 7 tests in 0.852s
+
+OK
+SHA256SUMS 17 files OK 
+D-temporal-19
+ ----------------------------------------------------------------------
+Ran 25 tests in 0.631s
+
+OK
+SHA256SUMS 18 files OK 
+B-depth-19
+ ----------------------------------------------------------------------
+Ran 22 tests in 0.552s
+
+OK
+D0 ff052b1ec3a2fe27cdda53b441ca8f4cc045558daf0c3f457d81b1750c2919b0
+test 16 initial weights, 64 full states, 354 paths and 1416 generation ledgers reproduced exactly
+confirm 16 initial weights, 64 full states, 374 paths and 1496 generation ledgers reproduced exactly 
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+SHA256SUMS 23 files OK 
+Round 19: 23 files verified
+Life-H19 33 files including manifest
+D-routing-19 19 files including manifest
+D-temporal-19 18 files including manifest
+B-depth-19 19 files including manifest
+terminal MAC across branches 6899577120 executed 2391855120 additional 4507722000
+prior MAC across branches 25940746560 executed 7994473680 additional 17946272880
+cal MAC across branches 5197403040 executed 1598915040 additional 3598488000
+test 5632 choices, 22528 generation budgets, 10 paired tests, corrections and gate OK
+confirm 5632 choices, 22528 generation budgets, 10 paired tests, corrections and gate OK
+test 128 lineages, 512 full decisions, panel/reset, timing, ensemble, 10 paired tests OK
+confirm 128 lineages, 512 full decisions, panel/reset, timing, ensemble, 10 paired tests OK
+Independent D-routing-19 checks passed, scientific criterion False
+Verified both cohorts, 98304 choices, all contrasts and gates.
+341 summary values and 20 paired arrays verified.
+test.npz 7844 valid generation budgets and 512 deployed decisions matched
+test 128 line means, all arrays and 9 width groups verified
+confirm.npz 7844 valid generation budgets and 512 deployed decisions matched
+confirm 128 line means, all arrays and 9 width groups verified
+12 paired t-tests, closed-testing corrections, retention and verdicts matched
+PASS
+3b3eabcc9d0ae1b2747d3315f5e1a2b795fe8ffac5167198d2a3b85c87e7223e models.npz
+4bc215b20fbf1336170dbb1dcac8d014b2901a462436d70edefa6c5a3f1c5911 test-weights.npz
+7a21ee457f61f2445b254eac715e325cf5d6a7ecf76b526304ee04b77d0d152c test-graph.npz
+24db5ffee7de16d5b91900ba6b1715180132e3f19754fc8121c72f44cc3410d2 confirm-weights.npz
+bb4c455ad209c504aadaac16379773572a9c3f868b983181faefd133c5979a88 confirm-graph.npz
+test 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
+confirm 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
+All reports, twin outcomes, viewer and 1024 decisions verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 19: 20 files verified
+Life-H19 33 files including manifest
+D-routing-19 19 files including manifest
+D-temporal-19 18 files including manifest
+B-depth-19 19 files including manifest
+terminal MAC across branches 6899577120 executed 2391855120 additional 4507722000
+prior MAC across branches 25940746560 executed 7994473680 additional 17946272880
+cal MAC across branches 5197403040 executed 1598915040 additional 3598488000
+test 5632 choices, 22528 generation budgets, 10 paired tests, corrections and gate OK
+confirm 5632 choices, 22528 generation budgets, 10 paired tests, corrections and gate OK
+test 128 lineages, 512 full decisions, panel/reset, timing, ensemble, 10 paired tests OK
+confirm 128 lineages, 512 full decisions, panel/reset, timing, ensemble, 10 paired tests OK
+Independent D-routing-19 checks passed, scientific criterion False
+Verified both cohorts, 98304 choices, all contrasts and gates.
+341 summary values and 20 paired arrays verified.
+test.npz 7844 valid generation budgets and 512 deployed decisions matched
+test 128 line means, all arrays and 9 width groups verified
+confirm.npz 7844 valid generation budgets and 512 deployed decisions matched
+confirm 128 line means, all arrays and 9 width groups verified
+12 paired t-tests, closed-testing corrections, retention and verdicts matched
+PASS
+3b3eabcc9d0ae1b2747d3315f5e1a2b795fe8ffac5167198d2a3b85c87e7223e models.npz
+4bc215b20fbf1336170dbb1dcac8d014b2901a462436d70edefa6c5a3f1c5911 test-weights.npz
+7a21ee457f61f2445b254eac715e325cf5d6a7ecf76b526304ee04b77d0d152c test-graph.npz
+24db5ffee7de16d5b91900ba6b1715180132e3f19754fc8121c72f44cc3410d2 confirm-weights.npz
+bb4c455ad209c504aadaac16379773572a9c3f868b983181faefd133c5979a88 confirm-graph.npz
+test 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
+confirm 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
+All reports, twin outcomes, viewer and 1024 decisions verified 
+Staged Git reader passed

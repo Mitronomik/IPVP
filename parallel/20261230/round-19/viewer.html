@@ -1,0 +1,60 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPVP · Две карты сети</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:3vw;background:#f4f3ee;color:#162d3e;font:16px/1.5 system-ui,sans-serif}
+header{border-top:5px solid #16364c;padding-top:14px}small{font-weight:650;letter-spacing:.08em;color:#446579}h1{font-size:clamp(26px,4vw,48px);letter-spacing:-.04em;margin:.2em 0}h2{font-size:22px;letter-spacing:-.02em;margin:0}p{margin:8px 0 16px}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:22px 0}label{font-size:14px}select,button{display:block;color:inherit;background:white;font:inherit;border:1px solid #9aabb5;border-radius:6px;padding:8px;cursor:pointer}button{background:#16364c;color:white;font-size:14px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,405px),1fr));gap:16px}article{padding:21px;background:white;border-radius:10px}svg{width:100%;height:auto;max-height:405px}text{font-family:system-ui,sans-serif;fill:#253c4a;font-size:13px;font-variant-numeric:tabular-nums}table{width:100%;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:6px 2px;text-align:right;border-top:1px solid #e3e7e8}th:first-child,td:first-child{text-align:left}.pick{background:#d7eee9}footer,.note{font-size:14px;color:#425969;margin:14px 0}.teal{color:#007968}.warm{color:#a44920}.prompt{min-height:44px;font-size:15px}#legend{font-size:14px;padding-bottom:10px}
+</style>
+<header><small>IPVP　 /　 H19　 /　 30.12.2026</small><h1>Сеть и её действия в мире</h1>
+<p>Архив 1 024 решений. Слева показаны реальные связи до выбора структуры. Справа — движение после четырёх поколений обучения. Для каждой развилки взята первая из четырёх целей.</p></header>
+<nav><label>Серия<select id="seed"></select></label><label>Линия<select id="line"></select></label><label>Развилка<select id="point"></select></label><label>Шаг движения<select id="step"></select></label><button id="next">Следующее решение</button><button id="grow">Найти следующее расширение</button></nav>
+<main><article><h2 id="title"></h2><p id="choice" class="prompt"></p><svg id="map" viewBox="0 0 420 385"></svg>
+<div id="legend"><b class="teal">Положительный вес</b>　 <b class="warm">Отрицательный</b><br>Столбец передаёт сигнал, строка принимает. Насыщенность показывает модуль веса. Справа — стандартное отклонение активности узла.</div>
+<table><thead><tr><th>Продолжение</th><th>Без пробы</th><th>После пробы</th></tr></thead><tbody id="branches"></tbody></table>
+<p class="note" id="gain"></p></article>
+<article><h2>Положение и доступные команды</h2><p class="prompt" id="motor"></p>
+<svg id="scene" viewBox="0 0 420 385"></svg><div id="legend2" class="note">● Положение　◆ Цель　<span class="teal">○ Прогноз</span>　<span class="warm">× Реальный ответ</span><br>Линия показывает пройденный путь. Выбранная команда выделена в таблице.</div>
+<table><thead><tr><th>Команда</th><th>Прогноз до цели</th><th>Факт до цели</th></tr></thead><tbody id="actions"></tbody></table>
+</article></main>
+<footer>В таблице слева показана средняя потеря J, справа — квадрат расстояния до цели. Меньше лучше. Принимая решение, контроллер не видит истинный поворот и будущие результаты. Данные округлены для отображения. Сравнения по всем целям приведены в отчёте D-temporal-19.</footer>
+<script>
+const data=/*RECORDS*/[];
+const el=id=>document.getElementById(id),keys=['seed','line','point','step'];
+const names=['Покой','+X','−X','+Y','−Y'],fmt=(x,n=4)=>x.toFixed(n).replace('.',',');
+const line=(x,y,a,b,c,w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+const text=(x,y,s)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle">'+s+'</text>';
+const circle=(x,y,r,s,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+s+'" fill="'+f+'" stroke-width="2"/>';
+const xy=p=>[210+p[0]*.155,193-p[1]*.155];
+const dist=(a,b)=>a.reduce((s,v,i)=>s+(v-b[i])**2,0)/1e6;
+function index(){return el('seed').selectedIndex*128+el('line').selectedIndex*4+el('point').selectedIndex}
+function goto(i){el('seed').selectedIndex=i>>7;el('line').selectedIndex=(i>>2)%32;el('point').selectedIndex=i%4;el('step').selectedIndex=0;render()}
+function render(){
+ const r=data[index()],n=r.n,k=el('step').selectedIndex,dim=288/n;
+ el('title').textContent='Карта связей · '+n+' → '+r.next+' узлов';
+ el('choice').textContent=(r.route===2?'Оплачено сравнение двух копий. ':'Выбор без пробы. ')+(r.act?'Сеть добавила три узла.':'Ширина сохранена.');
+ let g=text(180,17,'Отправитель')+text(374,36,'Разброс');
+ for(let i=0;i<n;i++){
+ let y=53+i*dim;g+=text(17,y+dim/2+5,i+1)+text(36+dim*(i+.5),42,i+1)+text(372,y+dim/2+5,fmt(r.activity[i]/1000,3));
+ for(let j=0;j<n;j++){
+ let a=r.b[i][j]/1000,x=36+j*dim;
+ g+='<rect x="'+(x+1)+'" y="'+(y+1)+'" width="'+(dim-2)+'" height="'+(dim-2)+'" fill="'+(a>=0?'#008575':'#ce5727')+'" fill-opacity="'+Math.min(.88,Math.abs(a)*1.6)+'"><title>'+(j+1)+' → '+(i+1)+'　'+fmt(a,3)+'</title></rect>';
+ if(n<=6)g+=text(x+dim/2,y+dim/2+5,fmt(a,2));
+ }}el('map').innerHTML=g;
+ el('branches').innerHTML=['Сохранить','Расширить'].map((s,a)=>'<tr><td>'+s+'</td>'+[0,1].map(p=>'<td class="'+(a===r.act&&p===+(r.route===2)?'pick':'')+'">'+(n===9&&(a||p)?'—':fmt(r.loss[p][a],6))+'</td>').join('')+'</tr>').join('');
+ el('gain').textContent=n===9?'Достигнут предел ширины.':'Прогноз выгоды с поправкой на разброс. Рост '+fmt(r.price[0],6)+', проба '+fmt(r.price[1],6)+'. Положительное значение говорит в пользу действия.';
+ let action=r.pick[k],start=r.p,s='';
+ for(let i=-2;i<=2;i++){let x=210+77.5*i,y=193+77.5*i;s+=line(x,38,x,348,'#dae4e6')+line(55,y,365,y,'#dae4e6')}
+ s+=text(210,24,'Y')+text(386,197,'X');
+ for(let j=0;j<k;j++){const p=r.truth[j][r.pick[j]];s+=line(...xy(start),...xy(p),'#375065',2)+circle(...xy(start),3,'#375065','white');start=p}
+ let [u,v]=xy(r.goal);s+='<path d="M '+u+' '+(v-8)+' l8 8 -8 8 -8 -8Z" fill="#7957ad"/>'+circle(...xy(start),6,'#16364c','#16364c');
+ for(let j=0;j<5;j++){let [x,y]=xy(r.truth[k][j]),[a,b]=xy(r.pred[k][j]),color=j===action?'#007968':'#92b9b3';s+=line(a,b,x,y,'#cbd7d4')+circle(a,b,j===action?7:4,color,'none')+line(x-4,y-4,x+4,y+4,'#b14b20',2)+line(x-4,y+4,x+4,y-4,'#b14b20',2)}
+ el('scene').innerHTML=s;
+ el('actions').innerHTML=names.map((q,j)=>'<tr class="'+(j===action?'pick':'')+'"><td>'+q+'</td><td>'+fmt(dist(r.pred[k][j],r.goal))+'</td><td>'+fmt(dist(r.truth[k][j],r.goal))+'</td></tr>').join('');
+ el('motor').textContent='Скрытый поворот '+(90*r.rot)+'°. Выбрана команда «'+names[action]+'». Показаны последствия всех пяти вариантов.';
+}
+keys.forEach((id,j)=>{let select=el(id);for(let i=0;i<[8,32,4,4][j];i++)select.add(new Option(j===0?(i<4?191101+i:191201+i-4):i+(j>1?1:0),i));select.onchange=render});
+el('next').onclick=()=>goto((index()+1)%data.length);
+el('grow').onclick=()=>{for(let j=1;j<=data.length;j++){let i=(index()+j)%data.length;if(data[i].act){goto(i);break}}};
+if(data.length)goto(1);
+</script></html>
