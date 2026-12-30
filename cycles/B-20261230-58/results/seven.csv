@@ -1,0 +1,8 @@
+split,seed,index,rep,radius,reduced,sizes,cause,range_m,range_j,range_code,range_d,range_v,range_src,search_m,search_j,search_code,search_d,search_v,search_src,forecast_m,forecast_j,forecast_code,forecast_d,forecast_v,forecast_src,possible,learned_action,learned_hit,shuffled_action,shuffled_hit,greedy_action,greedy_hit,random_action,random_hit,range_action,range_hit,search_action,search_hit,forecast_action,forecast_hit,stop_action,stop_hit
+archive,39100303,50,0,8,0,8,search,-1,-1,-1,-1.0,-1.0,-1,8,0,1,0.0,0.0,11,9,0,0,0.0,1.0,11,1,search,1,stop,0,search,1,forecast,0,stop,0,search,1,forecast,0,stop,0
+archive,39100303,56,0,8,0,8,range,8,0,1,0.0,0.0,17,25,1,0,0.0,0.5,28,9,0,0,0.0,1.0,17,1,range,1,stop,0,range,1,range,1,range,1,search,0,forecast,0,stop,0
+archive,39100303,60,0,8,0,8,range,8,0,1,0.0,0.0,18,10,0,0,0.0,1.0,18,11,0,0,0.0,1.0,18,1,range,1,stop,0,range,1,forecast,0,range,1,search,0,forecast,0,stop,0
+archive,39100303,130,0,8,0,8 9,range,8,0,1,0.0,0.0,18,-1,-1,-1,-1.0,-1.0,-1,10,0,0,0.0,1.0,18,1,range,1,stop,0,range,1,range,1,range,1,stop,0,forecast,0,stop,0
+archive,39100303,165,0,8,0,8,range,8,0,1,0.125,0.0,17,-1,-1,-1,-1.0,-1.0,-1,57,3,0,0.0,0.25,58,1,range,1,stop,0,range,1,forecast,0,range,1,stop,0,forecast,0,stop,0
+archive,39300000,495,0,8,0,8,forecast,-1,-1,-1,-1.0,-1.0,-1,-1,-1,-1,-1.0,-1.0,-1,8,7,1,0.0,0.0,11,1,forecast,1,stop,0,forecast,1,forecast,1,stop,0,stop,0,forecast,1,stop,0
+archive,39400404,373,0,8,0,8,search,-1,-1,-1,-1.0,-1.0,-1,8,0,1,0.0,0.0,11,9,0,0,1.0,0.0,11,1,search,1,stop,0,search,1,search,1,stop,0,search,1,forecast,0,stop,0
