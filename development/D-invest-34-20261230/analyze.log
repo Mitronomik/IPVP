@@ -1,0 +1,13 @@
+1901
+1902
+1903
+1904
+1905
+1906
+1907
+1908
+1909
+1910
+1911
+1912
+{'Main': {'detect': True, 'find': False}, 'Echo': {'detect': True, 'find': False}, 'Noise': {'detect': False, 'find': False}, 'both': {'detect': True, 'find': False}}
