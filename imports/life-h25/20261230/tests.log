@@ -1,0 +1,11 @@
+test_counterfactual (test_life25.Checks.test_counterfactual) ... ok
+test_loss_after_decision (test_life25.Checks.test_loss_after_decision) ... ok
+test_order_of_evidence (test_life25.Checks.test_order_of_evidence) ... ok
+test_orders (test_life25.Checks.test_orders) ... ok
+test_tables (test_life25.Checks.test_tables) ... ok
+test_unbought (test_life25.Checks.test_unbought) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.133s
+
+OK

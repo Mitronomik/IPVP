@@ -1,0 +1,6 @@
+test 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.7755575615628914e-16, 'effect': 1.6653345369377348e-16, 'delayed': 2.7755575615628914e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 5.551115123125783e-17, 'J': 5.551115123125783e-17}
+confirm 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.220446049250313e-16, 'effect': 1.942890293094024e-16, 'delayed': 2.220446049250313e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 8.326672684688674e-17, 'J': 1.1102230246251565e-16}
