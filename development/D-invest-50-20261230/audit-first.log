@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 182, in <module>
+    II,III=free()
+           ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 145, in free
+    match(get('natural',arm=a,seed=s,step=t+1),pairs=total,hits=hit,reverse=rev,groups=len(rates),usedF=na,usedI=nb,status=test)
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 13, in match
+    else:assert abs(float(row[k])-v)<1e-12,(k,row[k],v)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('usedF', '464', 454)

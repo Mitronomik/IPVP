@@ -1,0 +1,18 @@
+Slot 11 all paired, both orders, probe signs, free actions and natural counts verified
+Slot 23 all paired, both orders, probe signs, free actions and natural counts verified
+Slot 37 all paired, both orders, probe signs, free actions and natural counts verified
+Slot 41 all paired, both orders, probe signs, free actions and natural counts verified
+Slot 53 all paired, both orders, probe signs, free actions and natural counts verified
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 181, in <module>
+    I=combined([paired(k) for k in (2,6)])
+                ^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 49, in paired
+    x=input4(ptr,prev)
+      ^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest50/audit.py", line 30, in input4
+    return np.stack([u,*prev],-1)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/shape_base.py", line 460, in stack
+    raise ValueError('all input arrays must have the same shape')
+ValueError: all input arrays must have the same shape
