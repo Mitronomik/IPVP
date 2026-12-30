@@ -1,0 +1,11 @@
+test_dp_enumeration (test_route22.TestAnalysis.test_dp_enumeration) ... ok
+test_holm_series (test_route22.TestAnalysis.test_holm_series) ... ok
+test_independent_audit (test_route22.TestAnalysis.test_independent_audit) ... ok
+test_intervals (test_route22.TestAnalysis.test_intervals) ... ok
+test_synthetic (test_route22.TestAnalysis.test_synthetic) ... ok
+test_validation (test_route22.TestAnalysis.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.539s
+
+OK

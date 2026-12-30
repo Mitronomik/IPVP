@@ -1,0 +1,11 @@
+D-routing-22 True False
+test 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+confirm 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+test 1536 policy lines and 24576 full decisions exported
+confirm 1536 policy lines and 24576 full decisions exported
+summary.json matched
+36 arrays matched
+confirm.csv.gz 24576 records matched
+lives.csv 3072 records matched
+test.csv.gz 24576 records matched
+figure.svg matched
