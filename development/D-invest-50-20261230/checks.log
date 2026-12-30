@@ -1,0 +1,2 @@
+Training tapes, orders, initial and final weights, frozen core and readers OK
+Same advice and masked states give the same outputs in each order
