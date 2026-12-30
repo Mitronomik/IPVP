@@ -1,0 +1,70 @@
+{
+  "pairs_differ": 432,
+  "preferred_better": 399,
+  "better_but_negative": 343,
+  "better_and_positive": 56,
+  "selected_positive": 56,
+  "other_positive": 8,
+  "min_synthetic_abs_tanh": 1.0,
+  "synthetic_missing_buy_rate": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.5,
+    0.5
+  ],
+  "by_world": {
+    "base_128": {
+      "F_count": 194,
+      "archive_G": -0.0001695392851445258,
+      "B_A": -0.0004498712547841161,
+      "clean_count": 67,
+      "shuffled_count": 42,
+      "partial_count": 48,
+      "clean_good": 3,
+      "shuffled_good": 0,
+      "partial_good": 3
+    },
+    "base_4096": {
+      "F_count": 156,
+      "archive_G": -8.564830709273342e-05,
+      "B_A": -0.0006079386395187641,
+      "clean_count": 214,
+      "shuffled_count": 78,
+      "partial_count": 141,
+      "clean_good": 7,
+      "shuffled_good": 0,
+      "partial_good": 1
+    },
+    "held_128": {
+      "F_count": 382,
+      "archive_G": 0.0005278289495304794,
+      "B_A": -0.00019263411640036218,
+      "clean_count": 23,
+      "shuffled_count": 6,
+      "partial_count": 9,
+      "clean_good": 0,
+      "shuffled_good": 0,
+      "partial_good": 0
+    },
+    "held_4096": {
+      "F_count": 387,
+      "archive_G": 0.0006367221710525978,
+      "B_A": -0.00034724038391928803,
+      "clean_count": 254,
+      "shuffled_count": 38,
+      "partial_count": 107,
+      "clean_good": 59,
+      "shuffled_good": 1,
+      "partial_good": 12
+    }
+  }
+}
