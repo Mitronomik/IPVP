@@ -1,0 +1,5 @@
+H16 training and models verified. 6 SVD readouts, max absolute error 4.568827954853916e-16
+2048 initial queries, follow-up gates and all masked final decisions verified
+All trial, observation and continuation budgets verified for 169 trials
+All 49 summary values verified including paired tests, Holm, coverage and verdicts
+primary True practical False PASS audit
