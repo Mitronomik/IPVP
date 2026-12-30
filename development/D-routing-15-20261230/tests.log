@@ -1,0 +1,24 @@
+test_class_boundaries (test_route15.Decisions.test_class_boundaries) ... ok
+test_constant_columns (test_route15.Decisions.test_constant_columns) ... ok
+test_eligibility (test_route15.Decisions.test_eligibility) ... ok
+test_gain_versus_frequency (test_route15.Decisions.test_gain_versus_frequency) ... ok
+test_identical_twins (test_route15.Decisions.test_identical_twins) ... ok
+test_ties (test_route15.Decisions.test_ties) ... ok
+test_twins_different_best (test_route15.Decisions.test_twins_different_best) ... ok
+test_budget_limit (test_route15.Screening.test_budget_limit) ... ok
+test_context_tariff_change (test_route15.Screening.test_context_tariff_change) ... ok
+test_coverage_by_line_and_series (test_route15.Screening.test_coverage_by_line_and_series) ... ok
+test_decisions_without_test_labels (test_route15.Screening.test_decisions_without_test_labels) ... ok
+test_differing_twins (test_route15.Screening.test_differing_twins) ... ok
+test_missing_line (test_route15.Screening.test_missing_line) ... ok
+test_monotonic_holm (test_route15.Screening.test_monotonic_holm) ... ok
+test_positive_single_series (test_route15.Screening.test_positive_single_series) ... ok
+test_rebuild_and_reject_corruption (test_route15.Screening.test_rebuild_and_reject_corruption) ... ok
+test_repeated_stream (test_route15.Screening.test_repeated_stream) ... ok
+test_zero_coverage (test_route15.Screening.test_zero_coverage) ... ok
+test_zero_variance (test_route15.Screening.test_zero_variance) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.058s
+
+OK
