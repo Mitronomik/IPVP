@@ -1,0 +1,22 @@
+Archived 336 trajectories verified. Augmented least-squares fit matched the two new heads.
+56100001 0 checked
+56100001 8 checked
+56100001 16 checked
+56100001 24 checked
+56100001 32 checked
+56100001 40 checked
+57100001 0 checked
+57100001 8 checked
+57100001 16 checked
+57100001 24 checked
+57100001 32 checked
+57100001 40 checked
+58100001 0 checked
+58100001 8 checked
+58100001 16 checked
+58100001 24 checked
+58100001 32 checked
+58100001 40 checked
+144 trajectories, 1296 distinct new libraries, no overlaps with 3024 training libraries.
+41472 windows, paired forecasts, 12 decisions, exactly one search of 61 graphs per deployed T decision.
+All policy losses, paired intervals and exact conditional permutations agree.
