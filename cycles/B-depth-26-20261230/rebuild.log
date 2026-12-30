@@ -1,0 +1,5 @@
+384 starts. Training and Full reconstruction from D0 without H19, H21, H22 or H23/H24/H25 controller code.
+6912 decisions, 20925 copies with matching weights and small tests, 62775 matched withheld loss vectors at h=0,1,2.
+6912 independent K checks matched, including shadow checks used only for diagnosis.
+6732 paired F/G checks reconstructed with exact slot order and identical input packets.
+Feature tolerance 2e-13 absolute. Exact parameter and loss comparison.

@@ -1,0 +1,31 @@
+test_altered_graph_prior (test_depth26.Archived.test_altered_graph_prior) ... ok
+test_both_slot_orders (test_depth26.Archived.test_both_slot_orders) ... ok
+test_corrupted_tail_hash (test_depth26.Archived.test_corrupted_tail_hash) ... ok
+test_extra_reading_tamper (test_depth26.Archived.test_extra_reading_tamper) ... ok
+test_full_checked_matches_shadow (test_depth26.Archived.test_full_checked_matches_shadow) ... ok
+test_history_tamper (test_depth26.Archived.test_history_tamper) ... ok
+test_locked_h21 (test_depth26.Archived.test_locked_h21) ... ok
+test_no_access_to_final_loss (test_depth26.Archived.test_no_access_to_final_loss) ... ok
+test_no_duel_if_unpaid (test_depth26.Archived.test_no_duel_if_unpaid) ... ok
+test_observed_tail_matches_counterfactual (test_depth26.Archived.test_observed_tail_matches_counterfactual) ... ok
+test_probe_counts (test_depth26.Archived.test_probe_counts) ... ok
+test_shadow_targets_are_separate (test_depth26.Archived.test_shadow_targets_are_separate) ... ok
+test_unpaid_check (test_depth26.Archived.test_unpaid_check) ... ok
+test_width_budget (test_depth26.Archived.test_width_budget) ... ok
+test_alternation (test_depth26.Logic.test_alternation) ... ok
+test_compare_dtypes (test_depth26.Logic.test_compare_dtypes) ... ok
+test_constant_routes (test_depth26.Logic.test_constant_routes) ... ok
+test_identical_groups_do_not_pass (test_depth26.Logic.test_identical_groups_do_not_pass) ... ok
+test_no_advantage_no_request (test_depth26.Logic.test_no_advantage_no_request) ... ok
+test_panel_selection_underpowered (test_depth26.Logic.test_panel_selection_underpowered) ... ok
+test_positive_forecast (test_depth26.Logic.test_positive_forecast) ... ok
+test_protect_earlier_skill (test_depth26.Logic.test_protect_earlier_skill) ... ok
+test_symmetric_advice (test_depth26.Logic.test_symmetric_advice) ... ok
+test_threshold_strict (test_depth26.Logic.test_threshold_strict) ... ok
+test_tie_favors_F (test_depth26.Logic.test_tie_favors_F) ... ok
+test_transfer_independent_of_order (test_depth26.Logic.test_transfer_independent_of_order) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 2.020s
+
+OK

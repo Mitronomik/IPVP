@@ -1,0 +1,5 @@
+Training: 128 lines, 3 seeds, 3 ridge normal equations and 15 thresholds verified.
+Threshold: 0.16
+test 18432 decisions, matching prefixes, probe budgets, 10 tests and Holm verdicts.
+confirm 18432 decisions, matching prefixes, probe budgets, 10 tests and Holm verdicts.
+End-to-end criterion: False
