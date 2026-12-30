@@ -1,0 +1,60 @@
+{
+  "S-Free": {
+    "complete": false,
+    "intersection": []
+  },
+  "S-Order": {
+    "complete": false,
+    "intersection": []
+  },
+  "S-Conflict": {
+    "complete": false,
+    "intersection": [],
+    "gain_vs_free_order": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "benefit": false
+  },
+  "MS-Free": {
+    "complete": false,
+    "intersection": []
+  },
+  "MS-Order": {
+    "complete": false,
+    "intersection": []
+  },
+  "MS-Conflict": {
+    "complete": false,
+    "intersection": [],
+    "gain_vs_free_order": [
+      [
+        0.0,
+        0.026785714285714284,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.026785714285714284,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "benefit": false
+  }
+}

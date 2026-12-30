@@ -1,0 +1,4 @@
+  File "/workspace/scratch/21604f7322b0/invest38/audit.py", line 11
+    from trials import key,networks,REFS
+    ^^^^
+IndentationError: expected an indented block after function definition on line 10
