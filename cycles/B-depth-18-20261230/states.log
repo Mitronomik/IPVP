@@ -1,0 +1,13 @@
+test 181101 lines 0 through 3 verified
+test 181102 lines 8 through 11 verified
+test 181103 lines 16 through 19 verified
+test 181104 lines 24 through 27 verified
+test exact snapshots and replay counts {'starts': 16, 'warm_steps': 1376, 'mutations': 63, 'probe_steps': 408, 'deployments': 64, 'work_steps': 11308, 'generations': 1012}
+test maximum absolute differences {'invariance': 3.3306690738754696e-16, 'mse': 5.551115123125783e-17, 'observation': 8.326672684688674e-17, 'probe': 5.551115123125783e-17}
+confirm 181201 lines 0 through 3 verified
+confirm 181202 lines 8 through 11 verified
+confirm 181203 lines 16 through 19 verified
+confirm 181204 lines 24 through 27 verified
+confirm exact snapshots and replay counts {'starts': 16, 'warm_steps': 1376, 'mutations': 64, 'probe_steps': 416, 'deployments': 64, 'work_steps': 11712, 'generations': 1024}
+confirm maximum absolute differences {'invariance': 3.3306690738754696e-16, 'mse': 1.1102230246251565e-16, 'observation': 8.326672684688674e-17, 'probe': 5.551115123125783e-17}
+PASS. D0 world, initialization and gradient update shared. Error tolerance 1e-12.

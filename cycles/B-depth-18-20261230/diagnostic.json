@@ -1,0 +1,540 @@
+{
+  "test": {
+    "first": {
+      "all": {
+        "n": 503,
+        "useful": 41,
+        "opportunity": 9.832844696952911e-05,
+        "ranking_auc": 0.6231654524337451,
+        "predicted": {
+          "n_taken": 22,
+          "hits": 1,
+          "missed_count": 40,
+          "false_count": 21,
+          "captured": 1.252336752979798e-08,
+          "cost": 1.8103788446127142e-05,
+          "missed": 9.83159236019993e-05,
+          "regret": 0.00011641971204812643,
+          "vs_F": -1.8091265078597348e-05
+        },
+        "plateau": {
+          "n_taken": 14,
+          "hits": 0,
+          "missed_count": 41,
+          "false_count": 14,
+          "captured": 0.0,
+          "cost": 0.00010845518657409317,
+          "missed": 9.832844696952911e-05,
+          "regret": 0.00020678363354362228,
+          "vs_F": -0.00010845518657409317
+        },
+        "vs_plateau": 9.036392149549582e-05
+      },
+      "width3": {
+        "n": 254,
+        "useful": 29,
+        "opportunity": 9.668493767416243e-05,
+        "ranking_auc": 0.5972413793103448,
+        "predicted": {
+          "n_taken": 2,
+          "hits": 0,
+          "missed_count": 29,
+          "false_count": 2,
+          "captured": 0.0,
+          "cost": 5.121242231742051e-07,
+          "missed": 9.668493767416243e-05,
+          "regret": 9.719706189733663e-05,
+          "vs_F": -5.121242231742051e-07
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 29,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 5.9468066864788094e-05,
+          "missed": 9.668493767416243e-05,
+          "regret": 0.00015615300453895054,
+          "vs_F": -5.9468066864788094e-05
+        },
+        "vs_plateau": 5.895594264161389e-05
+      },
+      "width6": {
+        "n": 249,
+        "useful": 12,
+        "opportunity": 1.6435092953666704e-06,
+        "ranking_auc": 0.7584388185654009,
+        "predicted": {
+          "n_taken": 20,
+          "hits": 1,
+          "missed_count": 11,
+          "false_count": 19,
+          "captured": 1.252336752979798e-08,
+          "cost": 1.7591664222952937e-05,
+          "missed": 1.6309859278368724e-06,
+          "regret": 1.922265015078981e-05,
+          "vs_F": -1.7579140855423143e-05
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 12,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 4.898711970930508e-05,
+          "missed": 1.6435092953666704e-06,
+          "regret": 5.063062900467175e-05,
+          "vs_F": -4.898711970930508e-05
+        },
+        "vs_plateau": 3.1407978853881935e-05
+      }
+    },
+    "full": {
+      "all": {
+        "n": 503,
+        "useful": 34,
+        "opportunity": 6.007998705089552e-05,
+        "ranking_auc": 0.6459927254483883,
+        "predicted": {
+          "n_taken": 22,
+          "hits": 0,
+          "missed_count": 34,
+          "false_count": 22,
+          "captured": 0.0,
+          "cost": 1.998963528921964e-05,
+          "missed": 6.007998705089552e-05,
+          "regret": 8.006962234011516e-05,
+          "vs_F": -1.998963528921964e-05
+        },
+        "plateau": {
+          "n_taken": 14,
+          "hits": 0,
+          "missed_count": 34,
+          "false_count": 14,
+          "captured": 0.0,
+          "cost": 5.971613870830455e-05,
+          "missed": 6.007998705089552e-05,
+          "regret": 0.00011979612575920007,
+          "vs_F": -5.971613870830455e-05
+        },
+        "vs_plateau": 3.972650341908491e-05
+      },
+      "width3": {
+        "n": 254,
+        "useful": 26,
+        "opportunity": 5.1864324070431545e-05,
+        "ranking_auc": 0.7451079622132254,
+        "predicted": {
+          "n_taken": 2,
+          "hits": 0,
+          "missed_count": 26,
+          "false_count": 2,
+          "captured": 0.0,
+          "cost": 4.3824016779776317e-07,
+          "missed": 5.1864324070431545e-05,
+          "regret": 5.230256423822931e-05,
+          "vs_F": -4.3824016779776317e-07
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 26,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 2.562503222444351e-05,
+          "missed": 5.1864324070431545e-05,
+          "regret": 7.748935629487506e-05,
+          "vs_F": -2.562503222444351e-05
+        },
+        "vs_plateau": 2.5186792056645747e-05
+      },
+      "width6": {
+        "n": 249,
+        "useful": 8,
+        "opportunity": 8.215662980463965e-06,
+        "ranking_auc": 0.5223029045643154,
+        "predicted": {
+          "n_taken": 20,
+          "hits": 0,
+          "missed_count": 8,
+          "false_count": 20,
+          "captured": 0.0,
+          "cost": 1.955139512142188e-05,
+          "missed": 8.215662980463965e-06,
+          "regret": 2.7767058101885845e-05,
+          "vs_F": -1.955139512142188e-05
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 8,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 3.409110648386103e-05,
+          "missed": 8.215662980463965e-06,
+          "regret": 4.2306769464325e-05,
+          "vs_F": -3.409110648386103e-05
+        },
+        "vs_plateau": 1.4539711362439153e-05
+      }
+    },
+    "late": {
+      "all": {
+        "n": 503,
+        "useful": 44,
+        "opportunity": 8.064571244449969e-05,
+        "ranking_auc": 0.6458704693998811,
+        "predicted": {
+          "n_taken": 22,
+          "hits": 2,
+          "missed_count": 42,
+          "false_count": 20,
+          "captured": 2.5247460413049676e-08,
+          "cost": 1.957511467186656e-05,
+          "missed": 8.062046498408663e-05,
+          "regret": 0.0001001955796559532,
+          "vs_F": -1.954986721145351e-05
+        },
+        "plateau": {
+          "n_taken": 14,
+          "hits": 4,
+          "missed_count": 40,
+          "false_count": 10,
+          "captured": 2.003320066909609e-06,
+          "cost": 3.635033783649444e-05,
+          "missed": 7.864239237759008e-05,
+          "regret": 0.00011499273021408452,
+          "vs_F": -3.434701776958483e-05
+        },
+        "vs_plateau": 1.4797150558131321e-05
+      },
+      "width3": {
+        "n": 254,
+        "useful": 32,
+        "opportunity": 6.221113899799687e-05,
+        "ranking_auc": 0.7245213963963963,
+        "predicted": {
+          "n_taken": 2,
+          "hits": 1,
+          "missed_count": 31,
+          "false_count": 1,
+          "captured": 2.4260418959213264e-08,
+          "cost": 3.5782339689303864e-07,
+          "missed": 6.218687857903766e-05,
+          "regret": 6.25447019759307e-05,
+          "vs_F": -3.3356297793382537e-07
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 4,
+          "missed_count": 28,
+          "false_count": 3,
+          "captured": 2.003320066909609e-06,
+          "cost": 1.2346135683672077e-05,
+          "missed": 6.020781893108728e-05,
+          "regret": 7.255395461475936e-05,
+          "vs_F": -1.0342815616762468e-05
+        },
+        "vs_plateau": 1.0009252638828642e-05
+      },
+      "width6": {
+        "n": 249,
+        "useful": 12,
+        "opportunity": 1.8434573446502807e-05,
+        "ranking_auc": 0.5752461322081576,
+        "predicted": {
+          "n_taken": 20,
+          "hits": 1,
+          "missed_count": 11,
+          "false_count": 19,
+          "captured": 9.870414538364124e-10,
+          "cost": 1.9217291274973524e-05,
+          "missed": 1.843358640504897e-05,
+          "regret": 3.76508776800225e-05,
+          "vs_F": -1.9216304233519687e-05
+        },
+        "plateau": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 12,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 2.4004202152822364e-05,
+          "missed": 1.8434573446502807e-05,
+          "regret": 4.243877559932517e-05,
+          "vs_F": -2.4004202152822364e-05
+        },
+        "vs_plateau": 4.787897919302676e-06
+      }
+    }
+  },
+  "confirm": {
+    "first": {
+      "all": {
+        "n": 511,
+        "useful": 56,
+        "opportunity": 0.00017801806606231022,
+        "ranking_auc": 0.594309262166405,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 56,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 5.417463416104855e-06,
+          "missed": 0.00017801806606231022,
+          "regret": 0.00018343552947841507,
+          "vs_F": -5.417463416104855e-06
+        },
+        "plateau": {
+          "n_taken": 29,
+          "hits": 2,
+          "missed_count": 54,
+          "false_count": 27,
+          "captured": 1.9868231187913316e-07,
+          "cost": 0.0002319385705714795,
+          "missed": 0.00017781938375043105,
+          "regret": 0.0004097579543219105,
+          "vs_F": -0.00023173988825960035
+        },
+        "vs_plateau": 0.0002263224248434955
+      },
+      "width3": {
+        "n": 256,
+        "useful": 39,
+        "opportunity": 0.0001713341562732178,
+        "ranking_auc": 0.564457048328016,
+        "predicted": {
+          "n_taken": 0,
+          "hits": 0,
+          "missed_count": 39,
+          "false_count": 0,
+          "captured": 0.0,
+          "cost": -0.0,
+          "missed": 0.0001713341562732178,
+          "regret": 0.0001713341562732178,
+          "vs_F": 0.0
+        },
+        "plateau": {
+          "n_taken": 12,
+          "hits": 0,
+          "missed_count": 39,
+          "false_count": 12,
+          "captured": 0.0,
+          "cost": 0.0001175435722003395,
+          "missed": 0.0001713341562732178,
+          "regret": 0.0002888777284735573,
+          "vs_F": -0.0001175435722003395
+        },
+        "vs_plateau": 0.0001175435722003395
+      },
+      "width6": {
+        "n": 255,
+        "useful": 17,
+        "opportunity": 6.683909789092428e-06,
+        "ranking_auc": 0.7271379139891251,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 17,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 5.417463416104855e-06,
+          "missed": 6.683909789092428e-06,
+          "regret": 1.2101373205197282e-05,
+          "vs_F": -5.417463416104855e-06
+        },
+        "plateau": {
+          "n_taken": 17,
+          "hits": 2,
+          "missed_count": 15,
+          "false_count": 15,
+          "captured": 1.9868231187913316e-07,
+          "cost": 0.00011439499837114,
+          "missed": 6.4852274772132946e-06,
+          "regret": 0.00012088022584835329,
+          "vs_F": -0.00011419631605926085
+        },
+        "vs_plateau": 0.000108778852643156
+      }
+    },
+    "full": {
+      "all": {
+        "n": 511,
+        "useful": 51,
+        "opportunity": 0.00018616975984402776,
+        "ranking_auc": 0.6096334185848252,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 51,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 6.283139035224647e-06,
+          "missed": 0.00018616975984402776,
+          "regret": 0.0001924528988792524,
+          "vs_F": -6.283139035224647e-06
+        },
+        "plateau": {
+          "n_taken": 29,
+          "hits": 1,
+          "missed_count": 50,
+          "false_count": 28,
+          "captured": 8.983392669953233e-09,
+          "cost": 0.0001417235310982877,
+          "missed": 0.00018616077645135782,
+          "regret": 0.00032788430754964555,
+          "vs_F": -0.00014171454770561774
+        },
+        "vs_plateau": 0.00013543140867039308
+      },
+      "width3": {
+        "n": 256,
+        "useful": 40,
+        "opportunity": 0.00010675808332505208,
+        "ranking_auc": 0.6765046296296297,
+        "predicted": {
+          "n_taken": 0,
+          "hits": 0,
+          "missed_count": 40,
+          "false_count": 0,
+          "captured": 0.0,
+          "cost": -0.0,
+          "missed": 0.00010675808332505208,
+          "regret": 0.00010675808332505208,
+          "vs_F": 0.0
+        },
+        "plateau": {
+          "n_taken": 12,
+          "hits": 0,
+          "missed_count": 40,
+          "false_count": 12,
+          "captured": 0.0,
+          "cost": 5.894763790901791e-05,
+          "missed": 0.00010675808332505208,
+          "regret": 0.00016570572123406998,
+          "vs_F": -5.894763790901791e-05
+        },
+        "vs_plateau": 5.894763790901791e-05
+      },
+      "width6": {
+        "n": 255,
+        "useful": 11,
+        "opportunity": 7.941167651897572e-05,
+        "ranking_auc": 0.5611028315946349,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 11,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 6.283139035224647e-06,
+          "missed": 7.941167651897572e-05,
+          "regret": 8.569481555420037e-05,
+          "vs_F": -6.283139035224647e-06
+        },
+        "plateau": {
+          "n_taken": 17,
+          "hits": 1,
+          "missed_count": 10,
+          "false_count": 16,
+          "captured": 8.983392669953233e-09,
+          "cost": 8.27758931892698e-05,
+          "missed": 7.940269312630576e-05,
+          "regret": 0.00016217858631557556,
+          "vs_F": -8.276690979659986e-05
+        },
+        "vs_plateau": 7.648377076137521e-05
+      }
+    },
+    "late": {
+      "all": {
+        "n": 511,
+        "useful": 57,
+        "opportunity": 0.0002913696885126196,
+        "ranking_auc": 0.594829584975655,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 57,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 6.263942335418301e-06,
+          "missed": 0.0002913696885126196,
+          "regret": 0.0002976336308480379,
+          "vs_F": -6.263942335418301e-06
+        },
+        "plateau": {
+          "n_taken": 29,
+          "hits": 1,
+          "missed_count": 56,
+          "false_count": 28,
+          "captured": 2.0957911440207375e-07,
+          "cost": 9.544462929821733e-05,
+          "missed": 0.00029116010939821753,
+          "regret": 0.0003866047386964349,
+          "vs_F": -9.523505018381525e-05
+        },
+        "vs_plateau": 8.897110784839695e-05
+      },
+      "width3": {
+        "n": 256,
+        "useful": 46,
+        "opportunity": 0.00015578178711807188,
+        "ranking_auc": 0.6673913043478261,
+        "predicted": {
+          "n_taken": 0,
+          "hits": 0,
+          "missed_count": 46,
+          "false_count": 0,
+          "captured": 0.0,
+          "cost": -0.0,
+          "missed": 0.00015578178711807188,
+          "regret": 0.00015578178711807188,
+          "vs_F": 0.0
+        },
+        "plateau": {
+          "n_taken": 12,
+          "hits": 1,
+          "missed_count": 45,
+          "false_count": 11,
+          "captured": 2.0957911440207375e-07,
+          "cost": 3.2210318008608736e-05,
+          "missed": 0.0001555722080036698,
+          "regret": 0.00018778252601227855,
+          "vs_F": -3.200073889420666e-05
+        },
+        "vs_plateau": 3.200073889420666e-05
+      },
+      "width6": {
+        "n": 255,
+        "useful": 11,
+        "opportunity": 0.0001355879013945477,
+        "ranking_auc": 0.5271982116244411,
+        "predicted": {
+          "n_taken": 7,
+          "hits": 0,
+          "missed_count": 11,
+          "false_count": 7,
+          "captured": 0.0,
+          "cost": 6.263942335418301e-06,
+          "missed": 0.0001355879013945477,
+          "regret": 0.00014185184372996601,
+          "vs_F": -6.263942335418301e-06
+        },
+        "plateau": {
+          "n_taken": 17,
+          "hits": 0,
+          "missed_count": 11,
+          "false_count": 17,
+          "captured": 0.0,
+          "cost": 6.323431128960858e-05,
+          "missed": 0.0001355879013945477,
+          "regret": 0.00019882221268415629,
+          "vs_F": -6.323431128960858e-05
+        },
+        "vs_plateau": 5.697036895419028e-05
+      }
+    }
+  }
+}

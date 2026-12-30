@@ -1,0 +1,25 @@
+test_explicit_peer_average (test_depth18.CrossCheck.test_explicit_peer_average) ... ok
+test_mask_and_switch (test_depth18.Decisions.test_mask_and_switch) ... ok
+test_zero_effect (test_depth18.Decisions.test_zero_effect) ... ok
+test_scale_and_rank_ties (test_depth18.Description.test_scale_and_rank_ties) ... ok
+test_undefined_rank (test_depth18.Description.test_undefined_rank) ... ok
+test_audit_and_tampering (test_depth18.Files.test_audit_and_tampering) ... ok
+test_bad_rows (test_depth18.Files.test_bad_rows) ... ok
+test_end_to_end (test_depth18.Files.test_end_to_end) ... ok
+test_tampered_archives (test_depth18.Files.test_tampered_archives) ... ok
+test_tampered_expense (test_depth18.Files.test_tampered_expense) ... ok
+test_correct_flexible (test_depth18.Horizons.test_correct_flexible) ... ok
+test_fades (test_depth18.Horizons.test_fades) ... ok
+test_retention (test_depth18.Horizons.test_retention) ... ok
+test_width_confounded (test_depth18.Horizons.test_width_confounded) ... ok
+test_closed_testing (test_depth18.PairedTests.test_closed_testing) ... ok
+test_constant_contrasts (test_depth18.PairedTests.test_constant_contrasts) ... ok
+test_reject_incomplete (test_depth18.PairedTests.test_reject_incomplete) ... ok
+test_two_series_insufficient (test_depth18.PairedTests.test_two_series_insufficient) ... ok
+test_exhaustive (test_depth18.Permutations.test_exhaustive) ... ok
+test_strata (test_depth18.Permutations.test_strata) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.403s
+
+OK
