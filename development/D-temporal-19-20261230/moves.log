@@ -1,0 +1,7 @@
+3b3eabcc9d0ae1b2747d3315f5e1a2b795fe8ffac5167198d2a3b85c87e7223e models.npz
+4bc215b20fbf1336170dbb1dcac8d014b2901a462436d70edefa6c5a3f1c5911 test-weights.npz
+7a21ee457f61f2445b254eac715e325cf5d6a7ecf76b526304ee04b77d0d152c test-graph.npz
+24db5ffee7de16d5b91900ba6b1715180132e3f19754fc8121c72f44cc3410d2 confirm-weights.npz
+bb4c455ad209c504aadaac16379773572a9c3f868b983181faefd133c5979a88 confirm-graph.npz
+test 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
+confirm 6144 calibration moves, 49152 choices, 245760 candidate outcomes, max forecast discrepancy 4.440892098500626e-16
