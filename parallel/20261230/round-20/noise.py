@@ -26,7 +26,7 @@ def panel(m,d,w,noise):
                 c = d['cause'][i,j,t]
                 a = m.channel(z,d['drift'][i,t],d['initial'][i,t,4:],c)
                 pred = m.predict_position(net,z,c,d['target'][i,t],d['loss_gain'][i,t])
-                x['loss'][i,j,t,8] = np.mean((a-pred-x['alarm'][i,t])**2)
+                x['loss'][i,j,t,8] = np.mean((a-(pred+x['alarm'][i,t]))**2)
     if not noise.any():
         np.testing.assert_array_equal(x['loss'],d['loss'])
     b = m.deploy(x,w)
