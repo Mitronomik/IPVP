@@ -1,0 +1,23 @@
+   group  lines  cases        metric     mean     lower    upper
+affected      8     14          self 1.000000  1.000000 1.000000
+affected      8     14        linear 1.000000  1.000000 1.000000
+affected      8     14        binary 0.000000  0.000000 0.000000
+affected      8     14         small 0.000000  0.000000 0.000000
+affected      8     14        random 0.035488  0.016773 0.054202
+affected      8     14      random_j 0.085059  0.045715 0.124402
+affected      8     14   vs_random_j 0.914941  0.875598 0.954285
+affected      8     14     vs_linear 0.000000  0.000000 0.000000
+  shared      8     14          self 1.000000  1.000000 1.000000
+  shared      8     14        linear 1.000000  1.000000 1.000000
+  shared      8     14        binary 0.000000  0.000000 0.000000
+  shared      8     14         small 0.000000  0.000000 0.000000
+  shared      8     14        random 0.035488  0.016773 0.054202
+  shared      8     14      random_j 0.085059  0.045715 0.124402
+  shared      8     14   vs_random_j 0.914941  0.875598 0.954285
+  shared      8     14     vs_linear 0.000000  0.000000 0.000000
+  intact     11    235   self_launch 0.004132 -0.005075 0.013339
+  intact     11    235 linear_launch 0.000000  0.000000 0.000000
+  intact     11    235 binary_launch 0.000000  0.000000 0.000000
+  intact     11    235  small_launch 1.000000  1.000000 1.000000
+targeting True
+neural advantage False

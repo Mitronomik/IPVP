@@ -1,0 +1,29 @@
+group   prior_pass  b55a  
+blind   1           empty     10
+                    shared    31
+legacy  1           empty      2
+                    shared     8
+open    1           empty     12
+                    shared    21
+dtype: int64
+          sum  size
+seed               
+39200000   12    12
+39200202    3     3
+39200606    7     7
+39200707    7     7
+39200808    4     4
+39201010    2     2
+39201111   37    37
+39201313   12    12
+b53a   b54     b55a  
+empty  ok      empty      3
+ok     empty   empty      8
+       ok      empty      8
+               shared     9
+       shared  empty      5
+               shared    51
+dtype: int64
+repaired      84
+introduced     4
+dtype: int64
