@@ -1,0 +1,19 @@
+test_noisy_values (test_audit26.TestAudit.test_noisy_values) ... ok
+test_numeric (test_audit26.TestAudit.test_numeric) ... ok
+test_replay_corruption (test_audit26.TestAudit.test_replay_corruption) ... ok
+test_tables (test_audit26.TestAudit.test_tables) ... ok
+test_action_and_diagnosis_differ (test_time26.TestOnset.test_action_and_diagnosis_differ) ... ok
+test_answer_leak (test_time26.TestOnset.test_answer_leak) ... ok
+test_exact (test_time26.TestOnset.test_exact) ... ok
+test_first_input_leak (test_time26.TestOnset.test_first_input_leak) ... ok
+test_late_hit_only (test_time26.TestOnset.test_late_hit_only) ... ok
+test_pipeline (test_time26.TestOnset.test_pipeline) ... ok
+test_recovery_required (test_time26.TestOnset.test_recovery_required) ... ok
+test_relapse_no_restart (test_time26.TestOnset.test_relapse_no_restart) ... ok
+test_return_leak (test_time26.TestOnset.test_return_leak) ... ok
+test_stay_does_not_count_as_switch (test_time26.TestOnset.test_stay_does_not_count_as_switch) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.606s
+
+OK
