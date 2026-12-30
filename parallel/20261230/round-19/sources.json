@@ -1,0 +1,86 @@
+{
+  "heads": {
+    "ipvp-b-depth-20261229": {
+      "sha": "0532a0cd411cd4b0366de222e54f5c90d1569464",
+      "msg": "Publish B-depth-18 findings, independent checks and replication materials"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "1a5092694d430a4ca9841b872bfc6ab4835a5b57",
+      "msg": "Publish Life-H18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "db069a47cd70dfa024f236b5d667c65610aa018e",
+      "msg": "Report D-invest-37 source evidence and limits of stability-dependent updating"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "e5e4756430e3331f832924531cb9eb6eb63bbd88",
+      "msg": "Publish D-routing-18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "94fef5e9771574f8d8960c345e120de0725b007a",
+      "msg": "Publish D-temporal-18 findings, independent checks and replication materials"
+    },
+    "main": {
+      "sha": "f5522df1c4486b8fef898abb482818c330765ac1",
+      "msg": "Publish B66 partial result, matched controls, failure analysis and reproducibility checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot checkpoints.\nPreserve sep"
+    }
+  },
+  "studies": [
+    {
+      "k": "life19",
+      "id": "Life-H19",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h19/20261230",
+      "base": "1a5092694d430a4ca9841b872bfc6ab4835a5b57",
+      "script": "life19.py",
+      "plan": "3e78bd93a7583783ebab9c8813a35c76e5a92752",
+      "code": "c5cd8a8548ccb2c5fc02405045390c9021a436ce"
+    },
+    {
+      "k": "route19",
+      "id": "D-routing-19",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-19-20261230",
+      "base": "e5e4756430e3331f832924531cb9eb6eb63bbd88",
+      "script": "route19.py",
+      "plan": "ce352cc798813d67365af022ea0a722580af494a",
+      "code": "5586375bcf17a2c29fd38b5ea676701fe9ba703c"
+    },
+    {
+      "k": "time19",
+      "id": "D-temporal-19",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-19-20261230",
+      "base": "94fef5e9771574f8d8960c345e120de0725b007a",
+      "script": "time19.py",
+      "plan": "674444d6d71bb0f4301f1e06f464ce77c0341c71",
+      "code": "eb329dc0e6e60f6cebbbc79c19ab5e3ccdd68b68"
+    },
+    {
+      "k": "depth19",
+      "id": "B-depth-19",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-19-20261230",
+      "base": "0532a0cd411cd4b0366de222e54f5c90d1569464",
+      "script": "depth19.py",
+      "plan": "403a120a3404c7f2ffb46ef90ceca9ab75674512",
+      "code": "eca18faaa078a4d095c63d4a9e956a8c35dbe1c3"
+    }
+  ]
+}
