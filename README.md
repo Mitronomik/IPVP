@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-16 · Порядок событий и решение проверить рост](development/D-temporal-16-20261230/)** · [Сводка этапа 16](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-16)
+
 **[D-temporal-15 · Память и рост при разных историях](development/D-temporal-15-20261230/)** · [Сводка этапа 15](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-15)
 
 **[D-temporal-14 · Сохранение длинной памяти и повторное переключение](development/D-temporal-14-20261230/)** · [Сводка этапа 14](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-14)

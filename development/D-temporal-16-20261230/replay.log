@@ -1,0 +1,12 @@
+Trial requests fixed
+Final decisions fixed
+D-temporal-16 False False
+D-temporal-16: all 288 line IDs, 2304 paired histories and stage budgets verified
+14 augmented least squares fits, cross-fitting and threshold verified
+6912 orders, final decisions and losses, 9 comparisons and both verdicts verified
+Max abs difference of gate outputs 1.238158880978446e-16
+decisions.npz 2 arrays matched exactly
+fit.npz 88 arrays matched exactly
+loss.npz 1 arrays matched exactly
+orders.npz 3 arrays matched exactly
+Summary, diagnostic report and cases.csv matched exactly
