@@ -1,0 +1,25 @@
+test_all_fixed (test_route20.Application.test_all_fixed) ... ok
+test_all_skip (test_route20.Application.test_all_skip) ... ok
+test_changed_decision (test_route20.Application.test_changed_decision) ... ok
+test_changed_distribution (test_route20.Application.test_changed_distribution) ... ok
+test_changed_price (test_route20.Application.test_changed_price) ... ok
+test_changed_repair (test_route20.Application.test_changed_repair) ... ok
+test_invalid_node (test_route20.Application.test_invalid_node) ... ok
+test_mismatched_triplet (test_route20.Application.test_mismatched_triplet) ... ok
+test_selective (test_route20.Application.test_selective) ... ok
+test_audit_and_tamper (test_route20.Independent.test_audit_and_tamper) ... ok
+test_consistent_physical_signals (test_route20.Independent.test_consistent_physical_signals) ... ok
+test_tariff_pressure (test_route20.Independent.test_tariff_pressure) ... ok
+test_exact_randomization (test_route20.MatchedTests.test_exact_randomization) ... ok
+test_fees_cancel_on_average (test_route20.MatchedTests.test_fees_cancel_on_average) ... ok
+test_invalid_route (test_route20.MatchedTests.test_invalid_route) ... ok
+test_no_purchase (test_route20.MatchedTests.test_no_purchase) ... ok
+test_no_variance (test_route20.MatchedTests.test_no_variance) ... ok
+test_single_diagnostic_type (test_route20.MatchedTests.test_single_diagnostic_type) ... ok
+test_tied_holm (test_route20.MatchedTests.test_tied_holm) ... ok
+test_unconditional_purchase (test_route20.MatchedTests.test_unconditional_purchase) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.183s
+
+OK

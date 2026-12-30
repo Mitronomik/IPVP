@@ -1,0 +1,4 @@
+test 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 1.942890293094024e-16 MSE 5.551115123125783e-17
+confirm 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 2.0816681711721685e-16 MSE 5.551115123125783e-17

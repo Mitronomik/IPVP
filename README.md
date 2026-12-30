@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-routing-20 · проверка H20](development/D-routing-20-20261230/)** · [Сводка этапа 20](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-20)
+
 **[D-routing-19 · проверка H19](development/D-routing-19-20261230/)** · [Сводка этапа 19](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-19)
 
 **[D-routing-18 · проверка H18](development/D-routing-18-20261230/)** · [Сводка этапа 18](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-18)
