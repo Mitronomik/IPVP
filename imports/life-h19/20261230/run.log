@@ -1,0 +1,7 @@
+terminal 192 lines
+prior 640 lines
+cal 128 lines
+models frozen
+test 128 lines
+confirm 128 lines
+Life practical pass False
