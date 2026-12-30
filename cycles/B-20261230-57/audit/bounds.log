@@ -1,0 +1,14 @@
+39200000 13 intervals, endpoint channels 1 0 guaranteed margin >= 167871258 / 100000000000000
+39200202 6 intervals, endpoint channels 1 0 guaranteed margin >= 10240399852464 / 100000000000000
+39200303 9 intervals, endpoint channels 1 0 guaranteed margin >= 127420023112 / 100000000000000
+39200505 5 intervals, endpoint channels 0 1 guaranteed margin >= 4191817408862 / 100000000000000
+39200606 11 intervals, endpoint channels 1 0 guaranteed margin >= 48454270175 / 100000000000000
+before: both positive on 49993/700000 50007/700000 lower bound 44293249611 / 100000000000000
+39200707 10 intervals, endpoint channels 0 1 guaranteed margin >= 219071791520 / 100000000000000
+39200808 11 intervals, endpoint channels 1 0 guaranteed margin >= 468487342601 / 100000000000000
+39200909 26 intervals, endpoint channels 1 0 guaranteed margin >= 35396021607 / 100000000000000
+39201010 9 intervals, endpoint channels 1 0 guaranteed margin >= 602898782152 / 100000000000000
+39201111 6 intervals, endpoint channels 1 0 guaranteed margin >= 5331141615549 / 100000000000000
+39201212 10 intervals, endpoint channels 1 0 guaranteed margin >= 3250449876583 / 100000000000000
+39201313 13 intervals, endpoint channels 0 1 guaranteed margin >= 170731909316 / 100000000000000
+39201414 7 intervals, endpoint channels 0 1 guaranteed margin >= 458137019803 / 100000000000000

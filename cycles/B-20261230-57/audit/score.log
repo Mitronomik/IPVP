@@ -1,0 +1,16 @@
+    seed     arm  group  defects  old_hits  random_bound  proposed  installed  replaced  reachable_now  calls  hits  changed  candidate  remaining  new  extra_before  extra_after  extra_new     gain   before  delta   blocks  passed
+39200606 learned hidden        4         0      0.870609         1          1        15              4      4     4        1        387          0    0             8            0          0 0.028855 0.028855    0.0 0.690674       1
+39200606   fixed hidden        4         0      0.870609         0          0         0              0      0     0        0         -1          4    0             8            8          0 0.028855 0.028855    0.0 0.690674       0
+39200606  random hidden        4         0      0.870609         1          1        14              2      2     2        1        387          0    0             8            0          0 0.028855 0.028855    0.0 0.690674       1
+39200606   shift hidden        4         0      0.870609         1          1        20              3      3     3        1        387          0    0             8            0          0 0.028855 0.028855    0.0 0.690674       1
+39200606  linear hidden        4         0      0.870609         1          1        15              4      4     4        1        387          0    0             8            0          0 0.028855 0.028855    0.0 0.690674       1
+39200606    wide hidden        4         0      0.870609         0          0         0              4      4     4        1        387          0    0             8            0          0 0.028855 0.028855    0.0 0.690674       0
+         proposed  installed  calls  changed
+arm                                         
+fixed           0          0      0        0
+learned         0          0      0        0
+linear          0          0      0        0
+random          0          0      0        0
+shift           0          0      0        0
+wide            0          0      0        0
+case passed True

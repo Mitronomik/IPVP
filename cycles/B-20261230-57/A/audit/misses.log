@@ -1,0 +1,8 @@
+    seed  index sizes  min_source  predicted_risk8  wide_hit   reason
+39100303     50     8          11         0.013220         1   search
+39100303     56     8          17         0.003954         1    range
+39100303     60     8          18         0.020749         1    range
+39100303    130   8 9          18         0.038170         1    range
+39100303    165     8          17         0.001974         1    range
+39300000    495     8          11        -0.000613         0 forecast
+39400404    373     8          11         0.044054         1   search
