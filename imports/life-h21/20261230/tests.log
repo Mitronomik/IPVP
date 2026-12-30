@@ -1,0 +1,16 @@
+test_broken_ledger (test_life21.Life.test_broken_ledger) ... ok
+test_cap (test_life21.Life.test_cap) ... ok
+test_carry (test_life21.Life.test_carry) ... ok
+test_disabled (test_life21.Life.test_disabled) ... ok
+test_future (test_life21.Life.test_future) ... ok
+test_hidden (test_life21.Life.test_hidden) ... ok
+test_no_current_loss (test_life21.Life.test_no_current_loss) ... ok
+test_order (test_life21.Life.test_order) ... ok
+test_paired_worlds (test_life21.Life.test_paired_worlds) ... ok
+test_training_separation (test_life21.Life.test_training_separation) ... ok
+test_unchosen_probes (test_life21.Life.test_unchosen_probes) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.139s
+
+OK

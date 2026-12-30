@@ -1,0 +1,4 @@
+test 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.942890293094024e-16, 'reading': 2.7755575615628914e-16, 'delayed': 2.7755575615628914e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.6653345369377348e-16, 'reading': 3.3306690738754696e-16, 'delayed': 3.3306690738754696e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
