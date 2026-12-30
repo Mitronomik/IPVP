@@ -1,0 +1,84 @@
+SHA256SUMS 22 files OK 
+Life-H25
+ ----------------------------------------------------------------------
+Ran 6 tests in 0.145s
+
+OK
+SHA256SUMS 26 files OK 
+D-routing-25
+ ----------------------------------------------------------------------
+Ran 8 tests in 0.300s
+
+OK
+SHA256SUMS 24 files OK 
+D-temporal-25
+ ----------------------------------------------------------------------
+Ran 12 tests in 0.522s
+
+OK
+SHA256SUMS 31 files OK 
+B-depth-25
+ ----------------------------------------------------------------------
+Ran 21 tests in 0.792s
+
+OK
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK
+SHA256SUMS 26 files OK 
+Round 25: 26 files verified
+Life-H25 23 files including manifest
+D-routing-25 27 files including manifest
+D-temporal-25 25 files including manifest
+B-depth-25 32 files including manifest
+test all 147456 decisions, menu values, classifications, costs and nine contrasts verified
+confirm all 147456 decisions, menu values, classifications, costs and nine contrasts verified
+test 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.7755575615628914e-16, 'effect': 1.6653345369377348e-16, 'delayed': 2.7755575615628914e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 5.551115123125783e-17, 'J': 5.551115123125783e-17}
+confirm 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.220446049250313e-16, 'effect': 1.942890293094024e-16, 'delayed': 2.220446049250313e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 8.326672684688674e-17, 'J': 1.1102230246251565e-16}
+test 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+test 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+confirm 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+Verified. Primary True practical True
+Training: 128 lines, 3 seeds, 9 ridge normal equations and 11 thresholds verified.
+Threshold: 0.16
+test 21504 decisions, matching prefixes, probe budgets, 9 tests and Holm verdicts.
+confirm 21504 decisions, matching prefixes, probe budgets, 9 tests and Holm verdicts.
+End-to-end criterion: False
+test 128 pairs, all 147456 decisions, history substitution and 7 contrasts verified
+confirm 128 pairs, all 147456 decisions, history substitution and 7 contrasts verified
+Verified four studies and H25-S including 294912 and 294912 decisions 
+Checking Git reader with staged copies of each registration, program and result
+Round 25: 26 files verified
+Life-H25 23 files including manifest
+D-routing-25 27 files including manifest
+D-temporal-25 25 files including manifest
+B-depth-25 32 files including manifest
+test all 147456 decisions, menu values, classifications, costs and nine contrasts verified
+confirm all 147456 decisions, menu values, classifications, costs and nine contrasts verified
+test 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.7755575615628914e-16, 'effect': 1.6653345369377348e-16, 'delayed': 2.7755575615628914e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 5.551115123125783e-17, 'J': 5.551115123125783e-17}
+confirm 3072 potential cause cases, 32768 shared movements, 110592 MSEs, 147456 billed choices, 294912 measurements
+Checked hidden faults, archived and current causes, cache, sensor and all purchase outcomes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 2.220446049250313e-16, 'effect': 1.942890293094024e-16, 'delayed': 2.220446049250313e-16, 'all_loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 8.326672684688674e-17, 'J': 1.1102230246251565e-16}
+test 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+test 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+confirm 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+Verified. Primary True practical True
+Training: 128 lines, 3 seeds, 9 ridge normal equations and 11 thresholds verified.
+Threshold: 0.16
+test 21504 decisions, matching prefixes, probe budgets, 9 tests and Holm verdicts.
+confirm 21504 decisions, matching prefixes, probe budgets, 9 tests and Holm verdicts.
+End-to-end criterion: False
+test 128 pairs, all 147456 decisions, history substitution and 7 contrasts verified
+confirm 128 pairs, all 147456 decisions, history substitution and 7 contrasts verified
+Source tables from D48, B77 and B78 verified
+Verified four studies and H25-S including 294912 and 294912 decisions 
+Staged Git reader passed
