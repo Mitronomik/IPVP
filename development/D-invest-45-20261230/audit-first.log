@@ -1,0 +1,6 @@
+720 diagnostic rows, 200 paired rows, all logits, paused and prescribed choices checked.
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest45/audit.py", line 141, in <module>
+    assert int(q[key])==sel.sum()
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,6 @@
+720 diagnostic rows, 200 paired rows, all logits, paused and prescribed choices checked.
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest45/audit.py", line 141, in <module>
+    assert int(q[key])==sel.sum(),(q,key,sel.sum(),i,k)
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'arm': 'Slot', 'seed': '11', 'block': '3001', 'policy': 'native', 'T': 'A', 'k': '6', 'n': '256', 'before': '57', 'stay': '45', 'flip': '242', 'both': '37', 'before_stay': '8', 'before_flip': '53', 'before_both': '7'}, 'before_both', np.int64(53), 1, 6)

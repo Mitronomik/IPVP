@@ -1,0 +1,4 @@
+720 diagnostic rows, 200 paired rows, all logits, paused and prescribed choices checked.
+3600 paired rows, 12 blocks, policy and reference actions, common prefixes, rewards and source indices checked.
+Max probability difference 1.0547118733938987e-15
+All 152 criterion rows, individual seeds, block gates and intersections verified.

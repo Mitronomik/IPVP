@@ -1,0 +1,13 @@
+--- audit-first.py	2026-12-30 16:26:19.354513480 +0100
++++ audit.py	2026-12-30 16:26:25.136849619 +0100
+@@ -137,8 +137,8 @@
+                         same=np.where(goal,v[k+3,4],v[k+3,0])==goal
+                         change=np.where(goal,v[k+3,4+i],v[k+3,i])!=goal
+                         for key,sel in dict(before=start,stay=same,flip=change,both=same&change,
+-                                         before_stay=start&same,before_flip=start&change,before_both=start&change).items():
+-                            assert int(q[key])==sel.sum()
++                                         before_stay=start&same,before_flip=start&change,before_both=start&same&change).items():
++                            assert int(q[key])==sel.sum(),(q,key,sel.sum(),i,k)
+                             if name=='native' and key in ('stay','flip'):byseed[a,'free',side+'_'+key,s].append(sel.mean())
+ assert not P and drift<1.e-10
+ print('3600 paired rows, 12 blocks, policy and reference actions, common prefixes, rewards and source indices checked.')
