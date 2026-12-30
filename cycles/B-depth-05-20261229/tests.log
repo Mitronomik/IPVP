@@ -1,0 +1,12 @@
+test_blind_before_packet (test_depth5.Checks.test_blind_before_packet) ... ok
+test_equal_budget_and_executed_paths (test_depth5.Checks.test_equal_budget_and_executed_paths) ... ok
+test_exact_replay (test_depth5.Checks.test_exact_replay) ... ok
+test_first_and_second_ties_and_prices (test_depth5.Checks.test_first_and_second_ties_and_prices) ... ok
+test_only_purchased_observations (test_depth5.Checks.test_only_purchased_observations) ... ok
+test_second_cannot_read_other_arm_or_final_forecast (test_depth5.Checks.test_second_cannot_read_other_arm_or_final_forecast) ... ok
+test_two_stage_rule_against_exhaustive_search (test_depth5.Checks.test_two_stage_rule_against_exhaustive_search) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.736s
+
+OK

@@ -1,0 +1,6 @@
+Inputs, observations and first-layer weights verified
+Augmented least squares fit, max abs forecast diff: 8.500145032286355e-17
+1440 decisions and 5760 losses verified, including all equal-prefix pairs
+288 within-line groups checked by exhaustive subset enumeration
+48 line rows and 36 panel rows, coverage, transitions, safety and 8 contrasts verified
+PASS

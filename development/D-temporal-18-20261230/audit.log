@@ -1,0 +1,5 @@
+Verified both cohorts, panel outcomes, local masks, budgets, statistics and gates.
+333 summary values and 18 paired arrays verified.
+test {'choices': 200, 'changed': 15, 'enter_trial': 11, 'terminal_recalculated': 76}
+confirm {'choices': 171, 'changed': 17, 'enter_trial': 12, 'terminal_recalculated': 86}
+Exported 1024 decisions. All loss components agree with paired results.

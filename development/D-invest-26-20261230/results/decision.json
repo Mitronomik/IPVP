@@ -1,0 +1,17 @@
+{
+  "Own": {
+    "selection": false,
+    "valuation": false,
+    "joint": false
+  },
+  "Probe": {
+    "selection": false,
+    "valuation": false,
+    "joint": false
+  },
+  "Full": {
+    "selection": false,
+    "valuation": false,
+    "joint": false
+  }
+}

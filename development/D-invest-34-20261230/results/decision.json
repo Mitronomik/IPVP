@@ -1,0 +1,18 @@
+{
+  "Main": {
+    "detect": true,
+    "find": false
+  },
+  "Echo": {
+    "detect": true,
+    "find": false
+  },
+  "Noise": {
+    "detect": false,
+    "find": false
+  },
+  "both": {
+    "detect": true,
+    "find": false
+  }
+}

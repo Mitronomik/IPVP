@@ -1,0 +1,3 @@
+All 30 original hashes and two regenerated tables match. Only JSON bool conversion changed.
+SHA256 summary.json a1458086ac6283d76cf4191b941b30cd9ae38a897b2a17bc9035e64ace59565b
+{'null_ok': True, 'checks': {'strong': {'null_ok': True, 'passing': True, 'gain': True, 'vs_shift': True, 'vs_w4': False, 'vs_w12': False, 'vs_w32': True, 'stable_guard': False, 'shortening': False}, 'weak': {'null_ok': True, 'passing': False, 'gain': True, 'vs_shift': False, 'vs_w4': False, 'vs_w12': False, 'vs_w32': True, 'stable_guard': False, 'shortening': False}}, 'primary': False, 'transfer': False}

@@ -1,0 +1,6 @@
+diagnosis 640 lines, max alarm discrepancy 2.8449465006019636e-16
+routing 192 lines, max alarm discrepancy 2.220446049250313e-16
+test 128 lines, max alarm discrepancy 2.0816681711721685e-16
+confirm 128 lines, max alarm discrepancy 2.3592239273284576e-16
+test 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK
+confirm 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK

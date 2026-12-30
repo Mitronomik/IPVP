@@ -1,0 +1,336 @@
+{
+  "raw": {
+    "return": {
+      "n": 282,
+      "changed": 253,
+      "old_mse": 0.09688736421433905,
+      "mse": 0.07225674519448906,
+      "choices": {
+        "restore": {
+          "available": 282,
+          "picked": 168,
+          "best_including_ties": 133
+        },
+        "combine": {
+          "available": 122,
+          "picked": 45,
+          "best_including_ties": 22
+        },
+        "repair": {
+          "available": 282,
+          "picked": 51,
+          "best_including_ties": 78
+        },
+        "scratch": {
+          "available": 282,
+          "picked": 8,
+          "best_including_ties": 32
+        },
+        "layer": {
+          "available": 267,
+          "picked": 10,
+          "best_including_ties": 17
+        }
+      }
+    },
+    "mix": {
+      "n": 322,
+      "changed": 218,
+      "old_mse": 0.3513922273623212,
+      "mse": 0.33918484797277726,
+      "choices": {
+        "restore": {
+          "available": 322,
+          "picked": 2,
+          "best_including_ties": 22
+        },
+        "combine": {
+          "available": 157,
+          "picked": 132,
+          "best_including_ties": 105
+        },
+        "repair": {
+          "available": 322,
+          "picked": 4,
+          "best_including_ties": 41
+        },
+        "scratch": {
+          "available": 322,
+          "picked": 122,
+          "best_including_ties": 118
+        },
+        "layer": {
+          "available": 282,
+          "picked": 62,
+          "best_including_ties": 36
+        }
+      }
+    },
+    "local": {
+      "n": 342,
+      "changed": 215,
+      "old_mse": 0.21762116683452856,
+      "mse": 0.2158703670185201,
+      "choices": {
+        "restore": {
+          "available": 342,
+          "picked": 7,
+          "best_including_ties": 8
+        },
+        "combine": {
+          "available": 26,
+          "picked": 0,
+          "best_including_ties": 1
+        },
+        "repair": {
+          "available": 342,
+          "picked": 2,
+          "best_including_ties": 28
+        },
+        "scratch": {
+          "available": 342,
+          "picked": 243,
+          "best_including_ties": 247
+        },
+        "layer": {
+          "available": 332,
+          "picked": 90,
+          "best_including_ties": 58
+        }
+      }
+    },
+    "novel": {
+      "n": 333,
+      "changed": 209,
+      "old_mse": 0.20622790356358114,
+      "mse": 0.20058832102307286,
+      "choices": {
+        "restore": {
+          "available": 333,
+          "picked": 3,
+          "best_including_ties": 11
+        },
+        "combine": {
+          "available": 7,
+          "picked": 1,
+          "best_including_ties": 2
+        },
+        "repair": {
+          "available": 333,
+          "picked": 0,
+          "best_including_ties": 17
+        },
+        "scratch": {
+          "available": 333,
+          "picked": 247,
+          "best_including_ties": 243
+        },
+        "layer": {
+          "available": 318,
+          "picked": 82,
+          "best_including_ties": 60
+        }
+      }
+    },
+    "product": {
+      "n": 477,
+      "changed": 30,
+      "old_mse": 0.23174034888870138,
+      "mse": 0.2076074520151646,
+      "choices": {
+        "restore": {
+          "available": 477,
+          "picked": 4,
+          "best_including_ties": 6
+        },
+        "combine": {
+          "available": 230,
+          "picked": 2,
+          "best_including_ties": 9
+        },
+        "repair": {
+          "available": 477,
+          "picked": 18,
+          "best_including_ties": 62
+        },
+        "scratch": {
+          "available": 477,
+          "picked": 28,
+          "best_including_ties": 12
+        },
+        "layer": {
+          "available": 445,
+          "picked": 425,
+          "best_including_ties": 388
+        }
+      }
+    }
+  },
+  "strong": {
+    "return": {
+      "n": 283,
+      "changed": 84,
+      "old_mse": 0.08473386321938156,
+      "mse": 0.08455184224781949,
+      "choices": {
+        "restore": {
+          "available": 283,
+          "picked": 157,
+          "best_including_ties": 120
+        },
+        "combine": {
+          "available": 103,
+          "picked": 24,
+          "best_including_ties": 21
+        },
+        "repair": {
+          "available": 283,
+          "picked": 65,
+          "best_including_ties": 74
+        },
+        "scratch": {
+          "available": 283,
+          "picked": 0,
+          "best_including_ties": 41
+        },
+        "layer": {
+          "available": 261,
+          "picked": 37,
+          "best_including_ties": 27
+        }
+      }
+    },
+    "mix": {
+      "n": 360,
+      "changed": 122,
+      "old_mse": 0.22612111281895844,
+      "mse": 0.2186443894933859,
+      "choices": {
+        "restore": {
+          "available": 360,
+          "picked": 7,
+          "best_including_ties": 26
+        },
+        "combine": {
+          "available": 173,
+          "picked": 140,
+          "best_including_ties": 104
+        },
+        "repair": {
+          "available": 360,
+          "picked": 23,
+          "best_including_ties": 45
+        },
+        "scratch": {
+          "available": 360,
+          "picked": 55,
+          "best_including_ties": 125
+        },
+        "layer": {
+          "available": 338,
+          "picked": 135,
+          "best_including_ties": 60
+        }
+      }
+    },
+    "local": {
+      "n": 335,
+      "changed": 112,
+      "old_mse": 0.13320187663469812,
+      "mse": 0.14049698405856922,
+      "choices": {
+        "restore": {
+          "available": 335,
+          "picked": 5,
+          "best_including_ties": 11
+        },
+        "combine": {
+          "available": 27,
+          "picked": 2,
+          "best_including_ties": 0
+        },
+        "repair": {
+          "available": 335,
+          "picked": 4,
+          "best_including_ties": 23
+        },
+        "scratch": {
+          "available": 335,
+          "picked": 199,
+          "best_including_ties": 231
+        },
+        "layer": {
+          "available": 313,
+          "picked": 125,
+          "best_including_ties": 70
+        }
+      }
+    },
+    "novel": {
+      "n": 330,
+      "changed": 123,
+      "old_mse": 0.1513532440677267,
+      "mse": 0.17122140995269658,
+      "choices": {
+        "restore": {
+          "available": 330,
+          "picked": 4,
+          "best_including_ties": 8
+        },
+        "combine": {
+          "available": 9,
+          "picked": 0,
+          "best_including_ties": 0
+        },
+        "repair": {
+          "available": 330,
+          "picked": 3,
+          "best_including_ties": 16
+        },
+        "scratch": {
+          "available": 330,
+          "picked": 199,
+          "best_including_ties": 247
+        },
+        "layer": {
+          "available": 308,
+          "picked": 124,
+          "best_including_ties": 59
+        }
+      }
+    },
+    "product": {
+      "n": 475,
+      "changed": 19,
+      "old_mse": 0.1279156167703285,
+      "mse": 0.13118409631794428,
+      "choices": {
+        "restore": {
+          "available": 475,
+          "picked": 6,
+          "best_including_ties": 7
+        },
+        "combine": {
+          "available": 225,
+          "picked": 7,
+          "best_including_ties": 11
+        },
+        "repair": {
+          "available": 475,
+          "picked": 41,
+          "best_including_ties": 61
+        },
+        "scratch": {
+          "available": 475,
+          "picked": 23,
+          "best_including_ties": 12
+        },
+        "layer": {
+          "available": 443,
+          "picked": 398,
+          "best_including_ties": 384
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "parent": {
+    "positive_lines": 17,
+    "negative_lines": 9,
+    "min_mean": 3.0882129713909617e-06,
+    "max_mean": 4.566428825344605e-06
+  },
+  "hidden": {
+    "positive_lines": 33,
+    "negative_lines": 13,
+    "min_mean": 7.079470896570016e-06,
+    "max_mean": 8.503836195422258e-06
+  },
+  "stop": {
+    "positive_lines": 23,
+    "negative_lines": 66,
+    "min_mean": -8.295151399247935e-06,
+    "max_mean": -6.7103645876755195e-06
+  }
+}

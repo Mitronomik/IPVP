@@ -1,0 +1,20 @@
+2001 OK
+2002 OK
+2003 OK
+2004 OK
+2005 OK
+2006 OK
+2007 OK
+2008 OK
+2009 OK
+2010 OK
+2011 OK
+2012 OK
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest35/analyze.py", line 134, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest35/analyze.py", line 132, in main
+    with open('results/decision.json','x') as out:json.dump(dec,out,indent=2)
+                                                  ^^^^
+NameError: name 'json' is not defined. Did you forget to import 'json'?

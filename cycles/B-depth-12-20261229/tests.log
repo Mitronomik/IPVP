@@ -1,0 +1,24 @@
+test_basis_wins_tie (test_depth12.DepthTests.test_basis_wins_tie) ... ok
+test_decision_tie_prefers_history (test_depth12.DepthTests.test_decision_tie_prefers_history) ... ok
+test_exact_permutation (test_depth12.DepthTests.test_exact_permutation) ... ok
+test_free_only_observed_grid (test_depth12.DepthTests.test_free_only_observed_grid) ... ok
+test_hold_spend_response (test_depth12.DepthTests.test_hold_spend_response) ... ok
+test_holm (test_depth12.DepthTests.test_holm) ... ok
+test_holm_monotone (test_depth12.DepthTests.test_holm_monotone) ... ok
+test_invariant_groups (test_depth12.DepthTests.test_invariant_groups) ... ok
+test_no_distinct_free (test_depth12.DepthTests.test_no_distinct_free) ... ok
+test_no_hidden_payoffs (test_depth12.DepthTests.test_no_hidden_payoffs) ... ok
+test_paid_budget (test_depth12.DepthTests.test_paid_budget) ... ok
+test_pair_interval (test_depth12.DepthTests.test_pair_interval) ... ok
+test_strict_positive_increment (test_depth12.DepthTests.test_strict_positive_increment) ... ok
+test_strict_purchase (test_depth12.DepthTests.test_strict_purchase) ... ok
+test_support (test_depth12.DepthTests.test_support) ... ok
+test_target_shapes (test_depth12.DepthTests.test_target_shapes) ... ok
+test_threshold_never_decreases (test_depth12.DepthTests.test_threshold_never_decreases) ... ok
+test_unavailable_outcomes (test_depth12.DepthTests.test_unavailable_outcomes) ... ok
+test_zero_effect_null (test_depth12.DepthTests.test_zero_effect_null) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.038s
+
+OK

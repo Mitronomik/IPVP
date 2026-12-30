@@ -1,0 +1,23 @@
+test_alternative_parity (test_route13.Archive.test_alternative_parity) ... ok
+test_direction_group_and_gate (test_route13.Archive.test_direction_group_and_gate) ... ok
+test_empty_offer (test_route13.Archive.test_empty_offer) ... ok
+test_empty_sign (test_route13.Archive.test_empty_sign) ... ok
+test_exclude_non_pairs_and_allow_rejected (test_route13.Archive.test_exclude_non_pairs_and_allow_rejected) ... ok
+test_fit_risk_masks_and_caps (test_route13.Archive.test_fit_risk_masks_and_caps) ... ok
+test_hash_chain (test_route13.Archive.test_hash_chain) ... ok
+test_margin_and_fee (test_route13.Archive.test_margin_and_fee) ... ok
+test_outcome_clips (test_route13.Archive.test_outcome_clips) ... ok
+test_seed_and_dimensions (test_route13.Archive.test_seed_and_dimensions) ... ok
+test_training_not_inference (test_route13.Archive.test_training_not_inference) ... ok
+test_all_trajectories (test_route13.Scores.test_all_trajectories) ... ok
+test_archives_are_immutable (test_route13.Scores.test_archives_are_immutable) ... ok
+test_conditional_permutation (test_route13.Scores.test_conditional_permutation) ... ok
+test_constant_effect (test_route13.Scores.test_constant_effect) ... ok
+test_gates (test_route13.Scores.test_gates) ... ok
+test_severe_strict (test_route13.Scores.test_severe_strict) ... ok
+test_single_side (test_route13.Scores.test_single_side) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.044s
+
+OK

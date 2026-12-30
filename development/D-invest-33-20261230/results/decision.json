@@ -1,0 +1,26 @@
+{
+  "Main": {
+    "separate": true,
+    "use": false,
+    "price": false,
+    "all": false
+  },
+  "Long32": {
+    "separate": true,
+    "use": false,
+    "price": false,
+    "all": false
+  },
+  "Long64": {
+    "separate": true,
+    "use": false,
+    "price": false,
+    "all": false
+  },
+  "long_both": {
+    "separate": true,
+    "use": false,
+    "price": false,
+    "all": false
+  }
+}

@@ -1,0 +1,6 @@
+test.npz 7844 valid generation budgets and 512 deployed decisions matched
+test 128 line means, all arrays and 9 width groups verified
+confirm.npz 7844 valid generation budgets and 512 deployed decisions matched
+confirm 128 line means, all arrays and 9 width groups verified
+12 paired t-tests, closed-testing corrections, retention and verdicts matched
+PASS

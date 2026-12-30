@@ -1,0 +1,3 @@
+234 arrays, 30191616 paid decisions incl. substitutions, 3354624 float32 length selections verified
+26 input rows, 78 block rows, 39 line rows verified.
+All interval bounds, Holm families, controls and conclusions verified.

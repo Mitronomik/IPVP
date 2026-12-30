@@ -1,0 +1,7 @@
+train 96 lines, final exam max error 5.551115123125783e-17
+test 72 lines, final exam max error 5.551115123125783e-17
+Distinct warmup, continuation, training and exam streams, 168 lines, 840 histories
+35280 generation bills, 11760 final exam MSEs, all seven arms verified
+12 augmented least-squares fits, all decisions OK, maximum raw score error 3.2959746043559335e-17
+All summary fields, width strata, three comparisons, Holm and retention verified
+Exploratory support: False

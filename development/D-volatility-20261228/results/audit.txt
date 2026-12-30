@@ -1,0 +1,6 @@
+paired 11 OK 6 policies 384 steps 768 streams
+paired 23 OK 6 policies 384 steps 768 streams
+paired 37 OK 6 policies 384 steps 768 streams
+ramp 11 OK 3 policies 480 steps 384 streams
+ramp 23 OK 3 policies 480 steps 384 streams
+ramp 37 OK 3 policies 480 steps 384 streams

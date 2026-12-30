@@ -1,0 +1,27 @@
+test_off_protocol (test_acquire.AcquisitionTest.test_off_protocol) ... ok
+test_select (test_acquire.AcquisitionTest.test_select) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.502s
+
+OK
+single trajectory bytes 55434
+36 paired trajectories checked
+summary.json verified
+288 different unordered libraries
+number of arrays per block 40
+144 pools checked for quota, eligibility, shared feedback
+15552 isolated calls for A and U, 61 graphs per call
+mse, chosen model, strict outcome, route and cost matched
+observed different route MSE on pairs 124
+tasks.csv.gz checked
+4100001 0 40 arrays
+4100001 4 40 arrays
+4100001 8 40 arrays
+4200001 0 40 arrays
+4200001 4 40 arrays
+4200001 8 40 arrays
+4300001 0 40 arrays
+4300001 4 40 arrays
+4300001 8 40 arrays
+summary.json verified

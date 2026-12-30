@@ -1,0 +1,22 @@
+test_bills (test_time17.Cohort.test_bills) ... ok
+test_cells (test_time17.Cohort.test_cells) ... ok
+test_duplicate_cell (test_time17.Cohort.test_duplicate_cell) ... ok
+test_first_outcome_excluded (test_time17.Cohort.test_first_outcome_excluded) ... ok
+test_missing_and_nan (test_time17.Cohort.test_missing_and_nan) ... ok
+test_tampering (test_time17.Cohort.test_tampering) ... ok
+test_transition_averaging (test_time17.Cohort.test_transition_averaging) ... ok
+test_adjustment (test_time17.Decisions.test_adjustment) ... ok
+test_audit_checks_shape_and_types (test_time17.Decisions.test_audit_checks_shape_and_types) ... ok
+test_border (test_time17.Decisions.test_border) ... ok
+test_constant_tie (test_time17.Decisions.test_constant_tie) ... ok
+test_malformed (test_time17.Decisions.test_malformed) ... ok
+test_nonzero_constant (test_time17.Decisions.test_nonzero_constant) ... ok
+test_paired_calculation (test_time17.Decisions.test_paired_calculation) ... ok
+test_series_gate (test_time17.Decisions.test_series_gate) ... ok
+test_synthetic_archive (test_time17.EndToEnd.test_synthetic_archive) ... ok
+test_wrong_address (test_time17.EndToEnd.test_wrong_address) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.094s
+
+OK

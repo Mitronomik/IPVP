@@ -1,0 +1,17 @@
+test_alignment (test_time11.Matched.test_alignment) ... ok
+test_blind_at_step (test_time11.Matched.test_blind_at_step) ... ok
+test_donor_substitution (test_time11.Matched.test_donor_substitution) ... ok
+test_frozen (test_time11.Matched.test_frozen) ... ok
+test_negative_control_blocks (test_time11.Matched.test_negative_control_blocks) ... ok
+test_no_change_baseline (test_time11.Matched.test_no_change_baseline) ... ok
+test_no_unpaid_evidence (test_time11.Matched.test_no_unpaid_evidence) ... ok
+test_pairing (test_time11.Matched.test_pairing) ... ok
+test_seed_disjoint (test_time11.Matched.test_seed_disjoint) ... ok
+test_statistics_json (test_time11.Matched.test_statistics_json) ... ok
+test_tost (test_time11.Matched.test_tost) ... ok
+test_unchanged_ties (test_time11.Matched.test_unchanged_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.239s
+
+OK

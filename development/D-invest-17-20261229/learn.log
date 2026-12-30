@@ -1,0 +1,11 @@
+Compiler boundary cases, ties and diverse fill OK
+A 359 16 x 64 complete
+B 359 16 x 64 complete
+C 359 16 x 64 complete
+A 373 16 x 64 complete
+B 373 16 x 64 complete
+C 373 16 x 64 complete
+A 389 16 x 64 complete
+B 389 16 x 64 complete
+C 389 16 x 64 complete
+done

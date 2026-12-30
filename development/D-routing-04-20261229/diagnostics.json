@@ -1,0 +1,499 @@
+{
+  "cases": {
+    "all": {
+      "n": 6912,
+      "help": {
+        "frequency": 0.01461226851851852,
+        "scores": {
+          "D": {
+            "mean_probability": 0.005848780055453463,
+            "auc": 0.8937747760974893,
+            "brier": 0.013194304454884977,
+            "magnitude_mse": 0.00014185626834089523
+          },
+          "prior": {
+            "mean_probability": 0.004828164604105397,
+            "auc": 0.8877536483643961,
+            "brier": 0.014124377405280927,
+            "magnitude_mse": 0.00014614327038650984
+          },
+          "shuffled": {
+            "mean_probability": 0.004483102405171484,
+            "auc": 0.7141156341445332,
+            "brier": 0.014367967767838821,
+            "magnitude_mse": 0.00014624427731502806
+          }
+        }
+      },
+      "harm": {
+        "frequency": 0.017216435185185185,
+        "scores": {
+          "D": {
+            "mean_probability": 0.007059093537255373,
+            "auc": 0.9022869562958409,
+            "brier": 0.015078219355003926,
+            "magnitude_mse": 0.00015098025683651632
+          },
+          "prior": {
+            "mean_probability": 0.0056738515489656366,
+            "auc": 0.868525063492201,
+            "brier": 0.016606805704351864,
+            "magnitude_mse": 0.00016149848898454718
+          },
+          "shuffled": {
+            "mean_probability": 0.005138632774049924,
+            "auc": 0.7635714966098319,
+            "brier": 0.016557499075979795,
+            "magnitude_mse": 0.00016071922590736872
+          }
+        }
+      }
+    },
+    "different": {
+      "n": 1785,
+      "help": {
+        "frequency": 0.05658263305322129,
+        "scores": {
+          "D": {
+            "mean_probability": 0.02264804915590719,
+            "auc": 0.7663037087556738,
+            "brier": 0.05109189489757141,
+            "magnitude_mse": 0.0005493056172393658
+          },
+          "prior": {
+            "mean_probability": 0.018695951677073674,
+            "auc": 0.5610874626655065,
+            "brier": 0.05469338746515504,
+            "magnitude_mse": 0.0005659060419672583
+          },
+          "shuffled": {
+            "mean_probability": 0.017359778052966554,
+            "auc": 0.4616806989487547,
+            "brier": 0.05563663485226999,
+            "magnitude_mse": 0.0005662971679560077
+          }
+        }
+      },
+      "harm": {
+        "frequency": 0.06666666666666667,
+        "scores": {
+          "D": {
+            "mean_probability": 0.02733470841989307,
+            "auc": 0.769676778274335,
+            "brier": 0.05838691998979672,
+            "magnitude_mse": 0.000584636154203922
+          },
+          "prior": {
+            "mean_probability": 0.02197067893918794,
+            "auc": 0.5027111685010138,
+            "brier": 0.06430601738290201,
+            "magnitude_mse": 0.0006253655775132718
+          },
+          "shuffled": {
+            "mean_probability": 0.01989816791833785,
+            "auc": 0.5531943869984969,
+            "brier": 0.06411508885892009,
+            "magnitude_mse": 0.0006223480613287019
+          }
+        }
+      }
+    },
+    "better": {
+      "n": 101,
+      "help": {
+        "frequency": 1.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.06416684542099295,
+            "auc": null,
+            "brier": 0.8791955284878284,
+            "magnitude_mse": 0.009656725767936374
+          },
+          "prior": {
+            "mean_probability": 0.021175990378670552,
+            "auc": null,
+            "brier": 0.9582694916631618,
+            "magnitude_mse": 0.009992968101377987
+          },
+          "shuffled": {
+            "mean_probability": 0.016022804125175275,
+            "auc": null,
+            "brier": 0.9689024818929977,
+            "magnitude_mse": 0.009975585850853935
+          }
+        }
+      },
+      "harm": {
+        "frequency": 0.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.04039865385083339,
+            "auc": null,
+            "brier": 0.003627729838875942,
+            "magnitude_mse": 9.397792586135981e-06
+          },
+          "prior": {
+            "mean_probability": 0.017995699379972713,
+            "auc": null,
+            "brier": 0.000464466984792699,
+            "magnitude_mse": 7.205106885649841e-07
+          },
+          "shuffled": {
+            "mean_probability": 0.01584214992779169,
+            "auc": null,
+            "brier": 0.0011062747009275302,
+            "magnitude_mse": 3.120576378920274e-06
+          }
+        }
+      }
+    },
+    "worse": {
+      "n": 119,
+      "help": {
+        "frequency": 0.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.04358013522433504,
+            "auc": null,
+            "brier": 0.004620233232294074,
+            "magnitude_mse": 8.085328085049398e-06
+          },
+          "prior": {
+            "mean_probability": 0.020031910204402543,
+            "auc": null,
+            "brier": 0.0006457562610349592,
+            "magnitude_mse": 4.902199010095183e-07
+          },
+          "shuffled": {
+            "mean_probability": 0.01894950003873289,
+            "auc": null,
+            "brier": 0.0011334331695391077,
+            "magnitude_mse": 1.1268225236120213e-06
+          }
+        }
+      },
+      "harm": {
+        "frequency": 1.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.08095635414084512,
+            "auc": null,
+            "brier": 0.8514155494854293,
+            "magnitude_mse": 0.008695213824322342
+          },
+          "prior": {
+            "mean_probability": 0.022165749938793732,
+            "auc": null,
+            "brier": 0.956296213454263,
+            "magnitude_mse": 0.009365943760112249
+          },
+          "shuffled": {
+            "mean_probability": 0.027038431015156034,
+            "auc": null,
+            "brier": 0.9477130005471902,
+            "magnitude_mse": 0.00930073696901868
+          }
+        }
+      }
+    },
+    "near_equal": {
+      "n": 6692,
+      "help": {
+        "frequency": 0.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.00429765096594115,
+            "auc": null,
+            "brier": 0.00027652066052768733,
+            "magnitude_mse": 6.304647592010129e-07
+          },
+          "prior": {
+            "mean_probability": 0.004311073132248487,
+            "auc": null,
+            "brier": 0.00011441018712780229,
+            "magnitude_mse": 1.1867461209789882e-07
+          },
+          "shuffled": {
+            "mean_probability": 0.004051690093140075,
+            "auc": null,
+            "brier": 0.00019685654407262642,
+            "magnitude_mse": 4.7402599894153255e-07
+          }
+        }
+      },
+      "harm": {
+        "frequency": 0.0,
+        "scores": {
+          "D": {
+            "mean_probability": 0.00524183866524423,
+            "auc": null,
+            "brier": 0.0003789302270314691,
+            "magnitude_mse": 1.1799033335986999e-06
+          },
+          "prior": {
+            "mean_probability": 0.005194616262157319,
+            "auc": null,
+            "brier": 0.00014047825193645104,
+            "magnitude_mse": 2.4768033895513453e-07
+          },
+          "shuffled": {
+            "mean_probability": 0.00458765679927115,
+            "auc": null,
+            "brier": 0.00023249444161133151,
+            "magnitude_mse": 5.661105714642791e-07
+          }
+        }
+      }
+    },
+    "conditional_sign": {
+      "n": 220,
+      "auc": 0.7030118978284383,
+      "sensitivity_help": 0.6782178217821783,
+      "sensitivity_harm": 0.6680672268907563
+    }
+  },
+  "outcomes": {
+    "could_help": {
+      "n": 73,
+      "policies": {
+        "D": {
+          "improved": 44,
+          "hurt": 0,
+          "mse_gain_sum": 2.9633352533696167,
+          "net_loss": 0.058206149116038115
+        },
+        "V": {
+          "improved": 45,
+          "hurt": 0,
+          "mse_gain_sum": 3.3370778239173062,
+          "net_loss": 0.053128229820864285
+        },
+        "R": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.09872660208000547
+        },
+        "J": {
+          "improved": 73,
+          "hurt": 0,
+          "mse_gain_sum": 4.756684659507393,
+          "net_loss": 0.03373415449771242
+        },
+        "S": {
+          "improved": 28,
+          "hurt": 2,
+          "mse_gain_sum": 2.0090732099570117,
+          "net_loss": 0.07126617403949846
+        },
+        "cheap": {
+          "improved": 20,
+          "hurt": 0,
+          "mse_gain_sum": 0.7748488429078482,
+          "net_loss": 0.08804154199907605
+        },
+        "shuffled": {
+          "improved": 36,
+          "hurt": 0,
+          "mse_gain_sum": 1.8043543800574957,
+          "net_loss": 0.07404782692853291
+        },
+        "benefit": {
+          "improved": 58,
+          "hurt": 0,
+          "mse_gain_sum": 3.7961130752837535,
+          "net_loss": 0.046793443281597895
+        },
+        "safety": {
+          "improved": 15,
+          "hurt": 0,
+          "mse_gain_sum": 0.6168261481589645,
+          "net_loss": 0.09024181369426623
+        }
+      }
+    },
+    "harm_only": {
+      "n": 102,
+      "policies": {
+        "D": {
+          "improved": 0,
+          "hurt": 29,
+          "mse_gain_sum": -1.062022739091558,
+          "net_loss": 0.02558436942691306
+        },
+        "V": {
+          "improved": 0,
+          "hurt": 28,
+          "mse_gain_sum": -1.0500015184212346,
+          "net_loss": 0.025488619498772635
+        },
+        "R": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.015110102818172301
+        },
+        "J": {
+          "improved": 0,
+          "hurt": 101,
+          "mse_gain_sum": -6.77838426281272,
+          "net_loss": 0.08171931890457153
+        },
+        "S": {
+          "improved": 0,
+          "hurt": 16,
+          "mse_gain_sum": -0.4047287789493286,
+          "net_loss": 0.019177351052969638
+        },
+        "cheap": {
+          "improved": 0,
+          "hurt": 31,
+          "mse_gain_sum": -1.7932019928121734,
+          "net_loss": 0.03258784818887988
+        },
+        "shuffled": {
+          "improved": 0,
+          "hurt": 26,
+          "mse_gain_sum": -1.543790786613078,
+          "net_loss": 0.03026767184379071
+        },
+        "benefit": {
+          "improved": 0,
+          "hurt": 68,
+          "mse_gain_sum": -4.543725239715634,
+          "net_loss": 0.059694169374207934
+        },
+        "safety": {
+          "improved": 0,
+          "hurt": 6,
+          "mse_gain_sum": -0.1638997028544253,
+          "net_loss": 0.016714412826549018
+        }
+      }
+    },
+    "equivalent": {
+      "n": 3281,
+      "policies": {
+        "D": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005969849422080917
+        },
+        "V": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005981840869200698
+        },
+        "R": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005921469982885549
+        },
+        "J": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 8.53267109746092e-17,
+          "net_loss": 0.006013227512906884
+        },
+        "S": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 8.53267109746092e-17,
+          "net_loss": 0.0059603008006240445
+        },
+        "cheap": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005931351327292742
+        },
+        "shuffled": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005975438145031237
+        },
+        "benefit": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.005969072198978204
+        },
+        "safety": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.00595245511851493
+        }
+      }
+    },
+    "all": {
+      "n": 3456,
+      "policies": {
+        "D": {
+          "improved": 44,
+          "hurt": 29,
+          "mse_gain_sum": 1.9013125142780587,
+          "net_loss": 0.007652121099786863
+        },
+        "V": {
+          "improved": 45,
+          "hurt": 28,
+          "mse_gain_sum": 2.287076305496072,
+          "net_loss": 0.007553420097698319
+        },
+        "R": {
+          "improved": 0,
+          "hurt": 0,
+          "mse_gain_sum": 0.0,
+          "net_loss": 0.008152955860283988
+        },
+        "J": {
+          "improved": 73,
+          "hurt": 101,
+          "mse_gain_sum": -2.021699603305327,
+          "net_loss": 0.008833149096194093
+        },
+        "S": {
+          "improved": 28,
+          "hurt": 18,
+          "mse_gain_sum": 1.604344431007683,
+          "net_loss": 0.007729822754378986
+        },
+        "cheap": {
+          "improved": 20,
+          "hurt": 31,
+          "mse_gain_sum": -1.0183531499043252,
+          "net_loss": 0.008452475921888249
+        },
+        "shuffled": {
+          "improved": 36,
+          "hurt": 26,
+          "mse_gain_sum": 0.26056359344441793,
+          "net_loss": 0.008130268069356784
+        },
+        "benefit": {
+          "improved": 58,
+          "hurt": 68,
+          "mse_gain_sum": -0.7476121644318809,
+          "net_loss": 0.008417029085814046
+        },
+        "safety": {
+          "improved": 15,
+          "hurt": 6,
+          "mse_gain_sum": 0.4529264453045392,
+          "net_loss": 0.008050499928193554
+        }
+      }
+    }
+  },
+  "comparison": {
+    "different_route": 192,
+    "different_quality": 10,
+    "mse_gain_vs_V": -0.00011162146736632317,
+    "cost_saving_vs_V": 1.2920465277777754e-05
+  }
+}

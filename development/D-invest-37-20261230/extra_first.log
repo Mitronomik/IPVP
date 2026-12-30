@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest37/extra.py", line 93, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/21604f7322b0/invest37/extra.py", line 85, in run
+    p,detail=stress(arm,model['path'][-1],z,target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest37/extra.py", line 30, in stress
+    h,y,_=step(w,x[t],h)
+          ^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest37/model.py", line 35, in step
+    u,b,v,c,o,d=w
+    ^^^^^^^^^^^
+ValueError: too many values to unpack (expected 6)

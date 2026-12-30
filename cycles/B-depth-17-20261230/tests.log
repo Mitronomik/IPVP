@@ -1,0 +1,20 @@
+test_bad_alternate_budget (test_depth17.Archive.test_bad_alternate_budget) ... ok
+test_changed_effects (test_depth17.Archive.test_changed_effects) ... ok
+test_changed_series (test_depth17.Archive.test_changed_series) ... ok
+test_degenerate_action_groups (test_depth17.Archive.test_degenerate_action_groups) ... ok
+test_switched_group (test_depth17.Archive.test_switched_group) ... ok
+test_bad_rows (test_depth17.Ledger.test_bad_rows) ... ok
+test_guard_direct (test_depth17.Ledger.test_guard_direct) ... ok
+test_guard_late_not_average (test_depth17.Ledger.test_guard_late_not_average) ... ok
+test_matched_decomposition (test_depth17.Ledger.test_matched_decomposition) ... ok
+test_repeat_will_not_overwrite (test_depth17.Ledger.test_repeat_will_not_overwrite) ... ok
+test_sign_and_selection (test_depth17.Ledger.test_sign_and_selection) ... ok
+test_closed_testing (test_depth17.PairedTests.test_closed_testing) ... ok
+test_constant_contrasts (test_depth17.PairedTests.test_constant_contrasts) ... ok
+test_reject_incomplete (test_depth17.PairedTests.test_reject_incomplete) ... ok
+test_two_series_insufficient (test_depth17.PairedTests.test_two_series_insufficient) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.394s
+
+OK

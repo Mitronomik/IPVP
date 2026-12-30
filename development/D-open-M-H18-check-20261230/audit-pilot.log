@@ -1,0 +1,4 @@
+6 model IDs, 18 tapes, 144 trajectories, 46080 decisions OK
+same_cost_window nonzero differences within 1e-12 of a tie: [-1.0408340855860843e-17]
+Budgets, actions, attention normalization, outcomes, matched address costs, contrasts OK
+Fork event times, coverage, means of archived gains OK. Branch outcomes require full replay.

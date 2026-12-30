@@ -1,0 +1,911 @@
+{
+  "contrasts": [
+    "skip",
+    "knockout",
+    "reverse",
+    "neutral",
+    "random",
+    "allocation",
+    "type",
+    "timing"
+  ],
+  "inputs": {
+    "test.npz": "ee59125e59bf80e23be06d809f778369ce5f4dd7b78e3280ab64bb7d76abba2b",
+    "confirm.npz": "920f673f3b521e88be3ed1745c74176786bcef8dbaf8af66aed5b957671c98f4"
+  },
+  "test": {
+    "coverage": true,
+    "primary": true,
+    "practical": true,
+    "counts": {
+      "paid": {
+        "events": 1267,
+        "lines": 127
+      },
+      "skip": {
+        "events": 269,
+        "lines": 72
+      },
+      "mixed": {
+        "events": 160,
+        "lines": 71
+      },
+      "diverse": {
+        "events": 261,
+        "lines": 99
+      }
+    },
+    "main": {
+      "skip": {
+        "mean": 0.0077716084249412065,
+        "low": 0.006303193352790596,
+        "high": 0.009240023497091817,
+        "p": 6.988626639931353e-19,
+        "series": [
+          0.008630250523339225,
+          0.0072561111499247965,
+          0.007687972929746455,
+          0.007512099096754353
+        ],
+        "positive": 108,
+        "negative": 19,
+        "holm": 2.096587991979406e-18,
+        "passed": true
+      },
+      "knockout": {
+        "mean": 0.008635162265854767,
+        "low": 0.007496222900602039,
+        "high": 0.009774101631107495,
+        "p": 6.662596913307071e-30,
+        "series": [
+          0.008699851204726536,
+          0.009652241641876598,
+          0.0082641508794928,
+          0.007924405337323142
+        ],
+        "positive": 124,
+        "negative": 4,
+        "holm": 3.331298456653536e-29,
+        "passed": true
+      },
+      "reverse": {
+        "mean": 0.0021482283883484986,
+        "low": 0.0015473900265863386,
+        "high": 0.0027490667501106586,
+        "p": 8.950010496863842e-11,
+        "series": [
+          0.002324931422170313,
+          0.002393010684102824,
+          0.0013715789891897436,
+          0.0025033924579311137
+        ],
+        "positive": 94,
+        "negative": 25,
+        "holm": 8.950010496863842e-11,
+        "passed": true
+      },
+      "neutral": {
+        "mean": 0.0045893247772594,
+        "low": 0.0037029350040337903,
+        "high": 0.00547571455048501,
+        "p": 2.535918491642153e-18,
+        "series": [
+          0.005831672529891403,
+          0.003991733635778295,
+          0.003981869452714351,
+          0.004552023490653553
+        ],
+        "positive": 110,
+        "negative": 17,
+        "holm": 5.071836983284306e-18,
+        "passed": true
+      },
+      "random": {
+        "mean": 0.005786080964100968,
+        "low": 0.004997587880278812,
+        "high": 0.006574574047923124,
+        "p": 9.26067054879567e-29,
+        "series": [
+          0.006371676420031869,
+          0.005823274277920629,
+          0.005326393062785837,
+          0.005622980095665539
+        ],
+        "positive": 122,
+        "negative": 6,
+        "holm": 3.704268219518268e-28,
+        "passed": true
+      }
+    },
+    "controls": {
+      "allocation": {
+        "mean": 0.0023798993909296077,
+        "low": 0.0019367231068627335,
+        "high": 0.002823075674996482,
+        "p": 2.9259561250681726e-19,
+        "series": [
+          0.0028295685757169426,
+          0.0023538386422077766,
+          0.0016692593715122224,
+          0.00266693097428149
+        ],
+        "positive": 105,
+        "negative": 12,
+        "holm": 8.777868375204518e-19,
+        "passed": true
+      },
+      "type": {
+        "mean": 0.0018019164077548327,
+        "low": 0.0014075033305390033,
+        "high": 0.002196329484970662,
+        "p": 2.2164532877309786e-15,
+        "series": [
+          0.0020352213528412825,
+          0.0018633207309410827,
+          0.0014271141221970948,
+          0.00188200942503987
+        ],
+        "positive": 90,
+        "negative": 9,
+        "holm": 4.432906575461957e-15,
+        "passed": true
+      },
+      "timing": {
+        "mean": 0.0005779829831747754,
+        "low": 0.00035289084807657166,
+        "high": 0.0008030751182729792,
+        "p": 1.3077824348748711e-06,
+        "series": [
+          0.0007943472228756599,
+          0.0004905179112666938,
+          0.00024214524931512752,
+          0.0007849215492416202
+        ],
+        "positive": 58,
+        "negative": 13,
+        "holm": 1.3077824348748711e-06,
+        "passed": true
+      }
+    },
+    "diagnostic": {
+      "mse_gain": 0.008749642279107872,
+      "repair_gain": -0.0001552734375,
+      "price": 0.0008227604166666666,
+      "timing_error": 0.0003964421845636643,
+      "timing_price": 0.00018154079861111108,
+      "type_error": 0.0007416993938659435,
+      "type_price": 0.0010602170138888888,
+      "uniform_paid_gain": 0.004512450805738653,
+      "changed_by_price": {
+        "events": 457,
+        "lines": 114
+      },
+      "gain_from_pricing": 0.0016787260550096864,
+      "changes_by_q": [
+        0,
+        56,
+        778,
+        120
+      ]
+    },
+    "groups": {
+      "all": {
+        "n": {
+          "events": 1536,
+          "lines": 128
+        },
+        "paid": {
+          "events": 1267,
+          "lines": 127
+        },
+        "beneficial": {
+          "events": 749,
+          "lines": 124
+        },
+        "harmful": {
+          "events": 518,
+          "lines": 120
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 954,
+          "lines": 126
+        },
+        "useful_skip_missed": {
+          "events": 99,
+          "lines": 55
+        },
+        "paid_wrong_type": {
+          "events": 145,
+          "lines": 83
+        },
+        "paid_gain": 0.00942161842202817,
+        "mean_gain": 0.0077716084249412065,
+        "probe_counts": [
+          269,
+          99,
+          817,
+          351
+        ],
+        "regrets": 0.0028844506495556512
+      },
+      "self": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 422,
+          "lines": 126
+        },
+        "beneficial": {
+          "events": 204,
+          "lines": 95
+        },
+        "harmful": {
+          "events": 218,
+          "lines": 106
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 288,
+          "lines": 121
+        },
+        "useful_skip_missed": {
+          "events": 31,
+          "lines": 27
+        },
+        "paid_wrong_type": {
+          "events": 76,
+          "lines": 59
+        },
+        "paid_gain": 0.0037872388026223476,
+        "mean_gain": 0.003121513231848888,
+        "probe_counts": [
+          90,
+          38,
+          268,
+          116
+        ],
+        "regrets": 0.004647101115224018
+      },
+      "motor": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 422,
+          "lines": 126
+        },
+        "beneficial": {
+          "events": 198,
+          "lines": 98
+        },
+        "harmful": {
+          "events": 224,
+          "lines": 110
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 287,
+          "lines": 119
+        },
+        "useful_skip_missed": {
+          "events": 23,
+          "lines": 21
+        },
+        "paid_wrong_type": {
+          "events": 42,
+          "lines": 39
+        },
+        "paid_gain": 0.004235629987192365,
+        "mean_gain": 0.0034910856535062067,
+        "probe_counts": [
+          90,
+          28,
+          277,
+          117
+        ],
+        "regrets": 0.002699357589762198
+      },
+      "world": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 423,
+          "lines": 126
+        },
+        "beneficial": {
+          "events": 347,
+          "lines": 123
+        },
+        "harmful": {
+          "events": 76,
+          "lines": 62
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 379,
+          "lines": 125
+        },
+        "useful_skip_missed": {
+          "events": 45,
+          "lines": 36
+        },
+        "paid_wrong_type": {
+          "events": 27,
+          "lines": 26
+        },
+        "paid_gain": 0.02021640640994772,
+        "mean_gain": 0.016702226389468527,
+        "probe_counts": [
+          89,
+          33,
+          272,
+          118
+        ],
+        "regrets": 0.0013068932436807379
+      },
+      "3": {
+        "n": {
+          "events": 768,
+          "lines": 64
+        },
+        "paid": {
+          "events": 596,
+          "lines": 63
+        },
+        "beneficial": {
+          "events": 371,
+          "lines": 60
+        },
+        "harmful": {
+          "events": 225,
+          "lines": 58
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 461,
+          "lines": 62
+        },
+        "useful_skip_missed": {
+          "events": 55,
+          "lines": 31
+        },
+        "paid_wrong_type": {
+          "events": 64,
+          "lines": 38
+        },
+        "paid_gain": 0.010955270867843115,
+        "mean_gain": 0.008501746663065753,
+        "probe_counts": [
+          172,
+          61,
+          397,
+          138
+        ],
+        "regrets": 0.0025129343553788462
+      },
+      "6": {
+        "n": {
+          "events": 768,
+          "lines": 64
+        },
+        "paid": {
+          "events": 671,
+          "lines": 64
+        },
+        "beneficial": {
+          "events": 378,
+          "lines": 64
+        },
+        "harmful": {
+          "events": 293,
+          "lines": 62
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 493,
+          "lines": 64
+        },
+        "useful_skip_missed": {
+          "events": 44,
+          "lines": 24
+        },
+        "paid_wrong_type": {
+          "events": 81,
+          "lines": 45
+        },
+        "paid_gain": 0.008059387635581516,
+        "mean_gain": 0.007041470186816663,
+        "probe_counts": [
+          97,
+          38,
+          420,
+          213
+        ],
+        "regrets": 0.003255966943732457
+      }
+    },
+    "best_fixed": "reverse",
+    "J": {
+      "skip": 0.0812199367818088,
+      "knockout": 0.08208349062272237,
+      "reverse": 0.07559655674521609,
+      "neutral": 0.078037653134127,
+      "full": 0.07344832835686761,
+      "random": 0.07923440932096858,
+      "oracle": 0.07056387770731194
+    }
+  },
+  "confirm": {
+    "coverage": true,
+    "primary": true,
+    "practical": true,
+    "counts": {
+      "paid": {
+        "events": 1286,
+        "lines": 128
+      },
+      "skip": {
+        "events": 250,
+        "lines": 74
+      },
+      "mixed": {
+        "events": 174,
+        "lines": 74
+      },
+      "diverse": {
+        "events": 276,
+        "lines": 104
+      }
+    },
+    "main": {
+      "skip": {
+        "mean": 0.007149677985602905,
+        "low": 0.00577178116247491,
+        "high": 0.0085275748087309,
+        "p": 2.2347042986899522e-18,
+        "series": [
+          0.00944570369666695,
+          0.007272150623620649,
+          0.006159231016638156,
+          0.005721626605485867
+        ],
+        "positive": 102,
+        "negative": 26,
+        "holm": 6.704112896069857e-18,
+        "passed": true
+      },
+      "knockout": {
+        "mean": 0.00795391171071073,
+        "low": 0.006934066607940623,
+        "high": 0.00897375681348084,
+        "p": 6.49444118268707e-31,
+        "series": [
+          0.009479347950383524,
+          0.00810960198913515,
+          0.00713331980235149,
+          0.007093377100972759
+        ],
+        "positive": 122,
+        "negative": 6,
+        "holm": 3.247220591343535e-30,
+        "passed": true
+      },
+      "reverse": {
+        "mean": 0.001161467423183773,
+        "low": 0.0007195586392150831,
+        "high": 0.0016033762071524628,
+        "p": 7.716601960545457e-07,
+        "series": [
+          0.0011080244605613792,
+          0.0007992244538170133,
+          0.001365404209729397,
+          0.0013732165686273032
+        ],
+        "positive": 82,
+        "negative": 36,
+        "holm": 7.716601960545457e-07,
+        "passed": true
+      },
+      "neutral": {
+        "mean": 0.004178769978307728,
+        "low": 0.0033273260625255527,
+        "high": 0.005030213894089903,
+        "p": 5.162658386756754e-17,
+        "series": [
+          0.004992441678680696,
+          0.003807989422214729,
+          0.004801094782382487,
+          0.003113554029953002
+        ],
+        "positive": 109,
+        "negative": 19,
+        "holm": 1.0325316773513508e-16,
+        "passed": true
+      },
+      "random": {
+        "mean": 0.005110956774451284,
+        "low": 0.004391370683498404,
+        "high": 0.005830542865404164,
+        "p": 1.2050402309464838e-27,
+        "series": [
+          0.006256379446573137,
+          0.0049972416221968855,
+          0.004864762452775382,
+          0.004325443576259733
+        ],
+        "positive": 120,
+        "negative": 8,
+        "holm": 4.820160923785935e-27,
+        "passed": true
+      }
+    },
+    "controls": {
+      "allocation": {
+        "mean": 0.0020454078045491816,
+        "low": 0.001683483857770606,
+        "high": 0.0024073317513277574,
+        "p": 1.2400809522712795e-20,
+        "series": [
+          0.002437522964411709,
+          0.001639251680130771,
+          0.0021370743772674257,
+          0.0019677821963868213
+        ],
+        "positive": 104,
+        "negative": 14,
+        "holm": 3.720242856813838e-20,
+        "passed": true
+      },
+      "type": {
+        "mean": 0.0014934022066832586,
+        "low": 0.0011692429751225366,
+        "high": 0.0018175614382439807,
+        "p": 1.451614084976088e-15,
+        "series": [
+          0.0015463936973402048,
+          0.0012868224840355633,
+          0.0016054675815738058,
+          0.001534925063783461
+        ],
+        "positive": 91,
+        "negative": 13,
+        "holm": 2.903228169952176e-15,
+        "passed": true
+      },
+      "timing": {
+        "mean": 0.0005520055978659229,
+        "low": 0.0003483304599723513,
+        "high": 0.0007556807357594946,
+        "p": 3.735940549112908e-07,
+        "series": [
+          0.0008911292670715046,
+          0.0003524291960952076,
+          0.0005316067956936199,
+          0.00043285713260335986
+        ],
+        "positive": 57,
+        "negative": 17,
+        "holm": 3.735940549112908e-07,
+        "passed": true
+      }
+    },
+    "diagnostic": {
+      "mse_gain": 0.008186982673102904,
+      "repair_gain": -0.0001591796875,
+      "price": 0.0008781249999999999,
+      "timing_error": 0.00037794309786592304,
+      "timing_price": 0.00017406249999999998,
+      "type_error": 0.0003826795504332586,
+      "type_price": 0.00111072265625,
+      "uniform_paid_gain": 0.003989657131906035,
+      "changed_by_price": {
+        "events": 432,
+        "lines": 110
+      },
+      "gain_from_pricing": 0.0010886697835626928,
+      "changes_by_q": [
+        0,
+        54,
+        814,
+        110
+      ]
+    },
+    "groups": {
+      "all": {
+        "n": {
+          "events": 1536,
+          "lines": 128
+        },
+        "paid": {
+          "events": 1286,
+          "lines": 128
+        },
+        "beneficial": {
+          "events": 735,
+          "lines": 127
+        },
+        "harmful": {
+          "events": 551,
+          "lines": 125
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 978,
+          "lines": 128
+        },
+        "useful_skip_missed": {
+          "events": 106,
+          "lines": 54
+        },
+        "paid_wrong_type": {
+          "events": 174,
+          "lines": 88
+        },
+        "paid_gain": 0.008539584281404403,
+        "mean_gain": 0.007149677985602905,
+        "probe_counts": [
+          250,
+          121,
+          854,
+          311
+        ],
+        "regrets": 0.0032146520003389586
+      },
+      "self": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 427,
+          "lines": 127
+        },
+        "beneficial": {
+          "events": 200,
+          "lines": 95
+        },
+        "harmful": {
+          "events": 227,
+          "lines": 112
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 312,
+          "lines": 125
+        },
+        "useful_skip_missed": {
+          "events": 38,
+          "lines": 34
+        },
+        "paid_wrong_type": {
+          "events": 86,
+          "lines": 66
+        },
+        "paid_gain": 0.0028965659796430752,
+        "mean_gain": 0.0024156907681788927,
+        "probe_counts": [
+          85,
+          40,
+          283,
+          104
+        ],
+        "regrets": 0.0049717386929886715
+      },
+      "motor": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 426,
+          "lines": 128
+        },
+        "beneficial": {
+          "events": 185,
+          "lines": 94
+        },
+        "harmful": {
+          "events": 241,
+          "lines": 114
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 292,
+          "lines": 122
+        },
+        "useful_skip_missed": {
+          "events": 27,
+          "lines": 23
+        },
+        "paid_wrong_type": {
+          "events": 53,
+          "lines": 45
+        },
+        "paid_gain": 0.0028432591605683844,
+        "mean_gain": 0.0023656804734416637,
+        "probe_counts": [
+          86,
+          37,
+          285,
+          104
+        ],
+        "regrets": 0.003216067004298436
+      },
+      "world": {
+        "n": {
+          "events": 512,
+          "lines": 128
+        },
+        "paid": {
+          "events": 433,
+          "lines": 127
+        },
+        "beneficial": {
+          "events": 350,
+          "lines": 123
+        },
+        "harmful": {
+          "events": 83,
+          "lines": 62
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 374,
+          "lines": 126
+        },
+        "useful_skip_missed": {
+          "events": 41,
+          "lines": 34
+        },
+        "paid_wrong_type": {
+          "events": 35,
+          "lines": 29
+        },
+        "paid_gain": 0.019708645058143966,
+        "mean_gain": 0.01666766271518816,
+        "probe_counts": [
+          79,
+          44,
+          286,
+          103
+        ],
+        "regrets": 0.001456150303729769
+      },
+      "3": {
+        "n": {
+          "events": 768,
+          "lines": 64
+        },
+        "paid": {
+          "events": 617,
+          "lines": 64
+        },
+        "beneficial": {
+          "events": 354,
+          "lines": 63
+        },
+        "harmful": {
+          "events": 263,
+          "lines": 62
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 460,
+          "lines": 64
+        },
+        "useful_skip_missed": {
+          "events": 59,
+          "lines": 29
+        },
+        "paid_wrong_type": {
+          "events": 87,
+          "lines": 43
+        },
+        "paid_gain": 0.009227325093798922,
+        "mean_gain": 0.007413098415200434,
+        "probe_counts": [
+          151,
+          73,
+          393,
+          151
+        ],
+        "regrets": 0.003044431525827339
+      },
+      "6": {
+        "n": {
+          "events": 768,
+          "lines": 64
+        },
+        "paid": {
+          "events": 669,
+          "lines": 64
+        },
+        "beneficial": {
+          "events": 381,
+          "lines": 64
+        },
+        "harmful": {
+          "events": 288,
+          "lines": 63
+        },
+        "tie": {
+          "events": 0,
+          "lines": 0
+        },
+        "changed": {
+          "events": 518,
+          "lines": 64
+        },
+        "useful_skip_missed": {
+          "events": 47,
+          "lines": 25
+        },
+        "paid_wrong_type": {
+          "events": 87,
+          "lines": 45
+        },
+        "paid_gain": 0.007905300153979266,
+        "mean_gain": 0.006886257556005374,
+        "probe_counts": [
+          99,
+          48,
+          461,
+          160
+        ],
+        "regrets": 0.0033848724748505783
+      }
+    },
+    "best_fixed": "reverse",
+    "J": {
+      "skip": 0.07555508225805126,
+      "knockout": 0.07635931598315908,
+      "reverse": 0.06956687169563212,
+      "neutral": 0.07258417425075607,
+      "full": 0.06840540427244834,
+      "random": 0.07351636104689963,
+      "oracle": 0.06519075227210938
+    }
+  },
+  "primary": true,
+  "practical": true,
+  "passed": true
+}

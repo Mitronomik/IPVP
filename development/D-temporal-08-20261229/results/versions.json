@@ -1,0 +1,25 @@
+{
+  "python": "3.12.10",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "machine": "arm64",
+  "seeds": [
+    880801,
+    880802,
+    880803,
+    880804,
+    880805,
+    880806,
+    880807,
+    880808,
+    880809,
+    880810,
+    880811,
+    880812,
+    880813
+  ],
+  "time4_sha256": "95b0edc44fb0f45b8ec6c0f5e2e36cc0d3fd6431dc6aa3def96454bdbfcd87e8",
+  "time6_sha256": "1961d4ebf3771c612ad11357ae164dd6c75ba416ebcdf5b787d3ea2197bcd723",
+  "time7_sha256": "865de343d38c80f1b68224930dac4eccb27cc0c92cc80a03973753bfaf870384"
+}

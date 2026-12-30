@@ -1,0 +1,20 @@
+{
+  "11": {
+    "detection": true,
+    "response": true,
+    "forecasting": true,
+    "economy": true
+  },
+  "23": {
+    "detection": true,
+    "response": true,
+    "forecasting": true,
+    "economy": true
+  },
+  "37": {
+    "detection": true,
+    "response": true,
+    "forecasting": true,
+    "economy": true
+  }
+}

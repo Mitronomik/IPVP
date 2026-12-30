@@ -1,0 +1,10 @@
+D-temporal-15 False False
+D-temporal-15: input pins, 144 lines, 720 histories, matched prefixes and MAC bounds OK
+12 augmented least-squares fits, maximum absolute raw score error 6.938893903907228e-17
+240 paired exam contexts, both menus, 14 tests, Holm, coverage, 8 pair summaries and verdicts OK
+decisions.npz OK
+model0.npz OK
+model1.npz OK
+model2.npz OK
+model3.npz OK
+53 arrays, summary, full ledger and diagnostic reproduced

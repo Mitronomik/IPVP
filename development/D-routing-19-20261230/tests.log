@@ -1,0 +1,12 @@
+test_false_post_or_bill_or_forecast (test_route19.RouteTests.test_false_post_or_bill_or_forecast) ... ok
+test_fixed_timing_margin (test_route19.RouteTests.test_fixed_timing_margin) ... ok
+test_holm_and_direction (test_route19.RouteTests.test_holm_and_direction) ... ok
+test_no_paid_trials (test_route19.RouteTests.test_no_paid_trials) ... ok
+test_synthetic_success_and_independent_audit (test_route19.RouteTests.test_synthetic_success_and_independent_audit) ... ok
+test_uncertainty_can_withhold_beneficial_trial (test_route19.RouteTests.test_uncertainty_can_withhold_beneficial_trial) ... ok
+test_veto_and_reserve (test_route19.RouteTests.test_veto_and_reserve) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.774s
+
+OK

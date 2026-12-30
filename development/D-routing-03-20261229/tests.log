@@ -1,0 +1,7 @@
+test_off_protocol (test_value.Trial.test_off_protocol) ... ok
+test_price (test_value.Trial.test_price) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.809s
+
+OK

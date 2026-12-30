@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="574" viewBox="0 0 1000 574">
+<rect width="1000" height="574" fill="#fafbfc"/><g font-family="Arial, sans-serif" font-size="15" fill="#23374b">
+<text x="35" y="38" text-anchor="start" font-weight="700" font-size="24" fill="#23374b">Как сеть использовала прежние законы</text>
+<text x="35" y="82" text-anchor="start" font-weight="700" font-size="18" fill="#23374b">Вес A при частичном возврате</text>
+<text x="35" y="106" text-anchor="start" font-weight="400" font-size="15" fill="#607384">Превышение над новым законом, п.п.</text>
+<path d="M60 300 L450 300" stroke="#cad3d9" stroke-width="1"/>
+<rect x="84" y="226.54694030036495" width="48" height="73.45305969963503" fill="#607384"/>
+<text x="108" y="218.54694030036495" text-anchor="middle" font-weight="700" font-size="16" fill="#607384">8,3</text>
+<text x="108" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">8</text>
+<rect x="178" y="171.96795453146783" width="48" height="128.03204546853217" fill="#607384"/>
+<text x="202" y="163.96795453146783" text-anchor="middle" font-weight="700" font-size="16" fill="#607384">14,4</text>
+<text x="202" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">16</text>
+<rect x="272" y="205.69589713813366" width="48" height="94.30410286186634" fill="#607384"/>
+<text x="296" y="197.69589713813366" text-anchor="middle" font-weight="700" font-size="16" fill="#607384">10,6</text>
+<text x="296" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">24</text>
+<rect x="366" y="244.73598945580366" width="48" height="55.26401054419634" fill="#006e67"/>
+<text x="390" y="236.73598945580366" text-anchor="middle" font-weight="700" font-size="16" fill="#006e67">6,2</text>
+<text x="390" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">32</text>
+<path d="M60 211 H450" stroke="#b14b20" stroke-width="2" stroke-dasharray="4,4"/>
+<text x="450" y="204" text-anchor="end" font-weight="400" font-size="14" fill="#b14b20">порог 10</text>
+<text x="255" y="348" text-anchor="middle" font-weight="400" font-size="15" fill="#607384">Число наблюдений после смены</text>
+<text x="524" y="82" text-anchor="start" font-weight="700" font-size="18" fill="#23374b">Точность по 16 ситуациям</text>
+<text x="524" y="106" text-anchor="start" font-weight="400" font-size="15" fill="#607384">13 прежних и 3 изменившихся ответа</text>
+<path d="M573 300.0 L951 300.0" stroke="#cad3d9" stroke-width="1"/>
+<text x="567" y="305.0" text-anchor="end" font-weight="400" font-size="14" fill="#607384">50%</text>
+<path d="M573 220.0 L951 220.0" stroke="#cad3d9" stroke-width="1"/>
+<text x="567" y="225.0" text-anchor="end" font-weight="400" font-size="14" fill="#607384">75%</text>
+<path d="M573 140.0 L951 140.0" stroke="#cad3d9" stroke-width="1"/>
+<text x="567" y="145.0" text-anchor="end" font-weight="400" font-size="14" fill="#607384">100%</text>
+<circle cx="573.0" cy="216.73076923076923" r="3.5" fill="#006e67"/>
+<circle cx="598.2" cy="163.52564102564097" r="3.5" fill="#006e67"/>
+<circle cx="623.4" cy="161.21794871794867" r="3.5" fill="#006e67"/>
+<circle cx="648.6" cy="153.14102564102564" r="3.5" fill="#006e67"/>
+<circle cx="699.0" cy="147.37179487179486" r="3.5" fill="#006e67"/>
+<circle cx="749.4" cy="145.06410256410254" r="3.5" fill="#006e67"/>
+<circle cx="850.2" cy="143.3333333333333" r="3.5" fill="#006e67"/>
+<circle cx="951.0" cy="142.30769230769226" r="3.5" fill="#006e67"/>
+<polyline points="573.0,216.73076923076923 598.2,163.52564102564097 623.4,161.21794871794867 648.6,153.14102564102564 699.0,147.37179487179486 749.4,145.06410256410254 850.2,143.3333333333333 951.0,142.30769230769226" fill="none" stroke="#006e67" stroke-width="2.6"/>
+<circle cx="573.0" cy="281.1111111111111" r="3.5" fill="#b14b20"/>
+<circle cx="598.2" cy="214.16666666666669" r="3.5" fill="#b14b20"/>
+<circle cx="623.4" cy="206.1111111111111" r="3.5" fill="#b14b20"/>
+<circle cx="648.6" cy="168.33333333333334" r="3.5" fill="#b14b20"/>
+<circle cx="699.0" cy="166.11111111111111" r="3.5" fill="#b14b20"/>
+<circle cx="749.4" cy="156.3888888888889" r="3.5" fill="#b14b20"/>
+<circle cx="850.2" cy="154.16666666666669" r="3.5" fill="#b14b20"/>
+<circle cx="951.0" cy="148.6111111111111" r="3.5" fill="#b14b20"/>
+<polyline points="573.0,281.1111111111111 598.2,214.16666666666669 623.4,206.1111111111111 648.6,168.33333333333334 699.0,166.11111111111111 749.4,156.3888888888889 850.2,154.16666666666669 951.0,148.6111111111111" fill="none" stroke="#b14b20" stroke-width="2.6"/>
+<text x="573.0" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">8</text>
+<text x="648.6" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">32</text>
+<text x="749.4" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">64</text>
+<text x="850.2" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">96</text>
+<text x="951.0" y="322" text-anchor="middle" font-weight="400" font-size="15" fill="#23374b">128</text>
+<text x="585" y="348" text-anchor="start" font-weight="400" font-size="15" fill="#006e67">Прежние</text>
+<text x="765" y="348" text-anchor="start" font-weight="400" font-size="15" fill="#b14b20">Изменившиеся</text>
+<path d="M35 368 L965 368" stroke="#cad3d9" stroke-width="1"/>
+<text x="35" y="399" text-anchor="start" font-weight="700" font-size="18" fill="#23374b">Прогноз на четырёх скрытых ситуациях</text>
+<text x="35" y="431" text-anchor="start" font-weight="400" font-size="15" fill="#23374b">Комбинация, шум 6%</text>
+<path d="M283 426 L868.1106770833333 426" stroke="#006e67" stroke-width="14"/>
+<text x="880.1106770833333" y="431" text-anchor="start" font-weight="700" font-size="15" fill="#006e67">79,1%</text>
+<text x="35" y="460" text-anchor="start" font-weight="400" font-size="15" fill="#23374b">Комбинация, шум 12%</text>
+<path d="M283 455 L765.734375 455" stroke="#006e67" stroke-width="14"/>
+<text x="777.734375" y="460" text-anchor="start" font-weight="700" font-size="15" fill="#006e67">65,2%</text>
+<text x="35" y="489" text-anchor="start" font-weight="400" font-size="15" fill="#23374b">Open 07, шум 6%</text>
+<path d="M283 484 L652.5182291666666 484" stroke="#607384" stroke-width="14"/>
+<text x="664.5182291666666" y="489" text-anchor="start" font-weight="700" font-size="15" fill="#607384">49,9%</text>
+<text x="35" y="518" text-anchor="start" font-weight="400" font-size="15" fill="#23374b">Случайное правило, шум 6%</text>
+<path d="M283 513 L649.1458333333334 513" stroke="#607384" stroke-width="14"/>
+<text x="661.1458333333334" y="518" text-anchor="start" font-weight="700" font-size="15" fill="#607384">49,5%</text>
+<text x="35" y="560" text-anchor="start" font-weight="400" font-size="14" fill="#607384">Средние трёх обучений. Вес A на шаге 32 проверялся по протоколу, более ранние точки добавлены после анализа.</text>
+</g></svg>

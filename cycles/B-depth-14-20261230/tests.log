@@ -1,0 +1,25 @@
+test_absence_appears_in_training (test_depth14.ModelTests.test_absence_appears_in_training) ... ok
+test_calibration_only (test_depth14.ModelTests.test_calibration_only) ... ok
+test_coverage_guard (test_depth14.ModelTests.test_coverage_guard) ... ok
+test_discount_only_resource (test_depth14.ModelTests.test_discount_only_resource) ... ok
+test_holdout_excluded (test_depth14.ModelTests.test_holdout_excluded) ... ok
+test_no_code_dependence (test_depth14.ModelTests.test_no_code_dependence) ... ok
+test_no_difference_missing (test_depth14.ModelTests.test_no_difference_missing) ... ok
+test_no_hidden_future (test_depth14.ModelTests.test_no_hidden_future) ... ok
+test_no_hidden_scores (test_depth14.ModelTests.test_no_hidden_scores) ... ok
+test_prior_is_valid (test_depth14.ModelTests.test_prior_is_valid) ... ok
+test_unchanged_physical_cost (test_depth14.ModelTests.test_unchanged_physical_cost) ... ok
+test_unseen_price_not_training (test_depth14.ModelTests.test_unseen_price_not_training) ... ok
+test_conditional_permutation (test_depth14.QuoteTests.test_conditional_permutation) ... ok
+test_decline (test_depth14.QuoteTests.test_decline) ... ok
+test_holm_does_not_reward_negative (test_depth14.QuoteTests.test_holm_does_not_reward_negative) ... ok
+test_no_second_purchase (test_depth14.QuoteTests.test_no_second_purchase) ... ok
+test_permutation_after_unanimous_purchase (test_depth14.QuoteTests.test_permutation_after_unanimous_purchase) ... ok
+test_purchase_terminal (test_depth14.QuoteTests.test_purchase_terminal) ... ok
+test_renew (test_depth14.QuoteTests.test_renew) ... ok
+test_unprofitable_resumption (test_depth14.QuoteTests.test_unprofitable_resumption) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.334s
+
+OK

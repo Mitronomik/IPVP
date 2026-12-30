@@ -1,0 +1,27 @@
+test_audit_and_tampering (test_depth19.Files.test_audit_and_tampering) ... ok
+test_bad_rows (test_depth19.Files.test_bad_rows) ... ok
+test_end_to_end (test_depth19.Files.test_end_to_end) ... ok
+test_tampered_archives (test_depth19.Files.test_tampered_archives) ... ok
+test_tampered_expense (test_depth19.Files.test_tampered_expense) ... ok
+test_changed_advice (test_depth19.Geometry.test_changed_advice) ... ok
+test_fixed_reference (test_depth19.Geometry.test_fixed_reference) ... ok
+test_permutation (test_depth19.Geometry.test_permutation) ... ok
+test_real_weight_correspondence (test_depth19.Geometry.test_real_weight_correspondence) ... ok
+test_closed_testing (test_depth19.PairedTests.test_closed_testing) ... ok
+test_constant_contrasts (test_depth19.PairedTests.test_constant_contrasts) ... ok
+test_reject_incomplete (test_depth19.PairedTests.test_reject_incomplete) ... ok
+test_two_series_insufficient (test_depth19.PairedTests.test_two_series_insufficient) ... ok
+test_cluster (test_depth19.Resampling.test_cluster) ... ok
+test_percentiles (test_depth19.Resampling.test_percentiles) ... ok
+test_strata (test_depth19.Resampling.test_strata) ... ok
+test_cluster_coverage (test_depth19.Verdict.test_cluster_coverage) ... ok
+test_forecast_alone_insufficient (test_depth19.Verdict.test_forecast_alone_insufficient) ... ok
+test_guard_late_retention (test_depth19.Verdict.test_guard_late_retention) ... ok
+test_spread_changes_choice_only (test_depth19.Verdict.test_spread_changes_choice_only) ... ok
+test_strict_winner (test_depth19.Verdict.test_strict_winner) ... ok
+test_unavailable_choice (test_depth19.Verdict.test_unavailable_choice) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.487s
+
+OK

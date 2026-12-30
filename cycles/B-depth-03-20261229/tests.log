@@ -1,0 +1,12 @@
+test_arrival_and_expiry (test_depth3.TestDelay.test_arrival_and_expiry) ... ok
+test_empty (test_depth3.TestDelay.test_empty) ... ok
+test_fixed_grid_sanity (test_depth3.TestDelay.test_fixed_grid_sanity) ... ok
+test_future_and_missing_outcomes (test_depth3.TestDelay.test_future_and_missing_outcomes) ... ok
+test_order_and_age (test_depth3.TestDelay.test_order_and_age) ... ok
+test_small_retrain (test_depth3.TestDelay.test_small_retrain) ... ok
+test_trajectories (test_depth3.TestDelay.test_trajectories) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.723s
+
+OK

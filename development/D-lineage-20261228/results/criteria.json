@@ -1,0 +1,20 @@
+{
+  "11": {
+    "detection": true,
+    "revision": true,
+    "acquisition": true,
+    "conflict": true
+  },
+  "23": {
+    "detection": true,
+    "revision": true,
+    "acquisition": true,
+    "conflict": true
+  },
+  "37": {
+    "detection": true,
+    "revision": true,
+    "acquisition": true,
+    "conflict": true
+  }
+}

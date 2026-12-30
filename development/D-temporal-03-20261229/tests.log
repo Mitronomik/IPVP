@@ -1,0 +1,10 @@
+test_extraction (test_time3.TestProbes.test_extraction) ... ok
+test_features (test_time3.TestProbes.test_features) ... ok
+test_inaccessible_bits (test_time3.TestProbes.test_inaccessible_bits) ... ok
+test_intervention (test_time3.TestProbes.test_intervention) ... ok
+test_training (test_time3.TestProbes.test_training) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.435s
+
+OK

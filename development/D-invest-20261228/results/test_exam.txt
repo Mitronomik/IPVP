@@ -1,0 +1,1 @@
+All 10 horizons: fixed choices, rational anchor, no-information limits, oracle, placebo OK

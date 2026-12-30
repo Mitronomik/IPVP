@@ -1,0 +1,3 @@
+{'arm': 'FreeCut', 'seed': 23, 'lex': 'old', 'mode': 'own', 'stage': 'G', 'k': 1, 'q': 0, 'n': 96, 'errors': np.int64(96), 'choose_k': np.int64(0), 'choose_q': np.int64(96), 'other': np.int64(0)}
+{'arm': 'FreeCut', 'seed': 23, 'lex': 'old', 'mode': 'own', 'stage': 'B', 'k': 1, 'q': 2, 'n': 96, 'errors': np.int64(76), 'choose_k': np.int64(76), 'choose_q': np.int64(20), 'other': np.int64(0)}
+{'arm': 'FreeCut', 'seed': 23, 'lex': 'old', 'mode': 'key', 'stage': 'G', 'k': 1, 'q': 0, 'n': 96, 'errors': np.int64(96), 'choose_k': np.int64(0), 'choose_q': np.int64(96), 'other': np.int64(0)}

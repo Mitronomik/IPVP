@@ -1,0 +1,122 @@
+{
+  "1": {
+    "observed": {
+      "n": 256,
+      "reads": 195,
+      "age": [
+        97,
+        54,
+        31,
+        13
+      ],
+      "trial_source": 128,
+      "same_law": 108
+    },
+    "comparisons": {
+      "blank": {
+        "current": -0.00043291851836629977,
+        "old": -0.0001918842658486926,
+        "expense": 1.892609375e-05,
+        "total": -0.0006058766904649906,
+        "same": -0.0007616125413999562,
+        "change": -0.00045014083953002533,
+        "different_arm": 46,
+        "different_action": 44,
+        "different_steps": 112
+      },
+      "shuffle": {
+        "current": 0.00012272267968891487,
+        "old": 1.557257440331457e-05,
+        "expense": -1.12e-06,
+        "total": 0.00013717525409222923,
+        "same": 0.0002508851684019015,
+        "change": 2.3465339782556983e-05,
+        "different_arm": 16,
+        "different_action": 16,
+        "different_steps": 18
+      },
+      "direct": {
+        "current": -0.019943491895617338,
+        "old": -0.0017086955521181065,
+        "expense": -3.87728125e-05,
+        "total": -0.021690960260235446,
+        "same": -0.021165203317589802,
+        "change": -0.022216717202881094,
+        "different_arm": 62,
+        "different_action": 62,
+        "different_steps": 251
+      },
+      "fixed": {
+        "current": -0.020998422534070613,
+        "old": -0.0018460617393890836,
+        "expense": -3.27071875e-05,
+        "total": -0.0228771914609597,
+        "same": -0.02235759180571873,
+        "change": -0.023396791116200674,
+        "different_arm": 57,
+        "different_action": 57,
+        "different_steps": 256
+      }
+    }
+  },
+  "4": {
+    "observed": {
+      "n": 256,
+      "reads": 187,
+      "age": [
+        103,
+        46,
+        25,
+        13
+      ],
+      "trial_source": 130,
+      "same_law": 108
+    },
+    "comparisons": {
+      "blank": {
+        "current": -0.001079861694362604,
+        "old": -0.0002173969245644479,
+        "expense": 3.4396875e-05,
+        "total": -0.0012628617439270507,
+        "same": -0.001346425389312878,
+        "change": -0.0011792980985412234,
+        "different_arm": 48,
+        "different_action": 47,
+        "different_steps": 112
+      },
+      "shuffle": {
+        "current": 0.00020147140827691206,
+        "old": 2.3352291271561967e-05,
+        "expense": -9.668750000000002e-07,
+        "total": 0.00022385682454847416,
+        "same": 0.00039235397999647656,
+        "change": 5.535966910047175e-05,
+        "different_arm": 14,
+        "different_action": 14,
+        "different_steps": 16
+      },
+      "direct": {
+        "current": -0.017628193330184568,
+        "old": -0.0016210709286277884,
+        "expense": -0.00019401125000000001,
+        "total": -0.019443275508812353,
+        "same": -0.01893971118063866,
+        "change": -0.019946839836986047,
+        "different_arm": 65,
+        "different_action": 65,
+        "different_steps": 252
+      },
+      "fixed": {
+        "current": -0.01886073106522114,
+        "old": -0.0017504083089142802,
+        "expense": -0.00019126125,
+        "total": -0.02080240062413542,
+        "same": -0.020060478851586183,
+        "change": -0.021544322396684655,
+        "different_arm": 60,
+        "different_action": 60,
+        "different_steps": 256
+      }
+    }
+  }
+}

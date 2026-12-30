@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="507" viewBox="0 0 1000 507" role="img" aria-labelledby="title">
+<title id="title">Частота проверок и выбор независимого адреса</title>
+<rect width="1000" height="507" fill="#f8fafc"/>
+<text x="28" y="38" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="700">Сеть различает риск, но теряет независимый источник</text>
+<text x="28" y="68" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">Доли за последние 96 шагов по 30 жизням</text>
+<line x1="30" y1="102" x2="54" y2="102" stroke="#087668" stroke-width="7"/>
+<text x="65" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">v0.24</text>
+<line x1="213" y1="102" x2="237" y2="102" stroke="#bb6726" stroke-width="7"/>
+<text x="248" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">Случайный адрес</text>
+<line x1="507" y1="102" x2="531" y2="102" stroke="#3759bf" stroke-width="7"/>
+<text x="542" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">Правило разногласий</text>
+<line x1="357.0" y1="142" x2="357.0" y2="445" stroke="#dae3eb" stroke-width="1"/>
+<text x="357.0" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">0</text>
+<line x1="488.25" y1="142" x2="488.25" y2="445" stroke="#dae3eb" stroke-width="1"/>
+<text x="488.25" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">25</text>
+<line x1="619.5" y1="142" x2="619.5" y2="445" stroke="#dae3eb" stroke-width="1"/>
+<text x="619.5" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">50</text>
+<line x1="750.75" y1="142" x2="750.75" y2="445" stroke="#dae3eb" stroke-width="1"/>
+<text x="750.75" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">75</text>
+<line x1="882.0" y1="142" x2="882.0" y2="445" stroke="#dae3eb" stroke-width="1"/>
+<text x="882.0" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">100</text>
+<text x="26" y="184" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600">Проверки в проблемной группе</text>
+<line x1="357" y1="161" x2="611.8220832853601" y2="161" stroke="#087668" stroke-width="7"/>
+<text x="621.8220832853601" y="166" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600">48,5%</text>
+<line x1="357" y1="180" x2="603.9442189344061" y2="180" stroke="#bb6726" stroke-width="7"/>
+<text x="613.9442189344061" y="185" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600">47,0%</text>
+<line x1="357" y1="199" x2="665.2317932456313" y2="199" stroke="#3759bf" stroke-width="7"/>
+<text x="675.2317932456313" y="204" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600">58,7%</text>
+<text x="26" y="262" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600">Проверки в исправной группе</text>
+<line x1="357" y1="239" x2="360.84263706325135" y2="239" stroke="#087668" stroke-width="7"/>
+<text x="370.84263706325135" y="244" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600">0,7%</text>
+<line x1="357" y1="258" x2="360.81503833838894" y2="258" stroke="#bb6726" stroke-width="7"/>
+<text x="370.81503833838894" y="263" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600">0,7%</text>
+<line x1="357" y1="277" x2="357.0" y2="277" stroke="#3759bf" stroke-width="7"/>
+<text x="367.0" y="282" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600">0,0%</text>
+<text x="26" y="340" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600">Верный адрес без перестановки</text>
+<line x1="357" y1="317" x2="686.893333369417" y2="317" stroke="#087668" stroke-width="7"/>
+<text x="696.893333369417" y="322" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600">62,8%</text>
+<line x1="357" y1="336" x2="623.1966067842944" y2="336" stroke="#bb6726" stroke-width="7"/>
+<text x="633.1966067842944" y="341" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600">50,7%</text>
+<line x1="357" y1="355" x2="882.0" y2="355" stroke="#3759bf" stroke-width="7"/>
+<text x="892.0" y="360" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600">100,0%</text>
+<text x="26" y="418" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600">Верный адрес после перестановки</text>
+<line x1="357" y1="395" x2="544.431908999914" y2="395" stroke="#087668" stroke-width="7"/>
+<text x="554.431908999914" y="400" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600">35,7%</text>
+<line x1="357" y1="414" x2="622.3827896453937" y2="414" stroke="#bb6726" stroke-width="7"/>
+<text x="632.3827896453937" y="419" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600">50,5%</text>
+<line x1="357" y1="433" x2="412.26223025129593" y2="433" stroke="#3759bf" stroke-width="7"/>
+<text x="422.26223025129593" y="438" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600">10,5%</text>
+<text x="28" y="478" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400">Первые две строки — доля задач с дополнительной проверкой. Нижние — доля независимых проверок.</text>
+</svg>

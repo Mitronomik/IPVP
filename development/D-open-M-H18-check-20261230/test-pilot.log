@@ -1,0 +1,9 @@
+test_choice_and_expiry (test_pilot.PilotTests.test_choice_and_expiry) ... ok
+test_null_slot (test_pilot.PilotTests.test_null_slot) ... ok
+test_reject_tampering (test_pilot.PilotTests.test_reject_tampering) ... ok
+test_revision (test_pilot.PilotTests.test_revision) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK

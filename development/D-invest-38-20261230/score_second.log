@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest38/score_final.py", line 14, in <module>
+    score.verdict(score.diag(),score.native())
+  File "/workspace/scratch/21604f7322b0/invest38/score.py", line 64, in verdict
+    for metric in MAIN+['Joint']:gate(metric,byseed(metric),.5 if metric=='Joint' else 2/3)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest38/score.py", line 62, in gate
+    checks.append(dict(arm=a,mode=m,test=name,threshold=limit,mean=val.mean(),nseeds=ok.sum(),nblocks=bcount,passed=enough,**dict(zip(SEEDS,val))))
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: keywords must be strings

@@ -1,0 +1,9 @@
+Example 1701 L8 row0. Full orders, closed then temporary [[1 0]
+ [1 0]
+ [1 0]
+ [1 0]
+ [1 0]]
+Main pairs 4608 correct pair count over seeds 20468 out of 23040
+Long32 pairs 3072 correct pair count over seeds 12239 out of 15360
+Long64 pairs 3072 correct pair count over seeds 10375 out of 15360
+Ordered pairs 3072 correct pair count over seeds 10386 out of 15360

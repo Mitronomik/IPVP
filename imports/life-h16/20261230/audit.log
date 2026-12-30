@@ -1,0 +1,5 @@
+192 training and 96 test lines, 8 scenarios each, all tariffs, steps and budgets matched
+8 augmented least-squares fits, max parameter error 4.451734120225481e-16 best plan 0
+768 first queries, follow-up decisions, actions and predictions matched
+All 201 summary values matched including Holm families, coverage, risks, plans, twins
+primary False practical False PASS audit

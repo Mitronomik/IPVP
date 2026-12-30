@@ -1,0 +1,4 @@
+NumPy verification passed for 13 lines, 159744 inputs, 159744 paired payments,
+958464 address and adoption decisions across six policies, 208 reward rows.
+Confidence tolerance 2e-6, score sign tolerance 5e-6, reward tolerance 1e-12.
+Qualified lines: 13 Primary: True

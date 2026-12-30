@@ -1,0 +1,15 @@
+Life-H14 independent audit: pinned D0 environment, growth and gradient
+Life 0.2 SHA-256 files 67 including the 48 raw archives
+FIRST.sha256 files matched 51 (content comparison only, not a pre-run code commitment)
+training warmup 36, unavailable at start [(2026123012, 3), (2026123012, 7)]
+caveat: stable training continuation repeats 432 warmup batches (t=1..12), same proposal seeds
+training rows replayed, augmented least-squares fit OK 506
+training rows with observations repeated from warmup 235
+held-out continuation seeds distinct from warmup and training, exams 20/21, labels 70
+series 0 all 16 pairs verified
+series 1 all 16 pairs verified
+series 2 all 16 pairs verified
+48 pairs, 480 starts, 9600 transitions (including shadow evaluation when eligible)
+19200 RNN exam MSE values verified from tensors using a separate forward pass
+max abs errors weights / exam / complete record: 0.0 5.551115123125783e-17 5.551115123125783e-17
+PASS: event and fit reproduction, atol=1e-12. Aggregate tests outside this audit.

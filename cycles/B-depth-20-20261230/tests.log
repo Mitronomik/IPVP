@@ -1,0 +1,35 @@
+test_declines_honored (test_depth20.ControlChecks.test_declines_honored) ... ok
+test_read_only (test_depth20.ControlChecks.test_read_only) ... ok
+test_same_fees (test_depth20.ControlChecks.test_same_fees) ... ok
+test_silence_copies (test_depth20.ControlChecks.test_silence_copies) ... ok
+test_strictly_collinear (test_depth20.ControlChecks.test_strictly_collinear) ... ok
+test_synthetic_mechanism (test_depth20.ControlChecks.test_synthetic_mechanism) ... ok
+test_zero_signal (test_depth20.ControlChecks.test_zero_signal) ... ok
+test_apply_wrongly_to_healthy_nodes (test_depth20.Functional.test_apply_wrongly_to_healthy_nodes) ... ok
+test_bad_tariff (test_depth20.Functional.test_bad_tariff) ... ok
+test_balanced_causes (test_depth20.Functional.test_balanced_causes) ... ok
+test_balanced_denominators (test_depth20.Functional.test_balanced_denominators) ... ok
+test_check_purchased_fork (test_depth20.Functional.test_check_purchased_fork) ... ok
+test_cli_and_holdout (test_depth20.Functional.test_cli_and_holdout) ... ok
+test_decision_boundary (test_depth20.Functional.test_decision_boundary) ... ok
+test_illegal_action (test_depth20.Functional.test_illegal_action) ... ok
+test_invalid_pad (test_depth20.Functional.test_invalid_pad) ... ok
+test_localization_independent_of_acceptance (test_depth20.Functional.test_localization_independent_of_acceptance) ... ok
+test_target_outside_width (test_depth20.Functional.test_target_outside_width) ... ok
+test_tied_healthy_controls (test_depth20.Functional.test_tied_healthy_controls) ... ok
+test_voluntary_missing (test_depth20.Functional.test_voluntary_missing) ... ok
+test_closed_testing (test_depth20.Statistics.test_closed_testing) ... ok
+test_constant_contrasts (test_depth20.Statistics.test_constant_contrasts) ... ok
+test_direct_t (test_depth20.Statistics.test_direct_t) ... ok
+test_disallow_nan_and_sizes (test_depth20.Statistics.test_disallow_nan_and_sizes) ... ok
+test_three_positive_series (test_depth20.Statistics.test_three_positive_series) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.373s
+
+OK
+test 6912 unit effects verified, max abs error 4.440892098500626e-16
+B-depth-20 True
+test 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+confirm 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+12 contrasts, closed testing, coverage and decision criteria matched

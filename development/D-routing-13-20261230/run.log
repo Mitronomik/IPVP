@@ -1,0 +1,20 @@
+Archived training samples [15843, 1139, 690, 449]
+53100001 0 35 arrays
+53100001 8 35 arrays
+53100001 16 35 arrays
+53100001 24 35 arrays
+53100001 32 35 arrays
+53100001 40 35 arrays
+54100001 0 35 arrays
+54100001 8 35 arrays
+54100001 16 35 arrays
+54100001 24 35 arrays
+54100001 32 35 arrays
+54100001 40 35 arrays
+55100001 0 35 arrays
+55100001 8 35 arrays
+55100001 16 35 arrays
+55100001 24 35 arrays
+55100001 32 35 arrays
+55100001 40 35 arrays
+{'primary': False, 'practical': False, 'coverage': {'noQ': True, 'noM': True, 'permutation': True}, 'safety': {'single': True, 'pair': True, 'absent': True, 'noise': True}}

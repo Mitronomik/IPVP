@@ -1,0 +1,15 @@
+test_alarm_and_ablation (test_life20.Life.test_alarm_and_ablation) ... ok
+test_archive (test_life20.Life.test_archive) ... ok
+test_boundary_and_address (test_life20.Life.test_boundary_and_address) ... ok
+test_corruption (test_life20.Life.test_corruption) ... ok
+test_map_control (test_life20.Life.test_map_control) ... ok
+test_neutral_command (test_life20.Life.test_neutral_command) ... ok
+test_no_outcome_leak (test_life20.Life.test_no_outcome_leak) ... ok
+test_observation_timing (test_life20.Life.test_observation_timing) ... ok
+test_recover_decisions (test_life20.Life.test_recover_decisions) ... ok
+test_rows (test_life20.Life.test_rows) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.075s
+
+OK

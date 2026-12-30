@@ -1,0 +1,6 @@
+128 seeds and laws, 256 decisions, 4096 continuation budgets verified
+Four paired comparisons, two Holm families, coverage and 72 summary fields checked
+primary True practical False
+128 trials, 128 fixed-width starts, 128 accepted G states, 2816 working updates checked
+Maximum independent reconstruction gaps {'signals': 1.1102230246251565e-16, 'fixed': 1.1102230246251565e-16, 'accepted': 1.6653345369377348e-16, 'exam': 1.1102230246251565e-16}
+PASS

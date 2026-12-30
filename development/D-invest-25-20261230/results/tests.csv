@@ -1,0 +1,13 @@
+scope,name,delta,wins,ties,losses,met
+refusal,GateB-minus-force,0.0020310222853572478,10,0,2,1
+refusal,GateB-minus-zero_pay,0.008222977495176318,11,0,1,1
+refusal,GateB-minus-mix,0.004371691447611718,10,0,2,1
+secondary,GateA-minus-force,0.026148803013652855,12,0,0,1
+secondary,GateA-minus-zero_pay,0.00040278655059011455,6,0,6,0
+secondary,GateA-minus-mix,0.008017928760179078,12,0,0,1
+criterion,low-minus-high,0.06418185763888888,12,0,0,1
+criterion,ForceB-minus-ForceA,0.03193797167288181,12,0,0,1
+criterion,ForceB-minus-BlindB,0.0028564695881631423,9,0,3,0
+criterion,ForceB-minus-HighB,0.0009652679838504999,10,0,2,1
+criterion,ForceB-minus-FlipB,0.0038217375720136417,12,0,0,1
+combined,GateB-minus-GateA,0.0078201909445862,11,0,1,1

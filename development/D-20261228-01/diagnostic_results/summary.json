@@ -1,0 +1,144 @@
+[
+  {
+    "accepted_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "complex_block35_mse_mean": 0.13611710180669215,
+    "condition": "stable",
+    "mac_mean": 24753600.0,
+    "mode": "fixed3",
+    "rejected_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "simple_block23_mse_mean": 0.019175228205223157,
+    "simple_block35_mse_mean": 0.008968204427767157,
+    "simple_final_mse_mean": 0.006861423727163864,
+    "units_final": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "accepted_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "complex_block35_mse_mean": 0.13611710180669215,
+    "condition": "stable",
+    "mac_mean": 24753600.0,
+    "mode": "adaptive",
+    "rejected_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "simple_block23_mse_mean": 0.019175228205223157,
+    "simple_block35_mse_mean": 0.008968204427767157,
+    "simple_final_mse_mean": 0.006861423727163864,
+    "units_final": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "accepted_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "complex_block35_mse_mean": 0.10292815402934008,
+    "condition": "switch",
+    "mac_mean": 26339904.0,
+    "mode": "fixed3",
+    "rejected_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "simple_block23_mse_mean": 0.019175228205223157,
+    "simple_block35_mse_mean": 0.014544862614141877,
+    "simple_final_mse_mean": 0.006793935103752524,
+    "units_final": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  {
+    "accepted_blocks": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "complex_block35_mse_mean": 0.10292815402934008,
+    "condition": "switch",
+    "mac_mean": 30920112.0,
+    "mode": "adaptive",
+    "rejected_blocks": [
+      [
+        26,
+        29,
+        32,
+        35
+      ],
+      [
+        26,
+        29,
+        32,
+        35
+      ],
+      [
+        26
+      ],
+      [
+        26,
+        29,
+        32,
+        35
+      ],
+      [
+        26,
+        29,
+        32,
+        35
+      ]
+    ],
+    "simple_block23_mse_mean": 0.019175228205223157,
+    "simple_block35_mse_mean": 0.014544862614141877,
+    "simple_final_mse_mean": 0.006793935103752524,
+    "units_final": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  }
+]

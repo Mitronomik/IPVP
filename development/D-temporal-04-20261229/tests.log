@@ -1,0 +1,11 @@
+test_action_precedes_hidden_data (test_time4.StudyTests.test_action_precedes_hidden_data) ... ok
+test_equal_budget_expectation (test_time4.StudyTests.test_equal_budget_expectation) ... ok
+test_identical_archive_until_shift (test_time4.StudyTests.test_identical_archive_until_shift) ... ok
+test_intervention_is_message_only (test_time4.StudyTests.test_intervention_is_message_only) ... ok
+test_long_matches_short_within_window (test_time4.StudyTests.test_long_matches_short_within_window) ... ok
+test_only_bought_readings (test_time4.StudyTests.test_only_bought_readings) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.735s
+
+OK

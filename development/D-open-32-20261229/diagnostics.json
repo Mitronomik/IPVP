@@ -1,0 +1,135 @@
+{
+  "primary_gain": {
+    "mean": 0.0027709266005403656,
+    "median": 0.0027081593473941836,
+    "positive": 27,
+    "sum": 0.08312779801621097
+  },
+  "replace_gain": {
+    "mean": 0.0015104537844900395,
+    "median": 0.0012213666175148908,
+    "positive": 18,
+    "sum": 0.04531361353470118
+  },
+  "R_gain": {
+    "mean": 0.002019324677554715,
+    "median": 0.0,
+    "positive": 12,
+    "sum": 0.06057974032664145
+  },
+  "R_sham": {
+    "mean": 7.503438181566285e-05,
+    "median": 0.0,
+    "positive": 10,
+    "sum": 0.0022510314544698855
+  },
+  "R_post_test": {
+    "mean": 0.3333333333333333,
+    "median": 0.0,
+    "positive": 10,
+    "sum": 10.0
+  },
+  "R_post_none": {
+    "mean": 0.0,
+    "median": 0.0,
+    "positive": 0,
+    "sum": 0.0
+  },
+  "R_no_use": {
+    "mean": 0.26666666666666666,
+    "median": 0.0,
+    "positive": 8,
+    "sum": 8.0
+  },
+  "C_candidates": {
+    "mean": 0.0,
+    "median": 0.0,
+    "positive": 0,
+    "sum": 0.0
+  },
+  "B_exhaust": {
+    "mean": 121.76666666666667,
+    "median": 99.5,
+    "positive": 30,
+    "sum": 3653.0
+  },
+  "G_probe": {
+    "mean": 0.6333333333333333,
+    "median": 1.0,
+    "positive": 19,
+    "sum": 19.0
+  },
+  "G_before": {
+    "mean": 0.5666666666666667,
+    "median": 1.0,
+    "positive": 17,
+    "sum": 17.0
+  },
+  "G_after": {
+    "mean": 0.0,
+    "median": 0.0,
+    "positive": 0,
+    "sum": 0.0
+  },
+  "G_same": {
+    "mean": 0.43333333333333335,
+    "median": 0.0,
+    "positive": 13,
+    "sum": 13.0
+  },
+  "G_never": {
+    "mean": 0.0,
+    "median": 0.0,
+    "positive": 0,
+    "sum": 0.0
+  },
+  "G_left": {
+    "mean": 60.8,
+    "median": 61.5,
+    "positive": 29,
+    "sum": 1824.0
+  },
+  "D_probe": {
+    "mean": 0.6333333333333333,
+    "median": 1.0,
+    "positive": 19,
+    "sum": 19.0
+  },
+  "D_before": {
+    "mean": 0.7,
+    "median": 1.0,
+    "positive": 21,
+    "sum": 21.0
+  },
+  "D_after": {
+    "mean": 0.03333333333333333,
+    "median": 0.0,
+    "positive": 1,
+    "sum": 1.0
+  },
+  "D_same": {
+    "mean": 0.26666666666666666,
+    "median": 0.0,
+    "positive": 8,
+    "sum": 8.0
+  },
+  "D_never": {
+    "mean": 0.0,
+    "median": 0.0,
+    "positive": 0,
+    "sum": 0.0
+  },
+  "D_left": {
+    "mean": 43.03333333333333,
+    "median": 46.5,
+    "positive": 30,
+    "sum": 1291.0
+  },
+  "total": 344,
+  "lives": 19,
+  "immediate": 50,
+  "opposite": 1,
+  "only_later": 179,
+  "later_lives": 18,
+  "delta_future": 255
+}

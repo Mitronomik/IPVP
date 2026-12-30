@@ -1,0 +1,4 @@
+Verified 13 lines, 1079 arrays, 106496 calibration cases and 106496 test cases.
+All 52 threshold vectors reproduced from independent cumulative curves. 14682284006da964edc0d0e2837ef3c76d6ef144c299a7f4bb60f2eaae29b25b
+All 1716 policy rows, 156 paired rows, intervals and decisions agree.
+Near-boundary differences in NumPy replay of neural outputs (tolerance 2e-6): 0

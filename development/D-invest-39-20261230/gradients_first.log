@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest39/gradients.py", line 57, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest39/gradients.py", line 31, in main
+    assert (np.where(mask,draw,forced)==act).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

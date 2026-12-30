@@ -1,0 +1,141 @@
+{
+  "reference": 0.37222071855707606,
+  "seeds": {
+    "71": {
+      "metrics": {
+        "difference": 0.3379475766504833,
+        "brier": 0.18559986565251965,
+        "calendar": 0.23391478270083607,
+        "check_difference": 0.4104817708333333,
+        "fixed_difference": 0.2299088763950877,
+        "fixed_brier": 0.20113156625170603,
+        "temporary": {
+          "own": 0.19842285156250003,
+          "evenK": 0.20072184244791666,
+          "randomK": 0.19988389756944447,
+          "never": 0.19999999999999998,
+          "periodic": 0.2008242458767361,
+          "D07": 0.20063435872395832,
+          "reactive": 0.19671847873263892,
+          "oracle": 0.17922668457031252,
+          "sham": 0.19980726453993056
+        },
+        "sustained": {
+          "own": 0.183773193359375,
+          "evenK": 0.18772881401909722,
+          "randomK": 0.18777330186631946,
+          "never": 0.19999999999999998,
+          "periodic": 0.18755154079861114,
+          "D07": 0.18410142686631945,
+          "reactive": 0.1876784939236111,
+          "oracle": 0.16624999999999998
+        },
+        "stable": 0.20282857259114584
+      },
+      "tests": {
+        "predict": true,
+        "brier": true,
+        "adapt": true,
+        "stable": true,
+        "persistent_reactive": true,
+        "short_sham": true,
+        "short_D07": true,
+        "short_reactive": false,
+        "short_evenK": true,
+        "short_randomK": true
+      },
+      "ok": false
+    },
+    "83": {
+      "metrics": {
+        "difference": 0.3136113108476818,
+        "brier": 0.18098346054327588,
+        "calendar": 0.23391478270083607,
+        "check_difference": 0.5204264322916666,
+        "fixed_difference": 0.20600956942734858,
+        "fixed_brier": 0.20868727228312614,
+        "temporary": {
+          "own": 0.1981279839409722,
+          "evenK": 0.1996173773871528,
+          "randomK": 0.1998969184027778,
+          "never": 0.19999999999999998,
+          "periodic": 0.2008856879340278,
+          "D07": 0.20133778889973955,
+          "reactive": 0.1968386501736111,
+          "oracle": 0.17922668457031252,
+          "sham": 0.20002895779079866
+        },
+        "sustained": {
+          "own": 0.1817388916015625,
+          "evenK": 0.18789042154947913,
+          "randomK": 0.18811041937934028,
+          "never": 0.19999999999999998,
+          "periodic": 0.18779215494791668,
+          "D07": 0.18057115342881944,
+          "reactive": 0.1878968641493056,
+          "oracle": 0.16624999999999998
+        },
+        "stable": 0.20217386881510416
+      },
+      "tests": {
+        "predict": true,
+        "brier": true,
+        "adapt": true,
+        "stable": true,
+        "persistent_reactive": true,
+        "short_sham": true,
+        "short_D07": true,
+        "short_reactive": false,
+        "short_evenK": true,
+        "short_randomK": true
+      },
+      "ok": false
+    },
+    "97": {
+      "metrics": {
+        "difference": 0.3178696978297559,
+        "brier": 0.18506246825509332,
+        "calendar": 0.23391478270083607,
+        "check_difference": 0.2945963541666667,
+        "fixed_difference": 0.23537086124046605,
+        "fixed_brier": 0.1976230586815947,
+        "temporary": {
+          "own": 0.20029693603515628,
+          "evenK": 0.2014636569552951,
+          "randomK": 0.20006744384765626,
+          "never": 0.19999999999999998,
+          "periodic": 0.2009478081597222,
+          "D07": 0.20061737060546878,
+          "reactive": 0.19698187934027778,
+          "oracle": 0.17922668457031252,
+          "sham": 0.2019510226779514
+        },
+        "sustained": {
+          "own": 0.1848023139105903,
+          "evenK": 0.18845085991753466,
+          "randomK": 0.1886700439453125,
+          "never": 0.19999999999999998,
+          "periodic": 0.18801486545138887,
+          "D07": 0.18191752115885418,
+          "reactive": 0.18820421006944446,
+          "oracle": 0.16624999999999998
+        },
+        "stable": 0.2027475992838542
+      },
+      "tests": {
+        "predict": true,
+        "brier": true,
+        "adapt": true,
+        "stable": true,
+        "persistent_reactive": true,
+        "short_sham": true,
+        "short_D07": true,
+        "short_reactive": false,
+        "short_evenK": true,
+        "short_randomK": false
+      },
+      "ok": false
+    }
+  },
+  "ok": false
+}

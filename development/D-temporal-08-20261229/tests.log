@@ -1,0 +1,15 @@
+test_blind_ablation (test_time8.Cases.test_blind_ablation) ... ok
+test_copy_mechanism (test_time8.Cases.test_copy_mechanism) ... ok
+test_exact_balance (test_time8.Cases.test_exact_balance) ... ok
+test_hidden_unpurchased (test_time8.Cases.test_hidden_unpurchased) ... ok
+test_low_priority (test_time8.Cases.test_low_priority) ... ok
+test_low_rule (test_time8.Cases.test_low_rule) ... ok
+test_no_current_data (test_time8.Cases.test_no_current_data) ... ok
+test_paired_continuations (test_time8.Cases.test_paired_continuations) ... ok
+test_private_trajectory (test_time8.Cases.test_private_trajectory) ... ok
+test_threshold (test_time8.Cases.test_threshold) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.259s
+
+OK

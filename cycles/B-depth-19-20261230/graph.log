@@ -1,0 +1,3 @@
+test 512 states and 9216 forecasts verified, joint permutation consistent
+confirm 512 states and 9216 forecasts verified, joint permutation consistent
+PASS. Numerical tolerance 1e-12.

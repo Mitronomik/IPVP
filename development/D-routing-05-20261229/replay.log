@@ -1,0 +1,8 @@
+7100001 0 46 arrays
+7100001 8 46 arrays
+7200001 0 46 arrays
+7200001 8 46 arrays
+7300001 0 46 arrays
+7300001 8 46 arrays
+Exact replay matched all arrays and summary.json
+{'net_vs_permutation': False, 'movable_at_least_30': True, 'effective_at_least_10': False} {'net_vs_V': False, 'net_vs_D': False, 'net_vs_R': True, 'net_vs_J': True, 'net_vs_S': False, 'mse_single': True, 'mse_pair': True, 'mse_absent': True, 'mse_noise': True}

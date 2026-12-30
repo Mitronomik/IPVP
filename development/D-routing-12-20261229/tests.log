@@ -1,0 +1,22 @@
+test_calibration (test_route12.Guards.test_calibration) ... ok
+test_conditional_denominators (test_route12.Guards.test_conditional_denominators) ... ok
+test_cost_sign_and_no_clipping (test_route12.Guards.test_cost_sign_and_no_clipping) ... ok
+test_holm (test_route12.Guards.test_holm) ... ok
+test_holm_step_down (test_route12.Guards.test_holm_step_down) ... ok
+test_match_exact (test_route12.Guards.test_match_exact) ... ok
+test_quota_only_on_rejected (test_route12.Guards.test_quota_only_on_rejected) ... ok
+test_reverse (test_route12.Guards.test_reverse) ... ok
+test_same_lists (test_route12.Guards.test_same_lists) ... ok
+test_strata (test_route12.Guards.test_strata) ... ok
+test_stratified_seed (test_route12.Guards.test_stratified_seed) ... ok
+test_strict_price_and_threshold (test_route12.Guards.test_strict_price_and_threshold) ... ok
+test_equal_to_previous (test_route12.Simulation.test_equal_to_previous) ... ok
+test_held_out_input (test_route12.Simulation.test_held_out_input) ... ok
+test_independent_scorer (test_route12.Simulation.test_independent_scorer) ... ok
+test_low_support (test_route12.Simulation.test_low_support) ... ok
+test_mutated_decision (test_route12.Simulation.test_mutated_decision) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 11.061s
+
+OK

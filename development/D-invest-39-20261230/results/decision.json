@@ -1,0 +1,12 @@
+{
+  "Read": {
+    "both_lexicons_pass": false,
+    "intersection": [],
+    "advantage": false,
+    "intersection_with_advantage": []
+  },
+  "Free": {
+    "both_lexicons_pass": false,
+    "intersection": []
+  }
+}

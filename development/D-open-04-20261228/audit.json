@@ -1,0 +1,72 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.1.3",
+  "exact": {
+    "1-model": 19,
+    "1-train": 42,
+    "1-I": 42,
+    "1-T": 42,
+    "2-model": 19,
+    "2-train": 42,
+    "2-I": 42,
+    "2-T": 42,
+    "BI": 55,
+    "BT": 55
+  },
+  "restore": {
+    "1-train": {
+      "models": 3840,
+      "max_difference": 2.7755575615628914e-17
+    },
+    "1-I": {
+      "models": 1920,
+      "max_difference": 1.3877787807814457e-17
+    },
+    "1-T": {
+      "models": 1920,
+      "max_difference": 2.7755575615628914e-17
+    },
+    "2-train": {
+      "models": 3840,
+      "max_difference": 2.7755575615628914e-17
+    },
+    "2-I": {
+      "models": 1920,
+      "max_difference": 1.3877787807814457e-17
+    },
+    "2-T": {
+      "models": 1920,
+      "max_difference": 2.7755575615628914e-17
+    },
+    "BI": {
+      "models": 1920,
+      "max_difference": 1.3877787807814457e-17
+    },
+    "BT": {
+      "models": 1920,
+      "max_difference": 2.7755575615628914e-17
+    }
+  },
+  "exploratory": {
+    "1BI": {
+      "induced": 147,
+      "any_second": 19,
+      "ignore_first": 74
+    },
+    "2BI": {
+      "induced": 182,
+      "any_second": 42,
+      "ignore_first": 92
+    },
+    "1BT": {
+      "induced": 81,
+      "any_second": 24,
+      "ignore_first": 15
+    },
+    "2BT": {
+      "induced": 109,
+      "any_second": 41,
+      "ignore_first": 17
+    }
+  }
+}

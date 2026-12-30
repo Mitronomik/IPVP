@@ -1,0 +1,4 @@
+9676800 training feedback codes OK
+11 paired histories, all forecast hashes, actions, costs, forced probes and decisions OK
+23 paired histories, all forecast hashes, actions, costs, forced probes and decisions OK
+37 paired histories, all forecast hashes, actions, costs, forced probes and decisions OK

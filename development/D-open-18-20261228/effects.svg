@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="675" viewBox="0 0 1120 675">
+<title>IPVP-D v0.9. Проверка пропущенных вариантов и цена поиска</title>
+<rect width="1120" height="675" fill="#f3f6f7"/>
+<g font-family="Arial, sans-serif">
+<text x="38" y="46" text-anchor="start" font-size="30" fill="#182d42" font-weight="700">Когда расширенный поиск окупился</text>
+<text x="38" y="79" text-anchor="start" font-size="18" fill="#182d42" font-weight="400">IPVP-D v0.9   /   30 жизней в смешанном потоке   /   Последние 12 участков</text>
+<rect x="36" y="105" width="1048" height="165" rx="4" fill="white"/>
+<text x="60" y="141" text-anchor="start" font-size="21" fill="#182d42" font-weight="700">Из 1647 решений поиск мог заметно снизить ошибку в 166 случаях</text>
+<rect x="60" y="165" width="227.54" height="39" rx="4" fill="#426483"/>
+<text x="173.76999999999998" y="191" text-anchor="middle" font-size="20" fill="white" font-weight="700">38</text>
+<text x="173.76999999999998" y="233" text-anchor="middle" font-size="16" fill="#426483" font-weight="700">Случайные пробы</text>
+<rect x="290.53999999999996" y="165" width="610.77" height="39" rx="4" fill="#00695c"/>
+<text x="595.925" y="191" text-anchor="middle" font-size="20" fill="white" font-weight="700">102</text>
+<text x="595.925" y="233" text-anchor="middle" font-size="16" fill="#00695c" font-weight="700">Добавил монитор</text>
+<rect x="904.31" y="165" width="155.69" height="39" rx="4" fill="#a64b22"/>
+<text x="982.155" y="191" text-anchor="middle" font-size="20" fill="white" font-weight="700">26</text>
+<text x="982.155" y="233" text-anchor="middle" font-size="16" fill="#a64b22" font-weight="700">Пропущено</text>
+<text x="38" y="313" text-anchor="start" font-size="22" fill="#182d42" font-weight="700">Точность и затраты по стратегиям</text>
+<text x="365" y="353" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">Ранняя MSE</text>
+<text x="765" y="353" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">Доля бюджета за всю жизнь</text>
+<text x="39" y="397" text-anchor="start" font-size="17" fill="#466683" font-weight="400">Только короткий поиск</text>
+<rect x="365" y="381" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="365" y="381" width="201.1" height="19" rx="4" fill="#466683"/>
+<text x="605" y="397" text-anchor="start" font-size="16" fill="#466683" font-weight="700">0,3128</text>
+<rect x="765" y="381" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="765" y="381" width="88.06" height="19" rx="4" fill="#466683"/>
+<text x="1005" y="397" text-anchor="start" font-size="16" fill="#466683" font-weight="700">7,83%</text>
+<text x="39" y="451" text-anchor="start" font-size="17" fill="#00695c" font-weight="700">Обучаемый монитор</text>
+<rect x="365" y="435" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="365" y="435" width="172.29" height="19" rx="4" fill="#00695c"/>
+<text x="605" y="451" text-anchor="start" font-size="16" fill="#00695c" font-weight="700">0,2680</text>
+<rect x="765" y="435" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="765" y="435" width="109.62" height="19" rx="4" fill="#00695c"/>
+<text x="1005" y="451" text-anchor="start" font-size="16" fill="#00695c" font-weight="700">9,74%</text>
+<text x="39" y="505" text-anchor="start" font-size="17" fill="#466683" font-weight="400">Всегда полный поиск</text>
+<rect x="365" y="489" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="365" y="489" width="168.62" height="19" rx="4" fill="#466683"/>
+<text x="605" y="505" text-anchor="start" font-size="16" fill="#466683" font-weight="700">0,2623</text>
+<rect x="765" y="489" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="765" y="489" width="203.81" height="19" rx="4" fill="#466683"/>
+<text x="1005" y="505" text-anchor="start" font-size="16" fill="#466683" font-weight="700">18,12%</text>
+<text x="39" y="559" text-anchor="start" font-size="17" fill="#466683" font-weight="400">Фиксированная эвристика</text>
+<rect x="365" y="543" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="365" y="543" width="169.0" height="19" rx="4" fill="#466683"/>
+<text x="605" y="559" text-anchor="start" font-size="16" fill="#466683" font-weight="700">0,2629</text>
+<rect x="765" y="543" width="225" height="19" rx="4" fill="#dfe6eb"/>
+<rect x="765" y="543" width="93.69" height="19" rx="4" fill="#466683"/>
+<text x="1005" y="559" text-anchor="start" font-size="16" fill="#466683" font-weight="700">8,33%</text>
+<text x="38" y="613" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">Меньшие значения лучше. Ранняя MSE измеряется на первых 32 шагах после каждой смены.</text>
+<text x="38" y="641" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">Полезным считается снижение MSE минимум на 0,02 за шесть следующих команд. В расчёте нет шума отклика.</text>
+</g></svg>

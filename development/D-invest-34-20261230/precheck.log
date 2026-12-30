@@ -1,0 +1,2 @@
+Before the lock and test draw, a synthetic shape check (channel 5, number 2, dummy indices) passed a flat [64,192] cycle trace to metrics instead of the exam layout [64,3,64]. ValueError: operands could not be broadcast together with shapes (64,3,64,4) (64,192,4). The reader now explicitly reshapes flat or grouped actions. No prior exam outputs. No change to training, protocol or metrics.
+scratch shape checks OK

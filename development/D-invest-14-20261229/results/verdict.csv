@@ -1,0 +1,4 @@
+seed,coverage,loss_L,loss_N,protect_E,old_negative_L,old_negative_N,gain_L,gain_N,delay_L,cancel_N,keep_E,feedback_L,feedback_E,joint,D13
+277,True,True,True,True,True,True,True,True,True,True,True,True,True,True,NO_OBSERVED_LOSS
+293,True,True,True,True,True,True,True,True,True,True,True,True,True,True,CORRECTED
+307,True,False,True,True,False,True,True,True,True,True,True,True,True,False,NO_OBSERVED_LOSS

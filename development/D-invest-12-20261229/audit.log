@@ -1,0 +1,15 @@
+140 static groups and 200 diagnostic rows checked
+net233 checked
+net251 checked
+net269 checked
+filter checked
+empirical checked
+window8 checked
+react checked
+always checked
+never checked
+oracle checked
+net233 False False False True
+net251 True True True True
+net269 True False True True
+All 50 worlds x methods, paired first observations and all decisions verified.

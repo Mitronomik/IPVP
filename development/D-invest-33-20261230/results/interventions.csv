@@ -1,0 +1,4 @@
+panel,length,grid,flip_c,flip_a,forced,backwards,rename,expensive_pair
+Main,12.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0
+Long32,32.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0
+Long64,64.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0

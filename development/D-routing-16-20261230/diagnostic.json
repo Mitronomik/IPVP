@@ -1,0 +1,354 @@
+{
+  "all": {
+    "n": 768,
+    "lines": 96,
+    "chosen": [
+      570,
+      82,
+      116
+    ],
+    "winner": [
+      650,
+      88,
+      30,
+      0
+    ],
+    "changed_to_g": 10,
+    "changed_to_f": 47,
+    "better_action": 45,
+    "worse_action": 12,
+    "total_better": 44,
+    "total_worse": 154,
+    "mean_gain": -5.719775479596414e-06,
+    "regime_gain": -4.7763129737549164e-05,
+    "action_gain": 4.204335425795275e-05,
+    "components": {
+      "current": -3.59202183996554e-06,
+      "old": -4.496477597964686e-06,
+      "mac": 2.3687239583333335e-06
+    },
+    "gain_vs_always": [
+      -5.719775479596414e-06,
+      0.00014771163358855794,
+      0.0007946837563800533
+    ]
+  },
+  "paid": {
+    "n": 198,
+    "lines": 47,
+    "chosen": [
+      0,
+      82,
+      116
+    ],
+    "winner": [
+      139,
+      49,
+      10,
+      0
+    ],
+    "changed_to_g": 10,
+    "changed_to_f": 47,
+    "better_action": 45,
+    "worse_action": 12,
+    "total_better": 44,
+    "total_worse": 154,
+    "mean_gain": -2.2185795799646692e-05,
+    "regime_gain": -0.00018526304867897856,
+    "action_gain": 0.0001630772528793319,
+    "components": {
+      "current": -1.3932690773199688e-05,
+      "old": -1.7440882804226662e-05,
+      "mac": 9.187777777777778e-06
+    },
+    "gain_vs_always": [
+      -2.2185795799646692e-05,
+      -9.865016492442042e-05,
+      0.0001554334115690469
+    ]
+  },
+  "selected": {
+    "D": {
+      "n": 570,
+      "lines": 95,
+      "chosen": [
+        570,
+        0,
+        0
+      ],
+      "winner": [
+        511,
+        39,
+        20,
+        0
+      ],
+      "changed_to_g": 0,
+      "changed_to_f": 0,
+      "better_action": 0,
+      "worse_action": 0,
+      "total_better": 0,
+      "total_worse": 0,
+      "mean_gain": 0.0,
+      "regime_gain": 0.0,
+      "action_gain": 0.0,
+      "components": {
+        "current": 0.0,
+        "old": 0.0,
+        "mac": 0.0
+      },
+      "gain_vs_always": [
+        0.0,
+        0.0002332899425456978,
+        0.0010167391393144031
+      ]
+    },
+    "A": {
+      "n": 82,
+      "lines": 28,
+      "chosen": [
+        0,
+        82,
+        0
+      ],
+      "winner": [
+        49,
+        28,
+        5,
+        0
+      ],
+      "changed_to_g": 2,
+      "changed_to_f": 29,
+      "better_action": 28,
+      "worse_action": 3,
+      "total_better": 28,
+      "total_worse": 54,
+      "mean_gain": 0.00016924733357333405,
+      "regime_gain": -0.0001291051164191333,
+      "action_gain": 0.0002983524499924674,
+      "components": {
+        "current": 0.00018913794855619746,
+        "old": -3.461963937311047e-05,
+        "mac": 1.4729024390243903e-05
+      },
+      "gain_vs_always": [
+        0.00016924733357333405,
+        0.0,
+        0.00037531482305696684
+      ]
+    },
+    "T": {
+      "n": 116,
+      "lines": 33,
+      "chosen": [
+        0,
+        0,
+        116
+      ],
+      "winner": [
+        90,
+        21,
+        5,
+        0
+      ],
+      "changed_to_g": 8,
+      "changed_to_f": 18,
+      "better_action": 17,
+      "worse_action": 9,
+      "total_better": 16,
+      "total_worse": 100,
+      "mean_gain": -0.00015750921483916757,
+      "regime_gain": -0.0002249608973454209,
+      "action_gain": 6.745168250625337e-05,
+      "components": {
+        "current": -0.00015748262547156665,
+        "old": -5.297279022774323e-06,
+        "mac": 5.270689655172413e-06
+      },
+      "gain_vs_always": [
+        -0.00015750921483916757,
+        -0.0001683856263365107,
+        0.0
+      ]
+    }
+  },
+  "both_worse": {
+    "n": 650,
+    "lines": 96,
+    "chosen": [
+      511,
+      49,
+      90
+    ],
+    "winner": [
+      650,
+      0,
+      0,
+      0
+    ],
+    "changed_to_g": 0,
+    "changed_to_f": 10,
+    "better_action": 1,
+    "worse_action": 9,
+    "total_better": 0,
+    "total_worse": 139,
+    "mean_gain": -4.1982256722958225e-05,
+    "regime_gain": -3.501740758133646e-05,
+    "action_gain": -6.964849141621766e-06,
+    "components": {
+      "current": -4.109724128717858e-05,
+      "old": -1.9939692819336045e-06,
+      "mac": 1.1089538461538461e-06
+    },
+    "gain_vs_always": [
+      -4.1982256722958225e-05,
+      0.0002168174637986326,
+      0.0011608349722147472
+    ]
+  },
+  "even_best_paid_action_worse": {
+    "n": 512,
+    "lines": 85,
+    "chosen": [
+      441,
+      27,
+      44
+    ],
+    "winner": [
+      512,
+      0,
+      0,
+      0
+    ],
+    "changed_to_g": 0,
+    "changed_to_f": 9,
+    "better_action": 1,
+    "worse_action": 8,
+    "total_better": 0,
+    "total_worse": 71,
+    "mean_gain": -3.667156051694458e-05,
+    "regime_gain": -2.808786834563005e-05,
+    "action_gain": -8.583692171314533e-06,
+    "components": {
+      "current": -3.4881924964627244e-05,
+      "old": -2.421744927317368e-06,
+      "mac": 6.321093750000001e-07
+    },
+    "gain_vs_always": [
+      -3.667156051694458e-05,
+      0.00025866582107481376,
+      0.001363176127665628
+    ]
+  },
+  "twins": {
+    "010": {
+      "pairs": 96,
+      "conflicts": 29,
+      "asked": [
+        71,
+        14,
+        11
+      ],
+      "diverged": [
+        0,
+        5,
+        6
+      ]
+    },
+    "100": {
+      "pairs": 96,
+      "conflicts": 12,
+      "asked": [
+        59,
+        15,
+        22
+      ],
+      "diverged": [
+        0,
+        5,
+        8
+      ]
+    },
+    "111": {
+      "pairs": 96,
+      "conflicts": 14,
+      "asked": [
+        92,
+        0,
+        4
+      ],
+      "diverged": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  "paired_contexts": {
+    "n": 576,
+    "lines": 96,
+    "chosen": [
+      444,
+      58,
+      74
+    ],
+    "winner": [
+      498,
+      60,
+      18,
+      0
+    ],
+    "changed_to_g": 2,
+    "changed_to_f": 33,
+    "better_action": 27,
+    "worse_action": 8,
+    "total_better": 26,
+    "total_worse": 106,
+    "mean_gain": -1.4091004642898715e-05,
+    "regime_gain": -4.670784731487685e-05,
+    "action_gain": 3.2616842671978136e-05,
+    "components": {
+      "current": -9.72436215300785e-06,
+      "old": -6.680566101002457e-06,
+      "mac": 2.3139236111111114e-06
+    },
+    "gain_vs_always": [
+      -1.4091004642898715e-05,
+      0.00015148339748827897,
+      0.0008270007725996567
+    ]
+  },
+  "unpaired_contexts": {
+    "n": 192,
+    "lines": 96,
+    "chosen": [
+      126,
+      24,
+      42
+    ],
+    "winner": [
+      152,
+      28,
+      12,
+      0
+    ],
+    "changed_to_g": 8,
+    "changed_to_f": 14,
+    "better_action": 18,
+    "worse_action": 4,
+    "total_better": 18,
+    "total_worse": 48,
+    "mean_gain": 1.9393912010310492e-05,
+    "regime_gain": -5.092897700556611e-05,
+    "action_gain": 7.03228890158766e-05,
+    "components": {
+      "current": 1.480499909916139e-05,
+      "old": 2.055787911148625e-06,
+      "mac": 2.5331250000000004e-06
+    },
+    "gain_vs_always": [
+      1.9393912010310492e-05,
+      0.00013639634188939483,
+      0.0006977327077212435
+    ]
+  }
+}

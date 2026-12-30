@@ -1,0 +1,35 @@
+{
+  "1": {
+    "first": true,
+    "hold": true,
+    "adequate": true,
+    "low_false": true,
+    "recall": true,
+    "fixed": true,
+    "first_loss": true,
+    "practical": true,
+    "literal": true
+  },
+  "2": {
+    "first": true,
+    "hold": true,
+    "adequate": true,
+    "low_false": true,
+    "recall": true,
+    "fixed": true,
+    "first_loss": true,
+    "practical": true,
+    "literal": true
+  },
+  "3": {
+    "first": true,
+    "hold": true,
+    "adequate": true,
+    "low_false": true,
+    "recall": true,
+    "fixed": true,
+    "first_loss": true,
+    "practical": true,
+    "literal": true
+  }
+}

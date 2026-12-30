@@ -1,0 +1,4 @@
+Independent NumPy verification of 159744 base cases and 4313088 paid decisions.
+2875392 training examples, 702 policy scores, 117 contrasts, intervals and all verdicts verified.
+Tolerance for confidence 2e-6, logit direction 5e-6, rewards 1e-12.
+Length and full address deviations in float64 within logit tolerance: 0 0

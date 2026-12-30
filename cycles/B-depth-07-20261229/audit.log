@@ -1,0 +1,5 @@
+base passed 9 of 13
+new passed 6 of 13
+held passed 7 of 13
+Max absolute forecast deviation 9.902281838947147e-08 NumPy near-tie decision discrepancies 0
+Verified 106,496 snapshots at three tariffs, 39 line rows, 351 policy rows, intervals and decisions

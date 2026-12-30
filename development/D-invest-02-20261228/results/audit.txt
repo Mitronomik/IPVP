@@ -1,0 +1,15 @@
+oracle 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+only_duration 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+only_series 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+no_archive 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+alwaysA 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+alwaysB 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+full11 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+short11 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+full23 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+short23 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+full37 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+short37 120 states x 2002 archives, both starts in all worlds, 41 prices, histories, substitutions OK
+11 13 decisions and conjunction verified True
+23 13 decisions and conjunction verified True
+37 13 decisions and conjunction verified True

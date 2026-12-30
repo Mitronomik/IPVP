@@ -1,0 +1,7 @@
+0 {'n': 2159, 'profit': 154, 'loss': 2005, 'total': -11.698688363657745}
+1 {'n': 3601, 'profit': 658, 'loss': 2943, 'total': 47.364350372215576}
+{'n': 92160, 'low': 10088, 'high': 4173, 'stricter': 5915, 'relaxed': 0, 'missed_good': 4282, 'avoided_bad': 25011}
+thresholds by observed length and price, median across seeds
+10 [0.13  0.311]
+20 [0.13  0.248]
+30 [0.12  0.219]

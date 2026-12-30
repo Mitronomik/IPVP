@@ -1,0 +1,42 @@
+{
+  "11": {
+    "under": true,
+    "over": true,
+    "clean_rate": true,
+    "mae_vs_pool": true,
+    "mae_vs_same": true,
+    "mae_vs_shuffle": true,
+    "cost_vs_pool": true,
+    "cost_vs_same": true,
+    "preserve_mae": true,
+    "preserve_cost": true,
+    "all": true
+  },
+  "23": {
+    "under": true,
+    "over": true,
+    "clean_rate": true,
+    "mae_vs_pool": true,
+    "mae_vs_same": true,
+    "mae_vs_shuffle": true,
+    "cost_vs_pool": true,
+    "cost_vs_same": true,
+    "preserve_mae": true,
+    "preserve_cost": true,
+    "all": true
+  },
+  "37": {
+    "under": true,
+    "over": true,
+    "clean_rate": true,
+    "mae_vs_pool": true,
+    "mae_vs_same": true,
+    "mae_vs_shuffle": true,
+    "cost_vs_pool": true,
+    "cost_vs_same": true,
+    "preserve_mae": true,
+    "preserve_cost": true,
+    "all": true
+  },
+  "all": true
+}

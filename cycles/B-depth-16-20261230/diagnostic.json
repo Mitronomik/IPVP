@@ -1,0 +1,153 @@
+{
+  "one": {
+    "ordered": {
+      "n": 136,
+      "changed": 28,
+      "best_at_T": 48,
+      "best_at_TT": 62,
+      "useful": 2,
+      "useful_with_correct_first_choice": 0,
+      "useful_at_width_3": 2,
+      "useful_if_every_action_optimal": 0,
+      "best_gain_if_every_action_optimal": -1.9704590702896915e-05,
+      "gain_if_every_action_optimal": -0.00010898531828012369,
+      "forecast_per_case": 0.0009749170167899205,
+      "observed_per_case": -0.0005815113648511061,
+      "repeat_value": -0.00010297597085905004,
+      "retain_first": -0.00011219796429561215,
+      "reconsider": 9.221993436562121e-06,
+      "rescued": 18,
+      "clear_win": 2,
+      "clear_loss": 8
+    },
+    "refused": {
+      "n": 632,
+      "changed": 58,
+      "best_at_T": 496,
+      "best_at_TT": 523,
+      "useful": 6,
+      "useful_with_correct_first_choice": 1,
+      "useful_at_width_3": 2,
+      "useful_if_every_action_optimal": 4,
+      "best_gain_if_every_action_optimal": 0.0004714859341323624,
+      "gain_if_every_action_optimal": -0.003813012195764924,
+      "forecast_per_case": -0.0045469962898497356,
+      "observed_per_case": -0.004428717275255417,
+      "repeat_value": -0.0036444652577622707,
+      "retain_first": -0.0036775394319947708,
+      "reconsider": 3.3074174232500405e-05,
+      "rescued": 22,
+      "clear_win": 2,
+      "clear_loss": 34
+    },
+    "all": {
+      "n": 768,
+      "changed": 86,
+      "best_at_T": 544,
+      "best_at_TT": 585,
+      "useful": 8,
+      "useful_with_correct_first_choice": 1,
+      "useful_at_width_3": 4,
+      "useful_if_every_action_optimal": 4,
+      "best_gain_if_every_action_optimal": 0.0004714859341323624,
+      "gain_if_every_action_optimal": -0.003921997514045047,
+      "forecast_per_case": -0.0035691574751322962,
+      "observed_per_case": -0.0037474412286213205,
+      "repeat_value": -0.0037474412286213205,
+      "retain_first": -0.0037897373962903834,
+      "reconsider": 4.229616766906252e-05,
+      "rescued": 40,
+      "clear_win": 4,
+      "clear_loss": 42
+    }
+  },
+  "six": {
+    "ordered": {
+      "n": 118,
+      "changed": 26,
+      "best_at_T": 54,
+      "best_at_TT": 53,
+      "useful": 11,
+      "useful_with_correct_first_choice": 0,
+      "useful_at_width_3": 11,
+      "useful_if_every_action_optimal": 0,
+      "best_gain_if_every_action_optimal": -1.9494562427556893e-05,
+      "gain_if_every_action_optimal": -2.5482702231397785e-05,
+      "forecast_per_case": 0.00034472512734370783,
+      "observed_per_case": -0.0001741656922378018,
+      "repeat_value": -2.675983292195392e-05,
+      "retain_first": -2.4714105227598754e-05,
+      "reconsider": -2.045727694355166e-06,
+      "rescued": 1,
+      "clear_win": 11,
+      "clear_loss": 14
+    },
+    "refused": {
+      "n": 650,
+      "changed": 61,
+      "best_at_T": 512,
+      "best_at_TT": 483,
+      "useful": 4,
+      "useful_with_correct_first_choice": 0,
+      "useful_at_width_3": 0,
+      "useful_if_every_action_optimal": 2,
+      "best_gain_if_every_action_optimal": 5.5433319743863896e-05,
+      "gain_if_every_action_optimal": -0.0012243809532010359,
+      "forecast_per_case": -0.0014870812418388592,
+      "observed_per_case": -0.0014247749292231418,
+      "repeat_value": -0.001205864197910211,
+      "retain_first": -0.0011695266032659812,
+      "reconsider": -3.6337594644229996e-05,
+      "rescued": 11,
+      "clear_win": 3,
+      "clear_loss": 47
+    },
+    "all": {
+      "n": 768,
+      "changed": 87,
+      "best_at_T": 566,
+      "best_at_TT": 536,
+      "useful": 15,
+      "useful_with_correct_first_choice": 0,
+      "useful_at_width_3": 11,
+      "useful_if_every_action_optimal": 2,
+      "best_gain_if_every_action_optimal": 5.5433319743863896e-05,
+      "gain_if_every_action_optimal": -0.0012498636554324333,
+      "forecast_per_case": -0.001205631825740496,
+      "observed_per_case": -0.001232624030832165,
+      "repeat_value": -0.001232624030832165,
+      "retain_first": -0.0011942407084935798,
+      "reconsider": -3.838332233858517e-05,
+      "rescued": 12,
+      "clear_win": 14,
+      "clear_loss": 61
+    }
+  },
+  "components": {
+    "current": -2.157845763266866e-05,
+    "old": -5.393484664285271e-06,
+    "mac": 2.1210937500000005e-07
+  },
+  "sensitivity": {
+    "cheap_to_expensive": [
+      [
+        1265,
+        0
+      ],
+      [
+        184,
+        87
+      ]
+    ],
+    "short_to_long": [
+      [
+        1963,
+        26
+      ],
+      [
+        44,
+        271
+      ]
+    ]
+  }
+}

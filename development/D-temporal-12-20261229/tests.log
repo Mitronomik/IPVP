@@ -1,0 +1,19 @@
+test_balance (test_time12.ForkTest.test_balance) ... ok
+test_control_blocks (test_time12.ForkTest.test_control_blocks) ... ok
+test_first_feedback_not_just_any_disagreement (test_time12.ForkTest.test_first_feedback_not_just_any_disagreement) ... ok
+test_frozen (test_time12.ForkTest.test_frozen) ... ok
+test_future_and_current_invisible (test_time12.ForkTest.test_future_and_current_invisible) ... ok
+test_holm_monotone (test_time12.ForkTest.test_holm_monotone) ... ok
+test_one_paired_and_shift (test_time12.ForkTest.test_one_paired_and_shift) ... ok
+test_roles_and_noise (test_time12.ForkTest.test_roles_and_noise) ... ok
+test_row_balance (test_time12.ForkTest.test_row_balance) ... ok
+test_rule_strict_sign (test_time12.ForkTest.test_rule_strict_sign) ... ok
+test_same_prefix (test_time12.ForkTest.test_same_prefix) ... ok
+test_seed_separation (test_time12.ForkTest.test_seed_separation) ... ok
+test_ties (test_time12.ForkTest.test_ties) ... ok
+test_unpaid_invisible (test_time12.ForkTest.test_unpaid_invisible) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.964s
+
+OK

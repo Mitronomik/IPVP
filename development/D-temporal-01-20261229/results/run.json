@@ -1,0 +1,60 @@
+{
+  "seeds": [
+    290321,
+    290339,
+    290363
+  ],
+  "worlds": [
+    "stable",
+    "shift",
+    "gone",
+    "jitter",
+    "period3",
+    "period5"
+  ],
+  "networks": [
+    "mlp",
+    "gru",
+    "ssm",
+    "select"
+  ],
+  "policies": [
+    "mlp",
+    "gru",
+    "ssm",
+    "select",
+    "zero",
+    "cycle",
+    "random",
+    "react",
+    "bayes",
+    "sham_mlp",
+    "sham_gru",
+    "sham_ssm",
+    "sham_select"
+  ],
+  "parameters": {
+    "mlp": 824,
+    "gru": 875,
+    "ssm": 778,
+    "select": 822
+  },
+  "python": "3.12.10",
+  "platform": "arm64",
+  "numpy": "2.1.3",
+  "torch": "2.6.0",
+  "threads": 1,
+  "rhythm": {
+    "mlp": false,
+    "gru": true,
+    "ssm": true,
+    "select": false
+  },
+  "fast": {
+    "mlp": false,
+    "gru": false,
+    "ssm": false,
+    "select": false
+  },
+  "selective": false
+}

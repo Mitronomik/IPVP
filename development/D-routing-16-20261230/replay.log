@@ -1,0 +1,6 @@
+actions.npz 3 arrays matched exactly
+costs.npz 5 arrays matched exactly
+fit.npz 23 arrays matched exactly
+requests.npz 3 arrays matched exactly
+summary.json matched byte for byte
+PASS

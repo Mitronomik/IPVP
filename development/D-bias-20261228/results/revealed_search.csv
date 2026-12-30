@@ -1,0 +1,7 @@
+seed,world,episodes,override_gru_episodes,against_short_term,tried_second,tried_second_at_higher_immediate_risk
+11,B,2048,1711,638,1469,375
+11,C,2048,1220,486,1324,339
+23,B,2048,1591,616,1589,324
+23,C,2048,1147,461,1134,275
+37,B,2048,1836,612,1627,402
+37,C,2048,1301,519,1187,375

@@ -1,0 +1,2 @@
+Traps: 1423 of 3072
+{'Past': {'main': False, 'beats_rule': True, 'no_noise_loss': False, 'matched_seeds': 0, 'min_sustained': np.float64(0.8684895833333334), 'strong_transfer': False}, 'Preview': {'main': False, 'beats_rule': True, 'no_noise_loss': False, 'matched_seeds': 0, 'min_sustained': np.float64(0.8669270833333333), 'strong_transfer': False}}

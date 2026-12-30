@@ -1,0 +1,4 @@
+training positions 22118400 route counts per tape [10087 10351 10282 10107 10212 10401]
+controlled logits vectors 1360800 max difference 9.103828801926284e-15
+native positions including references 13547520
+OK

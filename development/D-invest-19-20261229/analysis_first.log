@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest19/analyze.py", line 149, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest19/analyze.py", line 118, in main
+    cross(z,s,val,set(),None,crosses,edits,squares)
+  File "/workspace/scratch/21604f7322b0/invest19/analyze.py", line 28, in cross
+    g=z['genes'];rank=z['rank'];parent=z['parent'];root=key(g[4,rank[4]])
+                                                        ^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest19/analyze.py", line 9, in key
+    def key(x):return tuple(map(int,x))
+                      ^^^^^^^^^^^^^^^^^
+TypeError: only length-1 arrays can be converted to Python scalars

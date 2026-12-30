@@ -1,0 +1,34 @@
+test_all_phases (test_time20.Cohorts.test_all_phases) ... ok
+test_audit_and_tamper (test_time20.Cohorts.test_audit_and_tamper) ... ok
+test_bad_family (test_time20.Cohorts.test_bad_family) ... ok
+test_bad_ids (test_time20.Cohorts.test_bad_ids) ... ok
+test_bad_twin (test_time20.Cohorts.test_bad_twin) ... ok
+test_diagnostics (test_time20.Cohorts.test_diagnostics) ... ok
+test_empty_subset (test_time20.Cohorts.test_empty_subset) ... ok
+test_matched_histories (test_time20.Cohorts.test_matched_histories) ... ok
+test_node_out_of_range (test_time20.Cohorts.test_node_out_of_range) ... ok
+test_on_threshold (test_time20.Cohorts.test_on_threshold) ... ok
+test_policies_order (test_time20.Cohorts.test_policies_order) ... ok
+test_posterior_normalization (test_time20.Cohorts.test_posterior_normalization) ... ok
+test_route_agreement (test_time20.Cohorts.test_route_agreement) ... ok
+test_stale_must_shift (test_time20.Cohorts.test_stale_must_shift) ... ok
+test_tie_decline (test_time20.Cohorts.test_tie_decline) ... ok
+test_wrong_threshold (test_time20.Cohorts.test_wrong_threshold) ... ok
+test_zero_effect_not_history (test_time20.Cohorts.test_zero_effect_not_history) ... ok
+test_adjustment (test_time20.Decisions.test_adjustment) ... ok
+test_audit_checks_shape_and_types (test_time20.Decisions.test_audit_checks_shape_and_types) ... ok
+test_border (test_time20.Decisions.test_border) ... ok
+test_constant_tie (test_time20.Decisions.test_constant_tie) ... ok
+test_malformed (test_time20.Decisions.test_malformed) ... ok
+test_nonzero_constant (test_time20.Decisions.test_nonzero_constant) ... ok
+test_paired_calculation (test_time20.Decisions.test_paired_calculation) ... ok
+test_series_gate (test_time20.Decisions.test_series_gate) ... ok
+test_delay_sign (test_time20.Replay.test_delay_sign) ... ok
+test_first_is_blind (test_time20.Replay.test_first_is_blind) ... ok
+test_no_cross_probe (test_time20.Replay.test_no_cross_probe) ... ok
+test_without_history (test_time20.Replay.test_without_history) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.179s
+
+OK

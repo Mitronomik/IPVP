@@ -1,0 +1,7 @@
+/workspace/scratch/21604f7322b0/invest37/score.py:39: RuntimeWarning: Mean of empty slice.
+  d[f'G_port{i}']=hits[9:,:,0][live[9:,:,0]==i].mean()
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/_core/_methods.py:144: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/workspace/scratch/21604f7322b0/invest37/score.py:40: RuntimeWarning: Mean of empty slice.
+  d[f'R_port{i}']=hits[9:,:,1:][live[9:,:,1:]==i].mean()
+probes, interface and posterior fixtures OK

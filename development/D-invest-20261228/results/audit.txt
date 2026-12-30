@@ -1,0 +1,9 @@
+11 full policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+11 short policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+11 criteria OK
+23 full policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+23 short policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+23 criteria OK
+37 full policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+37 short policy reconstruction, 4900 risk totals, saved mass, forced starts and sham OK
+37 criteria OK

@@ -1,0 +1,8 @@
+frozen 0 of 13, passed: False
+trained 11 of 13, passed: True
+paired 2 of 13, passed: False
+Independent NumPy verification of 159744 base cases, 3833856 paid selections.
+624 policy scores, 234 network rows, confidence intervals and verdicts verified.
+Confidence tolerance 2e-6, logit sign tolerance 5e-6, reward tolerance 1e-12.
+Float64 address deviations within tolerance: 0
+Post-hoc crossover: 319488 paid selections, float64 deviations within tolerance: 0

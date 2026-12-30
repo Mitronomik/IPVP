@@ -1,0 +1,15 @@
+All 96 mirrored gates, counts and coupled potential outcomes OK
+101 decisions, conditional substitution, history swaps, initial logs and ordering OK
+202 decisions, conditional substitution, history swaps, initial logs and ordering OK
+303 decisions, conditional substitution, history swaps, initial logs and ordering OK
+4620 summary rows and all gates verified
+HH one own [0.95343137 0.93627451 0.44919118 0.44878966]
+HH one balance [1.         0.97426471 0.44719363 0.44677241]
+HH one simple [0.94485294 0.90073529 0.45200368 0.45158727]
+HH one keep [0.         0.         0.5        0.50046674]
+HH one sham [0.95343137 0.25091912 0.52861826 0.52795645]
+LL one own [0.         0.         0.2        0.19974652]
+LL one balance [1.         0.96629902 0.14769608 0.14784955]
+LL one simple [0.         0.         0.2        0.19974652]
+LL one keep [0.         0.         0.2        0.19974652]
+LL one sham [0.         0.         0.2        0.19974652]

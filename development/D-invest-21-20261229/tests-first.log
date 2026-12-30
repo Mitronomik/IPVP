@@ -1,0 +1,22 @@
+block 0 n 10 neg, positive losers, possible, selected 70 10 10 10
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest21/tests.py", line 21, in <module>
+    assert (p[f'new{s}_chall']==1).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+block 0 n 10 neg, positive losers, possible, selected 70 10 10 10
+11 1 1 0.0
+23 1 1 0.0
+37 1 1 0.0
+41 1 1 0.0
+53 1 1 0.0
+11 5 1 6.938893903907228e-17
+23 5 1 0.0
+37 5 4 4.85722573273506e-17
+41 5 1 1.3877787807814457e-17
+53 5 1 0.0
+11 63 1 0.0
+23 63 1 0.0
+37 63 1 0.0
+41 63 1 0.0
+53 63 1 0.0

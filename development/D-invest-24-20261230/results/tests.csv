@@ -1,0 +1,12 @@
+test,delta,wins,ties,losses,met
+base_mse_minus_L_mse,0.015279979341992307,10,0,2,1
+extra_pairs_for_high_cost,7.843750000000001,12,0,0,1
+extra_pairs_for_worse_if_both_bad,0.8262668506018858,7,0,5,0
+Equal_loss_minus_Net_loss,0.001906325890274267,10,0,2,1
+Net_net_minus_Equal,0.0016537643526106612,10,0,2,1
+Net_net_minus_Price,-0.0019283447508736775,3,0,9,0
+Net_net_minus_Mean,-2.4442779052504752e-05,6,0,6,0
+Net_net_minus_Blind,0.0025156751706094304,11,0,1,1
+Net_net_minus_Flip,0.0042534806910274675,12,0,0,1
+Net_net_minus_Risk,-0.001995782153223737,5,0,7,0
+Net_net_minus_Zero,-0.02475080181646491,2,0,10,0

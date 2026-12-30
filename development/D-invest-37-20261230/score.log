@@ -1,0 +1,34 @@
+{
+  "C": {
+    "accumulate": false,
+    "context": false,
+    "paired_probes": false,
+    "native": true,
+    "common_seeds": [],
+    "full": false
+  },
+  "M": {
+    "accumulate": false,
+    "context": false,
+    "paired_probes": false,
+    "native": true,
+    "common_seeds": [],
+    "full": false
+  },
+  "S": {
+    "accumulate": false,
+    "context": false,
+    "paired_probes": false,
+    "native": false,
+    "common_seeds": [],
+    "full": false
+  },
+  "MS": {
+    "accumulate": false,
+    "context": false,
+    "paired_probes": false,
+    "native": false,
+    "common_seeds": [],
+    "full": false
+  }
+}

@@ -1,0 +1,8 @@
+test_allowed_difference_only_on_copy (test_guard12.Guard.test_allowed_difference_only_on_copy) ... ok
+test_larger_or_invalid_difference_rejected (test_guard12.Guard.test_larger_or_invalid_difference_rejected) ... ok
+test_technical_trajectory_predictions_strict (test_guard12.Guard.test_technical_trajectory_predictions_strict) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.872s
+
+OK

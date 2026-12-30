@@ -1,0 +1,16 @@
+{
+  "distinct_blocks": 208,
+  "max_abs_error": 7.833914193559888e-09,
+  "G_F_mixed_groups": 52,
+  "channels_differ": 432,
+  "clean_only": 413,
+  "shuffled_only": 19,
+  "preferred_channel_better": 399,
+  "preferred_channel_worse": 33,
+  "preferred_channel_equal": 0,
+  "families_passed": {
+    "archive": true,
+    "probes": false,
+    "practical": false
+  }
+}

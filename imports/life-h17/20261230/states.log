@@ -1,0 +1,4 @@
+train 512 lines, decisions / updates including probes and gaps / trials [2560, 17820, 894] max discrepancy 1.1102230246251565e-16
+test 128 lines, decisions / updates including probes and gaps / trials [5760, 59706, 1503] max discrepancy 2.220446049250313e-16
+confirm 128 lines, decisions / updates including probes and gaps / trials [5760, 59280, 1553] max discrepancy 1.1102230246251565e-16
+All state hashes, full path snapshots and training states reproduced. D0 world and gradients shared.

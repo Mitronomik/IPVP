@@ -1,0 +1,13 @@
+8100001 0 18 arrays
+8100001 14 18 arrays
+8100001 28 18 arrays
+8100001 42 18 arrays
+8200001 0 18 arrays
+8200001 14 18 arrays
+8200001 28 18 arrays
+8200001 42 18 arrays
+8300001 0 18 arrays
+8300001 14 18 arrays
+8300001 28 18 arrays
+8300001 42 18 arrays
+{'C': False, 'V': False, 'D': False} {'net_vs_permutation': False, 'movable_at_least_30': True, 'effective_at_least_10': True} {'R': True, 'J': True, 'S': False, 'transfer': False, 'mse_single': True, 'mse_pair': True, 'mse_absent': True, 'mse_noise': True}

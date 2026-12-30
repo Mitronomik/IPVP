@@ -1,0 +1,12 @@
+test_forced_budget_and_response (test_depth2.DepthTest.test_forced_budget_and_response) ... ok
+test_hidden_and_blind (test_depth2.DepthTest.test_hidden_and_blind) ... ok
+test_identical_twins (test_depth2.DepthTest.test_identical_twins) ... ok
+test_lottery (test_depth2.DepthTest.test_lottery) ... ok
+test_panel_boundaries (test_depth2.DepthTest.test_panel_boundaries) ... ok
+test_strict_history (test_depth2.DepthTest.test_strict_history) ... ok
+test_tiny_replay (test_depth2.DepthTest.test_tiny_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.797s
+
+OK

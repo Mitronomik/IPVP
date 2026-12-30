@@ -1,0 +1,5 @@
+730291 observed and counterfactual checks passed
+730303 observed and counterfactual checks passed
+730319 observed and counterfactual checks passed
+Observed decisions 3145728
+Maximum score deficit compared with NumPy float64 forward pass 2.220446049250313e-16

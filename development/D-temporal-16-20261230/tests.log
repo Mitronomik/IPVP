@@ -1,0 +1,20 @@
+test_bad_identifiers (test_time16.Temporal.test_bad_identifiers) ... ok
+test_blind_no_probe_information (test_time16.Temporal.test_blind_no_probe_information) ... ok
+test_complete_reconstruction_and_mutation (test_time16.Temporal.test_complete_reconstruction_and_mutation) ... ok
+test_constant_threshold (test_time16.Temporal.test_constant_threshold) ... ok
+test_gate_invariance (test_time16.Temporal.test_gate_invariance) ... ok
+test_gate_separation (test_time16.Temporal.test_gate_separation) ... ok
+test_hidden_shared (test_time16.Temporal.test_hidden_shared) ... ok
+test_last_block (test_time16.Temporal.test_last_block) ... ok
+test_no_evidence (test_time16.Temporal.test_no_evidence) ... ok
+test_order_changes_forecast (test_time16.Temporal.test_order_changes_forecast) ... ok
+test_series_criterion (test_time16.Temporal.test_series_criterion) ... ok
+test_symmetric_order (test_time16.Temporal.test_symmetric_order) ... ok
+test_threshold_split (test_time16.Temporal.test_threshold_split) ... ok
+test_unordered_no_probe (test_time16.Temporal.test_unordered_no_probe) ... ok
+test_wrong_twin_prefix (test_time16.Temporal.test_wrong_twin_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.192s
+
+OK

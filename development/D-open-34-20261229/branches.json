@@ -1,0 +1,269 @@
+{
+  "before": [
+    [
+      "ipvp-b-depth-20261229",
+      "72a4dd3df615499e0e56b2f051eb8be7f6670ed8",
+      "Report B-depth-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "cycles/B-depth-10-20261229/README.md",
+        "cycles/B-depth-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d0-20261228",
+      "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)",
+      [
+        "development/D-20261228-01/DIAGNOSTIC.md",
+        "development/D-20261228-01/PROTOCOL.md",
+        "development/D-20261228-01/README.md",
+        "development/D-20261228-01/ROADMAP.md"
+      ]
+    ],
+    [
+      "ipvp-d-open-20261228",
+      "18710a3f18787e9f4fe325f9aef6c1acbbf7d969",
+      "IPVP-D v0.24: distinguish common risk from independent source discovery and report all controls",
+      [
+        "development/D-open-33-20261229/README.md",
+        "development/D-open-33-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d-recheck-20261228",
+      "8d22479a29415d9c5fdccfd86bc44b0b4a44029e",
+      "D-invest-18: distinguish new behavioral rules from copies and document both negative and positive results",
+      [
+        "development/D-invest-18-20261229/README.md",
+        "development/D-invest-18-20261229/REPRODUCE.md"
+      ]
+    ],
+    [
+      "ipvp-d-routing-20261229",
+      "475dd8ae3c06c7e836273ecfc818193739d7e8ac",
+      "Report D-routing-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-routing-10-20261229/README.md",
+        "development/D-routing-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d-temporal-20261229",
+      "f0405f7b03fca974498926091a078ca25dcc1705",
+      "Report D-temporal-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-temporal-10-20261229/README.md",
+        "development/D-temporal-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "main",
+      "40f257f57bd7fd5d8a75bdababf2774987bdc557",
+      "Publish parallel tenth-round findings, verification and replay",
+      [
+        "parallel/20261229/round-10/README.md"
+      ]
+    ]
+  ],
+  "training": [
+    [
+      "ipvp-b-depth-20261229",
+      "72a4dd3df615499e0e56b2f051eb8be7f6670ed8",
+      "Report B-depth-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "cycles/B-depth-10-20261229/README.md",
+        "cycles/B-depth-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d0-20261228",
+      "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)",
+      [
+        "development/D-20261228-01/DIAGNOSTIC.md",
+        "development/D-20261228-01/PROTOCOL.md",
+        "development/D-20261228-01/README.md",
+        "development/D-20261228-01/ROADMAP.md"
+      ]
+    ],
+    [
+      "ipvp-d-open-20261228",
+      "289ce67eb5cd4668c8cc4d84eb2a8ed5a7308058",
+      "Freeze Open 34 self-sampling controller, exposure interventions and life-level scoring before training",
+      []
+    ],
+    [
+      "ipvp-d-recheck-20261228",
+      "8d22479a29415d9c5fdccfd86bc44b0b4a44029e",
+      "D-invest-18: distinguish new behavioral rules from copies and document both negative and positive results",
+      [
+        "development/D-invest-18-20261229/README.md",
+        "development/D-invest-18-20261229/REPRODUCE.md"
+      ]
+    ],
+    [
+      "ipvp-d-routing-20261229",
+      "475dd8ae3c06c7e836273ecfc818193739d7e8ac",
+      "Report D-routing-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-routing-10-20261229/README.md",
+        "development/D-routing-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d-temporal-20261229",
+      "f0405f7b03fca974498926091a078ca25dcc1705",
+      "Report D-temporal-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-temporal-10-20261229/README.md",
+        "development/D-temporal-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "main",
+      "40f257f57bd7fd5d8a75bdababf2774987bdc557",
+      "Publish parallel tenth-round findings, verification and replay",
+      [
+        "parallel/20261229/round-10/README.md"
+      ]
+    ]
+  ],
+  "audit": [
+    [
+      "ipvp-b-depth-20261229",
+      "72a4dd3df615499e0e56b2f051eb8be7f6670ed8",
+      "Report B-depth-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "cycles/B-depth-10-20261229/README.md",
+        "cycles/B-depth-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d0-20261228",
+      "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)",
+      [
+        "development/D-20261228-01/DIAGNOSTIC.md",
+        "development/D-20261228-01/PROTOCOL.md",
+        "development/D-20261228-01/README.md",
+        "development/D-20261228-01/ROADMAP.md"
+      ]
+    ],
+    [
+      "ipvp-d-open-20261228",
+      "68e4b2dcfdca42fc7a0e116336f096a72092203f",
+      "Open 34: archive exposure tests, 30 paired lives, weights, memory interventions and all registered outcomes",
+      []
+    ],
+    [
+      "ipvp-d-recheck-20261228",
+      "8d22479a29415d9c5fdccfd86bc44b0b4a44029e",
+      "D-invest-18: distinguish new behavioral rules from copies and document both negative and positive results",
+      [
+        "development/D-invest-18-20261229/README.md",
+        "development/D-invest-18-20261229/REPRODUCE.md"
+      ]
+    ],
+    [
+      "ipvp-d-routing-20261229",
+      "475dd8ae3c06c7e836273ecfc818193739d7e8ac",
+      "Report D-routing-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-routing-10-20261229/README.md",
+        "development/D-routing-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d-temporal-20261229",
+      "f0405f7b03fca974498926091a078ca25dcc1705",
+      "Report D-temporal-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-temporal-10-20261229/README.md",
+        "development/D-temporal-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "main",
+      "40f257f57bd7fd5d8a75bdababf2774987bdc557",
+      "Publish parallel tenth-round findings, verification and replay",
+      [
+        "parallel/20261229/round-10/README.md"
+      ]
+    ]
+  ],
+  "publication": [
+    [
+      "ipvp-b-depth-20261229",
+      "72a4dd3df615499e0e56b2f051eb8be7f6670ed8",
+      "Report B-depth-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "cycles/B-depth-10-20261229/README.md",
+        "cycles/B-depth-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d0-20261228",
+      "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)",
+      [
+        "development/D-20261228-01/DIAGNOSTIC.md",
+        "development/D-20261228-01/PROTOCOL.md",
+        "development/D-20261228-01/README.md",
+        "development/D-20261228-01/ROADMAP.md"
+      ]
+    ],
+    [
+      "ipvp-d-open-20261228",
+      "68e4b2dcfdca42fc7a0e116336f096a72092203f",
+      "Open 34: archive exposure tests, 30 paired lives, weights, memory interventions and all registered outcomes",
+      []
+    ],
+    [
+      "ipvp-d-recheck-20261228",
+      "8d22479a29415d9c5fdccfd86bc44b0b4a44029e",
+      "D-invest-18: distinguish new behavioral rules from copies and document both negative and positive results",
+      [
+        "development/D-invest-18-20261229/README.md",
+        "development/D-invest-18-20261229/REPRODUCE.md"
+      ]
+    ],
+    [
+      "ipvp-d-routing-20261229",
+      "475dd8ae3c06c7e836273ecfc818193739d7e8ac",
+      "Report D-routing-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-routing-10-20261229/README.md",
+        "development/D-routing-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "ipvp-d-temporal-20261229",
+      "f0405f7b03fca974498926091a078ca25dcc1705",
+      "Report D-temporal-10 findings, independent checks, controls and SHA-256 manifest",
+      [
+        "README.md",
+        "development/D-temporal-10-20261229/README.md",
+        "development/D-temporal-10-20261229/REPLAY.md"
+      ]
+    ],
+    [
+      "main",
+      "40f257f57bd7fd5d8a75bdababf2774987bdc557",
+      "Publish parallel tenth-round findings, verification and replay",
+      [
+        "parallel/20261229/round-10/README.md"
+      ]
+    ]
+  ]
+}

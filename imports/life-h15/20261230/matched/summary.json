@@ -1,0 +1,264 @@
+{
+  "support": false,
+  "names": [
+    "learn",
+    "memory",
+    "experience",
+    "grow",
+    "more_learn",
+    "more_memory",
+    "more_experience"
+  ],
+  "matched_menu": [
+    4,
+    5,
+    6,
+    3
+  ],
+  "retention": [
+    0.014501380597639866,
+    0.014518009914543044
+  ],
+  "tests": {
+    "original": {
+      "mean": 0.0013440635757190954,
+      "low": 0.00032443417300678703,
+      "high": 0.0023636929784314037,
+      "p": 0.010507484806294131,
+      "series": [
+        0.0022249614596273203,
+        0.0004886649505995729,
+        0.001318564316930393
+      ],
+      "holm": 0.03152245441888239,
+      "passed": true
+    },
+    "restricted": {
+      "mean": 3.918773277465808e-06,
+      "low": -5.8232649210046315e-06,
+      "high": 1.3660811475936247e-05,
+      "p": 0.42518802929697797,
+      "series": [
+        -9.14707508595325e-06,
+        1.2595650749725972e-05,
+        8.3077441686247e-06
+      ],
+      "holm": 0.42946562064114535,
+      "passed": false
+    },
+    "fixed": {
+      "mean": 3.629375155085341e-05,
+      "low": -2.1514813966096508e-05,
+      "high": 9.410231706780333e-05,
+      "p": 0.21473281032057268,
+      "series": [
+        2.0913192419472057e-05,
+        4.701730200798089e-05,
+        4.0950760225107285e-05
+      ],
+      "holm": 0.42946562064114535,
+      "passed": false
+    }
+  },
+  "constant": 0,
+  "constant_losses": [
+    0.04395392875011739,
+    0.044746234824590385,
+    0.04373601459489398,
+    0.04207573038933836,
+    0.04067947845371541,
+    0.04130185673897307,
+    0.04148763432879261
+  ],
+  "original_menu": {
+    "loss": 0.04218532563496309,
+    "counts": {
+      "benefit": {
+        "n": 236,
+        "growth": 170
+      },
+      "harm": {
+        "n": 54,
+        "growth": 12
+      },
+      "uncertain": {
+        "n": 70,
+        "growth": 34
+      }
+    }
+  },
+  "policies": {
+    "original": {
+      "actions": [
+        0,
+        82,
+        62,
+        216
+      ],
+      "loss": 0.041987248277883644,
+      "counts": {
+        "benefit": {
+          "n": 79,
+          "growth": 47
+        },
+        "harm": {
+          "n": 195,
+          "growth": 128
+        },
+        "uncertain": {
+          "n": 86,
+          "growth": 41
+        }
+      }
+    },
+    "adjusted": {
+      "actions": [
+        134,
+        105,
+        86,
+        35
+      ],
+      "loss": 0.04064318470216455,
+      "counts": {
+        "benefit": {
+          "n": 79,
+          "growth": 5
+        },
+        "harm": {
+          "n": 195,
+          "growth": 12
+        },
+        "uncertain": {
+          "n": 86,
+          "growth": 18
+        }
+      }
+    },
+    "width": {
+      "actions": [
+        310,
+        0,
+        50,
+        0
+      ],
+      "loss": 0.04065094482412072,
+      "counts": {
+        "benefit": {
+          "n": 79,
+          "growth": 0
+        },
+        "harm": {
+          "n": 195,
+          "growth": 0
+        },
+        "uncertain": {
+          "n": 86,
+          "growth": 0
+        }
+      }
+    },
+    "restricted": {
+      "actions": [
+        135,
+        110,
+        115,
+        0
+      ],
+      "loss": 0.040647103475442016,
+      "counts": {
+        "benefit": {
+          "n": 79,
+          "growth": 0
+        },
+        "harm": {
+          "n": 195,
+          "growth": 0
+        },
+        "uncertain": {
+          "n": 86,
+          "growth": 0
+        }
+      }
+    }
+  },
+  "by_width": {
+    "3": {
+      "lines": 36,
+      "counts": {
+        "benefit": {
+          "n": 62,
+          "growth": 3
+        },
+        "harm": {
+          "n": 80,
+          "growth": 0
+        },
+        "uncertain": {
+          "n": 38,
+          "growth": 1
+        }
+      },
+      "gain_vs_original": 0.001886029541858412,
+      "gain_vs_restricted": 1.1190526823626447e-05
+    },
+    "6": {
+      "lines": 22,
+      "counts": {
+        "benefit": {
+          "n": 7,
+          "growth": 2
+        },
+        "harm": {
+          "n": 71,
+          "growth": 3
+        },
+        "uncertain": {
+          "n": 32,
+          "growth": 7
+        }
+      },
+      "gain_vs_original": 0.0013698834846141228,
+      "gain_vs_restricted": 5.000545622092766e-06
+    },
+    "9": {
+      "lines": 13,
+      "counts": {
+        "benefit": {
+          "n": 10,
+          "growth": 0
+        },
+        "harm": {
+          "n": 39,
+          "growth": 7
+        },
+        "uncertain": {
+          "n": 16,
+          "growth": 10
+        }
+      },
+      "gain_vs_original": -9.210883353862078e-05,
+      "gain_vs_restricted": -1.3465359691202923e-05
+    },
+    "12": {
+      "lines": 1,
+      "counts": {
+        "benefit": {
+          "n": 0,
+          "growth": 0
+        },
+        "harm": {
+          "n": 5,
+          "growth": 2
+        },
+        "uncertain": {
+          "n": 0,
+          "growth": 0
+        }
+      },
+      "gain_vs_original": -6.450788063659622e-05,
+      "gain_vs_restricted": -5.566961737341683e-05
+    }
+  },
+  "different_best": 41,
+  "opposite": 10
+}

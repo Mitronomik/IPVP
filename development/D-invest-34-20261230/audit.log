@@ -1,0 +1,17 @@
+train_pool 3439 interfaces verified
+test_pool 3220 interfaces verified
+19660800 training receipts verified against selected action
+1901 OK
+1902 OK
+1903 OK
+1904 OK
+1905 OK
+1906 OK
+1907 OK
+1908 OK
+1909 OK
+1910 OK
+1911 OK
+1912 OK
+8847360 policy actions and 1920 profiles checked
+sign tests OK

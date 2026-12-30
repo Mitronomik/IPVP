@@ -1,0 +1,11 @@
+stable 0 0 1920
+moving 1822 1899 1920
+noise 1907 1919 1920
+stable_to_noise 0 1766 1920
+noise_to_stable 1907 1912 1920
+11 dead states 408 shortest -
+23 dead states 385 shortest -
+37 dead states 350 shortest -
+41 dead states 397 shortest -
+53 dead states 361 shortest -
+OK 2100 detail rows 35 summaries

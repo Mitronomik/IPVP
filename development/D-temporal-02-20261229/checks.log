@@ -1,0 +1,56 @@
+test_alignment (test_time2.Checks.test_alignment) ... ok
+test_information_barrier (test_time2.Checks.test_information_barrier) ... ok
+test_readouts (test_time2.Checks.test_readouts) ... ok
+test_train_data (test_time2.Checks.test_train_data) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.643s
+
+OK
+Checked scheduled actions and observed bits: 2752512
+Checked test prefixes and paired omissions, all period-specific hit/post/miss rates, gate choices.
+OK
+stable {'changed_cut': 0.007559, 'changed_rotate': 0.07874, 'hit': 0.956742, 'hit_cut': 0.953812, 'hit_rotate': 0.887551}
+shift {'changed_cut': 0.017723, 'changed_rotate': 0.262478, 'hit': 0.328559, 'hit_cut': 0.330874, 'hit_rotate': 0.385634}
+stable {'changed_cut': 0.007559, 'changed_rotate': 0.07874, 'hit': 0.956742, 'hit_cut': 0.953812, 'hit_rotate': 0.887551}
+shift {'changed_cut': 0.017723, 'changed_rotate': 0.262478, 'hit': 0.328559, 'hit_cut': 0.330874, 'hit_rotate': 0.385634}
+completed 620291
+completed 620303
+completed 620311
+Exact replay passed.
+{
+  "seeds": [
+    620291,
+    620303,
+    620311
+  ],
+  "periods": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "policies": [
+    "agent",
+    "long",
+    "recent",
+    "two",
+    "coin",
+    "next",
+    "random"
+  ],
+  "worlds": [
+    "stable",
+    "shift",
+    "miss_stable",
+    "miss_shift"
+  ],
+  "python": "3.12.10",
+  "machine": "arm64",
+  "numpy": "2.1.3",
+  "torch": "2.6.0",
+  "threads": 1,
+  "primary": false,
+  "paired": false
+}
+
