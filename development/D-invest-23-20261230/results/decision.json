@@ -1,0 +1,15 @@
+{
+  "variable": true,
+  "useful_veto": true,
+  "useful_timing": false,
+  "safe_vs_N0": true,
+  "beats_fixed_and_controls": false,
+  "strong": false,
+  "variable_blocks": {
+    "11": 12,
+    "23": 12,
+    "37": 12,
+    "41": 12,
+    "53": 12
+  }
+}

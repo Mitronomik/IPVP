@@ -1,0 +1,1 @@
+31680 {'variable': True, 'useful_veto': True, 'useful_timing': False, 'safe_vs_N0': True, 'beats_fixed_and_controls': False, 'strong': False, 'variable_blocks': {'11': 12, '23': 12, '37': 12, '41': 12, '53': 12}}
