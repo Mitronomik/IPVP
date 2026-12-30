@@ -1,0 +1,34 @@
+{
+  "Slot": {
+    "recovery": {
+      "satisfied": false,
+      "intersection": []
+    },
+    "accumulation": {
+      "satisfied": false,
+      "intersection": []
+    }
+  },
+  "Rel": {
+    "recovery": {
+      "satisfied": false,
+      "intersection": [
+        37,
+        41
+      ]
+    },
+    "accumulation": {
+      "satisfied": false,
+      "intersection": []
+    }
+  }
+}
+8640 D40 lookups, 10 training traces, 7372800 environment outcomes OK
+2316 test summaries, actions, posterior, indistinguishable histories OK. Max probability deviation 6.050715484207103e-15
+All 163840 forced histories, matched-pair rates and joint decisions OK
+11 0 0 3.4931028616337674
+23 0 0 3.617052694237735
+37 2001 0 0.0333457329339259
+41 1970 0 0.06413266737065271
+53 0 0 4.5546283152253
+All CSVs, decision and additional reward trees reproduced from archives
