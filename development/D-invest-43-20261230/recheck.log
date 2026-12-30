@@ -1,0 +1,29 @@
+Prior75 11 0 0 0
+Prior75 23 0 0 0
+Prior75 37 0 0 0
+Prior75 41 0 1786 6
+Prior75 53 0 0 0
+Prior50 11 1 2047 11
+Prior50 23 1 2047 11
+Prior50 37 1 2047 11
+Prior50 41 1 2047 11
+Prior50 53 0 2040 11
+{
+  "Slot": {
+    "intersection": [],
+    "pooled_and_blocks": false,
+    "satisfied": false
+  },
+  "Rel": {
+    "intersection": [],
+    "pooled_and_blocks": false,
+    "satisfied": false
+  }
+}
+14745600 training outcomes OK, verified both priors and identical permutations
+20480 complete reward strings, actions and logits OK
+4368 profiles and 2496 paired forks verified, max probability delta 9.992007221626409e-16
+Threshold intersections verified
+Identical greedy decisions 11 and 41 True
+Switch and hazard controls coincide on all test cases
+All CSVs, reward trees and decision matched in a clean directory

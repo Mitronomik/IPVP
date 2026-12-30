@@ -1,0 +1,4 @@
+14745600 training outcomes OK, verified both priors and identical permutations
+20480 complete reward strings, actions and logits OK
+4368 profiles and 2496 paired forks verified, max probability delta 9.992007221626409e-16
+Threshold intersections verified
