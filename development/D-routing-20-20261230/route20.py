@@ -30,7 +30,7 @@ def adjust(entries):
 
 
 def count(mask):
-    return dict(events=int(mask.sum()),lines=int(mask.any(axis=1).sum()))
+    return dict(events=int(mask.sum()),lines=int(mask.reshape(len(mask),-1).any(axis=1).sum()))
 
 
 def avg(x,mask):
