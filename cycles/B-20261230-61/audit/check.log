@@ -1,0 +1,5 @@
+Reproduction logs and archive checksums OK
+Physical cross-tests 37196 all off-diagonal responses negative
+Single observed training outcomes verified 49152
+Test episodes 40960 matched pairs 10240 same observation, same counts and opposite tests OK
+Actions sampled by actor, recall choice, counterfactuals and ordinary trajectories OK

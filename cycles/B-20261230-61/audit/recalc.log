@@ -1,0 +1,5 @@
+results/catalog.csv: OK
+results/episodes.csv.gz: OK
+results/lines.csv: OK
+results/paired.csv: OK
+results/summary.csv: OK
