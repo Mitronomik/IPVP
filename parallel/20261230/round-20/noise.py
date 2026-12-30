@@ -50,7 +50,7 @@ def panel(m,d,w,noise):
 def evaluate(d):
     mask = d['cause']==0
     def where_self(v):
-        return v[mask].reshape(len(mask),4)
+        return np.take_along_axis(v,mask.argmax(axis=1,keepdims=True),axis=1)[:,0,:]
     a = where_self(d['dnode'][...,0])==d['target']
     b = where_self(d['dnode'][...,1])==d['target']
     c = d['angle']==d['target']
