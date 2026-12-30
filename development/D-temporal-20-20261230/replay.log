@@ -1,0 +1,4 @@
+D-temporal-20 True False
+Both cohorts and 3072 events, 3 diagnostic modes, 20 paired contrasts and all gates verified.
+569 summary fields and 44 paired arrays verified.
+44 arrays matched, summary.json, cases.csv and diagnostic.json identical
