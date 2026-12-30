@@ -1,0 +1,13 @@
+train 243001 32 lines
+train 243002 32 lines
+train 243003 32 lines
+train 243004 32 lines
+Source and action predictors, three initializations each, frozen
+test 243101 32 lines
+test 243102 32 lines
+test 243103 32 lines
+test 243104 32 lines
+confirm 243201 32 lines
+confirm 243202 32 lines
+confirm 243203 32 lines
+confirm 243204 32 lines
