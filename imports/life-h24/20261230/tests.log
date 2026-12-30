@@ -1,0 +1,10 @@
+test_answer_arrives_after_purchase (test_life24.Controls.test_answer_arrives_after_purchase) ... ok
+test_exhausted (test_life24.Controls.test_exhausted) ... ok
+test_tables (test_life24.Controls.test_tables) ... ok
+test_ties (test_life24.Controls.test_ties) ... ok
+test_unchosen_and_labels (test_life24.Controls.test_unchosen_and_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.167s
+
+OK

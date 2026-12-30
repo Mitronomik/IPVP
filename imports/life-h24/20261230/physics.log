@@ -1,0 +1,6 @@
+test 6144 base incidents, 2588 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.885780586188048e-16, 'effect': 1.3877787807814457e-16, 'delayed': 3.885780586188048e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 base incidents, 2505 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.942890293094024e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
