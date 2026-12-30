@@ -1,0 +1,5 @@
+results/criteria.csv: OK
+results/gates.csv: OK
+results/lines.csv: OK
+results/summary.csv: OK
+results/trials.csv.gz: OK
