@@ -1,0 +1,42 @@
+SHA256SUMS 36 files OK
+D-routing-13 37
+SHA256SUMS 29 files OK
+D-temporal-13 30
+SHA256SUMS 43 files OK
+B-depth-13 44
+Ran 18 tests in 0.022s
+
+OK
+Ran 15 tests in 0.733s
+
+OK
+Ran 21 tests in 1.020s
+
+OK
+Hub tests
+test_balance_counts_losses_and_missed_value (test_recheck.Contrasts.test_balance_counts_losses_and_missed_value) ... ok
+test_family_and_direction (test_recheck.Contrasts.test_family_and_direction) ... ok
+test_no_pseudoreplication (test_recheck.Contrasts.test_no_pseudoreplication) ... ok
+test_permutation_matches_cost_direction_status_and_trajectory (test_recheck.Contrasts.test_permutation_matches_cost_direction_status_and_trajectory) ... ok
+test_zero_effect_is_not_a_win (test_recheck.Contrasts.test_zero_effect_is_not_a_win) ... ok
+test_all_ordered_pairs_and_time_segments (test_recheck.Integrity.test_all_ordered_pairs_and_time_segments) ... ok
+test_manifest_rejects_replaced_and_repeated_entries (test_recheck.Integrity.test_manifest_rejects_replaced_and_repeated_entries) ... ok
+test_replay_rejects_dtype_or_table_change (test_recheck.Integrity.test_replay_rejects_dtype_or_table_change) ... ok
+test_routing_cost_decomposition (test_recheck.Integrity.test_routing_cost_decomposition) ... ok
+test_separate_relative_and_absolute_purchase_results (test_recheck.Integrity.test_separate_relative_and_absolute_purchase_results) ... ok
+test_svg_uses_nine_estimates (test_recheck.Integrity.test_svg_uses_nine_estimates) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.006s
+
+OK
+Git reader test in a temporary tree with local test references
+round-13 17 files verified
+D-routing-13 36 files verified
+D-temporal-13 29 files verified
+B-depth-13 43 files verified
+Primary arrays reproduce summary.json
+Branch verdicts and specified comparisons match
+Ties, purchase comparisons and trajectory sensitivity verified
+Reported effects reproduce effects.svg
+Git reader passed on the staged tree
