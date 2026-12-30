@@ -1,0 +1,21 @@
+test 128 lines 737 runs primary False practical False
+confirm 128 lines 1017 runs primary False practical False
+D-temporal-23 False
+test
+30 arrays, 737 runs, 9 paired contrasts and 12 policies verified
+confirm
+30 arrays, 1017 runs, 9 paired contrasts and 12 policies verified
+D-temporal response False practical False
+segments.csv.gz 21048 rows
+sources.csv.gz 12288 rows
+lines.csv 256 rows
+feedback.csv.gz 3072 rows
+tests.csv 18 rows
+summary.json matched exactly
+results/test.npz 30 arrays matched exactly
+results/confirm.npz 30 arrays matched exactly
+segments.csv.gz 21048 records matched exactly
+sources.csv.gz 12288 records matched exactly
+lines.csv 256 records matched exactly
+feedback.csv.gz 3072 records matched exactly
+tests.csv 18 records matched exactly

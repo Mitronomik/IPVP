@@ -1,0 +1,37 @@
+test_artificial_ledger (test_audit23.Audit.test_artificial_ledger) ... ok
+test_carry_price (test_audit23.Audit.test_carry_price) ... ok
+test_illegal_early_purchase (test_audit23.Audit.test_illegal_early_purchase) ... ok
+test_saturated_errors (test_audit23.Audit.test_saturated_errors) ... ok
+test_stable_suffix (test_audit23.Audit.test_stable_suffix) ... ok
+test_end_to_end (test_time23.Ledger.test_end_to_end) ... ok
+test_holm (test_time23.Ledger.test_holm) ... ok
+test_illegal_route (test_time23.Ledger.test_illegal_route) ... ok
+test_leakage (test_time23.Ledger.test_leakage) ... ok
+test_series_requirement (test_time23.Ledger.test_series_requirement) ... ok
+test_statistics (test_time23.Ledger.test_statistics) ... ok
+test_unmatched_physics (test_time23.Ledger.test_unmatched_physics) ... ok
+test_already_correct_before_signal (test_time23.Physical.test_already_correct_before_signal) ... ok
+test_correct_after_relapse (test_time23.Physical.test_correct_after_relapse) ... ok
+test_incomplete (test_time23.Physical.test_incomplete) ... ok
+test_late_signal (test_time23.Physical.test_late_signal) ... ok
+test_no_saving (test_time23.Physical.test_no_saving) ... ok
+test_no_signal (test_time23.Physical.test_no_signal) ... ok
+test_wrong_address (test_time23.Physical.test_wrong_address) ... ok
+test_wrong_entry (test_time23.Physical.test_wrong_entry) ... ok
+test_after_paid_disagreement (test_time23.Timing.test_after_paid_disagreement) ... ok
+test_alignment (test_time23.Timing.test_alignment) ... ok
+test_end_without_opportunity (test_time23.Timing.test_end_without_opportunity) ... ok
+test_first_witness_not_shift (test_time23.Timing.test_first_witness_not_shift) ... ok
+test_four_quiet_ticks (test_time23.Timing.test_four_quiet_ticks) ... ok
+test_hidden_feedback_not_available_early (test_time23.Timing.test_hidden_feedback_not_available_early) ... ok
+test_ignores_pre_anchor_purchases (test_time23.Timing.test_ignores_pre_anchor_purchases) ... ok
+test_insufficient_end (test_time23.Timing.test_insufficient_end) ... ok
+test_missing_diagnosis_is_not_conflict (test_time23.Timing.test_missing_diagnosis_is_not_conflict) ... ok
+test_no_anchor_neutral (test_time23.Timing.test_no_anchor_neutral) ... ok
+test_open_end (test_time23.Timing.test_open_end) ... ok
+test_switch_feedback (test_time23.Timing.test_switch_feedback) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.348s
+
+OK

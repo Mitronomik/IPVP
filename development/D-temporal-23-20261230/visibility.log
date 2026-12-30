@@ -1,0 +1,6 @@
+test W0, W6, W7 switches, source tapes and memory proposals verified
+W8/9 first unequal feedback, raw versus visible, differing entries by policy: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+W8/9 route agreement through visible feedback, comparisons 38610
+confirm W0, W6, W7 switches, source tapes and memory proposals verified
+W8/9 first unequal feedback, raw versus visible, differing entries by policy: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+W8/9 route agreement through visible feedback, comparisons 55471
