@@ -1,0 +1,21 @@
+series    group    n  possible  attempts  confirmed  greedy  greedy_attempts  no_plan  missed_plan
+    58     pure 1985      1983      1974       1972    1971             1974        2           11
+    58    mixed  195       129       120        117       0                0       66           12
+    58    clean 6572         0         2          0       0               87     6572            0
+    58    range 1094      1093      1094       1093    1093             1094        1            0
+    58   search  818       817       818        817     817              818        1            0
+    58 forecast   73        73        62         62      61               62        0           11
+   58A     pure 1160      1158      1108       1091    1079             1116        2           67
+   58A    mixed  300       109       154         89       0               36      191           20
+   58A    clean 5231         0        11          0       0               33     5231            0
+   58A    range   44        44        44         44      43               44        0            0
+   58A   search  439       439       438        437     434              439        0            2
+   58A forecast  677       675       626        610     602              633        2           65
+                        weights  lines   correct       hit
+series left   right                                       
+58     range  forecast       51     10  0.980392  0.975490
+              search        224     11  1.000000  0.998326
+       search forecast       50     10  0.980000  0.976667
+58A    range  forecast       39     10  0.858120  0.858120
+              search         39     10  1.000000  1.000000
+       search forecast      141     10  0.912943  0.912943

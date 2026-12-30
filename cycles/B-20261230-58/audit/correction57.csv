@@ -1,0 +1,4 @@
+seed,index,arm,m,j,previous,failure,response_d,response_v,learned_proposed,learned_installed
+39300000,101,learned,64,63,1,0,0.0,0.125,0,0
+39300000,101,learned,61,60,1,0,0.0,0.125,0,0
+39300303,304,learned,8,0,1,0,0.0,1.0,0,0

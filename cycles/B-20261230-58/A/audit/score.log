@@ -1,0 +1,43 @@
+       weights  damaged  episodes  silent  excluded
+split                                              
+test       569      217      9104    6691      2413
+split        cause      arm  lines  cases  correct     hit   calls  possible  utility
+ test          all forecast     11   6691      NaN 0.09358 1.00000   0.17660 -0.10642
+ test          all   greedy     11   6691      NaN 0.14992 0.16600   0.17660  0.11672
+ test          all  learned     11   6691      NaN 0.16506 0.17846   0.17660  0.12937
+ test          all   random     11   6691      NaN 0.08229 1.00000   0.17660 -0.11771
+ test          all    range     11   6691      NaN 0.00827 0.28203   0.17660 -0.04814
+ test          all   search     11   6691      NaN 0.07476 1.00000   0.17660 -0.12524
+ test          all shuffled     11   6691      NaN 0.00052 0.00572   0.17660 -0.00062
+ test          all     stop     11   6691      NaN 0.00000 0.00000   0.17660  0.00000
+ test        clean  learned     11   5231  0.99765 0.00000 0.00235   0.00000 -0.00047
+ test     forecast  learned     11    677  0.91235 0.91235 0.95718   0.99764  0.72091
+ test  mixed_range  learned      8     26      NaN 0.53542 0.58542   0.56667  0.41833
+ test mixed_search  learned     11    274      NaN 0.28800 0.55627   0.38335  0.17675
+ test        range  learned     10     44  1.00000 1.00000 1.00000   1.00000  0.80000
+ test       search  learned     10    439  0.99084 0.99084 0.99853   1.00000  0.79113
+split  control  lines   delta   lower   upper
+ test shuffled     11 0.12999 0.07557 0.18441
+ test   greedy     11 0.01265 0.00315 0.02214
+ test   random     11 0.24708 0.22604 0.26811
+ test    range     11 0.17751 0.12515 0.22988
+ test   search     11 0.25461 0.23010 0.27913
+ test forecast     11 0.23579 0.21490 0.25669
+ test     stop     11 0.12937 0.07523 0.18351
+Primary criteria True
+test learned_action  forecast  range  search  stop
+cause                                        
+clean                 10      0       1  5220
+forecast             610      2      14    51
+mixed_range            0     15       0    11
+mixed_search          15      6     118   135
+range                  0     44       0     0
+search                 0      1     437     1
+              possible  learned_hit  greedy_hit
+cause                                          
+clean                0            0           0
+forecast           675          610         602
+mixed_range         14           13           0
+mixed_search        95           76           0
+range               44           44          43
+search             439          437         434
