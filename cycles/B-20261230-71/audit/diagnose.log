@@ -1,0 +1,9 @@
+               run  token  hint_auc  value_auc  early_pred  early_real  none_pred  none_real  fp_rate  fp_pred
+cohort                                                                                                        
+active   661.00000    0.5   0.98607    0.22746    -0.90541    -1.25693    0.00048   -0.72363  0.62637  0.65151
+stalled  662.66667    0.5   0.99141    0.99129    22.09211    30.54814    0.68801   -0.50000  0.39427  4.04420
+Stalled, mean forecast among initial false starts: 4.133330151133503
+policy
+vs_first    54
+vs_fifth    47
+dtype: int64
