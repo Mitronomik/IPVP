@@ -19,7 +19,7 @@ def match(tasks,idx,hits):
     return tables
 
 
-def objective(tasks,groups,blind=False):
+def objective(tasks,groups,blind=False,joint=False):
     tabs = {m:(freq,w,factor) for m,freq,w,factor in groups}
 
     @lru_cache(None)
@@ -36,7 +36,8 @@ def objective(tasks,groups,blind=False):
             return 1e4
         freq,w,_ = tabs[m]
         diff = (freq*tasks.value(m,d,v,r)).sum(1)-target(m,d)
-        return float(w.dot(diff**2))
+        mismatch = target(m,d)-target(m,m)
+        return float(w.dot(diff**2+mismatch**2 if joint else diff**2))
 
     def error(theta):
         return sum(loss(m,*counts(masks(theta,m))) for m in PREFIX)/len(PREFIX)

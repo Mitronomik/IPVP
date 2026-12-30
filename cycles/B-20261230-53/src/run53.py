@@ -47,10 +47,12 @@ def logs(seed,key,count,nets,g,actions,expected):
 def job(args):
     row,mode,extra = args
     if extra:
-        from matched53 import match as prepare,objective
+        from functools import partial
+        from matched53 import match as prepare,objective as criterion
+        objective = partial(criterion,joint=extra=='B')
     else:
         prepare,objective = a.prepare,a.objective
-    dest = ROOT/'A' if extra else ROOT
+    dest = ROOT/extra if extra else ROOT
     seed = int(row['seed'])
     nets,g,actions,prev,base = prior(seed)
     train = logs(seed,520,TRAIN,nets,g,actions,prev['train_hash'])
@@ -84,7 +86,7 @@ def job(args):
     meta = dict(row=row,base=base,train=len(train[1]),valid=len(valid[1]),
                 prefix=list(a.PREFIX),invalid=invalid,bits=32)
     if extra:
-        meta['target'] = 'matched_action'
+        meta['target'] = 'matched_action' if extra=='A' else 'joint'
     file = dest/f'artifacts/roles_{seed}.zip'
     if mode=='fit':
         save(file,meta,d)
@@ -96,7 +98,7 @@ def job(args):
 
 if __name__=='__main__':
     mode = sys.argv[1]
-    assert mode in ('fit','replay') and sys.argv[3:] in ([],['A'])
+    assert mode in ('fit','replay') and sys.argv[3:] in ([],['A'],['B'])
     with ProcessPoolExecutor(int(sys.argv[2])) as pool:
-        for report in pool.map(job,[(row,mode,sys.argv[3:]==['A']) for row in COHORT]):
+        for report in pool.map(job,[(row,mode,sys.argv[3] if len(sys.argv)>3 else '') for row in COHORT]):
             print(report,flush=True)
