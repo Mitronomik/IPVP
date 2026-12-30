@@ -1,0 +1,5 @@
+scene,world,n,wrong,sensor_errors,joint
+random,0,1300,672,63,33
+random,1,1260,640,45,21
+reliable,0,1300,6,63,1
+reliable,1,1260,7,45,0

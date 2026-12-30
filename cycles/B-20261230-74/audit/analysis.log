@@ -1,0 +1,38 @@
+          sequences  locked_33  trust_33  locked_64
+scene                                              
+copy            120        100       100        113
+fall            120         76        76         78
+random          120         10         0         10
+reliable        120         76        76         98
+rise            120         10         0         10
+   scene  world    n  wrong  sensor_errors  joint
+  random      0 1300    672             63     33
+  random      1 1260    640             45     21
+reliable      0 1300      6             63      1
+reliable      1 1260      7             45      0
+ cohort    scene  signal    n  checks  changes   rate
+stalled     copy       0 1923     228        0 0.1186
+stalled     copy       1 1917       0     1917 0.0000
+stalled     fall       0 1923     653      367 0.3396
+stalled     fall       1 1917     159     1839 0.0829
+stalled   random       0 1923    1656     1114 0.8612
+stalled   random       1 1917    1764     1024 0.9202
+stalled reliable       0 1947     528       25 0.2712
+stalled reliable       1 1893       0     1893 0.0000
+stalled     rise       0 1947    1762      273 0.9050
+stalled     rise       1 1893    1299     1853 0.6862
+No checks in second half, out of 120 sequences per scene
+scene
+copy        100
+fall         76
+random       10
+reliable     76
+rise         10
+Name: no_check_sequences, dtype: int64
+ other     mean  wins  lines      low     high
+ trust 0.031263    10     10 0.026608 0.036618
+always 0.005975    10     10 0.004426 0.007557
+direct 0.009726    10     10 0.007951 0.011461
+  rule 0.003736     9     10 0.001619 0.005875
+ blank 0.002488    10     10 0.001797 0.003121
+  coin 0.031117    10     10 0.026363 0.036467
