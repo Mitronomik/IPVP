@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-25 · проверка H25](development/D-temporal-25-20261230/)** · [Сводка этапа 25](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-25)
+
 **[D-temporal-24 · проверка H24](development/D-temporal-24-20261230/)** · [Сводка этапа 24](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-24)
 
 **[D-temporal-23 · проверка H23](development/D-temporal-23-20261230/)** · [Сводка этапа 23](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-23)

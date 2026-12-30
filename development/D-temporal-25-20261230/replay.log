@@ -1,0 +1,13 @@
+summary.json identical
+results/test.npz 14 arrays identical
+results/confirm.npz 14 arrays identical
+decisions.csv 2304 identical records
+lines.csv 256 identical records
+pairs.csv 87 identical records
+tests.csv 12 identical records
+tracks.csv.gz 3072 identical records
+transitions.csv 88 identical records
+Post hoc controls identical
+test 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+confirm 14 arrays, 128 lines, 12 worlds, paths, pre/post, 3+3 tests verified
+Verified. Primary True practical True
