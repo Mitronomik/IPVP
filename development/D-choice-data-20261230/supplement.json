@@ -1,0 +1,15 @@
+{
+  "role": "reference_only",
+  "sources": {
+    "cycles/B-20261230-70": {
+      "commit": "2f27d8f65ce7defacbdf94ccf142b0aa18298785",
+      "tree": "c4249092b3a0c6830921fa15eecc9da0944ea85a",
+      "criteria_blob": "16a59476efac0449667307a71575ff694b7a0af2"
+    },
+    "development/D-invest-41-20261230": {
+      "commit": "8e564972f586af8c15c86e0defe0d7e6ac08c608",
+      "tree": "375ada53997c89367706f806142dbfc818b4d48c",
+      "criteria_blob": "9e517eb7873669272efde1f807e415450257550f"
+    }
+  }
+}

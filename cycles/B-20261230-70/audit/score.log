@@ -1,0 +1,29 @@
+outcomes 80 d47537a38c504dab6d1c10cde48663e52b5141642e99d2a96ec8a2ad69e8e5ee
+  condition   policy  mean_probes  rate  switch  coverage  accuracy  utility
+independent     adam      0.00000   0.0 0.16667   0.01042   0.74756 -0.00010
+independent    agent      0.00000   0.0 0.00000   0.00000       NaN  0.00000
+independent    front      8.00000   1.0 0.00000   0.00000       NaN -0.01562
+independent      old      0.00000   0.0 0.00000   0.00000       NaN  0.00000
+independent      one      1.00000   1.0 0.00000   0.00000       NaN -0.00195
+independent opposite      7.25169   1.0 0.56979   0.41809   0.73408 -0.04079
+independent periodic      8.00000   1.0 0.00000   0.00000       NaN -0.01562
+independent    rprop      0.00000   0.0 0.33333   0.02083   0.74600 -0.00033
+    natural     adam      7.12500   1.0 0.47786   0.52432   0.87508  0.24841
+    natural    agent      7.12474   1.0 0.48281   0.52474   0.87511  0.24869
+    natural    front      8.00000   1.0 0.24622   0.35008   0.89069  0.18138
+    natural      old      0.00000   0.0 0.00000   0.00000       NaN  0.00000
+    natural      one      1.00000   1.0 0.00000   0.00000       NaN -0.00195
+    natural opposite      0.00000   0.0 0.00000   0.00000       NaN  0.00000
+    natural periodic      8.00000   1.0 0.62904   0.55623   0.85119  0.20952
+    natural    rprop      7.12474   1.0 0.48281   0.52474   0.87511  0.24869
+ run   law  cohort  old_info selected  initial_min  min_start  fast_changes  min_utility  utility    gain  win_lines  vs_one  vs_front  vs_periodic  vs_adam null_choice  null_start  null_min_gain  passed
+ 660 first  active   0.16595      old      0.43380        1.0       0.84531      0.15907  0.24477 0.00000          0 0.00000   0.06222      0.03725 -0.00485         old         1.0            0.0    True
+ 660  last  active   0.16595      old      0.43380        1.0       0.84062      0.14734  0.24204 0.00000          0 0.00000   0.06167      0.04866  0.00361         old         1.0            0.0    True
+ 661 first stalled  -0.03125    rprop      0.27007        1.0       0.85938      0.13387  0.21783 0.21783         10 0.21979   0.05621      0.03754 -0.00005         old         0.0            0.0    True
+ 661  last stalled  -0.03125    rprop      0.27007        1.0       0.85312      0.10193  0.19877 0.19877         10 0.20072   0.05187      0.03612  0.00002         old         0.0            0.0    True
+ 662 first  active   0.15339      old      0.49153        1.0       0.85156      0.14967  0.23927 0.00000          0 0.00000   0.06307      0.03780 -0.00382         old         1.0            0.0    True
+ 662  last  active   0.15339      old      0.49153        1.0       0.85938      0.14093  0.24248 0.00000          0 0.00000   0.05740      0.04109 -0.00188         old         1.0            0.0    True
+ 663 first stalled  -0.03125    rprop      0.31438        1.0       0.85625      0.18407  0.28301 0.28301         10 0.28496   0.07993      0.04285  0.00263         old         0.0            0.0    True
+ 663  last stalled  -0.03125    rprop      0.31438        1.0       0.84219      0.18421  0.28280 0.28280         10 0.28475   0.07950      0.03841 -0.00094         old         0.0            0.0    True
+ 664 first stalled  -0.03125    rprop      0.83823        1.0       0.85312      0.16512  0.25420 0.25420         10 0.25615   0.06562      0.03672  0.00000         old         0.0            0.0    True
+ 664  last stalled  -0.03125    rprop      0.83823        1.0       0.82812      0.16427  0.25554 0.25554         10 0.25749   0.07072      0.04340  0.00000         old         0.0            0.0    True
