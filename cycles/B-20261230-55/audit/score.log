@@ -1,0 +1,5 @@
+  panel  damaged  alerts  intact  false_alerts  repaired  strict  soft  free_strict  lower_delta
+ main16        9       9       4             0         8       7     8            0     0.000054
+main16F        3       3       1             0         2       2     2            1    -0.000279
+  pilot        4       4       3             0         4       3     4            0    -0.000456
+strict pass False
