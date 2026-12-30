@@ -1,0 +1,24 @@
+test_checkpoint_disabled (test_depth23.Policies.test_checkpoint_disabled) ... ok
+test_damage_eligibility (test_depth23.Policies.test_damage_eligibility) ... ok
+test_empty_checkpoint (test_depth23.Policies.test_empty_checkpoint) ... ok
+test_fee_paid_once (test_depth23.Policies.test_fee_paid_once) ... ok
+test_fixed_controls (test_depth23.Policies.test_fixed_controls) ... ok
+test_forced_change (test_depth23.Policies.test_forced_change) ... ok
+test_growth_disabled (test_depth23.Policies.test_growth_disabled) ... ok
+test_growth_replaces (test_depth23.Policies.test_growth_replaces) ... ok
+test_keep_without_gain (test_depth23.Policies.test_keep_without_gain) ... ok
+test_last_not_using_future (test_depth23.Policies.test_last_not_using_future) ... ok
+test_protected_then_spent (test_depth23.Policies.test_protected_then_spent) ... ok
+test_threshold_ignores_forecast (test_depth23.Policies.test_threshold_ignores_forecast) ... ok
+test_changed_descendant (test_depth23.Tampering.test_changed_descendant) ... ok
+test_changed_forecast (test_depth23.Tampering.test_changed_forecast) ... ok
+test_changed_heldout_loss (test_depth23.Tampering.test_changed_heldout_loss) ... ok
+test_changed_parent (test_depth23.Tampering.test_changed_parent) ... ok
+test_changed_prefix (test_depth23.Tampering.test_changed_prefix) ... ok
+test_future_targets_cannot_change_forecast (test_depth23.Tampering.test_future_targets_cannot_change_forecast) ... ok
+test_missing_mac (test_depth23.Tampering.test_missing_mac) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.877s
+
+OK

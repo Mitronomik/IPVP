@@ -1,0 +1,172 @@
+{
+  "test": {
+    "growth": [
+      0,
+      3,
+      0,
+      2,
+      3,
+      41
+    ],
+    "hold": [
+      0,
+      6,
+      0,
+      2,
+      53,
+      5
+    ],
+    "available_P": [
+      0,
+      0,
+      3,
+      3,
+      5,
+      8
+    ],
+    "lines_with_P": 4,
+    "paths_with_P": 8,
+    "growth_paths": 49,
+    "growth_beats_F_now": [
+      0,
+      3,
+      0,
+      2,
+      3,
+      26
+    ],
+    "growth_beats_F_with_training": [
+      0,
+      3,
+      0,
+      2,
+      3,
+      26
+    ],
+    "hold_best_now": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "hold_best_with_training": [
+      0,
+      0,
+      0,
+      0,
+      5,
+      1
+    ],
+    "P_best_now": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P_best_with_training": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fixed_vs_full_same_parent": [
+      36,
+      39,
+      24,
+      57,
+      77,
+      0
+    ]
+  },
+  "confirm": {
+    "growth": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      30
+    ],
+    "hold": [
+      0,
+      12,
+      0,
+      2,
+      44,
+      5
+    ],
+    "available_P": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      7
+    ],
+    "lines_with_P": 4,
+    "paths_with_P": 7,
+    "growth_paths": 37,
+    "growth_beats_F_now": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      17
+    ],
+    "growth_beats_F_with_training": [
+      0,
+      0,
+      0,
+      0,
+      7,
+      17
+    ],
+    "hold_best_now": [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "hold_best_with_training": [
+      0,
+      2,
+      0,
+      0,
+      3,
+      0
+    ],
+    "P_best_now": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "P_best_with_training": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fixed_vs_full_same_parent": [
+      33,
+      42,
+      3,
+      65,
+      72,
+      0
+    ]
+  }
+}

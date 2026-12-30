@@ -1,0 +1,5 @@
+Training: 128 lines, 2 targets, 3 random projections and 18 ridge normal equations verified.
+Minimum training cost threshold: 0.00025
+test 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+confirm 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+End-to-end criterion: False

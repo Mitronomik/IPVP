@@ -1,0 +1,4 @@
+384 starts. Training and Full reconstruction from D0 without H19, H21, H22 or H23 code.
+5376 decisions, 16265 copies with matching weights and small tests, 40637 matched fixed/continued pairs of withheld loss vectors.
+14949 Challenge copies checked, including the forced growth and its F control.
+Feature tolerance 2e-13 absolute. Exact parameter and loss comparison.
