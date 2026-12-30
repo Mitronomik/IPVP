@@ -3,3 +3,6 @@ results/gates.csv: OK
 results/lines.csv: OK
 results/summary.csv: OK
 results/trials.csv.gz: OK
+results/offset.csv: OK
+results/suffix.csv: OK
+results/selection.png: OK

@@ -1,0 +1,12 @@
+Numerical derivatives 128 max error 8.410411256321026e-12
+Archive hashes and array counts 31
+Reused training outcomes 32768
+New random single-route outcomes 81920
+Held-out rows 40960 pairs including repeated interventions 15360 policy decisions 204800
+Policy errors (line, group, run, episode, correct, chosen, use_new)
+39400606 free 620 183 1 0 0
+39400606 free 621 183 1 0 0
+39400606 free 622 183 1 0 0
+39400606 free 623 183 1 0 0
+39400606 free 624 183 1 0 0
+OK
