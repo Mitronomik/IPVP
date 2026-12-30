@@ -1,0 +1,7 @@
+D42 verified, including 8640 lookups
+Prior75 H rate 0.7460286458333333 changes per episode counts [19759 18774 18477  4430]
+Transitions [    0     0 22958     0     0 23116     0     0 22944     0     0]
+Prior50 H rate 0.4966796875 changes per episode counts [ 8112 22904 22672  7752]
+Transitions [    0     0 30578     0     0 30438     0     0 30488     0     0]
+651 derivatives max absolute error 1.530771169544476e-11
+outcomes, equal-content control OK
