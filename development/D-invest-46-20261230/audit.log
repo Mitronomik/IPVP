@@ -1,0 +1,44 @@
+Exact zero solution Slot 11 5 input 0 max |SVD| 2.5742118390946176e-16
+Exact zero solution Slot 11 5 input 1 max |SVD| 3.0563628738538857e-16
+Exact zero solution Slot 11 7 input 0 max |SVD| 6.964224821241562e-17
+Exact zero solution Slot 11 7 input 1 max |SVD| 2.0160997477719071e-16
+Exact zero solution Slot 23 5 input 0 max |SVD| 2.5742118390946176e-16
+Exact zero solution Slot 23 5 input 1 max |SVD| 3.0563628738538857e-16
+Exact zero solution Slot 23 7 input 0 max |SVD| 6.964224821241562e-17
+Exact zero solution Slot 23 7 input 1 max |SVD| 2.0160997477719071e-16
+Exact zero solution Slot 37 5 input 0 max |SVD| 4.502525597505922e-16
+Exact zero solution Slot 37 5 input 1 max |SVD| 2.9756104209104593e-16
+Exact zero solution Slot 37 7 input 0 max |SVD| 1.2155945850080815e-16
+Exact zero solution Slot 37 7 input 1 max |SVD| 2.603634887211992e-16
+Exact zero solution Slot 41 5 input 0 max |SVD| 2.5742118390946176e-16
+Exact zero solution Slot 41 5 input 1 max |SVD| 3.0563628738538857e-16
+Exact zero solution Slot 41 7 input 0 max |SVD| 6.964224821241562e-17
+Exact zero solution Slot 41 7 input 1 max |SVD| 2.0160997477719071e-16
+Exact zero solution Slot 53 5 input 0 max |SVD| 2.5742118390946176e-16
+Exact zero solution Slot 53 5 input 1 max |SVD| 3.0563628738538857e-16
+Exact zero solution Slot 53 7 input 0 max |SVD| 6.964224821241562e-17
+Exact zero solution Slot 53 7 input 1 max |SVD| 2.0160997477719071e-16
+Exact zero solution Rel 11 5 input 0 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 11 5 input 1 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 11 7 input 0 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 11 7 input 1 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 23 5 input 0 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 23 5 input 1 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 23 7 input 0 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 23 7 input 1 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 37 5 input 0 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 37 5 input 1 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 37 7 input 0 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 37 7 input 1 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 41 5 input 0 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 41 5 input 1 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 41 7 input 0 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 41 7 input 1 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 53 5 input 0 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 53 5 input 1 max |SVD| 3.14018472300487e-16
+Exact zero solution Rel 53 7 input 0 max |SVD| 1.5700923697742412e-16
+Exact zero solution Rel 53 7 input 1 max |SVD| 1.5700923697742412e-16
+All prefixes, 200 decoder results via augmented least squares, transfers, all 32 words and II/III checked.
+Max null-transfer error in current gap 1.7763568394002505e-15
+All natural operations, 360 block rows, odds via integer likelihoods, I and decision verified.
+All 5 x 2048 Rel paths, integer masses and both stable worlds verified.
