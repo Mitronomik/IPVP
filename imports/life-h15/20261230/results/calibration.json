@@ -1,0 +1,15 @@
+{
+  "benefit": {
+    "cases": 80,
+    "lines": 18
+  },
+  "harm": {
+    "cases": 21,
+    "lines": 7
+  },
+  "uncertain": {
+    "cases": 19,
+    "lines": 8
+  },
+  "passed": true
+}
