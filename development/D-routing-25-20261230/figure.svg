@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="484" viewBox="0 0 1020 484" role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+<title id="title">Вторая проверка на первом шаге сбоя</title>
+<desc id="description">Число пар с одинаковой историей и разным показанием датчика.</desc>
+<rect width="1020" height="484" fill="white"/>
+<text x="32" y="40" text-anchor="start" font-size="26" font-weight="700" fill="#143349">Как меняется вторая проверка при конфликте на шаге s</text>
+<text x="32" y="72" text-anchor="start" font-size="18" font-weight="400" fill="#143349">В строках выбор Full при согласии, в столбцах — при конфликте на том же шаге.</text>
+<text x="250" y="115" text-anchor="middle" font-size="20" font-weight="700" fill="#143349">Test · 224 пар</text>
+<text x="310" y="152" text-anchor="middle" font-size="16" font-weight="700" fill="#143349">Конфликт</text>
+<text x="134" y="182" text-anchor="end" font-size="16" font-weight="700" fill="#143349">Согласие</text>
+<text x="200" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Повтор</text>
+<text x="134" y="234" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Повтор</text>
+<text x="310" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Архив</text>
+<text x="134" y="302" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Архив</text>
+<text x="420" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Текущее</text>
+<text x="134" y="370" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Текущее</text>
+<rect x="148" y="195" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="200" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="258" y="195" width="104" height="62" rx="4" fill="#d0e1e7"/>
+<text x="310" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">4</text>
+<rect x="368" y="195" width="104" height="62" rx="4" fill="#bbd3db"/>
+<text x="420" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">11</text>
+<rect x="148" y="263" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="200" y="303" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="258" y="263" width="104" height="62" rx="4" fill="#d9e7ec"/>
+<text x="310" y="303" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">2</text>
+<rect x="368" y="263" width="104" height="62" rx="4" fill="#17697d"/>
+<text x="420" y="303" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">183</text>
+<rect x="148" y="331" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="200" y="371" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="258" y="331" width="104" height="62" rx="4" fill="#e0ecf0"/>
+<text x="310" y="371" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">1</text>
+<rect x="368" y="331" width="104" height="62" rx="4" fill="#a3c4cd"/>
+<text x="420" y="371" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">23</text>
+<text x="742" y="115" text-anchor="middle" font-size="20" font-weight="700" fill="#143349">Confirm · 182 пар</text>
+<text x="802" y="152" text-anchor="middle" font-size="16" font-weight="700" fill="#143349">Конфликт</text>
+<text x="626" y="182" text-anchor="end" font-size="16" font-weight="700" fill="#143349">Согласие</text>
+<text x="692" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Повтор</text>
+<text x="626" y="234" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Повтор</text>
+<text x="802" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Архив</text>
+<text x="626" y="302" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Архив</text>
+<text x="912" y="182" text-anchor="middle" font-size="16" font-weight="400" fill="#143349">Текущее</text>
+<text x="626" y="370" text-anchor="end" font-size="16" font-weight="400" fill="#143349">Текущее</text>
+<rect x="640" y="195" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="692" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="750" y="195" width="104" height="62" rx="4" fill="#d1e2e7"/>
+<text x="802" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">3</text>
+<rect x="860" y="195" width="104" height="62" rx="4" fill="#79a8b5"/>
+<text x="912" y="235" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">45</text>
+<rect x="640" y="263" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="692" y="303" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="750" y="263" width="104" height="62" rx="4" fill="#d7e6eb"/>
+<text x="802" y="303" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">2</text>
+<rect x="860" y="263" width="104" height="62" rx="4" fill="#c8dce2"/>
+<text x="912" y="303" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">5</text>
+<rect x="640" y="331" width="104" height="62" rx="4" fill="#f0f6f9"/>
+<text x="692" y="371" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">0</text>
+<rect x="750" y="331" width="104" height="62" rx="4" fill="#b8d1d9"/>
+<text x="802" y="371" text-anchor="middle" font-size="26" font-weight="400" fill="#143349">10</text>
+<rect x="860" y="331" width="104" height="62" rx="4" fill="#30798b"/>
+<text x="912" y="371" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">117</text>
+<text x="32" y="432" text-anchor="start" font-size="16" font-weight="400" fill="#143349">В ячейках число пар. Чем темнее цвет, тем выше доля от всех пар панели.</text>
+<text x="32" y="460" text-anchor="start" font-size="16" font-weight="400" fill="#143349">Архив и текущее состояние проверяются независимо. Повтор сохраняет смещение первого датчика.</text>
+</svg>

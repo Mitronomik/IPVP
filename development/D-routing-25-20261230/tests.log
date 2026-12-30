@@ -1,0 +1,13 @@
+test_always_independent_is_not_selective (test_route25.TestRoute.test_always_independent_is_not_selective) ... ok
+test_charges (test_route25.TestRoute.test_charges) ... ok
+test_conflict_sensitive_without_savings (test_route25.TestRoute.test_conflict_sensitive_without_savings) ... ok
+test_copied_previews_cannot_disagree (test_route25.TestRoute.test_copied_previews_cannot_disagree) ... ok
+test_modified_summary (test_route25.TestRoute.test_modified_summary) ... ok
+test_statistics (test_route25.TestRoute.test_statistics) ... ok
+test_weights (test_route25.TestRoute.test_weights) ... ok
+test_zero_eligible_pairs (test_route25.TestRoute.test_zero_eligible_pairs) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.284s
+
+OK

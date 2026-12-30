@@ -1,0 +1,20 @@
+test 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 147456 steps, 9 contrasts verified
+test.csv.gz 12288 rows
+confirm.csv.gz 12288 rows
+contrasts.csv 256 rows
+pairs.csv 512 rows
+tests.csv 22 rows
+worlds.csv 288 rows
+choices.csv 2304 rows
+summary.json matched
+42 arrays matched
+choices.csv 2304 records matched
+confirm.csv.gz 12288 records matched
+contrasts.csv 256 records matched
+pairs.csv 512 records matched
+test.csv.gz 12288 records matched
+tests.csv 22 records matched
+worlds.csv 288 records matched
+figure.svg matched
+distinguish.csv matched
