@@ -1,0 +1,10 @@
+test_false_post_or_bill (test_route18.RouteTests.test_false_post_or_bill) ... ok
+test_fixed_timing_margin (test_route18.RouteTests.test_fixed_timing_margin) ... ok
+test_holm_and_direction (test_route18.RouteTests.test_holm_and_direction) ... ok
+test_no_paid_trials (test_route18.RouteTests.test_no_paid_trials) ... ok
+test_synthetic_success_and_independent_audit (test_route18.RouteTests.test_synthetic_success_and_independent_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.283s
+
+OK
