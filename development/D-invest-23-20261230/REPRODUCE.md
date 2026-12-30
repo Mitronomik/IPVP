@@ -30,6 +30,7 @@ python3 -B confirm.py
 python3 -B analyze.py
 g++ -std=c++17 -fPIC -shared -O3 -ffp-contract=off population.cpp -o ../audit23/check.so
 python3 -B audit.py
+python3 -B diagnostics.py
 python3 -B plot.py
 for file in results/*.csv results/decision.json; do cmp "$file" "$origin/$file"; done
 cmp <(gzip -dc results/trials.csv.gz) <(gzip -dc "$origin/results/trials.csv.gz")
@@ -46,3 +47,4 @@ cmp <(gzip -dc results/trials.csv.gz) <(gzip -dc "$origin/results/trials.csv.gz"
 - freshB — отдельные порции после фиксации. idx задаёт порядок подмножества стратегий, выдвинутых хотя бы в одной ранней развилке. А имеет индексы [seed, размер резерва / 10 − 1, позиция в idx]. Сеть при применении получает только назначенный префикс своего кандидата. Новый поток не устраняет общую ошибку A.
 - results/trials.csv.gz — каждая строка каждого метода. reserve — назначенный резерв, used — фактически использовано на подтверждение, unused — неиспользованный оплаченный остаток, fresh — оценка A по независимым данным. Ветка Bypass не расходует резерв, но платит столько же. Zero не покупает бюджет. Все J в CSV округлены до float64. counts и reserve дают исходные количества. В summary, seed и blocks показатель hit условен на наличии прибыльной стратегии, false на её отсутствии. veto_good и veto_bad делятся на все строки. contrasts — разность между R и указанным контролем. variation и decision.json — проверка критериев.
 - prefix_test.py изменяет недоступные будущие прогнозы и признаки в отдельных панелях. audit.py восстанавливает покупки по временным меткам, сравнивает выплаты с C++ расчётом, воспроизводит поиск, выбор, расход и ключевые сводки. Это внутренние проверки с частичным использованием общих функций.
+- diagnostics.py после основного анализа подсчитывает реальные возможности остановиться (offers), использование резерва (distribution) и вклад прибыльных и убыточных решений (components). В последнем файле общая фиксированная плата вычитается отдельно. plot.py показывает выбор резерва и основную группу сравнений.
