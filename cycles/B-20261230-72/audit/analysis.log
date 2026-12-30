@@ -1,0 +1,25 @@
+ cohort policy  utility    cost  coverage  accuracy
+ active  agent  0.09525 4.86986   0.44176   0.80928
+ active    cut  0.09736 3.81426   0.44402   0.80901
+ active  fifth  0.09129 5.60195   0.44869   0.80696
+ active  first  0.09086 5.58919   0.46289   0.80497
+ active   mask  0.09442 4.99271   0.44254   0.80885
+ active  never  0.09755 3.74271   0.44395   0.80905
+ active  prior  0.09218 5.31771   0.46654   0.80496
+ active   skip  0.09545 4.83672   0.44159   0.80939
+stalled  agent  0.11347 4.30425   0.26316   0.86578
+stalled    cut  0.11106 3.68307   0.25410   0.86635
+stalled  fifth  0.07595 3.92378   0.19042   0.85978
+stalled  first  0.07901 3.49627   0.18057   0.86884
+stalled   mask  0.08318 3.59991   0.19085   0.86817
+stalled  never  0.00000 0.00000   0.00000       NaN
+stalled  prior  0.08465 3.60569   0.19455   0.86783
+stalled   skip  0.10478 4.23433   0.24501   0.86535
+Matched first-versus-skip branches OK
+ cohort scene  predicted  actual
+ active early     1.8132  0.7713
+ active  late     1.1896  0.6044
+ active  none     1.1896  0.3878
+stalled early    -1.8026 -4.8097
+stalled  late    12.3492 14.6526
+stalled  none    12.3492  0.0551
