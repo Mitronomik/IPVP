@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest28/audit.py", line 86, in <module>
+    count=sum(audit(b,(ids,m['pred'])) for b in BLOCKS)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest28/audit.py", line 86, in <genexpr>
+    count=sum(audit(b,(ids,m['pred'])) for b in BLOCKS)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest28/audit.py", line 72, in audit
+    assert np.array_equal(opt,d['k'][:,pol,:,:,t])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
