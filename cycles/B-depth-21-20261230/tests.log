@@ -1,0 +1,21 @@
+test_choice_utility (test_depth21.Decision.test_choice_utility) ... ok
+test_cost (test_depth21.Decision.test_cost) ... ok
+test_cut_forbidden_inputs (test_depth21.Decision.test_cut_forbidden_inputs) ... ok
+test_growth_disabled (test_depth21.Decision.test_growth_disabled) ... ok
+test_matched_material (test_depth21.Decision.test_matched_material) ... ok
+test_penalty (test_depth21.Decision.test_penalty) ... ok
+test_ties (test_depth21.Decision.test_ties) ... ok
+test_forge_archive (test_depth21.Evidence.test_forge_archive) ... ok
+test_forge_effect (test_depth21.Evidence.test_forge_effect) ... ok
+test_forge_spend (test_depth21.Evidence.test_forge_spend) ... ok
+test_forge_verdict (test_depth21.Evidence.test_forge_verdict) ... ok
+test_graph_ablated (test_depth21.Evidence.test_graph_ablated) ... ok
+test_growth_ineligible_labels (test_depth21.Evidence.test_growth_ineligible_labels) ... ok
+test_no_counterfactual (test_depth21.Evidence.test_no_counterfactual) ... ok
+test_no_future_archive (test_depth21.Evidence.test_no_future_archive) ... ok
+test_persistent_width (test_depth21.Evidence.test_persistent_width) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.035s
+
+OK

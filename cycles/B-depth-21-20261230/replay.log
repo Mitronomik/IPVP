@@ -1,0 +1,10 @@
+H19 encoder fixed. D-choice controllers frozen after 3328 records.
+test 213101 32 lines
+test 213102 32 lines
+test 213103 32 lines
+test 213104 32 lines
+confirm 213201 32 lines
+confirm 213202 32 lines
+confirm 213203 32 lines
+confirm 213204 32 lines
+133 arrays verified. Matching JSON and inventory.

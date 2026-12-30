@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-21 · проверка H21](cycles/B-depth-21-20261230/)** · [Сводка этапа 21](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-21)
+
 **[B-depth-20 · проверка H20](cycles/B-depth-20-20261230/)** · [Сводка этапа 20](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-20)
 
 **[B-depth-19 · проверка H19](cycles/B-depth-19-20261230/)** · [Сводка этапа 19](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-19)

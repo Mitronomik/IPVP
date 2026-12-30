@@ -1,0 +1,66 @@
+{
+  "test": {
+    "counts": {
+      "archive": {
+        "actual": 182,
+        "forecast": 183,
+        "both": 90,
+        "picked": 24,
+        "picked_improved": 4
+      },
+      "fresh": {
+        "actual": 27,
+        "forecast": 35,
+        "both": 2,
+        "picked": 3,
+        "picked_improved": 1
+      }
+    },
+    "gap": {
+      "first": {
+        "events": 26,
+        "contribution": 5.0191276837277644e-05,
+        "harmed": 16,
+        "helped": 10
+      },
+      "later": {
+        "events": 27,
+        "contribution": 0.00044393105714224124,
+        "harmed": 23,
+        "helped": 4
+      }
+    }
+  },
+  "confirm": {
+    "counts": {
+      "archive": {
+        "actual": 186,
+        "forecast": 183,
+        "both": 102,
+        "picked": 33,
+        "picked_improved": 9
+      },
+      "fresh": {
+        "actual": 30,
+        "forecast": 46,
+        "both": 9,
+        "picked": 8,
+        "picked_improved": 2
+      }
+    },
+    "gap": {
+      "first": {
+        "events": 40,
+        "contribution": 0.00014472836128607904,
+        "harmed": 28,
+        "helped": 12
+      },
+      "later": {
+        "events": 43,
+        "contribution": 0.0009080591332378467,
+        "harmed": 38,
+        "helped": 5
+      }
+    }
+  }
+}
