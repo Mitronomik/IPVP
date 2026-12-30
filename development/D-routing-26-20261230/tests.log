@@ -1,0 +1,14 @@
+test_charges (test_route26.TestRoute.test_charges) ... ok
+test_constant (test_route26.TestRoute.test_constant) ... ok
+test_copied_previews_cannot_disagree (test_route26.TestRoute.test_copied_previews_cannot_disagree) ... ok
+test_harm (test_route26.TestRoute.test_harm) ... ok
+test_modified_summary (test_route26.TestRoute.test_modified_summary) ... ok
+test_offers_and_ties (test_route26.TestRoute.test_offers_and_ties) ... ok
+test_statistics (test_route26.TestRoute.test_statistics) ... ok
+test_tampering (test_route26.TestRoute.test_tampering) ... ok
+test_weights (test_route26.TestRoute.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.477s
+
+OK

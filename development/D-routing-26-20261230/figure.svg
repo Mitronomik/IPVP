@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="494" viewBox="0 0 950 494" role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+<title id="title">Вклад отсутствующего вопроса в локальный выигрыш</title>
+<desc id="description">Положительный вклад даёт только независимое измерение текущей причины.</desc>
+<rect width="950" height="494" fill="white"/>
+<text x="32" y="38" text-anchor="start" font-size="26" font-weight="700" fill="#143349">Какой запрос уменьшает потерю на том же шаге</text>
+<text x="32" y="70" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Выигрыш относительно выбора из двух предложений на тех же историях, в миллионных долях J</text>
+<line x1="380" x2="380" y1="97" y2="418" stroke="#698297"/>
+<text x="32" y="122" text-anchor="start" font-size="18" font-weight="700" fill="#143349">Test</text>
+<rect x="354.4845539647404" y="137" width="25.51544603525957" height="21" fill="#b24422"/>
+<text x="32" y="154" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Повтор прибора</text>
+<text x="344.4845539647404" y="154" text-anchor="end" font-size="17" font-weight="700" fill="#b24422">−37,5</text>
+<rect x="342.07088828751995" y="176" width="37.92911171248007" height="21" fill="#b24422"/>
+<text x="32" y="193" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Проверка архива</text>
+<text x="332.07088828751995" y="193" text-anchor="end" font-size="17" font-weight="700" fill="#b24422">−55,8</text>
+<rect x="380" y="215" width="339.9711714038571" height="21" fill="#006c79"/>
+<text x="32" y="232" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Проверка настоящего</text>
+<text x="729.9711714038572" y="232" text-anchor="start" font-size="17" font-weight="700" fill="#006c79">+500,0</text>
+<text x="32" y="290" text-anchor="start" font-size="18" font-weight="700" fill="#143349">Confirm</text>
+<rect x="346.24918933114105" y="305" width="33.75081066885895" height="21" fill="#b24422"/>
+<text x="32" y="322" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Повтор прибора</text>
+<text x="336.24918933114105" y="322" text-anchor="end" font-size="17" font-weight="700" fill="#b24422">−49,6</text>
+<rect x="348.7170222527776" y="344" width="31.28297774722236" height="21" fill="#b24422"/>
+<text x="32" y="361" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Проверка архива</text>
+<text x="338.7170222527776" y="361" text-anchor="end" font-size="17" font-weight="700" fill="#b24422">−46,0</text>
+<rect x="380" y="383" width="457.4275792390243" height="21" fill="#006c79"/>
+<text x="32" y="400" text-anchor="start" font-size="17" font-weight="400" fill="#143349">Проверка настоящего</text>
+<text x="847.4275792390242" y="400" text-anchor="start" font-size="17" font-weight="700" fill="#006c79">+672,7</text>
+<text x="32" y="455" text-anchor="start" font-size="16" font-weight="400" fill="#143349">Сумма трёх вкладов даёт средний выигрыш Full на всём окне от начала сбоя до конца.</text>
+<text x="32" y="479" text-anchor="start" font-size="16" font-weight="400" fill="#143349">Для каждого вопроса учтены также случаи без запроса с нулевым вкладом.</text>
+</svg>
