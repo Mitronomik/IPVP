@@ -1,0 +1,9 @@
+{
+  "calibration.npz": "37cc6abb8e5b8987eaf6b15306fb499889c2be4cfbcd77a6c00f7c96e3d52692",
+  "models.npz": "112130005e7e5b37e042cc6438dc3c4a371e4d1f89e6477669f3960c9a8fc312",
+  "test-physical.npz": "05c419b5380bc3a6f066df8acc32b80c7e4bae6a5a804a1a983a189d304c43a7",
+  "test-probe.npz": "c4e1e8c6b1873e563e77d8f5de00ff23ab7e7a84074bd9254060c060ac59f6fc",
+  "test-values.npz": "855e87b972bf819d5d55e8851423a5de30db1a068842058afcfde330fba0386d",
+  "test.npz": "43df807c6ed21dfad33d8a673c3ffaa94e07c8d0e96b6ad5c47986dd47b3767a",
+  "train.npz": "c830999b65ff291f39110cedc903bbd90859a67cc3b554e91d9f934187c5948a"
+}

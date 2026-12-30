@@ -1,0 +1,21 @@
+diagnosis starts 640
+h22 training positions 53663
+explore training positions 58919
+full training positions 57662
+final training complete
+routing starts 192
+frozen cut 0.1 price 0.002
+test 128 x 10 x 48 x 12 decisions, practical False
+Traceback (most recent call last):
+  File "life23.py", line 361, in <module>
+    main(*[Path(p).resolve() for p in sys.argv[1:]])
+  File "life23.py", line 343, in main
+    probe,values = exam(d,models,cut,price)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "life23.py", line 312, in exam
+    return intervention(obs,models,cut,n),values
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "life23.py", line 280, in intervention
+    assert (tokens>0).all() and (tokens[:,0]==tokens[:,1]).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

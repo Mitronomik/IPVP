@@ -277,7 +277,7 @@ def intervention(obs,nets,cut,n):
     x = obs['base'].reshape(n,10,-1)[:,8:10]
     h = obs['history'].reshape(n,10,12,7)[:,8:10]
     tokens = obs['tokens'].reshape(n,10)[:,8:10]
-    assert (tokens>0).all() and (tokens[:,0]==tokens[:,1]).all()
+    assert (tokens>=0).all() and (tokens[:,0]==tokens[:,1]).all()
     scores = np.empty((n,2,2,2,3))
     for base in range(2):
         for source in range(2):
@@ -286,7 +286,7 @@ def intervention(obs,nets,cut,n):
                 if reverse:
                     history[:,-6:] = history[:,-6:][:,::-1].copy()
                 scores[:,base,source,reverse] = ensemble(nets,features(x[:,base],history))
-    return dict(base=x,history=h,tokens=tokens,score=scores,buy=scores.mean(-1)>cut)
+    return dict(base=x,history=h,tokens=tokens,score=scores,buy=(scores.mean(-1)>cut)&(tokens[:,:,None,None]>0))
 
 
 def exam(d,models,cut,price):
@@ -323,8 +323,9 @@ def summarize(m,d,probe):
     tests = m.h.family(delta)
     wins = sum(int(by[k].mean()<by['calibrated'].mean()) for k in MODES[8:11])
     primary = all(tests[k]['passed'] for k in ('h22','calibrated','threshold','rare','null'))
-    practical = all(r['passed'] for r in tests.values()) and wins>=2
-    return dict(primary=primary,practical=practical,tests=tests,seed_wins=wins,
+    available = int((probe['tokens'][:,0]>0).sum())
+    practical = available==128 and all(r['passed'] for r in tests.values()) and wins>=2
+    return dict(primary=primary,practical=practical,available=available,tests=tests,seed_wins=wins,
                 J={k:float(v.mean()) for k,v in by.items()},
                 means={k:v.mean(0).tolist() for k,v in by.items()},
                 purchases={k:q[...,i].sum(2).mean(0).tolist() for i,k in enumerate(MODES)},
