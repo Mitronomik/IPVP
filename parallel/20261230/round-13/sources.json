@@ -1,0 +1,60 @@
+[
+  {
+    "branch": "ipvp-b-depth-20261229",
+    "sha": "a4f398240a4e8d13d31a8f81be6d73c190129558",
+    "paths": [
+      "cycles/B-depth-12-20261229/README.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d0-20261228",
+    "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+    "paths": [
+      "development/D-20261228-01/DIAGNOSTIC.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d-life-20261229",
+    "sha": "3dd56c22a91860f51dacb3e4ecf3b579acdd1839",
+    "paths": [
+      "imports/life-02/20261229/README.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d-open-20261228",
+    "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+    "paths": [
+      "development/D-open-34-20261229/README.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d-recheck-20261228",
+    "sha": "89a0dbca8ed54899414ca2d05a16394d87c0a877",
+    "paths": [
+      "development/D-invest-21-20261229/README.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d-routing-20261229",
+    "sha": "c811e55310b48632a739c8bee8a19ce984a70058",
+    "paths": [
+      "development/D-routing-12-20261229/README.md"
+    ]
+  },
+  {
+    "branch": "ipvp-d-temporal-20261229",
+    "sha": "35e85cc24a4a9eaee76e10cc2df8faa5b9cc4d85",
+    "paths": [
+      "development/D-temporal-12-20261229/README.md"
+    ]
+  },
+  {
+    "branch": "main",
+    "sha": "2025c7494ab8ee576210d851e502e3b895ad4295",
+    "paths": [
+      "parallel/20261229/round-12/README.md",
+      "cycles/B-20261229-51/decision.md",
+      "cycles/B-20261229-50/decision.md"
+    ]
+  }
+]
