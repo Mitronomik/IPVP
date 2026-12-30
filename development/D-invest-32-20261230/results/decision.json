@@ -1,0 +1,22 @@
+{
+  "Main": {
+    "discrimination": true,
+    "practical": true
+  },
+  "Long32": {
+    "discrimination": true,
+    "practical": true
+  },
+  "Long64": {
+    "discrimination": false,
+    "practical": false
+  },
+  "Ordered": {
+    "discrimination": false,
+    "practical": false
+  },
+  "transfer_both_lengths": {
+    "discrimination": false,
+    "practical": false
+  }
+}
