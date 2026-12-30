@@ -1,0 +1,8 @@
+test 128 lineages, coverage {'reduce': 118, 'force_read': 119, 'reuse': 119, 'force_hold': 102}
+confirm 128 lineages, coverage {'reduce': 111, 'force_read': 114, 'reuse': 118, 'force_hold': 114}
+D-temporal-21 True
+test 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+confirm 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+12 contrasts and 669 summary fields checked
+28 arrays and event ledger matched
+windows and both JSON files matched

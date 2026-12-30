@@ -1,0 +1,34 @@
+test_action_corruption (test_time21.Independent.test_action_corruption) ... ok
+test_budget_violation (test_time21.Independent.test_budget_violation) ... ok
+test_digest_depends_on_input_bytes (test_time21.Independent.test_digest_depends_on_input_bytes) ... ok
+test_incomplete_files_not_accepted (test_time21.Independent.test_incomplete_files_not_accepted) ... ok
+test_ledger_preserved_when_output_exists (test_time21.Independent.test_ledger_preserved_when_output_exists) ... ok
+test_summary_integrity (test_time21.Independent.test_summary_integrity) ... ok
+test_synthetic_profiles (test_time21.Independent.test_synthetic_profiles) ... ok
+test_wrong_border (test_time21.Independent.test_wrong_border) ... ok
+test_constant_no_effect (test_time21.Inference.test_constant_no_effect) ... ok
+test_fewer_series_rejected (test_time21.Inference.test_fewer_series_rejected) ... ok
+test_holm_running_max (test_time21.Inference.test_holm_running_max) ... ok
+test_line_interval (test_time21.Inference.test_line_interval) ... ok
+test_mixed_direction_rejected (test_time21.Inference.test_mixed_direction_rejected) ... ok
+test_nonfinite_rejected (test_time21.Inference.test_nonfinite_rejected) ... ok
+test_repeated_tiny_values_do_not_fake_variance (test_time21.Inference.test_repeated_tiny_values_do_not_fake_variance) ... ok
+test_significance_unadjusted_is_not_enough (test_time21.Inference.test_significance_unadjusted_is_not_enough) ... ok
+test_corruption (test_time21.Timing.test_corruption) ... ok
+test_free_shadow_no_carry (test_time21.Timing.test_free_shadow_no_carry) ... ok
+test_line_specific_intervals (test_time21.Timing.test_line_specific_intervals) ... ok
+test_missing_window_rejected (test_time21.Timing.test_missing_window_rejected) ... ok
+test_no_return_profile (test_time21.Timing.test_no_return_profile) ... ok
+test_paid_branch_immutable (test_time21.Timing.test_paid_branch_immutable) ... ok
+test_paired_contrasts (test_time21.Timing.test_paired_contrasts) ... ok
+test_return_is_new_run (test_time21.Timing.test_return_is_new_run) ... ok
+test_invalid_units_excluded (test_time21.Witness.test_invalid_units_excluded) ... ok
+test_map_sensors (test_time21.Witness.test_map_sensors) ... ok
+test_model_digest (test_time21.Witness.test_model_digest) ... ok
+test_response_sign (test_time21.Witness.test_response_sign) ... ok
+test_silence_low_confidence (test_time21.Witness.test_silence_low_confidence) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.481s
+
+OK
