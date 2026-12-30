@@ -1,0 +1,4 @@
+panel,passed,off,eligible,recover,false_open,paired,use,harm,none,end,payoff
+confirm,0,8,8,0,8,0,2,8,8,8,8
+test,0,8,8,0,8,0,7,8,8,8,7
+same_runs,0,8,8,0,8,0,2,8,8,8,7

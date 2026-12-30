@@ -1,0 +1,151 @@
+           passed  off  eligible  recover  false_open  paired  use  harm  none  end  payoff
+panel                                                                                      
+confirm         0    8         8        0           8       0    2     8     8    8       8
+test            0    8         8        0           8       0    7     8     8    8       7
+same_runs       0    8         8        0           8       0    2     8     8    8       7
+Confirmed False
+  panel              metric      mean       low      high
+   test                loss  1.471720  1.415715  1.529838
+   test             vs_lock -0.008886 -0.014282 -0.003489
+   test           vs_recent -0.008952 -0.014450 -0.003408
+   test           vs_always -0.130859 -0.158056 -0.105041
+   test            vs_old79  0.016713  0.006887  0.026794
+   test           vs_random -0.178752 -0.219651 -0.138173
+   test           vs_oracle  0.273315  0.254745  0.292420
+   test            end_none  0.840393  0.813171  0.866639
+   test          end_full37  0.886932  0.864593  0.907898
+   test        end_source37  0.868256  0.843597  0.891357
+   test         end_price37  0.863770  0.837891  0.888764
+   test          end_full45  0.866302  0.841308  0.889435
+   test        end_source45  0.855835  0.829163  0.880585
+   test         end_price45  0.845093  0.817230  0.871490
+   test              none_s  0.009208  0.006505  0.012103
+   test              none_p  0.007080  0.003871  0.011178
+   test     active_source37  0.933105  0.902344  0.960938
+   test        off_source37  0.936035  0.904297  0.964844
+   test   eligible_source37  0.876465  0.835449  0.915051
+   test    recover_source37  0.517549  0.466257  0.570474
+   test false_open_source37  0.015042  0.003245  0.030699
+   test     paired_source37  0.440430  0.389160  0.492188
+   test        use_source37  0.041382  0.034627  0.048259
+   test       harm_source37  0.006897  0.003255  0.011190
+   test     direct_source37  0.041382  0.034627  0.048259
+   test    changed_source37  0.211426  0.166992  0.257812
+   test     helped_source37  0.211426  0.166992  0.257812
+   test       hurt_source37  0.000000  0.000000  0.000000
+   test    latency_source37  8.572145  8.281700  8.857556
+   test   censored_source37  0.143733  0.104670  0.184981
+   test      active_price37  0.938477  0.917230  0.958008
+   test         off_price37  0.869873  0.842285  0.895996
+   test    eligible_price37  0.821777  0.791748  0.851807
+   test     recover_price37  0.528818  0.480750  0.576307
+   test  false_open_price37  0.033868  0.017707  0.051864
+   test      paired_price37  0.406738  0.362543  0.451416
+   test         use_price37  0.025431  0.019531  0.031799
+   test        harm_price37  0.009318  0.005819  0.013143
+   test      direct_price37  0.023376  0.018188  0.028849
+   test     changed_price37  0.111084  0.083496  0.139160
+   test      helped_price37  0.111084  0.083496  0.139160
+   test        hurt_price37  0.000000  0.000000  0.000000
+   test     latency_price37  8.646762  8.347378  8.948545
+   test    censored_price37  0.207071  0.165878  0.249325
+   test     active_source45  0.933105  0.902344  0.960938
+   test        off_source45  0.940430  0.909668  0.967773
+   test   eligible_source45  0.880859  0.839355  0.919434
+   test    recover_source45  0.536585  0.478260  0.593165
+   test false_open_source45  0.018293  0.004400  0.036667
+   test     paired_source45  0.456543  0.397949  0.515149
+   test        use_source45  0.041951  0.035482  0.048665
+   test       harm_source45  0.004028  0.001689  0.006673
+   test     direct_source45  0.041951  0.035482  0.048665
+   test    changed_source45  0.201172  0.158691  0.246094
+   test     helped_source45  0.201172  0.158691  0.246094
+   test       hurt_source45  0.000000  0.000000  0.000000
+   test    latency_source45  8.499446  8.184018  8.827033
+   test   censored_source45  0.131375  0.090613  0.175669
+   test      active_price45  0.938477  0.917230  0.958008
+   test         off_price45  0.894287  0.866699  0.919922
+   test    eligible_price45  0.848145  0.816650  0.877930
+   test     recover_price45  0.468912  0.418897  0.520727
+   test  false_open_price45  0.036845  0.020641  0.055556
+   test      paired_price45  0.368164  0.320801  0.415527
+   test         use_price45  0.025675  0.019165  0.032450
+   test        harm_price45  0.007609  0.004801  0.010579
+   test      direct_price45  0.023295  0.018209  0.028646
+   test     changed_price45  0.100586  0.076172  0.126465
+   test      helped_price45  0.100586  0.076172  0.126465
+   test        hurt_price45  0.000000  0.000000  0.000000
+   test     latency_price45  8.945884  8.631563  9.256775
+   test    censored_price45  0.233161  0.192087  0.275110
+confirm                loss  1.479813  1.419456  1.541189
+confirm             vs_lock -0.013270 -0.019079 -0.007924
+confirm           vs_recent -0.013107 -0.019028 -0.007629
+confirm           vs_always -0.150965 -0.176082 -0.127821
+confirm            vs_old79  0.007375 -0.002975  0.017532
+confirm           vs_random -0.259282 -0.306351 -0.212070
+confirm           vs_oracle  0.242508  0.223145  0.261480
+confirm            end_none  0.856415  0.830016  0.881744
+confirm          end_full37  0.901733  0.880554  0.921417
+confirm        end_source37  0.887085  0.864014  0.908569
+confirm         end_price37  0.887848  0.864532  0.909515
+confirm          end_full45  0.877808  0.853577  0.900238
+confirm        end_source45  0.882935  0.859406  0.904388
+confirm         end_price45  0.861115  0.836425  0.884888
+confirm              none_s  0.007499  0.005040  0.010045
+confirm              none_p  0.006618  0.003880  0.009722
+confirm     active_source37  0.937500  0.908203  0.964844
+confirm        off_source37  0.914062  0.880859  0.944336
+confirm   eligible_source37  0.864258  0.824219  0.902344
+confirm    recover_source37  0.545763  0.487313  0.604483
+confirm false_open_source37  0.013559  0.002253  0.028604
+confirm     paired_source37  0.459961  0.403320  0.516113
+confirm        use_source37  0.046224  0.038859  0.053670
+confirm       harm_source37  0.005432  0.002767  0.008668
+confirm     direct_source37  0.046224  0.038859  0.053670
+confirm    changed_source37  0.243652  0.202637  0.284668
+confirm     helped_source37  0.243652  0.202637  0.284668
+confirm       hurt_source37  0.000000  0.000000  0.000000
+confirm    latency_source37  8.469492  8.176224  8.763090
+confirm   censored_source37  0.127684  0.089295  0.169492
+confirm      active_price37  0.949463  0.930658  0.967041
+confirm         off_price37  0.856934  0.826660  0.886719
+confirm    eligible_price37  0.823730  0.791016  0.855469
+confirm     recover_price37  0.494665  0.443301  0.546028
+confirm  false_open_price37  0.040012  0.022834  0.059904
+confirm      paired_price37  0.374512  0.327393  0.422614
+confirm         use_price37  0.018087  0.013611  0.022766
+confirm        harm_price37  0.008301  0.004883  0.012126
+confirm      direct_price37  0.016988  0.012858  0.021180
+confirm     changed_price37  0.090576  0.067139  0.115723
+confirm      helped_price37  0.090576  0.067139  0.115723
+confirm        hurt_price37  0.000000  0.000000  0.000000
+confirm     latency_price37  8.754594  8.430338  9.082626
+confirm    censored_price37  0.192946  0.149795  0.238139
+confirm     active_source45  0.937500  0.908203  0.964844
+confirm        off_source45  0.926270  0.894531  0.955566
+confirm   eligible_source45  0.876465  0.838867  0.912598
+confirm    recover_source45  0.535376  0.480747  0.589405
+confirm false_open_source45  0.016156  0.002764  0.033627
+confirm     paired_source45  0.455078  0.401855  0.509766
+confirm        use_source45  0.041097  0.033691  0.048543
+confirm       harm_source45  0.005819  0.002299  0.009298
+confirm     direct_source45  0.041097  0.033691  0.048543
+confirm    changed_source45  0.187012  0.146484  0.228516
+confirm     helped_source45  0.187012  0.146484  0.228516
+confirm       hurt_source45  0.000000  0.000000  0.000000
+confirm    latency_source45  8.566017  8.254826  8.873983
+confirm   censored_source45  0.149861  0.110244  0.191000
+confirm      active_price45  0.949463  0.930658  0.967041
+confirm         off_price45  0.851562  0.821533  0.880615
+confirm    eligible_price45  0.816406  0.784668  0.847412
+confirm     recover_price45  0.511065  0.460481  0.562915
+confirm  false_open_price45  0.034091  0.017436  0.053451
+confirm      paired_price45  0.389404  0.343262  0.434814
+confirm         use_price45  0.021627  0.016317  0.027161
+confirm        harm_price45  0.006836  0.003743  0.010295
+confirm      direct_price45  0.019470  0.014689  0.024373
+confirm     changed_price45  0.095215  0.069092  0.123779
+confirm      helped_price45  0.095215  0.069092  0.123779
+confirm        hurt_price45  0.000000  0.000000  0.000000
+confirm     latency_price45  8.684211  8.364300  9.004377
+confirm    censored_price45  0.230263  0.189435  0.272458

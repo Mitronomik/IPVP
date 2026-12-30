@@ -1,0 +1,16 @@
+test none OK
+test full37 OK
+test price37 OK
+test source37 OK
+test full45 OK
+test price45 OK
+test source45 OK
+confirm none OK
+confirm full37 OK
+confirm price37 OK
+confirm source37 OK
+confirm full45 OK
+confirm price45 OK
+confirm source45 OK
+All decisions, costs, prefixes, gates, records and intervention paths OK.
+Purchases 20185088 cases 80740352 series 315392 budget 64 in every series
