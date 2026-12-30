@@ -1,0 +1,12 @@
+started Life-H17
+Life-H17 exit 0
+started D-routing-17
+started D-temporal-17
+started B-depth-17
+D-routing-17 exit 0
+D-temporal-17 exit 0
+B-depth-17 exit 0
+Life-H17 41 arrays verified, all tables and reports identical
+D-routing-17 0 arrays verified, all tables and reports identical
+D-temporal-17 5 arrays verified, all tables and reports identical
+B-depth-17 18 arrays verified, all tables and reports identical

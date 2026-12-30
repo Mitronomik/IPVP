@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="ttl info">
+<title id="ttl">Цена решения о росте на первой развилке</title>
+<desc id="info">В двух выборках перенос весов уменьшил потерю после роста. Сохранение ширины без пробы дало меньшую потерю.</desc>
+<rect width="960" height="470" fill="#fafaf8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#16293a">
+<text x="30" y="40" font-size="26" font-weight="700">Что дал перенос весов после пробы</text>
+<text x="30" y="73" font-size="17" font-weight="400">Средняя потеря за четыре поколения. Меньше — лучше.</text>
+<text x="30" y="110" font-size="18" font-weight="700">Первая проверка · 128 линий</text>
+<text x="30" y="147" font-size="16" font-weight="400">Рост со сбросом</text>
+<rect x="311" y="130" height="22" width="499.862" fill="#a54a38"/>
+<text x="844" y="147" font-size="17" font-weight="600">0,16389</text>
+<text x="30" y="185" font-size="16" font-weight="400">Рост с переносом</text>
+<rect x="311" y="168" height="22" width="473.729" fill="#137668"/>
+<text x="844" y="185" font-size="17" font-weight="600">0,15532</text>
+<text x="30" y="223" font-size="16" font-weight="400">Прежняя ширина без пробы</text>
+<rect x="311" y="206" height="22" width="405.572" fill="#304f74"/>
+<text x="844" y="223" font-size="17" font-weight="600">0,13297</text>
+<text x="30" y="282" font-size="18" font-weight="700">Подтверждение · 128 линий</text>
+<text x="30" y="319" font-size="16" font-weight="400">Рост со сбросом</text>
+<rect x="311" y="302" height="22" width="470.663" fill="#a54a38"/>
+<text x="844" y="319" font-size="17" font-weight="600">0,15432</text>
+<text x="30" y="357" font-size="16" font-weight="400">Рост с переносом</text>
+<rect x="311" y="340" height="22" width="444.117" fill="#137668"/>
+<text x="844" y="357" font-size="17" font-weight="600">0,14561</text>
+<text x="30" y="395" font-size="16" font-weight="400">Прежняя ширина без пробы</text>
+<rect x="311" y="378" height="22" width="390.870" fill="#304f74"/>
+<text x="844" y="395" font-size="17" font-weight="600">0,12815</text>
+<text x="30" y="450" font-size="16" font-weight="400">Одинаковый лимит на развилку. В каждой группе использованы одни и те же линии.</text>
+</g>
+</svg>

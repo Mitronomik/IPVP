@@ -1,0 +1,114 @@
+SHA256SUMS 36 files OK 
+Life-H17
+ ----------------------------------------------------------------------
+Ran 19 tests in 0.066s
+
+OK
+SHA256SUMS 14 files OK 
+D-routing-17
+ ----------------------------------------------------------------------
+Ran 20 tests in 0.195s
+
+OK
+SHA256SUMS 15 files OK 
+D-temporal-17
+ ----------------------------------------------------------------------
+Ran 17 tests in 0.095s
+
+OK
+SHA256SUMS 18 files OK 
+B-depth-17
+ ----------------------------------------------------------------------
+Ran 15 tests in 0.415s
+
+OK
+train 512 lines, decisions / updates including probes and gaps / trials [2560, 17820, 894] max discrepancy 1.1102230246251565e-16
+test 128 lines, decisions / updates including probes and gaps / trials [5760, 59706, 1503] max discrepancy 2.220446049250313e-16
+confirm 128 lines, decisions / updates including probes and gaps / trials [5760, 59280, 1553] max discrepancy 1.1102230246251565e-16
+All state hashes, full path snapshots and training states reproduced. D0 world and gradients shared. 
+128 seeds and laws, 256 decisions, 4096 continuation budgets verified
+Four paired comparisons, two Holm families, coverage and 72 summary fields checked
+primary True practical False
+128 trials, 128 fixed-width starts, 128 accepted G states, 2816 working updates checked
+Maximum independent reconstruction gaps {'signals': 1.1102230246251565e-16, 'fixed': 1.1102230246251565e-16, 'accepted': 1.6653345369377348e-16, 'exam': 1.1102230246251565e-16}
+PASS 
+test series 1 verified
+test series 2 verified
+test series 3 verified
+test series 4 verified
+test 128 snapshots, 128 trial choices, 384 deployment hashes and 128 full weights matched
+test 35072 working updates, 3072 continuation budgets and 6144 MSEs checked
+test maximum absolute gaps {'invariance': 2.220446049250313e-16, 'trial': 1.1102230246251565e-16, 'exam': 1.1102230246251565e-16}
+confirm series 1 verified
+confirm series 2 verified
+confirm series 3 verified
+confirm series 4 verified
+confirm 128 snapshots, 128 trial choices, 384 deployment hashes and 128 full weights matched
+confirm 35072 working updates, 3072 continuation budgets and 6144 MSEs checked
+confirm maximum absolute gaps {'invariance': 2.220446049250313e-16, 'trial': 1.1102230246251565e-16, 'exam': 1.1102230246251565e-16}
+PASS. D0 world, initialization and gradient update shared. Error tolerance 1e-12. 
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.016s
+
+OK
+SHA256SUMS 14 files OK 
+Round 17: 14 files verified
+Life-H17 37 files including manifest
+D-routing-17 15 files including manifest
+D-temporal-17 16 files including manifest
+B-depth-17 19 files including manifest
+2560 training decisions, writes and tariffs checked
+5 readouts fit independently by augmented least squares, max error 1.486118628331312e-14
+5760 linked choices, retrievals, updates, writes and charges checked
+test 194 summary fields checked including three Holm families
+5760 linked choices, retrievals, updates, writes and charges checked
+confirm 194 summary fields checked including three Holm families
+PASS. Eligibility {'carry': True, 'memory': False, 'online': False, 'autonomous': False}
+128 lineages, 6 policies, 3840 routing choices and tariffs verified
+128 paired records, 7 tests, 303 summary fields matched
+PASS. Primary False practical False
+128 lineages, 512 matched transition cells, 3200 decision and budget records verified
+All 5 arrays, 8 contrasts and 310 summary entries verified
+Primary False practical False PASS audit
+128 paired lines, 384 initial deployments and 3072 continuation budgets checked
+All effects, both CSV tables and 24 trajectory cells verified
+All six paired tests, closed-testing corrections and both verdicts verified
+PASS
+128 seeds and laws, 256 decisions, 4096 continuation budgets verified
+Four paired comparisons, two Holm families, coverage and 72 summary fields checked
+primary True practical False
+128 trials, 128 fixed-width starts, 128 accepted G states, 2816 working updates checked
+Maximum independent reconstruction gaps {'signals': 1.1102230246251565e-16, 'fixed': 1.1102230246251565e-16, 'accepted': 1.6653345369377348e-16, 'exam': 1.1102230246251565e-16}
+PASS
+Summary, 1280 sequential decisions, 128 matched-cost cases and figure verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 17: 14 files verified
+Life-H17 37 files including manifest
+D-routing-17 15 files including manifest
+D-temporal-17 16 files including manifest
+B-depth-17 19 files including manifest
+2560 training decisions, writes and tariffs checked
+5 readouts fit independently by augmented least squares, max error 1.486118628331312e-14
+5760 linked choices, retrievals, updates, writes and charges checked
+test 194 summary fields checked including three Holm families
+5760 linked choices, retrievals, updates, writes and charges checked
+confirm 194 summary fields checked including three Holm families
+PASS. Eligibility {'carry': True, 'memory': False, 'online': False, 'autonomous': False}
+128 lineages, 6 policies, 3840 routing choices and tariffs verified
+128 paired records, 7 tests, 303 summary fields matched
+PASS. Primary False practical False
+128 lineages, 512 matched transition cells, 3200 decision and budget records verified
+All 5 arrays, 8 contrasts and 310 summary entries verified
+Primary False practical False PASS audit
+128 paired lines, 384 initial deployments and 3072 continuation budgets checked
+All effects, both CSV tables and 24 trajectory cells verified
+All six paired tests, closed-testing corrections and both verdicts verified
+PASS
+128 seeds and laws, 256 decisions, 4096 continuation budgets verified
+Four paired comparisons, two Holm families, coverage and 72 summary fields checked
+primary True practical False
+128 trials, 128 fixed-width starts, 128 accepted G states, 2816 working updates checked
+Maximum independent reconstruction gaps {'signals': 1.1102230246251565e-16, 'fixed': 1.1102230246251565e-16, 'accepted': 1.6653345369377348e-16, 'exam': 1.1102230246251565e-16}
+PASS
+Summary, 1280 sequential decisions, 128 matched-cost cases and figure verified 
+Staged Git reader passed
