@@ -1,0 +1,102 @@
+{
+  "available": [
+    128,
+    102,
+    76,
+    58
+  ],
+  "frozen": {
+    "F/G": {
+      "lines": 1,
+      "reward_wins": 0,
+      "exam_wins": 0,
+      "net_wins": 0,
+      "reward_mean": -0.0015674315383590928,
+      "exam_mean": -0.0013497984788612971,
+      "net_mean": -0.0015365015213795602,
+      "overall_contribution": -1.2003918135777814e-05
+    },
+    "F/T": {
+      "lines": 16,
+      "reward_wins": 10,
+      "exam_wins": 8,
+      "net_wins": 9,
+      "reward_mean": 0.004156948741646865,
+      "exam_mean": 0.0019363817212251127,
+      "net_mean": 0.0012473636517967897,
+      "overall_contribution": 0.00015592045647459872
+    },
+    "G/F": {
+      "lines": 10,
+      "reward_wins": 3,
+      "exam_wins": 3,
+      "net_wins": 4,
+      "reward_mean": -0.0008676970614771585,
+      "exam_mean": -0.0011062188764428451,
+      "net_mean": -0.0005800983518863348,
+      "overall_contribution": -4.53201837411199e-05
+    },
+    "G/T": {
+      "lines": 2,
+      "reward_wins": 0,
+      "exam_wins": 0,
+      "net_wins": 0,
+      "reward_mean": -0.002730865226788064,
+      "exam_mean": -0.0028842263916780825,
+      "net_mean": -0.0012005669384238277,
+      "overall_contribution": -1.8758858412872308e-05
+    },
+    "T/F": {
+      "lines": 33,
+      "reward_wins": 7,
+      "exam_wins": 8,
+      "net_wins": 13,
+      "reward_mean": -0.0036438212008496726,
+      "exam_mean": -0.003444425446391112,
+      "net_mean": -0.0016425174888297506,
+      "overall_contribution": -0.00042346154008892007
+    }
+  },
+  "lag": {
+    "F/G": {
+      "lines": 11,
+      "reward_wins": 8,
+      "exam_wins": 9,
+      "net_wins": 7,
+      "reward_mean": 0.0036946547169111952,
+      "exam_mean": 0.004349819648472204,
+      "net_mean": 0.0014540292374445975,
+      "overall_contribution": 0.0001249556375928951
+    },
+    "G/F": {
+      "lines": 11,
+      "reward_wins": 4,
+      "exam_wins": 4,
+      "net_wins": 6,
+      "reward_mean": -9.643778814302294e-05,
+      "exam_mean": -0.0003348455426687814,
+      "net_mean": 0.0008487546513660818,
+      "overall_contribution": 7.293985285177266e-05
+    },
+    "T/F": {
+      "lines": 64,
+      "reward_wins": 22,
+      "exam_wins": 21,
+      "net_wins": 23,
+      "reward_mean": -0.002967913295916595,
+      "exam_mean": -0.002921662765058594,
+      "net_mean": -0.0026614414251058425,
+      "overall_contribution": -0.0013307207125529213
+    },
+    "T/G": {
+      "lines": 1,
+      "reward_wins": 0,
+      "exam_wins": 0,
+      "net_wins": 0,
+      "reward_mean": -0.0019161843113772465,
+      "exam_mean": -0.00011788207848437149,
+      "net_mean": -5.077387443472303e-07,
+      "overall_contribution": -3.966708940212737e-09
+    }
+  }
+}

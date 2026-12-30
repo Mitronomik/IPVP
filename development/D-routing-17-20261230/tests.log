@@ -1,0 +1,25 @@
+test_allowed_routes (test_route17.Flow.test_allowed_routes) ... ok
+test_archive (test_route17.Flow.test_archive) ... ok
+test_audit_summary_tampering (test_route17.Flow.test_audit_summary_tampering) ... ok
+test_audit_tariff_tampering (test_route17.Flow.test_audit_tariff_tampering) ... ok
+test_common_start (test_route17.Flow.test_common_start) ... ok
+test_forced_cases_excluded (test_route17.Flow.test_forced_cases_excluded) ... ok
+test_incomplete_pairs (test_route17.Flow.test_incomplete_pairs) ... ok
+test_intermediate_losses (test_route17.Flow.test_intermediate_losses) ... ok
+test_last_window (test_route17.Flow.test_last_window) ... ok
+test_low_support (test_route17.Flow.test_low_support) ... ok
+test_never_choose_t_when_capped (test_route17.Flow.test_never_choose_t_when_capped) ... ok
+test_tariff (test_route17.Flow.test_tariff) ... ok
+test_zero_effect_order (test_route17.Flow.test_zero_effect_order) ... ok
+test_constants (test_route17.Stats.test_constants) ... ok
+test_holm_independent_families (test_route17.Stats.test_holm_independent_families) ... ok
+test_holm_running_max (test_route17.Stats.test_holm_running_max) ... ok
+test_no_flattening (test_route17.Stats.test_no_flattening) ... ok
+test_non_numeric_or_nonfinite (test_route17.Stats.test_non_numeric_or_nonfinite) ... ok
+test_series_coverage (test_route17.Stats.test_series_coverage) ... ok
+test_sign_counts (test_route17.Stats.test_sign_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.139s
+
+OK
