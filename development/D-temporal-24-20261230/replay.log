@@ -1,0 +1,15 @@
+summary.json identical
+results/test.npz 37 arrays identical
+results/confirm.npz 37 arrays identical
+behavior.csv 432 identical records
+calibration.csv 480 identical records
+curves.csv 1394 identical records
+delays.csv 28 identical records
+events.csv 512 identical records
+lines.csv 256 identical records
+tests.csv 22 identical records
+tracks.csv.gz 3072 identical records
+Post hoc components identical
+test 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+confirm 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+Verified. Primary True practical False

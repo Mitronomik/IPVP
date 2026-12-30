@@ -1,0 +1,17 @@
+test_noisy_values (test_audit24.TestAudit.test_noisy_values) ... ok
+test_rebuild (test_audit24.TestAudit.test_rebuild) ... ok
+test_replay (test_audit24.TestAudit.test_replay) ... ok
+test_streak_cutoff (test_audit24.TestAudit.test_streak_cutoff) ... ok
+test_tables (test_export24.TestExport.test_tables) ... ok
+test_flat_zero (test_time24.TestClock.test_flat_zero) ... ok
+test_inertia_fails (test_time24.TestClock.test_inertia_fails) ... ok
+test_perfect_pipeline (test_time24.TestClock.test_perfect_pipeline) ... ok
+test_same_history (test_time24.TestClock.test_same_history) ... ok
+test_selective (test_time24.TestClock.test_selective) ... ok
+test_time_and_streak (test_time24.TestClock.test_time_and_streak) ... ok
+test_unpurchased_message (test_time24.TestClock.test_unpurchased_message) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.750s
+
+OK
