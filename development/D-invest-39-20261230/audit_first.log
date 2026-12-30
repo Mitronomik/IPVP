@@ -1,0 +1,9 @@
+training positions 22118400 route counts per tape [10087 10351 10282 10107 10212 10401]
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest39/audit.py", line 136, in <module>
+    check();w=training();diagnostics(w);native(w)
+                         ^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest39/audit.py", line 88, in diagnostics
+    assert (y.argmax(1)==z[label].argmax(1)).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
