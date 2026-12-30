@@ -1,0 +1,6 @@
+test 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
