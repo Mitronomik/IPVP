@@ -1,0 +1,13 @@
+train 233001 32 lines
+train 233002 32 lines
+train 233003 32 lines
+train 233004 32 lines
+Two targets, three initializations each and threshold frozen
+test 233101 32 lines
+test 233102 32 lines
+test 233103 32 lines
+test 233104 32 lines
+confirm 233201 32 lines
+confirm 233202 32 lines
+confirm 233203 32 lines
+confirm 233204 32 lines
