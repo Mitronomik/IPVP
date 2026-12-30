@@ -1,0 +1,22 @@
+Training outcomes verified 14745600
+Primary scripted contrasts and logit cross-check, max error 2.220446049250313e-15
+2201 OK
+2202 OK
+2203 OK
+2204 OK
+2205 OK
+2206 OK
+2207 OK
+2208 OK
+2209 OK
+2210 OK
+2211 OK
+2212 OK
+Exception ignored in: <_io.FileIO name='results/decision.json' mode='rb' closefd=True>
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest37/audit.py", line 128, in main
+    result=json.load(open('results/decision.json'))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ResourceWarning: unclosed file <_io.TextIOWrapper name='results/decision.json' mode='r' encoding='UTF-8'>
+Verified decisions 13271040 profiles 720
+decision checks OK
