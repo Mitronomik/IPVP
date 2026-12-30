@@ -1,0 +1,18 @@
+{
+  "Slot": {
+    "native_seeds": [],
+    "diagnostic_seeds": [],
+    "both": [],
+    "native": false,
+    "diagnostic": false,
+    "strong": false
+  },
+  "Rel": {
+    "native_seeds": [],
+    "diagnostic_seeds": [],
+    "both": [],
+    "native": false,
+    "diagnostic": false,
+    "strong": false
+  }
+}
