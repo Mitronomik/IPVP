@@ -1,0 +1,48 @@
+{
+  "python": "3.12.10",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "scipy": "1.15.3",
+  "threads": 1,
+  "machine": "arm64",
+  "seeds": [
+    1201301,
+    1201302,
+    1201303,
+    1201304,
+    1201305,
+    1201306,
+    1201307,
+    1201308,
+    1201309,
+    1201310,
+    1201311,
+    1201312,
+    1201313
+  ],
+  "smoke": false,
+  "time13_sha256": "b841aa3a577614a6975ff83ecd31e8e887b121a9cab42303033ee41da7735317",
+  "time12_sha256": "67ebea06e36a6a342d5987674d1c741efbdb833322c075809bdf23dffb45b13a",
+  "policies": [
+    "net",
+    "w4",
+    "w12",
+    "w32",
+    "rule",
+    "shift",
+    "one4",
+    "one12",
+    "one32"
+  ],
+  "modes": [
+    "return_stable",
+    "return_switch",
+    "noise_stable",
+    "noise_switch"
+  ],
+  "worlds": [
+    "strong",
+    "weak",
+    "null"
+  ]
+}
