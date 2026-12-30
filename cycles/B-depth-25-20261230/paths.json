@@ -1,0 +1,840 @@
+{
+  "test": {
+    "first_bad": {
+      "n": 30,
+      "lines": 17,
+      "actions": [
+        4,
+        22,
+        4,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        18,
+        12
+      ],
+      "one_source": 30,
+      "wrong": 30,
+      "verified_wrong": 12,
+      "changed": 7,
+      "savings": -0.30571629826120467,
+      "missed": 6,
+      "harm": 4,
+      "delay": 4,
+      "cost": 0.3393770175478477
+    },
+    "next_choice": {
+      "n": 23,
+      "lines": 16,
+      "actions": [
+        0,
+        23,
+        0,
+        0
+      ],
+      "routes": [
+        15,
+        0,
+        8,
+        0
+      ],
+      "one_source": 8,
+      "wrong": 1,
+      "verified_wrong": 0,
+      "changed": 0,
+      "savings": 0.0,
+      "missed": 5,
+      "harm": 0,
+      "delay": 0,
+      "cost": 0.023623540735532828
+    },
+    "has_next": 23,
+    "correct_after": 7,
+    "all": {
+      "n": 3072,
+      "lines": 128,
+      "actions": [
+        23,
+        3043,
+        6,
+        0
+      ],
+      "routes": [
+        1634,
+        18,
+        1335,
+        85
+      ],
+      "one_source": 1420,
+      "wrong": 31,
+      "verified_wrong": 12,
+      "changed": 9,
+      "savings": -0.2938493740588634,
+      "missed": 236,
+      "harm": 4,
+      "delay": 18,
+      "cost": 2.932104373602818
+    },
+    "G_optimal": 238,
+    "G_hits": 2,
+    "lost_G_share": 0.8435354521829825,
+    "V_vs_without": {
+      "better": 2,
+      "worse": 7
+    },
+    "V_match": {
+      "n": 73,
+      "lines": 37,
+      "actions": [
+        0,
+        73,
+        0,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        0,
+        73
+      ],
+      "one_source": 73,
+      "wrong": 0,
+      "verified_wrong": 0,
+      "changed": 2,
+      "savings": 0.011866924202341256,
+      "missed": 3,
+      "harm": 0,
+      "delay": 0,
+      "cost": 0.01880800090405274
+    },
+    "V_mismatch": {
+      "n": 12,
+      "lines": 8,
+      "actions": [
+        3,
+        5,
+        4,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "one_source": 12,
+      "wrong": 12,
+      "verified_wrong": 12,
+      "changed": 7,
+      "savings": -0.30571629826120467,
+      "missed": 0,
+      "harm": 4,
+      "delay": 3,
+      "cost": 0.30571629826120467
+    },
+    "menu": {
+      "G_optimal_and_offered": 22,
+      "G_optimal_V": 15,
+      "G_optimal_R": 12,
+      "G_missed_and_offered": 20,
+      "G_missed_unavailable": 216,
+      "menu_floor": 0.0005803363155893953,
+      "gate_excess": 0.00037412474352610525
+    },
+    "by_world": {
+      "stable0": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          6,
+          762,
+          0,
+          0
+        ],
+        "routes": [
+          377,
+          4,
+          360,
+          27
+        ],
+        "one_source": 387,
+        "wrong": 7,
+        "verified_wrong": 5,
+        "changed": 2,
+        "savings": -0.03849914668679387,
+        "missed": 61,
+        "harm": 0,
+        "delay": 5,
+        "cost": 0.8202673537882001
+      },
+      "stable1": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          6,
+          759,
+          3,
+          0
+        ],
+        "routes": [
+          385,
+          5,
+          358,
+          20
+        ],
+        "one_source": 378,
+        "wrong": 7,
+        "verified_wrong": 2,
+        "changed": 3,
+        "savings": -0.12416864309563685,
+        "missed": 57,
+        "harm": 2,
+        "delay": 5,
+        "cost": 0.6822538014862445
+      },
+      "swap0": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          5,
+          763,
+          0,
+          0
+        ],
+        "routes": [
+          424,
+          4,
+          324,
+          16
+        ],
+        "one_source": 340,
+        "wrong": 10,
+        "verified_wrong": 1,
+        "changed": 1,
+        "savings": -0.0070129411807958175,
+        "missed": 61,
+        "harm": 0,
+        "delay": 4,
+        "cost": 0.788781148282202
+      },
+      "swap1": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          6,
+          759,
+          3,
+          0
+        ],
+        "routes": [
+          448,
+          5,
+          293,
+          22
+        ],
+        "one_source": 315,
+        "wrong": 7,
+        "verified_wrong": 4,
+        "changed": 3,
+        "savings": -0.12416864309563685,
+        "missed": 57,
+        "harm": 2,
+        "delay": 4,
+        "cost": 0.6408020700461712
+      }
+    },
+    "by_step": [
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          492,
+          0,
+          12,
+          8
+        ],
+        "one_source": 20,
+        "wrong": 0,
+        "verified_wrong": 0,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 16,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.16183876822856202
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          14,
+          494,
+          4,
+          0
+        ],
+        "routes": [
+          154,
+          12,
+          330,
+          16
+        ],
+        "one_source": 346,
+        "wrong": 6,
+        "verified_wrong": 6,
+        "changed": 8,
+        "savings": -0.26236316855286534,
+        "missed": 44,
+        "harm": 4,
+        "delay": 10,
+        "cost": 0.8990927417685609
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          2,
+          508,
+          2,
+          0
+        ],
+        "routes": [
+          144,
+          2,
+          352,
+          14
+        ],
+        "one_source": 366,
+        "wrong": 2,
+        "verified_wrong": 0,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 42,
+        "harm": 0,
+        "delay": 2,
+        "cost": 0.5230163645221935
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          5,
+          507,
+          0,
+          0
+        ],
+        "routes": [
+          303,
+          4,
+          189,
+          16
+        ],
+        "one_source": 205,
+        "wrong": 11,
+        "verified_wrong": 4,
+        "changed": 1,
+        "savings": -0.03148620550599805,
+        "missed": 40,
+        "harm": 0,
+        "delay": 5,
+        "cost": 0.3809651898070066
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          2,
+          510,
+          0,
+          0
+        ],
+        "routes": [
+          269,
+          0,
+          222,
+          21
+        ],
+        "one_source": 243,
+        "wrong": 5,
+        "verified_wrong": 2,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 50,
+        "harm": 0,
+        "delay": 1,
+        "cost": 0.6954101627106182
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          272,
+          0,
+          230,
+          10
+        ],
+        "one_source": 240,
+        "wrong": 7,
+        "verified_wrong": 0,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 44,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.2717811465658767
+      }
+    ],
+    "individual": [
+      {
+        "seed": 253501,
+        "verifications": 183,
+        "action_F": 3026,
+        "regret": 0.0009178609762394426
+      },
+      {
+        "seed": 253502,
+        "verifications": 228,
+        "action_F": 3030,
+        "regret": 0.0011683596748473023
+      },
+      {
+        "seed": 253503,
+        "verifications": 174,
+        "action_F": 3029,
+        "regret": 0.0009499274465120741
+      }
+    ]
+  },
+  "confirm": {
+    "first_bad": {
+      "n": 65,
+      "lines": 33,
+      "actions": [
+        0,
+        65,
+        0,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        49,
+        16
+      ],
+      "one_source": 65,
+      "wrong": 65,
+      "verified_wrong": 16,
+      "changed": 0,
+      "savings": 0.0,
+      "missed": 17,
+      "harm": 0,
+      "delay": 0,
+      "cost": 0.07798884898733431
+    },
+    "next_choice": {
+      "n": 40,
+      "lines": 24,
+      "actions": [
+        0,
+        40,
+        0,
+        0
+      ],
+      "routes": [
+        25,
+        0,
+        9,
+        6
+      ],
+      "one_source": 15,
+      "wrong": 5,
+      "verified_wrong": 0,
+      "changed": 0,
+      "savings": 0.0,
+      "missed": 5,
+      "harm": 0,
+      "delay": 0,
+      "cost": 0.007355793641697778
+    },
+    "has_next": 40,
+    "correct_after": 10,
+    "all": {
+      "n": 3072,
+      "lines": 128,
+      "actions": [
+        20,
+        3044,
+        8,
+        0
+      ],
+      "routes": [
+        2005,
+        20,
+        575,
+        472
+      ],
+      "one_source": 1047,
+      "wrong": 71,
+      "verified_wrong": 16,
+      "changed": 6,
+      "savings": 0.07850931681284534,
+      "missed": 172,
+      "harm": 2,
+      "delay": 12,
+      "cost": 1.7274528152669055
+    },
+    "G_optimal": 178,
+    "G_hits": 6,
+    "lost_G_share": 0.9246048276456093,
+    "V_vs_without": {
+      "better": 4,
+      "worse": 2
+    },
+    "V_match": {
+      "n": 456,
+      "lines": 106,
+      "actions": [
+        0,
+        452,
+        4,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        0,
+        456
+      ],
+      "one_source": 456,
+      "wrong": 0,
+      "verified_wrong": 0,
+      "changed": 6,
+      "savings": 0.07850931681284534,
+      "missed": 13,
+      "harm": 2,
+      "delay": 0,
+      "cost": 0.18532996032191096
+    },
+    "V_mismatch": {
+      "n": 16,
+      "lines": 8,
+      "actions": [
+        0,
+        16,
+        0,
+        0
+      ],
+      "routes": [
+        0,
+        0,
+        0,
+        16
+      ],
+      "one_source": 16,
+      "wrong": 16,
+      "verified_wrong": 16,
+      "changed": 0,
+      "savings": 0.0,
+      "missed": 6,
+      "harm": 0,
+      "delay": 0,
+      "cost": 0.03008530473259352
+    },
+    "menu": {
+      "G_optimal_and_offered": 14,
+      "G_optimal_V": 12,
+      "G_optimal_R": 8,
+      "G_missed_and_offered": 8,
+      "G_missed_unavailable": 164,
+      "menu_floor": 0.00035596426602635444,
+      "gate_excess": 0.00020635761394334137
+    },
+    "by_world": {
+      "stable0": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          5,
+          760,
+          3,
+          0
+        ],
+        "routes": [
+          503,
+          5,
+          150,
+          110
+        ],
+        "one_source": 260,
+        "wrong": 21,
+        "verified_wrong": 4,
+        "changed": 2,
+        "savings": -0.0020814641356682873,
+        "missed": 42,
+        "harm": 1,
+        "delay": 3,
+        "cost": 0.3448982245476154
+      },
+      "stable1": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          5,
+          762,
+          1,
+          0
+        ],
+        "routes": [
+          488,
+          5,
+          158,
+          117
+        ],
+        "one_source": 275,
+        "wrong": 18,
+        "verified_wrong": 3,
+        "changed": 1,
+        "savings": 0.04133612254209096,
+        "missed": 44,
+        "harm": 0,
+        "delay": 3,
+        "cost": 0.5188281830858374
+      },
+      "swap0": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          5,
+          760,
+          3,
+          0
+        ],
+        "routes": [
+          504,
+          5,
+          138,
+          121
+        ],
+        "one_source": 259,
+        "wrong": 17,
+        "verified_wrong": 4,
+        "changed": 2,
+        "savings": -0.0020814641356682873,
+        "missed": 42,
+        "harm": 1,
+        "delay": 3,
+        "cost": 0.3448982245476154
+      },
+      "swap1": {
+        "n": 768,
+        "lines": 128,
+        "actions": [
+          5,
+          762,
+          1,
+          0
+        ],
+        "routes": [
+          510,
+          5,
+          129,
+          124
+        ],
+        "one_source": 253,
+        "wrong": 15,
+        "verified_wrong": 5,
+        "changed": 1,
+        "savings": 0.04133612254209096,
+        "missed": 44,
+        "harm": 0,
+        "delay": 3,
+        "cost": 0.5188281830858374
+      }
+    },
+    "by_step": [
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          448,
+          0,
+          0,
+          64
+        ],
+        "one_source": 64,
+        "wrong": 0,
+        "verified_wrong": 0,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 24,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.4046414800589899
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          20,
+          486,
+          6,
+          0
+        ],
+        "routes": [
+          224,
+          20,
+          154,
+          114
+        ],
+        "one_source": 268,
+        "wrong": 8,
+        "verified_wrong": 6,
+        "changed": 6,
+        "savings": 0.07850931681284534,
+        "missed": 12,
+        "harm": 2,
+        "delay": 12,
+        "cost": 0.27745109163852333
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          510,
+          2,
+          0
+        ],
+        "routes": [
+          280,
+          0,
+          72,
+          160
+        ],
+        "one_source": 232,
+        "wrong": 0,
+        "verified_wrong": 0,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 18,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.44943468565657785
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          345,
+          0,
+          97,
+          70
+        ],
+        "one_source": 167,
+        "wrong": 8,
+        "verified_wrong": 2,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 20,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.11715685414753174
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          350,
+          0,
+          130,
+          32
+        ],
+        "one_source": 162,
+        "wrong": 25,
+        "verified_wrong": 6,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 62,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.3848045207385046
+      },
+      {
+        "n": 512,
+        "lines": 128,
+        "actions": [
+          0,
+          512,
+          0,
+          0
+        ],
+        "routes": [
+          358,
+          0,
+          122,
+          32
+        ],
+        "one_source": 154,
+        "wrong": 30,
+        "verified_wrong": 2,
+        "changed": 0,
+        "savings": 0.0,
+        "missed": 36,
+        "harm": 0,
+        "delay": 0,
+        "cost": 0.09396418302677814
+      }
+    ],
+    "individual": [
+      {
+        "seed": 253501,
+        "verifications": 574,
+        "action_F": 3044,
+        "regret": 0.0007106835519717745
+      },
+      {
+        "seed": 253502,
+        "verifications": 566,
+        "action_F": 3032,
+        "regret": 0.0006068024637966867
+      },
+      {
+        "seed": 253503,
+        "verifications": 589,
+        "action_F": 3037,
+        "regret": 0.0005870970614590836
+      }
+    ]
+  }
+}
