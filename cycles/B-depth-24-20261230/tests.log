@@ -1,0 +1,26 @@
+test_actual_tail_matches_counterfactual (test_depth24.Archived.test_actual_tail_matches_counterfactual) ... ok
+test_corrupted_tail_hash (test_depth24.Archived.test_corrupted_tail_hash) ... ok
+test_hidden_switch_cannot_be_read_directly (test_depth24.Archived.test_hidden_switch_cannot_be_read_directly) ... ok
+test_history_tamper (test_depth24.Archived.test_history_tamper) ... ok
+test_invalid_budget (test_depth24.Archived.test_invalid_budget) ... ok
+test_protected_initial_network (test_depth24.Archived.test_protected_initial_network) ... ok
+test_source_potential_outcomes (test_depth24.Archived.test_source_potential_outcomes) ... ok
+test_blocked (test_depth24.Logic.test_blocked) ... ok
+test_empty_history_has_no_preference (test_depth24.Logic.test_empty_history_has_no_preference) ... ok
+test_forced_growth_only_at_third_choice (test_depth24.Logic.test_forced_growth_only_at_third_choice) ... ok
+test_history_mask_distinguishes_zero_error (test_depth24.Logic.test_history_mask_distinguishes_zero_error) ... ok
+test_history_swap_symmetric (test_depth24.Logic.test_history_swap_symmetric) ... ok
+test_horizon_last_step (test_depth24.Logic.test_horizon_last_step) ... ok
+test_identical_first_four (test_depth24.Logic.test_identical_first_four) ... ok
+test_insufficient_damage (test_depth24.Logic.test_insufficient_damage) ... ok
+test_invalid_is_never_used (test_depth24.Logic.test_invalid_is_never_used) ... ok
+test_keep_wins_on_tie (test_depth24.Logic.test_keep_wins_on_tie) ... ok
+test_missing_series (test_depth24.Logic.test_missing_series) ... ok
+test_replay_rejects_dtype_change (test_depth24.Logic.test_replay_rejects_dtype_change) ... ok
+test_report_replaces_previous_scores (test_depth24.Logic.test_report_replaces_previous_scores) ... ok
+test_shift_with_closed_growth (test_depth24.Logic.test_shift_with_closed_growth) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.142s
+
+OK

@@ -1,0 +1,4 @@
+Training: 128 lines, 2 predictors, 3 seeds, 12 ridge normal equations verified.
+test 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+confirm 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+End-to-end criterion: False
