@@ -1,0 +1,13 @@
+train 253001 32 lines
+train 253002 32 lines
+train 253003 32 lines
+train 253004 32 lines
+Three gate models and threshold frozen
+test 253101 32 lines
+test 253102 32 lines
+test 253103 32 lines
+test 253104 32 lines
+confirm 253201 32 lines
+confirm 253202 32 lines
+confirm 253203 32 lines
+confirm 253204 32 lines
