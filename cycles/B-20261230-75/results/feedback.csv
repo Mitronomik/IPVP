@@ -1,0 +1,11 @@
+scene,other,n,states,plans,buys
+drop20,fixed,7680,148,0,0
+drop20,sham,7680,1187,0,0
+drop32,fixed,7680,153,0,0
+drop32,sham,7680,831,0,0
+drop44,fixed,7680,132,0,0
+drop44,sham,7680,476,0,0
+restore,fixed,7680,133,0,0
+restore,sham,7680,692,0,0
+stable,fixed,7680,123,0,0
+stable,sham,7680,0,0,0

@@ -1,0 +1,102 @@
+ run  n  locked  new12  new32
+ 661 40      35     35     35
+ 663 40      19     19     19
+ 664 40      33     33     33
+  scene  world    n  wrong  sensor_errors  joint
+ drop20      0 1275    419             55     25
+ drop20      1 1285    439             76     35
+ drop32      0 1275    323             55     20
+ drop32      1 1285    319             76     25
+ drop44      0 1275    199             55     12
+ drop44      1 1285    204             76     16
+restore      0 1275    227             55     14
+restore      1 1285    240             76     19
+ stable      0 1275      7             55      1
+ stable      1 1285      5             76      0
+  scene  half  signal    n  checks  changes  wrong  corrected  spoiled
+ drop20     1       0 1956    1956      399    372        342       57
+ drop20     1       1 1884       0     1884    303          0        0
+ drop20     2       0 1929    1929      903    945        870       33
+ drop20     2       1 1911       3     1911    954          0        0
+ drop32     1       0 1884    1884       84     12         12       72
+ drop32     1       1 1956       0     1956     15          0        0
+ drop32     2       0 1929    1929      903    945        870       33
+ drop32     2       1 1911       3     1911    954          0        0
+ drop44     1       0 1884    1884       84     12         12       72
+ drop44     1       1 1956       0     1956     15          0        0
+ drop44     2       0 1956    1956      609    600        552       57
+ drop44     2       1 1884       3     1884    582          0        0
+restore     1       0 1956    1956      399    372        342       57
+restore     1       1 1884       0     1884    303          0        0
+restore     2       0 1908    1906      387    348        321       66
+restore     2       1 1932       3     1932    378          0        0
+ stable     1       0 1884    1884       84     12         12       72
+ stable     1       1 1956       0     1956     15          0        0
+ stable     2       0 1935    1933       93      3          3       90
+ stable     2       1 1905       3     1905      6          0        0
+  scene other    n  states  plans  buys
+ drop20 fixed 7680     148      0     0
+ drop20  sham 7680    1187      0     0
+ drop32 fixed 7680     153      0     0
+ drop32  sham 7680     831      0     0
+ drop44 fixed 7680     132      0     0
+ drop44  sham 7680     476      0     0
+restore fixed 7680     133      0     0
+restore  sham 7680     692      0     0
+ stable fixed 7680     123      0     0
+ stable  sham 7680       0      0     0
+                       mode         check          
+                        min max       min       max
+task   selected signal                             
+fixed  0        0         2   2  0.999566  0.999991
+                1         1   1  0.000009  0.000542
+       1        0         2   2  0.999816  0.999965
+                1         1   1  0.000017  0.000137
+moving 0        0         2   2  0.999577  0.999991
+                1         1   1  0.000009  0.000545
+       1        0         2   2  0.999820  0.999965
+                1         1   1  0.000017  0.000138
+                        n      gain  extra  over_agent     delta      cost
+scene  signal world                                                       
+drop32 0      0       984   -597.25   1173        0.00 -0.004742  1.192073
+              1       945  26099.00   6068        0.00  0.215766  6.421164
+       1      0       954   3213.25  -4613     3213.25  0.026314 -4.835430
+              1       957  -3087.00     92    -3086.25 -0.025201  0.096134
+stable 0      0      1932  -1029.25   2469       -0.50 -0.004162  1.277950
+              1         3    330.00     24        0.00  0.859375  8.000000
+       1      0         6    117.25    -37      117.25  0.152669 -6.166667
+              1      1899  -7849.00     68    -7848.25 -0.032291  0.035808
+                  n      gain  extra  over_agent     delta      cost
+scene  signal                                                       
+drop32 0       1929  25501.75   7241         0.0  0.103283  3.753758
+       1       1911    126.25  -4521       127.0  0.000516 -2.365777
+stable 0       1935   -699.25   2493        -0.5 -0.002823  1.288372
+       1       1905  -7731.75     31     -7731.0 -0.031708  0.016273
+  split   metric  other      mean  positive  lines       low      high
+mixture      net always  0.011241         9     10  0.007559  0.014406
+mixture      net    old  0.008552        10     10  0.006791  0.010206
+mixture      net  trust  0.012658        10     10  0.009660  0.015807
+mixture    spend always  0.269792        10     10  0.217057  0.326304
+mixture    spend    old  0.642122        10     10  0.594336  0.681576
+mixture    spend  trust  0.945052        10     10  0.904816  0.985939
+mixture post_net always  0.007736         8     10  0.003696  0.011862
+mixture post_net    old  0.017228        10     10  0.013693  0.020553
+mixture post_net  trust  0.025229        10     10  0.019724  0.030756
+ drop32      net always  0.007244         9     10  0.002918  0.010739
+ drop32      net    old  0.017787        10     10  0.014170  0.021206
+ drop32      net  trust  0.025984        10     10  0.020163  0.031840
+ drop32    spend always  0.566276        10     10  0.492057  0.653128
+ drop32    spend    old  0.872005        10     10  0.802340  0.930469
+ drop32    spend  trust  1.254297        10     10  1.199349  1.312760
+ drop32 post_net always -0.000258         7     10 -0.005309  0.004123
+ drop32 post_net    old  0.035698        10     10  0.028348  0.042549
+ drop32 post_net  trust  0.051882        10     10  0.040729  0.062847
+ stable      net always  0.015238        10     10  0.011826  0.018561
+ stable      net    old -0.000683         1     10 -0.001130 -0.000219
+ stable      net  trust -0.000668         2     10 -0.001398  0.000148
+ stable    spend always -0.026693         4     10 -0.066797  0.010811
+ stable    spend    old  0.412240        10     10  0.380078  0.441536
+ stable    spend  trust  0.635807        10     10  0.599089  0.668880
+ stable post_net always  0.015730        10     10  0.010940  0.020886
+ stable post_net    old -0.001243         1     10 -0.002112 -0.000551
+ stable post_net  trust -0.001423         2     10 -0.002626 -0.000320
