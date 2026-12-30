@@ -1,0 +1,7 @@
+2560 training decisions, writes and tariffs checked
+5 readouts fit independently by augmented least squares, max error 1.486118628331312e-14
+5760 linked choices, retrievals, updates, writes and charges checked
+test 194 summary fields checked including three Holm families
+5760 linked choices, retrievals, updates, writes and charges checked
+confirm 194 summary fields checked including three Holm families
+PASS. Eligibility {'carry': True, 'memory': False, 'online': False, 'autonomous': False}
