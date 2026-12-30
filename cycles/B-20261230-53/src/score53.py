@@ -1,4 +1,5 @@
 """Frozen evaluation. Conditional laws are never imported by the learner."""
+import sys
 import numpy as np
 import pandas as pd
 from scipy.stats import betabinom,t as student
@@ -6,7 +7,8 @@ from run53 import ROOT,COHORT,SIZES,read,prior,a,ai,learn,digest
 from run52 import generate,TEST,unpack,dictionary,NOVEL
 from score52 import true_gain,rewards,PRICE,PRICES,panel,realized
 
-OUT = ROOT/'results'
+DEST = ROOT/'A' if sys.argv[1:]==['A'] else ROOT
+OUT = DEST/'results'
 
 
 def expected(n,nets,g,gt,route,actions):
@@ -29,7 +31,7 @@ def evaluate(row,tables):
     seed = int(row['seed'])
     ident = dict(panel=panel(row),seed=seed)
     nets,g,actions,prev,base = prior(seed)
-    h,data = read(ROOT/f'artifacts/roles_{seed}.zip')
+    h,data = read(DEST/f'artifacts/roles_{seed}.zip')
     assert h['base']==base
     gt = true_gain(seed)
     masks = {}
@@ -92,6 +94,8 @@ def evaluate(row,tables):
                  deploy=valid and gain['discovered']>gain['reuse'] and
                         gain['discovered']>=.90*gain['loo'] and h['bits']==32 and
                         h['train']==98304 and h['valid']==49152)
+    if DEST!=ROOT:
+        flags['separation_a'] = bool(data['bias'][-1] and not data['fixed'][-1] and separated and nochange and adopt)
     tables['gates'].append(dict(**ident,**{k:int(v) for k,v in flags.items()},passed=int(all(flags.values()))))
     tables['lines'].append(dict(**ident,optimism=data['bias'][0],se=data['bias'][1],
             fixed=data['fixed'][0],fixed_se=data['fixed'][1],trigger=data['bias'][2],false_alarm=data['fixed'][2],

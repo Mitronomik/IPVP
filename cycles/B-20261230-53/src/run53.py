@@ -45,18 +45,23 @@ def logs(seed,key,count,nets,g,actions,expected):
 
 
 def job(args):
-    row,mode = args
+    row,mode,extra = args
+    if extra:
+        from matched53 import match as prepare,objective
+    else:
+        prepare,objective = a.prepare,a.objective
+    dest = ROOT/'A' if extra else ROOT
     seed = int(row['seed'])
     nets,g,actions,prev,base = prior(seed)
     train = logs(seed,520,TRAIN,nets,g,actions,prev['train_hash'])
     valid = logs(seed,521,VALID,nets,g,actions,prev['valid_hash'])
     for items,total in [(train,TRAIN),(valid,VALID)]:
         assert len(items[1])==total*len(KNOWN)*2
-    tr = a.prepare(*train[:3])
-    va = a.prepare(*valid[:3])
-    init,theta,loss,history = a.search(seed,a.objective(train[0],tr))
-    _,blind,control,bhistory = a.search(seed,a.objective(train[0],tr,True))
-    score = a.objective(valid[0],va)
+    tr = prepare(*train[:3])
+    va = prepare(*valid[:3])
+    init,theta,loss,history = a.search(seed,objective(train[0],tr))
+    _,blind,control,bhistory = a.search(seed,objective(train[0],tr,True))
+    score = objective(valid[0],va)
     bias,fixed = [a.signal(*valid[:3],valid[4],VALID*len(KNOWN),flag) for flag in (False,True)]
     adopt = bool(bias[-1] and score(theta)<score(init))
     final = theta if adopt else init
@@ -78,7 +83,9 @@ def job(args):
         d['gate_validation'] = learn.evidence(model,*labels(valid),VALID*len(KNOWN))
     meta = dict(row=row,base=base,train=len(train[1]),valid=len(valid[1]),
                 prefix=list(a.PREFIX),invalid=invalid,bits=32)
-    file = ROOT/f'artifacts/roles_{seed}.zip'
+    if extra:
+        meta['target'] = 'matched_action'
+    file = dest/f'artifacts/roles_{seed}.zip'
     if mode=='fit':
         save(file,meta,d)
     h,r = read(file)
@@ -89,7 +96,7 @@ def job(args):
 
 if __name__=='__main__':
     mode = sys.argv[1]
-    assert mode in ('fit','replay')
+    assert mode in ('fit','replay') and sys.argv[3:] in ([],['A'])
     with ProcessPoolExecutor(int(sys.argv[2])) as pool:
-        for report in pool.map(job,[(row,mode) for row in COHORT]):
+        for report in pool.map(job,[(row,mode,sys.argv[3:]==['A']) for row in COHORT]):
             print(report,flush=True)
