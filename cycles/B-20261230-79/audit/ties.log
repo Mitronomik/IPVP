@@ -1,0 +1,32 @@
+ties_test_full 525661dc5bfd2976387607d38627a6c8d10afd239d124a0ca449ee509c6ae482
+ties_test_source ff9bc9a8d17fefe4cb116d1dfbb837226f27823b06c575f26c04547c2237e544
+ties_test_price a7edf012eb64e0af37250f1026142263a779e64f103421c0727f4c86746d75bb
+ties_test_none 85ea2f412550e2dc6190cd9cd1a4813508f0549bd68a0f52f337286cdcb6f568
+ties_confirm_full fc7864ff5afb42dee483bdfbc051711d949a7be2e482ef0df226b3c6e762a602
+ties_confirm_source 2924a154d4c954b9306a01ac02e5404a0617a2c1e6950bf3cf29e6f1ad7bbbfa
+ties_confirm_price eed52203e3790d9f63e8f85a4d7e8cd11d1f8894570ec539b9d010817b26da6b
+ties_confirm_none 8700ecc5962952c3ecbbec5d66aa5d590220ecc3a0aa9e05f83b0e3245a10e4f
+         passed  accuracy  components  direct  leakage  separation  use  inhibit  payoff
+panel                                                                                   
+confirm       0         8           8       8        8           8    8        0       8
+test          0         8           8       8        8           8    8        0       8
+          choices  changed
+tag                       
+archive    262144     1868
+common    2097152     9741
+constant   262144     1171
+drop_p    2097152    11379
+drop_s    2097152    27165
+mean      2097152     9719
+net       2097152     9394
+swap      2097152    10722
+zero       262144     6170
+  panel    metric      mean       low      high
+   test vs_common -0.011239 -0.015058 -0.007376
+   test  vs_old78 -0.020612 -0.030762 -0.010589
+   test   vs_swap -0.125645 -0.139261 -0.111969
+   test   vs_zero -0.010071 -0.019021 -0.000754
+confirm vs_common -0.015717 -0.020264 -0.011479
+confirm  vs_old78 -0.026572 -0.035841 -0.017299
+confirm   vs_swap -0.131492 -0.147588 -0.115679
+confirm   vs_zero -0.007782 -0.017687  0.001831
