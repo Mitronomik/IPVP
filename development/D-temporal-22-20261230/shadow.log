@@ -1,0 +1,11 @@
+H21 models.npz SHA256 c5899b7723153459f9b754589a1978a6060ce3d4009b90583cab988661280979
+test W0 phases, memory integrity and proposed corrections verified
+test legal initial choices 28210 legacy max |err| 1.3877787807814457e-17
+test h 1 counterfactual sums verified 28210 max |err| 2.7755575615628914e-17
+test h 4 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+test h 12 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+confirm W0 phases, memory integrity and proposed corrections verified
+confirm legal initial choices 27520 legacy max |err| 1.3877787807814457e-17
+confirm h 1 counterfactual sums verified 27520 max |err| 6.938893903907228e-18
+confirm h 4 counterfactual sums verified 27520 max |err| 2.7755575615628914e-17
+confirm h 12 counterfactual sums verified 27520 max |err| 1.1102230246251565e-16

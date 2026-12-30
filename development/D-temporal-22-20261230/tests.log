@@ -1,0 +1,42 @@
+test_absolute_clock (test_audit22.Counters.test_absolute_clock) ... ok
+test_cap (test_audit22.Counters.test_cap) ... ok
+test_own_observation (test_audit22.Counters.test_own_observation) ... ok
+test_persistent_saving (test_audit22.Counters.test_persistent_saving) ... ok
+test_short_tail (test_audit22.Counters.test_short_tail) ... ok
+test_changed_forecast (test_audit22.Ledger.test_changed_forecast) ... ok
+test_changed_run (test_audit22.Ledger.test_changed_run) ... ok
+test_changed_stat (test_audit22.Ledger.test_changed_stat) ... ok
+test_synthetic_audit (test_audit22.Ledger.test_synthetic_audit) ... ok
+test_constant_no_effect (test_time22.Inference.test_constant_no_effect) ... ok
+test_fewer_series_rejected (test_time22.Inference.test_fewer_series_rejected) ... ok
+test_holm_running_max (test_time22.Inference.test_holm_running_max) ... ok
+test_line_interval (test_time22.Inference.test_line_interval) ... ok
+test_mixed_direction_rejected (test_time22.Inference.test_mixed_direction_rejected) ... ok
+test_nonfinite_rejected (test_time22.Inference.test_nonfinite_rejected) ... ok
+test_repeated_tiny_values_do_not_fake_variance (test_time22.Inference.test_repeated_tiny_values_do_not_fake_variance) ... ok
+test_significance_unadjusted_is_not_enough (test_time22.Inference.test_significance_unadjusted_is_not_enough) ... ok
+test_already_correct (test_time22.Persistence.test_already_correct) ... ok
+test_change_without_benefit (test_time22.Persistence.test_change_without_benefit) ... ok
+test_exclude_too_short (test_time22.Persistence.test_exclude_too_short) ... ok
+test_inside_address_mismatch (test_time22.Persistence.test_inside_address_mismatch) ... ok
+test_last_runs (test_time22.Persistence.test_last_runs) ... ok
+test_moving_address (test_time22.Persistence.test_moving_address) ... ok
+test_no_run (test_time22.Persistence.test_no_run) ... ok
+test_recover (test_time22.Persistence.test_recover) ... ok
+test_try_and_fall (test_time22.Persistence.test_try_and_fall) ... ok
+test_analysis (test_time22.Readout.test_analysis) ... ok
+test_delayed_read (test_time22.Readout.test_delayed_read) ... ok
+test_delta (test_time22.Readout.test_delta) ... ok
+test_ensemble (test_time22.Readout.test_ensemble) ... ok
+test_hidden_postpurchase (test_time22.Readout.test_hidden_postpurchase) ... ok
+test_invalid_budget (test_time22.Readout.test_invalid_budget) ... ok
+test_last_applied_action (test_time22.Readout.test_last_applied_action) ... ok
+test_last_horizon (test_time22.Readout.test_last_horizon) ... ok
+test_no_truth (test_time22.Readout.test_no_truth) ... ok
+test_price (test_time22.Readout.test_price) ... ok
+test_tick_mask (test_time22.Readout.test_tick_mask) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.334s
+
+OK

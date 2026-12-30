@@ -1,0 +1,21 @@
+test 128 lines 722 runs primary False practical False
+confirm 128 lines 1050 runs primary False practical False
+D-temporal-22 False
+test
+14 arrays, 722 segments, 40 paired tests verified
+confirm
+14 arrays, 1050 segments, 40 paired tests verified
+D-temporal forecasts False practical False
+segments.csv.gz 21264 rows
+forecasts.csv.gz 9216 rows
+lines.csv 1024 rows
+scores.csv 168 rows
+tests.csv 80 rows
+summary.json matched exactly
+results/test.npz 14 arrays matched exactly
+results/confirm.npz 14 arrays matched exactly
+segments.csv.gz 21264 records matched exactly
+forecasts.csv.gz 9216 records matched exactly
+lines.csv 1024 records matched exactly
+scores.csv 168 records matched exactly
+tests.csv 80 records matched exactly
