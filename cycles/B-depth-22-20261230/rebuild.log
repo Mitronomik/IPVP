@@ -1,0 +1,3 @@
+384 starts. Training and Full reconstruction from D0 without H19, H21 or H22 code.
+5376 decisions, 19994 copies with matching weights and small tests, 49738 pairs of withheld losses.
+Feature tolerance 2e-13 absolute. Exact parameter and loss comparison.

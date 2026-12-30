@@ -1,0 +1,102 @@
+{
+  "test": {
+    "chosen_by_best": [
+      [
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        4,
+        2043,
+        33,
+        19
+      ],
+      [
+        0,
+        126,
+        69,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "P_available": 1920,
+    "P_strictly_best": 20,
+    "G_over_F_when_G": 0.0006967385132921735,
+    "mean_hindsight_regret": 0.00016819701364594755,
+    "G_fraction_of_regret": 0.802266503046283,
+    "mean_threshold_minus_full_same_parent": -0.0001376679436413474,
+    "threshold_disagrees": 181,
+    "first_G_lines": 80,
+    "P_events": [],
+    "challenge_P_events": [
+      {
+        "series": 223101,
+        "line": 27,
+        "world": "AABBBA",
+        "t": 5,
+        "archive": 3
+      }
+    ]
+  },
+  "confirm": {
+    "chosen_by_best": [
+      [
+        1,
+        17,
+        0,
+        0
+      ],
+      [
+        6,
+        2040,
+        39,
+        17
+      ],
+      [
+        1,
+        99,
+        82,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "P_available": 1920,
+    "P_strictly_best": 18,
+    "G_over_F_when_G": 0.001067032102993878,
+    "mean_hindsight_regret": 0.00013164853841500333,
+    "G_fraction_of_regret": 0.6958061136932135,
+    "mean_threshold_minus_full_same_parent": -0.00011753150096480547,
+    "threshold_disagrees": 152,
+    "first_G_lines": 77,
+    "P_events": [
+      {
+        "series": 223201,
+        "line": 31,
+        "world": "AABBBA",
+        "t": 5,
+        "archive": 3
+      }
+    ],
+    "challenge_P_events": [
+      {
+        "series": 223201,
+        "line": 31,
+        "world": "AABBBA",
+        "t": 5,
+        "archive": 3
+      }
+    ]
+  }
+}

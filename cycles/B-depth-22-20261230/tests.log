@@ -1,0 +1,21 @@
+test_checkpoint_disabled (test_depth22.Policies.test_checkpoint_disabled) ... ok
+test_empty_checkpoint (test_depth22.Policies.test_empty_checkpoint) ... ok
+test_fee_paid_once (test_depth22.Policies.test_fee_paid_once) ... ok
+test_forced_change (test_depth22.Policies.test_forced_change) ... ok
+test_growth_disabled (test_depth22.Policies.test_growth_disabled) ... ok
+test_keep_without_gain (test_depth22.Policies.test_keep_without_gain) ... ok
+test_last_not_using_future (test_depth22.Policies.test_last_not_using_future) ... ok
+test_swap_and_keep (test_depth22.Policies.test_swap_and_keep) ... ok
+test_threshold_ignores_forecast (test_depth22.Policies.test_threshold_ignores_forecast) ... ok
+test_changed_descendant (test_depth22.Tampering.test_changed_descendant) ... ok
+test_changed_forecast (test_depth22.Tampering.test_changed_forecast) ... ok
+test_changed_heldout_loss (test_depth22.Tampering.test_changed_heldout_loss) ... ok
+test_changed_parent (test_depth22.Tampering.test_changed_parent) ... ok
+test_changed_prefix (test_depth22.Tampering.test_changed_prefix) ... ok
+test_future_targets_cannot_change_forecast (test_depth22.Tampering.test_future_targets_cannot_change_forecast) ... ok
+test_missing_mac (test_depth22.Tampering.test_missing_mac) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.397s
+
+OK
