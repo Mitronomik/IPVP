@@ -1,0 +1,6 @@
+run,k,restart,valid_hits,sham_hits,main,toggle64,toggle1024,mixed,archive,redirect
+640,4,2,4096,2115,True,True,True,True,True,True
+641,4,1,4096,2143,True,True,True,True,True,True
+642,4,1,4096,2051,True,True,True,True,True,True
+643,4,2,4096,2022,True,True,True,True,True,True
+644,4,0,4096,2023,True,True,True,True,True,True

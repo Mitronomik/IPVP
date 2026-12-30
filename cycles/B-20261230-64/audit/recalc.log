@@ -1,0 +1,12 @@
+results/closure.json: OK
+results/criteria.csv: OK
+results/lines.csv: OK
+results/rule_640.hex: OK
+results/rule_641.hex: OK
+results/rule_642.hex: OK
+results/rule_643.hex: OK
+results/rule_644.hex: OK
+results/selection.csv: OK
+results/summary.csv: OK
+results/trials.csv.gz: OK
+results/composition.png: OK
