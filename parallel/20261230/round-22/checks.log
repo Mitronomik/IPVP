@@ -1,0 +1,115 @@
+SHA256SUMS 22 files OK 
+Life-H22
+ ----------------------------------------------------------------------
+Ran 8 tests in 0.099s
+
+OK
+SHA256SUMS 22 files OK 
+D-routing-22
+ ----------------------------------------------------------------------
+Ran 6 tests in 0.666s
+
+OK
+SHA256SUMS 23 files OK 
+D-temporal-22
+ ----------------------------------------------------------------------
+Ran 37 tests in 0.340s
+
+OK
+SHA256SUMS 30 files OK 
+B-depth-22
+ ----------------------------------------------------------------------
+Ran 16 tests in 0.407s
+
+OK
+ ----------------------------------------------------------------------
+Ran 7 tests in 0.021s
+
+OK
+SHA256SUMS 19 files OK 
+Round 22: 19 files verified
+Life-H22 23 files including manifest
+D-routing-22 23 files including manifest
+D-temporal-22 24 files including manifest
+B-depth-22 31 files including manifest
+test 7 paired tests, intervals, adjusted p, masks and 12 policy means verified
+confirm 7 paired tests, intervals, adjusted p, masks and 12 policy means verified
+Life-H22 practical criterion: True
+test 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+test 294912 decisions matched with chosen feedback, individual H22 and H21 forecasts verified
+confirm 294912 decisions matched with chosen feedback, individual H22 and H21 forecasts verified
+test 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+confirm 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+test
+14 arrays, 722 segments, 40 paired tests verified
+confirm
+14 arrays, 1050 segments, 40 paired tests verified
+D-temporal forecasts False practical False
+H21 models.npz SHA256 c5899b7723153459f9b754589a1978a6060ce3d4009b90583cab988661280979
+test W0 phases, memory integrity and proposed corrections verified
+test legal initial choices 28210 legacy max |err| 1.3877787807814457e-17
+test h 1 counterfactual sums verified 28210 max |err| 2.7755575615628914e-17
+test h 4 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+test h 12 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+confirm W0 phases, memory integrity and proposed corrections verified
+confirm legal initial choices 27520 legacy max |err| 1.3877787807814457e-17
+confirm h 1 counterfactual sums verified 27520 max |err| 6.938893903907228e-18
+confirm h 4 counterfactual sums verified 27520 max |err| 2.7755575615628914e-17
+confirm h 12 counterfactual sums verified 27520 max |err| 1.1102230246251565e-16
+Training: 128 lines, 3 random projections and 9 ridge normal equations verified.
+Minimum training cost threshold: 0.0
+test 16128 decisions, matching prefix states, forecasts, 8 tests and Holm verdicts.
+confirm 16128 decisions, matching prefix states, forecasts, 8 tests and Holm verdicts.
+End-to-end criterion: False
+test 92160 paired sensitivity decisions checked
+confirm 92160 paired sensitivity decisions checked
+All reports, twin outcomes, 589824 Life choices, paired sources and all four conclusions verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 22: 19 files verified
+Life-H22 23 files including manifest
+D-routing-22 23 files including manifest
+D-temporal-22 24 files including manifest
+B-depth-22 31 files including manifest
+test 7 paired tests, intervals, adjusted p, masks and 12 policy means verified
+confirm 7 paired tests, intervals, adjusted p, masks and 12 policy means verified
+Life-H22 practical criterion: True
+test 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 221184 MSEs, 294912 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+test 294912 decisions matched with chosen feedback, individual H22 and H21 forecasts verified
+confirm 294912 decisions matched with chosen feedback, individual H22 and H21 forecasts verified
+test 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+confirm 294912 decisions, charges and states, terminal pair, hindsight values, 11 paired tests OK
+test
+14 arrays, 722 segments, 40 paired tests verified
+confirm
+14 arrays, 1050 segments, 40 paired tests verified
+D-temporal forecasts False practical False
+H21 models.npz SHA256 c5899b7723153459f9b754589a1978a6060ce3d4009b90583cab988661280979
+test W0 phases, memory integrity and proposed corrections verified
+test legal initial choices 28210 legacy max |err| 1.3877787807814457e-17
+test h 1 counterfactual sums verified 28210 max |err| 2.7755575615628914e-17
+test h 4 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+test h 12 counterfactual sums verified 28210 max |err| 1.1102230246251565e-16
+confirm W0 phases, memory integrity and proposed corrections verified
+confirm legal initial choices 27520 legacy max |err| 1.3877787807814457e-17
+confirm h 1 counterfactual sums verified 27520 max |err| 6.938893903907228e-18
+confirm h 4 counterfactual sums verified 27520 max |err| 2.7755575615628914e-17
+confirm h 12 counterfactual sums verified 27520 max |err| 1.1102230246251565e-16
+Training: 128 lines, 3 random projections and 9 ridge normal equations verified.
+Minimum training cost threshold: 0.0
+test 16128 decisions, matching prefix states, forecasts, 8 tests and Holm verdicts.
+confirm 16128 decisions, matching prefix states, forecasts, 8 tests and Holm verdicts.
+End-to-end criterion: False
+test 92160 paired sensitivity decisions checked
+confirm 92160 paired sensitivity decisions checked
+All reports, twin outcomes, 589824 Life choices, paired sources and all four conclusions verified 
+Staged Git reader passed

@@ -1,0 +1,28 @@
+{
+  "python": "3.12.10",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "KMP_USE_SHM": "0"
+  },
+  "runs": {
+    "Life-H22": {
+      "started": "2026-12-30T15:15:38.287+00:00",
+      "ended": "2026-12-30T15:15:58.802+00:00",
+      "code": 0
+    },
+    "D-routing-22": {
+      "started": "2026-12-30T15:15:58.911+00:00",
+      "ended": "2026-12-30T15:15:59.553+00:00",
+      "code": 0
+    },
+    "D-temporal-22": {
+      "started": "2026-12-30T15:15:58.913+00:00",
+      "ended": "2026-12-30T15:15:59.443+00:00",
+      "code": 0
+    }
+  },
+  "elapsed_seconds": 21.376
+}
