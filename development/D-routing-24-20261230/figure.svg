@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="560" viewBox="0 0 1060 560" role="img" aria-labelledby="title description" font-family="Arial, sans-serif">
+<title id="title">Выбор первоначально точного датчика</title>
+<desc id="description">Доли по трём покупкам после смены и возврата для двух панелей.</desc>
+<rect width="1060" height="560" fill="white"/>
+<text x="32" y="38" text-anchor="start" font-size="25" font-weight="700" fill="#162e44">Как часто контроллер выбирает первоначально точный датчик</text>
+<text x="32" y="69" text-anchor="start" font-size="17" font-weight="400" fill="#162e44">После смены точнее другой датчик, после возврата — исходный. Номера обозначают покупки.</text>
+<text x="265" y="114" text-anchor="middle" font-size="20" font-weight="700" fill="#162e44">Test  ·  точность 90%</text>
+<text x="194" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="#162e44">После смены</text>
+<text x="130" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">1</text>
+<text x="194" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">2</text>
+<text x="258" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">3</text>
+<text x="404" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="#162e44">После возврата</text>
+<text x="340" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">1</text>
+<text x="404" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">2</text>
+<text x="468" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">3</text>
+<line x1="100" y1="365" x2="498" y2="365" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="88" y="370" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">0%</text>
+<line x1="100" y1="315" x2="498" y2="315" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="88" y="320" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">25%</text>
+<line x1="100" y1="265" x2="498" y2="265" stroke="#8497aa" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="88" y="270" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">50%</text>
+<line x1="100" y1="215" x2="498" y2="215" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="88" y="220" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">75%</text>
+<line x1="100" y1="165" x2="498" y2="165" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="88" y="170" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">100%</text>
+<line x1="299" y1="127" x2="299" y2="481" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="85" y="476" text-anchor="end" font-size="15" font-weight="700" fill="#5f7181">Стаб.</text>
+<circle cx="130" cy="189.21875" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="130" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">87,9</text>
+<line x1="130" y1="189.21875" x2="194" y2="186.875" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="194" cy="186.875" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="194" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">89,1</text>
+<line x1="194" y1="186.875" x2="258" y2="183.75" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="258" cy="183.75" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="258" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">90,6</text>
+<circle cx="340" cy="174.375" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="340" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">95,3</text>
+<line x1="340" y1="174.375" x2="404" y2="175.15625" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="404" cy="175.15625" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="404" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">94,9</text>
+<line x1="404" y1="175.15625" x2="468" y2="173.59375" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="468" cy="173.59375" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="468" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">95,7</text>
+<text x="85" y="450" text-anchor="end" font-size="15" font-weight="700" fill="#a74416">EMA</text>
+<rect x="125" y="189.6875" width="10" height="10" fill="#a74416"/>
+<text x="130" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">85,2</text>
+<line x1="130" y1="194.6875" x2="194" y2="248.59375" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="189" y="243.59375" width="10" height="10" fill="#a74416"/>
+<text x="194" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">58,2</text>
+<line x1="194" y1="248.59375" x2="258" y2="286.09375" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="253" y="281.09375" width="10" height="10" fill="#a74416"/>
+<text x="258" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">39,5</text>
+<rect x="335" y="326.40625" width="10" height="10" fill="#a74416"/>
+<text x="340" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">16,8</text>
+<line x1="340" y1="331.40625" x2="404" y2="308.75" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="399" y="303.75" width="10" height="10" fill="#a74416"/>
+<text x="404" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">28,1</text>
+<line x1="404" y1="308.75" x2="468" y2="276.71875" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="463" y="271.71875" width="10" height="10" fill="#a74416"/>
+<text x="468" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">44,1</text>
+<text x="85" y="424" text-anchor="end" font-size="15" font-weight="700" fill="#006b85">Full</text>
+<circle cx="130" cy="189.21875" r="4.5" fill="#006b85"/>
+<text x="130" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">87,9</text>
+<line x1="130" y1="189.21875" x2="194" y2="200.15625" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="194" cy="200.15625" r="4.5" fill="#006b85"/>
+<text x="194" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">82,4</text>
+<line x1="194" y1="200.15625" x2="258" y2="228.28125" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="258" cy="228.28125" r="4.5" fill="#006b85"/>
+<text x="258" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">68,4</text>
+<circle cx="340" cy="274.375" r="4.5" fill="#006b85"/>
+<text x="340" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">45,3</text>
+<line x1="340" y1="274.375" x2="404" y2="257.1875" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="404" cy="257.1875" r="4.5" fill="#006b85"/>
+<text x="404" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">53,9</text>
+<line x1="404" y1="257.1875" x2="468" y2="244.6875" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="468" cy="244.6875" r="4.5" fill="#006b85"/>
+<text x="468" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">60,2</text>
+<text x="785" y="114" text-anchor="middle" font-size="20" font-weight="700" fill="#162e44">Confirm  ·  точность 80%</text>
+<text x="714" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="#162e44">После смены</text>
+<text x="650" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">1</text>
+<text x="714" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">2</text>
+<text x="778" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">3</text>
+<text x="924" y="148" text-anchor="middle" font-size="16" font-weight="600" fill="#162e44">После возврата</text>
+<text x="860" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">1</text>
+<text x="924" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">2</text>
+<text x="988" y="392" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">3</text>
+<line x1="620" y1="365" x2="1018" y2="365" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="370" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">0%</text>
+<line x1="620" y1="315" x2="1018" y2="315" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="320" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">25%</text>
+<line x1="620" y1="265" x2="1018" y2="265" stroke="#8497aa" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="608" y="270" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">50%</text>
+<line x1="620" y1="215" x2="1018" y2="215" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="220" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">75%</text>
+<line x1="620" y1="165" x2="1018" y2="165" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="170" text-anchor="end" font-size="14" font-weight="400" fill="#5f7181">100%</text>
+<line x1="819" y1="127" x2="819" y2="481" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="605" y="476" text-anchor="end" font-size="15" font-weight="700" fill="#5f7181">Стаб.</text>
+<circle cx="650" cy="205.625" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="650" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">79,7</text>
+<line x1="650" y1="205.625" x2="714" y2="203.28125" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="714" cy="203.28125" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="714" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">80,9</text>
+<line x1="714" y1="203.28125" x2="778" y2="207.96875" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="778" cy="207.96875" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="778" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">78,5</text>
+<circle cx="860" cy="197.03125" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="860" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">84,0</text>
+<line x1="860" y1="197.03125" x2="924" y2="187.65625" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="924" cy="187.65625" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="924" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">88,7</text>
+<line x1="924" y1="187.65625" x2="988" y2="188.4375" stroke="#5f7181" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="988" cy="188.4375" r="6" stroke="#5f7181" stroke-width="2" fill="white"/>
+<text x="988" y="476" text-anchor="middle" font-size="16" font-weight="400" fill="#5f7181">88,3</text>
+<text x="605" y="450" text-anchor="end" font-size="15" font-weight="700" fill="#a74416">EMA</text>
+<rect x="645" y="212.34375" width="10" height="10" fill="#a74416"/>
+<text x="650" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">73,8</text>
+<line x1="650" y1="217.34375" x2="714" y2="261.09375" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="709" y="256.09375" width="10" height="10" fill="#a74416"/>
+<text x="714" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">52,0</text>
+<line x1="714" y1="261.09375" x2="778" y2="271.25" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="773" y="266.25" width="10" height="10" fill="#a74416"/>
+<text x="778" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">46,9</text>
+<rect x="855" y="302.96875" width="10" height="10" fill="#a74416"/>
+<text x="860" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">28,5</text>
+<line x1="860" y1="307.96875" x2="924" y2="290.78125" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="919" y="285.78125" width="10" height="10" fill="#a74416"/>
+<text x="924" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">37,1</text>
+<line x1="924" y1="290.78125" x2="988" y2="261.875" stroke="#a74416" stroke-width="3" stroke-dasharray="none"/>
+<rect x="983" y="256.875" width="10" height="10" fill="#a74416"/>
+<text x="988" y="450" text-anchor="middle" font-size="16" font-weight="400" fill="#a74416">51,6</text>
+<text x="605" y="424" text-anchor="end" font-size="15" font-weight="700" fill="#006b85">Full</text>
+<circle cx="650" cy="205.625" r="4.5" fill="#006b85"/>
+<text x="650" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">79,7</text>
+<line x1="650" y1="205.625" x2="714" y2="221.25" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="714" cy="221.25" r="4.5" fill="#006b85"/>
+<text x="714" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">71,9</text>
+<line x1="714" y1="221.25" x2="778" y2="228.28125" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="778" cy="228.28125" r="4.5" fill="#006b85"/>
+<text x="778" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">68,4</text>
+<circle cx="860" cy="243.90625" r="4.5" fill="#006b85"/>
+<text x="860" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">60,5</text>
+<line x1="860" y1="243.90625" x2="924" y2="236.875" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="924" cy="236.875" r="4.5" fill="#006b85"/>
+<text x="924" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">64,1</text>
+<line x1="924" y1="236.875" x2="988" y2="232.1875" stroke="#006b85" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="988" cy="232.1875" r="4.5" fill="#006b85"/>
+<text x="988" y="424" text-anchor="middle" font-size="16" font-weight="700" fill="#006b85">66,4</text>
+<line x1="530" y1="93" x2="530" y2="484" stroke="#dce6ee" stroke-width="1" stroke-dasharray="none"/>
+<text x="32" y="515" text-anchor="start" font-size="16" font-weight="400" fill="#162e44">Значения в процентах по 128 линиям, двум начальным ролям дан одинаковый вес.</text>
+<text x="32" y="540" text-anchor="start" font-size="16" font-weight="400" fill="#162e44">Стаб. — тот же Full на тех же шагах без смены. Первая покупка после смены предшествует новому ответу.</text>
+</svg>

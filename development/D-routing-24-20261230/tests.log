@@ -1,0 +1,11 @@
+test_constant_is_chance (test_route24.TestRoute.test_constant_is_chance) ... ok
+test_paid_schedule_and_price (test_route24.TestRoute.test_paid_schedule_and_price) ... ok
+test_reject_modified_report (test_route24.TestRoute.test_reject_modified_report) ... ok
+test_statistics (test_route24.TestRoute.test_statistics) ... ok
+test_switch_without_return (test_route24.TestRoute.test_switch_without_return) ... ok
+test_wrong_address_before_observation (test_route24.TestRoute.test_wrong_address_before_observation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.201s
+
+OK

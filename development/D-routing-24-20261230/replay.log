@@ -1,0 +1,19 @@
+D-routing-24 False False
+test 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+test.csv.gz 73728 rows
+confirm.csv.gz 73728 rows
+contrasts.csv 256 rows
+tests.csv 24 rows
+windows.csv 1728 rows
+choices.csv 1728 rows
+summary.json matched
+50 arrays matched
+choices.csv 1728 records matched
+confirm.csv.gz 73728 records matched
+contrasts.csv 256 records matched
+test.csv.gz 73728 records matched
+tests.csv 24 records matched
+windows.csv 1728 records matched
+figure.svg matched
+paths.csv matched
