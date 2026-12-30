@@ -199,7 +199,7 @@ def analyze(d,first):
                          J_by_series=[float(s[ids==j].mean()) for j in np.unique(ids)])
         limits[k] = timing(route[:,0,:,i],spent[:,0,:,i])
         term[k] = {key:int(endpoint[key][:,i].sum()) for key in ('no_waste','attempt','helpful','eligible','joint')}
-        term[k].update(joint_common=int(joint[common,i].sum()),no_stock=int((spent[:,2,-2]==LIMIT).sum()),
+        term[k].update(joint_common=int(joint[common,i].sum()),no_stock=int((spent[:,2,-2,i]==LIMIT).sum()),
                        final_waste=int((route[:,1,-1,i]>=2).sum()),
                        J_end=bill[:,1:,-1,i].mean(0).tolist())
     paid = q[:,0]>=2
