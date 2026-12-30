@@ -1,0 +1,20 @@
+{
+  "Slot": {
+    "free_seeds": [],
+    "diag_seeds": [],
+    "common": [],
+    "free": false,
+    "diag": false,
+    "strong": false
+  },
+  "Rel": {
+    "free_seeds": [
+      23
+    ],
+    "diag_seeds": [],
+    "common": [],
+    "free": false,
+    "diag": false,
+    "strong": false
+  }
+}
