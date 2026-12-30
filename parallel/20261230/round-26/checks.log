@@ -1,0 +1,11 @@
+IPVP H26 | 2026-12-30 | status from completed runs
+Original CPU run and full computational replay completed before the host went offline.
+Life-H26: 5 tests. Independent torch reconstruction of all 344064 paid decisions and 18 paired contrasts. D0 physical check: 6144 potential cases. Max absolute J error 1.11e-16.
+D-routing-26: 9 tests. 48 arrays matched. A near-zero rounding difference for a descriptive tie is documented in that package.
+D-temporal-26: 14 tests. 42 arrays matched.
+B-depth-26: 26 tests. 36864 decisions audited, 20925 D0 copies, 6732 direct comparisons. 591 arrays matched.
+Joint replay: 145 + 48 + 42 + 591 = 826 arrays matched. No extra sample size claimed.
+H26-C: 256 streams, 12288 block decisions, 7 policies, 12 paired tests. Complete replay matched 34 arrays and summary.
+Earlier work: 130 B and D-invest report identities verified at the Git blob level. Historical experiments were not rerun.
+The 4 underlying study manifests were verified using tools/verify.py in temporary scope directories before the disconnection. The 3 non-Life packages had already been published in full. Life primary archives and both H26-C panels were also published before disconnect.
+Recovery: GitHub API readback of pinned source, logs, summaries and primary archives, without rewriting pinned files. Some review prose, checks and logs were recovered from command history. The portable Life CSV export was reduced to summary fields. The supplementary audit ran in the original environment, its restored source has not been rerun. No claim of a final run of the main integration scripts, repo-wide tools/verify.py, or external replication. See REPLAY.md.

@@ -1,0 +1,56 @@
+{
+  "B79": {
+    "ref": "79eaa019f21697196b1501957f82854bc768d273",
+    "path": "cycles/B-20261230-79/results/criteria.csv",
+    "sha256": "f199099cd0703eb431601c09395164cf7ef70002b36631ef3bffceba83cd756c",
+    "n": 16,
+    "passed": 0,
+    "test": {
+      "full_end": 0.9296875,
+      "source_end": 0.8689575195,
+      "price_end": 0.8699035645,
+      "none_end": 0.7778930664,
+      "source_gain": 0.0660400391,
+      "source_harm": 0.0509643555,
+      "price_gain": 0.071219308,
+      "price_harm": 0.053754534,
+      "passed": 0
+    },
+    "confirm": {
+      "full_end": 0.9224853516,
+      "source_end": 0.8692321777,
+      "price_end": 0.8598937988,
+      "none_end": 0.7713317871,
+      "source_gain": 0.0705653599,
+      "source_harm": 0.0494297573,
+      "price_gain": 0.0605555943,
+      "price_harm": 0.0568498884,
+      "passed": 0
+    }
+  },
+  "D49": {
+    "ref": "9ccbe393140c7b26c63da5e1a02341d2a9e0b6bc",
+    "path": "development/D-invest-49-20261230/results/criteria.csv",
+    "sha256": "cbd442d2e10f0e81d01042cd0e5ff62f1563c72b71abe90ea7d68ff9833683c6",
+    "n": 10,
+    "passed": 0,
+    "Slot": {
+      "Gflip": 0.8118985869,
+      "Xflip": 0.1520076731,
+      "acc_Gr": 0.55964898,
+      "acc_Xr": 0.6199815538,
+      "acc_W": 0.650398763,
+      "balanced": 0.5715550098,
+      "passed": 0
+    },
+    "Rel": {
+      "Gflip": 0.9961014401,
+      "Xflip": 0.058352886,
+      "acc_Gr": 0.6905761719,
+      "acc_Xr": 0.7510416667,
+      "acc_W": 0.7656873915,
+      "balanced": 0.4915128737,
+      "passed": 0
+    }
+  }
+}
