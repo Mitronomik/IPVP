@@ -1,0 +1,665 @@
+{
+  "test": {
+    "primary": false,
+    "practical": false,
+    "coverage": true,
+    "safe": false,
+    "main": {
+      "localize_nomap": {
+        "mean": 0.01171875,
+        "low": -0.00037732741745027595,
+        "high": 0.023814827417450276,
+        "p": 0.05747234188865599,
+        "series": [
+          -0.0078125,
+          0.015625,
+          0.015625,
+          0.0234375
+        ],
+        "positive": 6,
+        "holm": 0.11494468377731198,
+        "passed": false
+      },
+      "gain_nomap": {
+        "mean": 0.00031942496958805786,
+        "low": -7.186281261331942e-05,
+        "high": 0.0007107127517894351,
+        "p": 0.10870678253180174,
+        "series": [
+          0.00042945708834506803,
+          -0.00041333726243970376,
+          0.0007574756031418798,
+          0.0005041044493049874
+        ],
+        "positive": 56,
+        "holm": 0.11494468377731198,
+        "passed": false
+      },
+      "localize_shuffle": {
+        "mean": 0.080078125,
+        "low": 0.05497219890264808,
+        "high": 0.10518405109735192,
+        "p": 4.226614874545729e-09,
+        "series": [
+          0.0625,
+          0.1015625,
+          0.0546875,
+          0.1015625
+        ],
+        "positive": 35,
+        "holm": 1.6906459498182914e-08,
+        "passed": true
+      },
+      "gain_shuffle": {
+        "mean": 0.0001378622129772992,
+        "low": 2.7602039978218555e-05,
+        "high": 0.00024812238597637985,
+        "p": 0.01467352833236401,
+        "series": [
+          0.00012739137749635826,
+          0.00014346665507055978,
+          0.00022859531422951006,
+          5.199550511276861e-05
+        ],
+        "positive": 21,
+        "holm": 0.04402058499709203,
+        "passed": true
+      }
+    },
+    "controls": {
+      "vs_decline": {
+        "mean": -0.0008635538409135617,
+        "low": -0.0017356599704297527,
+        "high": 8.552288602629312e-06,
+        "p": 0.05225485591287771,
+        "series": [
+          -6.960068138731339e-05,
+          -0.002396130491951802,
+          -0.0005761779497463434,
+          -0.0004123062405687887
+        ],
+        "positive": 58,
+        "holm": 0.10450971182575541,
+        "passed": false
+      },
+      "vs_blind": {
+        "mean": -0.0008635538409135617,
+        "low": -0.0017356599704297527,
+        "high": 8.552288602629312e-06,
+        "p": 0.05225485591287771,
+        "series": [
+          -6.960068138731339e-05,
+          -0.002396130491951802,
+          -0.0005761779497463434,
+          -0.0004123062405687887
+        ],
+        "positive": 58,
+        "holm": 0.10450971182575541,
+        "passed": false
+      }
+    },
+    "groups": {
+      "all": {
+        "events": 1536,
+        "lines": 128,
+        "self": 512,
+        "other": 1024,
+        "norm_correct": 429,
+        "chance": 0.24999999999999994,
+        "decline": 0.0812199367818088,
+        "blind": 0.0812199367818088,
+        "modes": {
+          "full": {
+            "diagnosis": 984,
+            "brier": 0.053405457772584784,
+            "self_found": 478,
+            "proposed_correct": 511,
+            "applied": 438,
+            "applied_correct": 438,
+            "false_node": 53,
+            "decline": 908,
+            "J": 0.08208349062272237,
+            "J_self": 0.07439354813784425,
+            "J_other": 0.08592846186516143,
+            "gain": -0.0008635538409135617,
+            "successful_lines": 127
+          },
+          "nomap": {
+            "diagnosis": 977,
+            "brier": 0.054652507660719295,
+            "self_found": 478,
+            "proposed_correct": 505,
+            "applied": 440,
+            "applied_correct": 434,
+            "false_node": 46,
+            "decline": 907,
+            "J": 0.08240291559231043,
+            "J_self": 0.07454189195191105,
+            "J_other": 0.08633342741251013,
+            "gain": -0.0011829788105016195,
+            "successful_lines": 127
+          },
+          "shuffle": {
+            "diagnosis": 984,
+            "brier": 0.053405457772584784,
+            "self_found": 478,
+            "proposed_correct": 470,
+            "applied": 438,
+            "applied_correct": 402,
+            "false_node": 53,
+            "decline": 908,
+            "J": 0.08222135283569966,
+            "J_self": 0.07480713477677617,
+            "J_other": 0.08592846186516143,
+            "gain": -0.001001416053890861,
+            "successful_lines": 127
+          }
+        }
+      },
+      "voluntary": {
+        "events": 99,
+        "lines": 43,
+        "self": 38,
+        "other": 61,
+        "norm_correct": 30,
+        "chance": 0.2631578947368421,
+        "decline": 0.08118680549354615,
+        "blind": 0.08118680549354615,
+        "modes": {
+          "full": {
+            "diagnosis": 66,
+            "brier": 0.07221137998764184,
+            "self_found": 34,
+            "proposed_correct": 38,
+            "applied": 31,
+            "applied_correct": 31,
+            "false_node": 5,
+            "decline": 43,
+            "J": 0.07995029410931492,
+            "J_self": 0.07733417007297776,
+            "J_other": 0.08158001072211514,
+            "gain": 0.0012365113842312402,
+            "successful_lines": 28
+          },
+          "nomap": {
+            "diagnosis": 67,
+            "brier": 0.06674863825789441,
+            "self_found": 35,
+            "proposed_correct": 38,
+            "applied": 32,
+            "applied_correct": 32,
+            "false_node": 3,
+            "decline": 40,
+            "J": 0.08050569770137216,
+            "J_self": 0.0794477877083968,
+            "J_other": 0.08116472359863552,
+            "gain": 0.0006811077921739952,
+            "successful_lines": 29
+          },
+          "shuffle": {
+            "diagnosis": 66,
+            "brier": 0.07221137998764184,
+            "self_found": 34,
+            "proposed_correct": 35,
+            "applied": 31,
+            "applied_correct": 28,
+            "false_node": 5,
+            "decline": 43,
+            "J": 0.07990458848893962,
+            "J_self": 0.07721509490410525,
+            "J_other": 0.08158001072211514,
+            "gain": 0.0012822170046065465,
+            "successful_lines": 25
+          }
+        }
+      },
+      "width3": {
+        "events": 768,
+        "lines": 64,
+        "self": 256,
+        "other": 512,
+        "norm_correct": 217,
+        "chance": 0.33333333333333326,
+        "decline": 0.08347077104578216,
+        "blind": 0.08347077104578216,
+        "modes": {
+          "full": {
+            "diagnosis": 485,
+            "brier": 0.058160531689433054,
+            "self_found": 240,
+            "proposed_correct": 255,
+            "applied": 220,
+            "applied_correct": 220,
+            "false_node": 30,
+            "decline": 450,
+            "J": 0.0838921096669236,
+            "J_self": 0.07621983728130002,
+            "J_other": 0.08772824585973539,
+            "gain": -0.0004213386211414382,
+            "successful_lines": 63
+          },
+          "nomap": {
+            "diagnosis": 483,
+            "brier": 0.05862792371120958,
+            "self_found": 240,
+            "proposed_correct": 256,
+            "applied": 219,
+            "applied_correct": 219,
+            "false_node": 28,
+            "decline": 450,
+            "J": 0.0841185495201144,
+            "J_self": 0.07637701760107045,
+            "J_other": 0.08798931547963637,
+            "gain": -0.0006477784743322324,
+            "successful_lines": 63
+          },
+          "shuffle": {
+            "diagnosis": 485,
+            "brier": 0.058160531689433054,
+            "self_found": 240,
+            "proposed_correct": 242,
+            "applied": 220,
+            "applied_correct": 208,
+            "false_node": 30,
+            "decline": 450,
+            "J": 0.08402456124405906,
+            "J_self": 0.07661719201270645,
+            "J_other": 0.08772824585973539,
+            "gain": -0.0005537901982769146,
+            "successful_lines": 63
+          }
+        }
+      },
+      "width6": {
+        "events": 768,
+        "lines": 64,
+        "self": 256,
+        "other": 512,
+        "norm_correct": 212,
+        "chance": 0.16666666666666663,
+        "decline": 0.07896910251783545,
+        "blind": 0.07896910251783545,
+        "modes": {
+          "full": {
+            "diagnosis": 499,
+            "brier": 0.04865038385573653,
+            "self_found": 238,
+            "proposed_correct": 256,
+            "applied": 218,
+            "applied_correct": 218,
+            "false_node": 23,
+            "decline": 458,
+            "J": 0.08027487157852115,
+            "J_self": 0.07256725899438851,
+            "J_other": 0.08412867787058748,
+            "gain": -0.001305769060685685,
+            "successful_lines": 64
+          },
+          "nomap": {
+            "diagnosis": 494,
+            "brier": 0.05067709161022899,
+            "self_found": 238,
+            "proposed_correct": 249,
+            "applied": 221,
+            "applied_correct": 215,
+            "false_node": 18,
+            "decline": 457,
+            "J": 0.08068728166450646,
+            "J_self": 0.07270676630275164,
+            "J_other": 0.08467753934538388,
+            "gain": -0.0017181791466710065,
+            "successful_lines": 64
+          },
+          "shuffle": {
+            "diagnosis": 499,
+            "brier": 0.04865038385573653,
+            "self_found": 238,
+            "proposed_correct": 228,
+            "applied": 218,
+            "applied_correct": 194,
+            "false_node": 23,
+            "decline": 458,
+            "J": 0.08041814442734026,
+            "J_self": 0.07299707754084586,
+            "J_other": 0.08412867787058748,
+            "gain": -0.001449041909504807,
+            "successful_lines": 64
+          }
+        }
+      }
+    },
+    "input_sha256": "ee59125e59bf80e23be06d809f778369ce5f4dd7b78e3280ab64bb7d76abba2b"
+  },
+  "confirm": {
+    "primary": false,
+    "practical": false,
+    "coverage": true,
+    "safe": true,
+    "main": {
+      "localize_nomap": {
+        "mean": 0.0078125,
+        "low": -0.0015921640804779646,
+        "high": 0.017217164080477965,
+        "p": 0.1026877778366488,
+        "series": [
+          0.0,
+          0.0078125,
+          0.0234375,
+          0.0
+        ],
+        "positive": 5,
+        "holm": 0.2053755556732976,
+        "passed": false
+      },
+      "gain_nomap": {
+        "mean": 0.0003091636435739651,
+        "low": 1.509375654660985e-06,
+        "high": 0.0006168179114932693,
+        "p": 0.04890324704917272,
+        "series": [
+          0.0007488368785897667,
+          0.0005677405058445125,
+          -7.306913005255953e-06,
+          -7.261589713316278e-05
+        ],
+        "positive": 58,
+        "holm": 0.14670974114751817,
+        "passed": false
+      },
+      "localize_shuffle": {
+        "mean": 0.0859375,
+        "low": 0.05420741394837414,
+        "high": 0.11766758605162586,
+        "p": 3.7976337821974965e-07,
+        "series": [
+          0.1328125,
+          0.0546875,
+          0.0703125,
+          0.0859375
+        ],
+        "positive": 31,
+        "holm": 1.5190535128789986e-06,
+        "passed": true
+      },
+      "gain_shuffle": {
+        "mean": 8.78795708242495e-05,
+        "low": -1.992227770307385e-05,
+        "high": 0.00019568141935157285,
+        "p": 0.10919959243971887,
+        "series": [
+          0.00014664999488337018,
+          0.00016306833159662398,
+          7.537153151361682e-05,
+          -3.3571574696613046e-05
+        ],
+        "positive": 20,
+        "holm": 0.2053755556732976,
+        "passed": false
+      }
+    },
+    "controls": {
+      "vs_decline": {
+        "mean": -0.0008042337251078257,
+        "low": -0.0015429764046726766,
+        "high": -6.549104554297476e-05,
+        "p": 0.03310888780129538,
+        "series": [
+          -3.364425371657595e-05,
+          -0.0008374513655145001,
+          -0.0009740887857133343,
+          -0.0013717504954868932
+        ],
+        "positive": 56,
+        "holm": 0.06621777560259076,
+        "passed": false
+      },
+      "vs_blind": {
+        "mean": -0.0008042337251078257,
+        "low": -0.0015429764046726766,
+        "high": -6.549104554297476e-05,
+        "p": 0.03310888780129538,
+        "series": [
+          -3.364425371657595e-05,
+          -0.0008374513655145001,
+          -0.0009740887857133343,
+          -0.0013717504954868932
+        ],
+        "positive": 56,
+        "holm": 0.06621777560259076,
+        "passed": false
+      }
+    },
+    "groups": {
+      "all": {
+        "events": 1536,
+        "lines": 128,
+        "self": 512,
+        "other": 1024,
+        "norm_correct": 423,
+        "chance": 0.24999999999999994,
+        "decline": 0.07555508225805126,
+        "blind": 0.07555508225805126,
+        "modes": {
+          "full": {
+            "diagnosis": 975,
+            "brier": 0.055034079158649496,
+            "self_found": 456,
+            "proposed_correct": 511,
+            "applied": 418,
+            "applied_correct": 417,
+            "false_node": 23,
+            "decline": 952,
+            "J": 0.07635931598315908,
+            "J_self": 0.06849763636763562,
+            "J_other": 0.0802901557909208,
+            "gain": -0.0008042337251078259,
+            "successful_lines": 128
+          },
+          "nomap": {
+            "diagnosis": 954,
+            "brier": 0.06482754088823754,
+            "self_found": 451,
+            "proposed_correct": 507,
+            "applied": 411,
+            "applied_correct": 408,
+            "false_node": 35,
+            "decline": 949,
+            "J": 0.07666847962673304,
+            "J_self": 0.06836741288743217,
+            "J_other": 0.08081901299638347,
+            "gain": -0.001113397368681791,
+            "successful_lines": 128
+          },
+          "shuffle": {
+            "diagnosis": 975,
+            "brier": 0.055034079158649496,
+            "self_found": 456,
+            "proposed_correct": 467,
+            "applied": 418,
+            "applied_correct": 382,
+            "false_node": 23,
+            "decline": 952,
+            "J": 0.07644719555398333,
+            "J_self": 0.06876127508010836,
+            "J_other": 0.0802901557909208,
+            "gain": -0.0008921132959320753,
+            "successful_lines": 127
+          }
+        }
+      },
+      "voluntary": {
+        "events": 121,
+        "lines": 52,
+        "self": 40,
+        "other": 81,
+        "norm_correct": 37,
+        "chance": 0.2666666666666667,
+        "decline": 0.08135270164047713,
+        "blind": 0.08135270164047713,
+        "modes": {
+          "full": {
+            "diagnosis": 87,
+            "brier": 0.0460194844115946,
+            "self_found": 36,
+            "proposed_correct": 40,
+            "applied": 33,
+            "applied_correct": 33,
+            "false_node": 0,
+            "decline": 67,
+            "J": 0.08160580625877348,
+            "J_self": 0.08021671911887344,
+            "J_other": 0.08229177521674881,
+            "gain": -0.0002531046182963437,
+            "successful_lines": 30
+          },
+          "nomap": {
+            "diagnosis": 85,
+            "brier": 0.06633916831365365,
+            "self_found": 37,
+            "proposed_correct": 39,
+            "applied": 32,
+            "applied_correct": 31,
+            "false_node": 4,
+            "decline": 60,
+            "J": 0.08139013061443538,
+            "J_self": 0.07982212340839571,
+            "J_other": 0.08216445516062781,
+            "gain": -3.7428973958247346e-05,
+            "successful_lines": 28
+          },
+          "shuffle": {
+            "diagnosis": 87,
+            "brier": 0.0460194844115946,
+            "self_found": 36,
+            "proposed_correct": 36,
+            "applied": 33,
+            "applied_correct": 30,
+            "false_node": 0,
+            "decline": 67,
+            "J": 0.08166399985201984,
+            "J_self": 0.08039275473844369,
+            "J_other": 0.08229177521674881,
+            "gain": -0.00031129821154270864,
+            "successful_lines": 27
+          }
+        }
+      },
+      "width3": {
+        "events": 768,
+        "lines": 64,
+        "self": 256,
+        "other": 512,
+        "norm_correct": 220,
+        "chance": 0.33333333333333326,
+        "decline": 0.0802848952706584,
+        "blind": 0.0802848952706584,
+        "modes": {
+          "full": {
+            "diagnosis": 487,
+            "brier": 0.057832932912207674,
+            "self_found": 226,
+            "proposed_correct": 256,
+            "applied": 214,
+            "applied_correct": 214,
+            "false_node": 13,
+            "decline": 462,
+            "J": 0.08095441842992271,
+            "J_self": 0.07290425177231505,
+            "J_other": 0.08497950175872654,
+            "gain": -0.000669523159264318,
+            "successful_lines": 64
+          },
+          "nomap": {
+            "diagnosis": 474,
+            "brier": 0.07008988190404503,
+            "self_found": 223,
+            "proposed_correct": 254,
+            "applied": 205,
+            "applied_correct": 204,
+            "false_node": 20,
+            "decline": 476,
+            "J": 0.0815504544207067,
+            "J_self": 0.07292357405186786,
+            "J_other": 0.08586389460512611,
+            "gain": -0.0012655591500483007,
+            "successful_lines": 64
+          },
+          "shuffle": {
+            "diagnosis": 487,
+            "brier": 0.057832932912207674,
+            "self_found": 226,
+            "proposed_correct": 231,
+            "applied": 214,
+            "applied_correct": 194,
+            "false_node": 13,
+            "decline": 462,
+            "J": 0.08111443232579675,
+            "J_self": 0.07338429345993717,
+            "J_other": 0.08497950175872654,
+            "gain": -0.0008295370551383608,
+            "successful_lines": 63
+          }
+        }
+      },
+      "width6": {
+        "events": 768,
+        "lines": 64,
+        "self": 256,
+        "other": 512,
+        "norm_correct": 203,
+        "chance": 0.16666666666666663,
+        "decline": 0.0708252692454441,
+        "blind": 0.0708252692454441,
+        "modes": {
+          "full": {
+            "diagnosis": 488,
+            "brier": 0.05223522540509132,
+            "self_found": 230,
+            "proposed_correct": 255,
+            "applied": 204,
+            "applied_correct": 203,
+            "false_node": 10,
+            "decline": 490,
+            "J": 0.07176421353639544,
+            "J_self": 0.0640910209629562,
+            "J_other": 0.07560080982311505,
+            "gain": -0.0009389442909513336,
+            "successful_lines": 64
+          },
+          "nomap": {
+            "diagnosis": 480,
+            "brier": 0.059565199872430065,
+            "self_found": 228,
+            "proposed_correct": 253,
+            "applied": 206,
+            "applied_correct": 204,
+            "false_node": 15,
+            "decline": 473,
+            "J": 0.07178650483275939,
+            "J_self": 0.06381125172299648,
+            "J_other": 0.07577413138764083,
+            "gain": -0.0009612355873152813,
+            "successful_lines": 64
+          },
+          "shuffle": {
+            "diagnosis": 488,
+            "brier": 0.05223522540509132,
+            "self_found": 230,
+            "proposed_correct": 236,
+            "applied": 204,
+            "applied_correct": 188,
+            "false_node": 10,
+            "decline": 490,
+            "J": 0.0717799587821699,
+            "J_self": 0.06413825670027956,
+            "J_other": 0.07560080982311505,
+            "gain": -0.00095468953672579,
+            "successful_lines": 64
+          }
+        }
+      }
+    },
+    "input_sha256": "920f673f3b521e88be3ed1745c74176786bcef8dbaf8af66aed5b957671c98f4"
+  },
+  "passed": false
+}
