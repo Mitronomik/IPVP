@@ -1,0 +1,87 @@
+{
+  "inputs": {
+    "models.npz": "4304eba98425ae6cf9f7b338a76c605cee8889e4383698eebc775b6d8c25a9f4",
+    "test.npz": "64e6054547018dac55bdafc53962f7582eeae729bca99a1d0225d88a088854a9",
+    "test-signals.npz": "52746dfb450d63b396000f6342f3e5abe56a167beb46f16c35ff595b79a2da2d",
+    "confirm.npz": "0b14e1282888d3c845f8b33c73ab09bacab18418d751f60f833480c0332fdca6",
+    "confirm-signals.npz": "51695ba1757d4cf10197659fcf4bb357d6943befb2865343b15e135cbb91ca8e"
+  },
+  "test": {
+    "policies": {
+      "full": {
+        "choices": 512,
+        "probes": 162
+      },
+      "blank": {
+        "choices": 512,
+        "probes": 131
+      },
+      "shuffle": {
+        "choices": 512,
+        "probes": 173
+      },
+      "recent": {
+        "choices": 512,
+        "probes": 154
+      }
+    },
+    "masked": {
+      "choices": 200,
+      "changed": 15,
+      "enter_trial": 11,
+      "terminal_recalculated": 76
+    },
+    "eligible_two_or_more": 247,
+    "full_attention": [
+      [
+        0.3626719486642118,
+        0.3221837704858818,
+        0.3151442808499061
+      ],
+      [
+        0.33906837579995747,
+        0.30092166981453133,
+        0.36000995438551125
+      ]
+    ]
+  },
+  "confirm": {
+    "policies": {
+      "full": {
+        "choices": 512,
+        "probes": 160
+      },
+      "blank": {
+        "choices": 512,
+        "probes": 122
+      },
+      "shuffle": {
+        "choices": 512,
+        "probes": 168
+      },
+      "recent": {
+        "choices": 512,
+        "probes": 150
+      }
+    },
+    "masked": {
+      "choices": 171,
+      "changed": 17,
+      "enter_trial": 12,
+      "terminal_recalculated": 86
+    },
+    "eligible_two_or_more": 255,
+    "full_attention": [
+      [
+        0.36824707558465053,
+        0.3248481055046479,
+        0.3069048189107016
+      ],
+      [
+        0.3182789060066166,
+        0.30876880024150194,
+        0.3729522937518813
+      ]
+    ]
+  }
+}

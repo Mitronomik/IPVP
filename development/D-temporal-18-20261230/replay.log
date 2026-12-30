@@ -1,0 +1,10 @@
+D-temporal-18 False False
+Verified both cohorts, panel outcomes, local masks, budgets, statistics and gates.
+333 summary values and 18 paired arrays verified.
+Exported 1024 decisions. All loss components agree with paired results.
+test {'choices': 200, 'changed': 15, 'enter_trial': 11, 'terminal_recalculated': 76}
+confirm {'choices': 171, 'changed': 17, 'enter_trial': 12, 'terminal_recalculated': 86}
+test 11 new masked trials verified through 4 deployed generations
+confirm 12 new masked trials verified through 4 deployed generations
+18 arrays matched exactly
+Summary, diagnostic report, memory report and cases.csv matched exactly

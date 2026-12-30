@@ -1,0 +1,26 @@
+test_age (test_time18.Cohorts.test_age) ... ok
+test_all_ties (test_time18.Cohorts.test_all_ties) ... ok
+test_altered_ledger (test_time18.Cohorts.test_altered_ledger) ... ok
+test_duplicate_line (test_time18.Cohorts.test_duplicate_line) ... ok
+test_export (test_time18.Cohorts.test_export) ... ok
+test_independent_panel (test_time18.Cohorts.test_independent_panel) ... ok
+test_invalid_fork (test_time18.Cohorts.test_invalid_fork) ... ok
+test_missing_and_nan (test_time18.Cohorts.test_missing_and_nan) ... ok
+test_no_trial (test_time18.Cohorts.test_no_trial) ... ok
+test_replay_and_tamper (test_time18.Cohorts.test_replay_and_tamper) ... ok
+test_secondary_failure (test_time18.Cohorts.test_secondary_failure) ... ok
+test_adjustment (test_time18.Decisions.test_adjustment) ... ok
+test_audit_checks_shape_and_types (test_time18.Decisions.test_audit_checks_shape_and_types) ... ok
+test_border (test_time18.Decisions.test_border) ... ok
+test_constant_tie (test_time18.Decisions.test_constant_tie) ... ok
+test_malformed (test_time18.Decisions.test_malformed) ... ok
+test_nonzero_constant (test_time18.Decisions.test_nonzero_constant) ... ok
+test_paired_calculation (test_time18.Decisions.test_paired_calculation) ... ok
+test_series_gate (test_time18.Decisions.test_series_gate) ... ok
+test_mask_and_shuffle (test_time18.Memory.test_mask_and_shuffle) ... ok
+test_signal_replay (test_time18.Memory.test_signal_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.461s
+
+OK
