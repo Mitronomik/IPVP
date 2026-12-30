@@ -1,0 +1,29 @@
+{
+  "B77": {
+    "ref": "f00403c2cfeaa16454320c29a60bf51e946e3e8e",
+    "path": "cycles/B-20261230-77/results/criteria.csv",
+    "sha256": "be22f48347bb786e4ce369af93c19841d9ae8a4a79ac964a3c2919ccf00e4cef",
+    "n": 8,
+    "passed": 2,
+    "means": {
+      "joint": 0.6732325189985999,
+      "paired_success": 0.41796875,
+      "return_end": 0.766387939453125,
+      "brief_end": 0.857635498046875
+    }
+  },
+  "D48": {
+    "ref": "08dc63a46f3ab74f481c16a22cf08dbe4c938225",
+    "path": "development/D-invest-48-20261230/results/criteria.csv",
+    "sha256": "4e77e1b7e03091b54e754747b9383b0236cfa3c4d551406b764997b6bdc320ad",
+    "n": 10,
+    "passed": 0,
+    "means": {
+      "acc_G": 0.6869669596354167,
+      "acc_W": 0.7098036024305556,
+      "acc_H": 0.6517171223958333,
+      "acc_O": 0.6048692491319444
+    },
+    "W_better": 10
+  }
+}

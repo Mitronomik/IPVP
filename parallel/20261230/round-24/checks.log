@@ -1,0 +1,90 @@
+SHA256SUMS 25 files OK 
+Life-H24
+ ----------------------------------------------------------------------
+Ran 5 tests in 0.187s
+
+OK
+SHA256SUMS 25 files OK 
+D-routing-24
+ ----------------------------------------------------------------------
+Ran 6 tests in 1.227s
+
+OK
+SHA256SUMS 27 files OK 
+D-temporal-24
+ ----------------------------------------------------------------------
+Ran 12 tests in 1.037s
+
+OK
+SHA256SUMS 31 files OK 
+B-depth-24
+ ----------------------------------------------------------------------
+Ran 21 tests in 0.166s
+
+OK
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+SHA256SUMS 30 files OK 
+Round 24: 30 files verified
+Life-H24 26 files including manifest
+D-routing-24 26 files including manifest
+D-temporal-24 28 files including manifest
+B-depth-24 32 files including manifest
+test all decisions, prefixes, forecasts, transplants and 9 paired tests verified
+Share voting for the other sensor at fixed probe time, by (input,hidden) source
+{(0, 0): 0.07421875, (0, 2): 0.09765625, (2, 0): 0.28515625, (2, 2): 0.41015625}
+confirm all decisions, prefixes, forecasts, transplants and 9 paired tests verified
+Share voting for the other sensor at fixed probe time, by (input,hidden) source
+{(0, 0): 0.1796875, (0, 2): 0.20703125, (2, 0): 0.3046875, (2, 2): 0.33984375}
+test 6144 base incidents, 2588 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.885780586188048e-16, 'effect': 1.3877787807814457e-16, 'delayed': 3.885780586188048e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 base incidents, 2505 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.942890293094024e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
+test 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+test 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+confirm 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+Verified. Primary True practical False
+Training: 128 lines, 2 predictors, 3 seeds, 12 ridge normal equations verified.
+test 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+confirm 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+End-to-end criterion: False
+test paired evidence, 393216 decisions and six tests verified
+confirm paired evidence, 393216 decisions and six tests verified
+Verified four studies and H24-S including 1769472 and 786432 decisions 
+Checking Git reader with staged copies of each registration, program and result
+Round 24: 30 files verified
+Life-H24 26 files including manifest
+D-routing-24 26 files including manifest
+D-temporal-24 28 files including manifest
+B-depth-24 32 files including manifest
+test all decisions, prefixes, forecasts, transplants and 9 paired tests verified
+Share voting for the other sensor at fixed probe time, by (input,hidden) source
+{(0, 0): 0.07421875, (0, 2): 0.09765625, (2, 0): 0.28515625, (2, 2): 0.41015625}
+confirm all decisions, prefixes, forecasts, transplants and 9 paired tests verified
+Share voting for the other sensor at fixed probe time, by (input,hidden) source
+{(0, 0): 0.1796875, (0, 2): 0.20703125, (2, 0): 0.3046875, (2, 2): 0.33984375}
+test 6144 base incidents, 2588 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.885780586188048e-16, 'effect': 1.3877787807814457e-16, 'delayed': 3.885780586188048e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 base incidents, 2505 alternative causes, 196608 shared movements, 663552 MSEs, 884736 billed choices
+Checked hidden bounds, changing causes, all memory cues, sensor labels and proposals.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.942890293094024e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss': 1.1102230246251565e-16, 'J': 1.1102230246251565e-16}
+test 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+confirm 128 lines, 12 worlds, 12 policies, 884736 steps, 10 contrasts verified
+test 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+confirm 37 arrays, 128 lines, 12 worlds, 12 policy paths, 3+6 tests, onset clocks and decisions verified
+Verified. Primary True practical False
+Training: 128 lines, 2 predictors, 3 seeds, 12 ridge normal equations verified.
+test 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+confirm 25344 decisions, matching prefix states, forecasts, 11 tests and Holm verdicts.
+End-to-end criterion: False
+test paired evidence, 393216 decisions and six tests verified
+confirm paired evidence, 393216 decisions and six tests verified
+Source tables from D47 and B76 verified
+Verified four studies and H24-S including 1769472 and 786432 decisions 
+Staged Git reader passed
