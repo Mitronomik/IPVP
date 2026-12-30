@@ -1,0 +1,40 @@
+lines 5600 primary rows unchanged
+runs 280 primary rows unchanged
+pooled 56 primary rows unchanged
+criteria 10 primary rows unchanged
+paired 400 primary rows unchanged
+ run  policy   cut    total  purchases     loss
+ 660   agent 0.620 87153.25       5533 0.182660
+ 660     raw 0.025 87049.00       5755      NaN
+ 660 shuffle 0.520 87159.25       5470 0.614543
+ 661   agent 0.510 63444.75       3693 0.182452
+ 661     raw 0.022 63217.25       4202      NaN
+ 661 shuffle 0.500 63350.25       3666 0.480030
+ 662   agent 0.670 86416.25       5513 0.167162
+ 662     raw 0.025 85978.75       6467      NaN
+ 662 shuffle 0.520 86353.75       5536 0.594252
+ 663   agent 0.630 53364.75       3700 0.195510
+ 663     raw 0.022 53018.25       4363      NaN
+ 663 shuffle 0.520 53240.75       3674 0.481446
+ 664   agent 0.780 58124.00       3618 0.222969
+ 664     raw 0.025 58056.50       3879      NaN
+ 664 shuffle 0.520 58096.50       3654 0.525673
+         pairs  both  save_only  use_only  neither  same_timing
+policy                                                         
+agent     7680  6177        491       159      853         7680
+cut       7680     0       6121         0     1559          807
+forced    7680     0          0      7673        7          159
+never     7680     0       7680         0        0          491
+old       7680   834          2      2647     4197         1660
+raw       7680  6172        409       185      914         7372
+shuffle   7680  6185        639       131      725         7004
+Wins on equally weighted none and final, out of 60
+vs_old        54
+vs_raw        28
+vs_shuffle    29
+dtype: int64
+Mean paired advantage in episode points
+vs_old        0.717920
+vs_raw       -0.016618
+vs_shuffle   -0.022591
+dtype: float64

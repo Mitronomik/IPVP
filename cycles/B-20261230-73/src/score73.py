@@ -2,7 +2,8 @@
 import pandas as pd
 from train73 import (sys,np,ROOT,STORE,PRICE,REVIEW,HOLD,RUNS,LAWS,T,SIZE,CAP,sub,
                      read,seal,filehash,record)
-from decide73 import M,PRIMARY,SCENES,POLICIES,CASES,bank,environment_target,probes
+from decide73 import M,PRIMARY,SCENES,POLICIES,bank,environment_target,probes
+from layout73 import CASES
 
 OUT = ROOT/'results'
 STALLED = (661,663,664)
