@@ -1,0 +1,20 @@
+test_control_failure_blocks_everything (test_time13.Decisions.test_control_failure_blocks_everything) ... ok
+test_failure_on_noise_not_masked_by_average (test_time13.Decisions.test_failure_on_noise_not_masked_by_average) ... ok
+test_holm_stepdown_direction_and_target (test_time13.Decisions.test_holm_stepdown_direction_and_target) ... ok
+test_long_condition_is_mandatory (test_time13.Decisions.test_long_condition_is_mandatory) ... ok
+test_bad_quota_rejected (test_time13.Worlds.test_bad_quota_rejected) ... ok
+test_common_prefix_and_address_restoration (test_time13.Worlds.test_common_prefix_and_address_restoration) ... ok
+test_future_changes_cannot_affect_current_selection (test_time13.Worlds.test_future_changes_cannot_affect_current_selection) ... ok
+test_noise_and_null (test_time13.Worlds.test_noise_and_null) ... ok
+test_payments_and_perfect_self_swap (test_time13.Worlds.test_payments_and_perfect_self_swap) ... ok
+test_permutation_within_group (test_time13.Worlds.test_permutation_within_group) ... ok
+test_seed_ranges (test_time13.Worlds.test_seed_ranges) ... ok
+test_signed_counts_and_partitions (test_time13.Worlds.test_signed_counts_and_partitions) ... ok
+test_ties_first_width (test_time13.Worlds.test_ties_first_width) ... ok
+test_unpaid_tips_are_not_used (test_time13.Worlds.test_unpaid_tips_are_not_used) ... ok
+test_width_one_step_applied_to_recipient (test_time13.Worlds.test_width_one_step_applied_to_recipient) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.706s
+
+OK

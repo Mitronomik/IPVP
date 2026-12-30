@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-temporal-13 · Смена условий, возврат или временная помеха](development/D-temporal-13-20261230/)** · [Сводка этапа 13](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-13)
+
 **[D-temporal-12 · Выбор длины памяти при возврате и сохранении новых условий](development/D-temporal-12-20261229/)** · [Сводка этапа 12](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-12)
 
 **[D-temporal-11 · Сокращение и восстановление глубины памяти](development/D-temporal-11-20261229/)** · [Сводка трёх опытов](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261229/round-11)
