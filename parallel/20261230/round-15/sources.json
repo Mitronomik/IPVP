@@ -1,0 +1,78 @@
+{
+  "branches": {
+    "ipvp-b-depth-20261229": {
+      "sha": "ae66fbc64a0f3cd2968a2c1a137eee2a17c29c1d",
+      "msg": "Publish B-depth-14 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "554731e4591a82b959f753720038976db2144954",
+      "msg": "Publish Life-H14 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "89a0dbca8ed54899414ca2d05a16394d87c0a877",
+      "msg": "Report D-invest-21 results, limitations, correction history and replication instructions"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "e7b9f28fd094bc499fa63d6a7657c898f82859fd",
+      "msg": "Publish D-routing-14 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "08c0a542a3a5590bd0880f0d623139e71eba041e",
+      "msg": "Publish D-temporal-14 findings, independent checks, tests and checksums"
+    },
+    "main": {
+      "sha": "6dcedaecb91a6144c4032c8c4844d390313daa89",
+      "msg": "Publish round 14 joint verdict, controlled Life follow-up and isolated replication"
+    }
+  },
+  "studies": [
+    {
+      "k": "life15",
+      "id": "Life-H15",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h15/20261230",
+      "script": "life15.py",
+      "base": "554731e4591a82b959f753720038976db2144954",
+      "plan": "f8992108d4294f2d74890982ed605d0e29d1adc9",
+      "code": "20ae1f5faa4dfed37409ff816633b1e2a2b1b255"
+    },
+    {
+      "k": "route15",
+      "id": "D-routing-15",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-15-20261230",
+      "script": "route15.py",
+      "base": "e7b9f28fd094bc499fa63d6a7657c898f82859fd",
+      "plan": "0eedda106ad2873a5a5de735f16539e7694b37a4",
+      "code": "e5e0f97b6129bd0b0e193cad7882a8196af3b5a1"
+    },
+    {
+      "k": "time15",
+      "id": "D-temporal-15",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-15-20261230",
+      "script": "time15.py",
+      "base": "08c0a542a3a5590bd0880f0d623139e71eba041e",
+      "plan": "222cd2b9dfa01b3bb5329abe249a694f62f83c38",
+      "code": "791928b844365b5971e681a978490148eb07c5f2"
+    },
+    {
+      "k": "depth15",
+      "id": "B-depth-15",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-15-20261230",
+      "script": "depth15.py",
+      "base": "ae66fbc64a0f3cd2968a2c1a137eee2a17c29c1d",
+      "plan": "8ae2a95298e60f806f057a9ca1d76231fa0624c5",
+      "code": "982e7eb934decf42cdd44355f3026f5fbe4c9b09"
+    }
+  ]
+}
