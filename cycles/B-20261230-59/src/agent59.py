@@ -45,10 +45,10 @@ def plans(old,radius,seen,n,l):
     return request,features,np.where(valid[:7],scores,-np.inf)
 
 
-def fit(x,y,shuffled):
-    rng = np.random.default_rng(593)
+def fit(x,y,shuffled,seed=593):
+    rng = np.random.default_rng(seed)
     if shuffled:
-        y = np.random.default_rng([593,1]).permutation(y)
+        y = np.random.default_rng([seed,1]).permutation(y)
     net = [rng.normal(size=(x.shape[1],32))*.18,np.zeros(32),
            rng.normal(size=32)*.16,np.zeros(1)]
     m,v = [[np.zeros_like(w) for w in net] for _ in range(2)]
