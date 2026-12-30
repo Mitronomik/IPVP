@@ -1,0 +1,17 @@
+test_billing_tamper (test_life19.Maps.test_billing_tamper) ... ok
+test_counts (test_life19.Maps.test_counts) ... ok
+test_dynamics (test_life19.Maps.test_dynamics) ... ok
+test_function_preserved (test_life19.Maps.test_function_preserved) ... ok
+test_graph_coordinates (test_life19.Maps.test_graph_coordinates) ... ok
+test_graph_hidden (test_life19.Maps.test_graph_hidden) ... ok
+test_logged_labels_isolated (test_life19.Maps.test_logged_labels_isolated) ... ok
+test_motor_controls (test_life19.Maps.test_motor_controls) ... ok
+test_no_edges (test_life19.Maps.test_no_edges) ... ok
+test_no_world (test_life19.Maps.test_no_world) ... ok
+test_pair_isolated (test_life19.Maps.test_pair_isolated) ... ok
+test_rotation (test_life19.Maps.test_rotation) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.213s
+
+OK
