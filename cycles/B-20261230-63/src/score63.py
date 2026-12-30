@@ -41,8 +41,8 @@ def evaluate(line):
             a = SLOT[e[:,0]]
             bslot = (a+1)%3
             assert np.array_equal(e[::2,1:],e[1::2,1:])
-            assert (state[::2,a[::2]]==state[1::2,a[1::2]]).all()
-            assert (state[::2,bslot[::2]]!=state[1::2,bslot[1::2]]).all()
+            assert (state[idx,a][::2]==state[idx,a][1::2]).all()
+            assert (state[idx,bslot][::2]!=state[idx,bslot][1::2]).all()
         for i,k in enumerate(RUNS):
             g = policy(k)['agent']
             kept = surviving(e,g)
