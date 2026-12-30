@@ -1,0 +1,92 @@
+SHA256SUMS 22 files OK 
+Life-H18
+ ----------------------------------------------------------------------
+Ran 10 tests in 0.177s
+
+OK
+SHA256SUMS 12 files OK 
+D-routing-18
+ ----------------------------------------------------------------------
+Ran 5 tests in 0.242s
+
+OK
+SHA256SUMS 19 files OK 
+D-temporal-18
+ ----------------------------------------------------------------------
+Ran 21 tests in 0.439s
+
+OK
+SHA256SUMS 20 files OK 
+B-depth-18
+ ----------------------------------------------------------------------
+Ran 20 tests in 0.386s
+
+OK
+SHA256SUMS 59 files OK 
+Open-M-P18
+test 181101 lines 0 through 3 verified
+test 181102 lines 8 through 11 verified
+test 181103 lines 16 through 19 verified
+test 181104 lines 24 through 27 verified
+test exact snapshots and replay counts {'starts': 16, 'warm_steps': 1376, 'mutations': 63, 'probe_steps': 408, 'deployments': 64, 'work_steps': 11308, 'generations': 1012}
+test maximum absolute differences {'invariance': 3.3306690738754696e-16, 'mse': 5.551115123125783e-17, 'observation': 8.326672684688674e-17, 'probe': 5.551115123125783e-17}
+confirm 181201 lines 0 through 3 verified
+confirm 181202 lines 8 through 11 verified
+confirm 181203 lines 16 through 19 verified
+confirm 181204 lines 24 through 27 verified
+confirm exact snapshots and replay counts {'starts': 16, 'warm_steps': 1376, 'mutations': 64, 'probe_steps': 416, 'deployments': 64, 'work_steps': 11712, 'generations': 1024}
+confirm maximum absolute differences {'invariance': 3.3306690738754696e-16, 'mse': 1.1102230246251565e-16, 'observation': 8.326672684688674e-17, 'probe': 5.551115123125783e-17}
+PASS. D0 world, initialization and gradient update shared. Error tolerance 1e-12. 
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.011s
+
+OK
+SHA256SUMS 21 files OK 
+Round 18: 21 files verified
+Life-H18 23 files including manifest
+D-routing-18 13 files including manifest
+D-temporal-18 20 files including manifest
+B-depth-18 21 files including manifest
+Open-M-P18 60 files including manifest
+4096 training decisions, 11264 deployed decisions, 45056 budgets, full forecasts, paid decisions and eight contrasts per cohort OK
+test 128 lineages, 512 full decisions, panel costs, timing, 5 paired tests and coverage OK
+confirm 128 lineages, 512 full decisions, panel costs, timing, 5 paired tests and coverage OK
+Independent D-routing-18 checks passed, scientific criterion False
+Verified both cohorts, panel outcomes, local masks, budgets, statistics and gates.
+333 summary values and 18 paired arrays verified.
+test.npz 8084 valid generation budgets and 512 deployed decisions matched
+test 128 line means, 32 trajectory cells and all arrays matched
+confirm.npz 8180 valid generation budgets and 512 deployed decisions matched
+confirm 128 line means, 32 trajectory cells and all arrays matched
+12 paired t-tests, closed-testing corrections, retention and verdicts matched
+PASS
+6 model IDs, 18 tapes, 144 trajectories, 46080 decisions OK
+same_cost_window nonzero differences within 1e-12 of a tie: [-1.0408340855860843e-17]
+Budgets, actions, attention normalization, outcomes, matched address costs, contrasts OK
+Fork event times, coverage, means of archived gains OK. Branch outcomes require full replay.
+Pilot, all reports, costs and 1024 decisions verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 18: 18 files verified
+Life-H18 23 files including manifest
+D-routing-18 13 files including manifest
+D-temporal-18 20 files including manifest
+B-depth-18 21 files including manifest
+Open-M-P18 60 files including manifest
+4096 training decisions, 11264 deployed decisions, 45056 budgets, full forecasts, paid decisions and eight contrasts per cohort OK
+test 128 lineages, 512 full decisions, panel costs, timing, 5 paired tests and coverage OK
+confirm 128 lineages, 512 full decisions, panel costs, timing, 5 paired tests and coverage OK
+Independent D-routing-18 checks passed, scientific criterion False
+Verified both cohorts, panel outcomes, local masks, budgets, statistics and gates.
+333 summary values and 18 paired arrays verified.
+test.npz 8084 valid generation budgets and 512 deployed decisions matched
+test 128 line means, 32 trajectory cells and all arrays matched
+confirm.npz 8180 valid generation budgets and 512 deployed decisions matched
+confirm 128 line means, 32 trajectory cells and all arrays matched
+12 paired t-tests, closed-testing corrections, retention and verdicts matched
+PASS
+6 model IDs, 18 tapes, 144 trajectories, 46080 decisions OK
+same_cost_window nonzero differences within 1e-12 of a tie: [-1.0408340855860843e-17]
+Budgets, actions, attention normalization, outcomes, matched address costs, contrasts OK
+Fork event times, coverage, means of archived gains OK. Branch outcomes require full replay.
+Pilot, all reports, costs and 1024 decisions verified 
+Staged Git reader passed
