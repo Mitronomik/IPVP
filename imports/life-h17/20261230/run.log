@@ -1,0 +1,4 @@
+train 512 lines
+test 128 lines
+confirm 128 lines
+Eligible before checks {'carry': True, 'memory': False, 'online': False, 'autonomous': False}
