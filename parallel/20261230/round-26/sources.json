@@ -1,0 +1,215 @@
+{
+  "heads": {
+    "ipvp-b-depth-20261229": {
+      "sha": "321d52c2ee59f79cbdd6f50f5bf99a60c5d5426e",
+      "msg": "Publish B-depth-25 findings, independent checks and replication materials"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-choice-data-20261230": {
+      "sha": "057ba537996403df388aae0e173026518d95babb",
+      "msg": "Include final B70 replay and D41 unreliable memory results as separate controls"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "1c92518691aa3c348f81e044755fb5ff92381650",
+      "msg": "Publish Life-H25 findings, independent checks and replication materials"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "9ccbe393140c7b26c63da5e1a02341d2a9e0b6bc",
+      "msg": "D-invest-49: distinguish position robustness from selective trust; audit, report and reproduction"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "bac3457f39e2f492e2928dbee7dcd082da4dfcba",
+      "msg": "Publish D-routing-25 findings, independent checks and replication materials"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "cabf8be52741a85d0e710e513b0b70e0d99f36bb",
+      "msg": "Publish D-temporal-25 findings, independent checks and replication materials"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "79eaa019f21697196b1501957f82854bc768d273",
+      "msg": "Publish B79 report, replay instructions and file manifest"
+    }
+  },
+  "parallel": [
+    {
+      "id": "B79",
+      "ref": "79eaa019f21697196b1501957f82854bc768d273",
+      "path": "cycles/B-20261230-79/results/criteria.csv"
+    },
+    {
+      "id": "D49",
+      "ref": "9ccbe393140c7b26c63da5e1a02341d2a9e0b6bc",
+      "path": "development/D-invest-49-20261230/results/criteria.csv"
+    }
+  ],
+  "choice": "057ba537996403df388aae0e173026518d95babb",
+  "prior": [
+    {
+      "id": "Life-H25",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h25/20261230",
+      "base": "ceb47287c2566fcfeef733b90a8436f017539c05",
+      "protocol": "f1e8617e996046cbecc9a5afd3d0505e30883ef6",
+      "protocol_files": [
+        "PROTOCOL.md"
+      ],
+      "code": "8df8ec622c74d4fc8df183bc981ab3f0603a4106",
+      "code_files": [
+        "life25.py"
+      ],
+      "results": "ff62a070cf592d258ec7b8c7d872aadb5a33cf59",
+      "result_files": [
+        "results/confirm-physical.npz",
+        "results/confirm.npz",
+        "results/models.npz",
+        "results/summary.json",
+        "results/test-physical.npz",
+        "results/test.npz",
+        "results/train.npz",
+        "run.log"
+      ],
+      "report": "1c92518691aa3c348f81e044755fb5ff92381650",
+      "manifest_sha256": "aeac6f37a5be6c80bfb429d3c9f676cf7e351e2f2095af8a1c50521c1130c354",
+      "files": 23
+    },
+    {
+      "id": "D-routing-25",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-25-20261230",
+      "base": "c78191e4a99408282f908d76a9bab95894705e43",
+      "protocol": "5b1e14ed7dda4fbb337f16a38f6c16f4dc9beec9",
+      "protocol_files": [
+        "PROTOCOL.md"
+      ],
+      "code": "79bb16bc3f30e050321866a722ed1ab148b85671",
+      "code_files": [
+        "route25.py"
+      ],
+      "results": "28a4f9a9d49cd4a0073e74fb1e951dbf3b07d22f",
+      "result_files": [
+        "results/paired.npz",
+        "results/summary.json",
+        "run.log"
+      ],
+      "report": "bac3457f39e2f492e2928dbee7dcd082da4dfcba",
+      "manifest_sha256": "f28999de7705065cf2abb7a22eae4db756ae7690c60bb1ce191916a414384b6b",
+      "files": 27
+    },
+    {
+      "id": "D-temporal-25",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-25-20261230",
+      "base": "cb3b03955bce8291c67f00191ca6cb429d8416c7",
+      "protocol": "605235fa162d39e7529f8b204d70821b3125a0b6",
+      "protocol_files": [
+        "PROTOCOL.md"
+      ],
+      "code": "30b5b1a3b17db5ed6f61974ad365e798c4bcc364",
+      "code_files": [
+        "time25.py"
+      ],
+      "results": "62b18966dd6b532e7d485051348163de54bcfcca",
+      "result_files": [
+        "results/confirm.npz",
+        "results/summary.json",
+        "results/test.npz",
+        "run.log"
+      ],
+      "report": "cabf8be52741a85d0e710e513b0b70e0d99f36bb",
+      "manifest_sha256": "71caac267a53b708b41b03308130f1688bd1f7bdf827dc5fcda08f2a7e6d3bef",
+      "files": 25
+    },
+    {
+      "id": "B-depth-25",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-25-20261230",
+      "base": "193c03da06b9c9650c5d75cd0b876f739f6eb916",
+      "protocol": "177f439d34b244480625b7a2d3bd67910eebc598",
+      "protocol_files": [
+        "PROTOCOL.md"
+      ],
+      "code": "2f6e71608909085b9e40325421e82d1fffe99ab4",
+      "code_files": [
+        "depth25.py"
+      ],
+      "results": "901ad1a45dd7f5781bb813f747d6a9fb095ae4a5",
+      "result_files": [
+        "results/253001.npz",
+        "results/253002.npz",
+        "results/253003.npz",
+        "results/253004.npz",
+        "results/253101.npz",
+        "results/253102.npz",
+        "results/253103.npz",
+        "results/253104.npz",
+        "results/253201.npz",
+        "results/253202.npz",
+        "results/253203.npz",
+        "results/253204.npz",
+        "results/models.npz",
+        "results/summary.json",
+        "run.log"
+      ],
+      "report": "321d52c2ee59f79cbdd6f50f5bf99a60c5d5426e",
+      "manifest_sha256": "d1dcb209c13d8d3402940257ab4c536de432575cebac547013c1938ab4229e90",
+      "files": 32
+    }
+  ],
+  "studies": [
+    {
+      "k": "life26",
+      "id": "Life-H26",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h26/20261230",
+      "base": "1c92518691aa3c348f81e044755fb5ff92381650",
+      "script": "life26.py",
+      "plan": "8fb3ab6a77521f1d2d18cd80355f874bcdbe7e42",
+      "code": "f3b34b3d7e241484b4cf0c517c00f59c62166c34"
+    },
+    {
+      "k": "route26",
+      "id": "D-routing-26",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-26-20261230",
+      "base": "bac3457f39e2f492e2928dbee7dcd082da4dfcba",
+      "script": "route26.py",
+      "plan": "5c243a7ec424845077ef5eba3be2a5b3205145d7",
+      "code": "104859161c52d124077e60b29496d63fcf3b8855"
+    },
+    {
+      "k": "time26",
+      "id": "D-temporal-26",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-26-20261230",
+      "base": "cabf8be52741a85d0e710e513b0b70e0d99f36bb",
+      "script": "time26.py",
+      "plan": "36598ebeb9c810b5b19d6ad12f25f9d5bb8c0a70",
+      "code": "61eff99dd7e2fca7da7e17c6f19bbedf5637be10"
+    },
+    {
+      "k": "depth26",
+      "id": "B-depth-26",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-26-20261230",
+      "base": "321d52c2ee59f79cbdd6f50f5bf99a60c5d5426e",
+      "script": "depth26.py",
+      "plan": "d55429b054f9be586ba09209b2ddeeec4f00cfcc",
+      "code": "18b731e9cdf083cc2736ea4a2cbbf5c1314c1c15"
+    }
+  ]
+}
