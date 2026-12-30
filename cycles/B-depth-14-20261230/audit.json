@@ -1,0 +1,16 @@
+{
+  "lines": 13,
+  "disjoint_digests": 208,
+  "max_forecast_gap": 7.981206407358873e-09,
+  "max_allowed_gap": 1e-07,
+  "network_decisions": "identical",
+  "prices": [
+    1.0,
+    0.5,
+    0.1,
+    0.3
+  ],
+  "first_and_second_decisions": "verified",
+  "contrasts": 8,
+  "verdicts": "consistent"
+}
