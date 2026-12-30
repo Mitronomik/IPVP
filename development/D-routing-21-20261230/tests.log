@@ -1,0 +1,33 @@
+test_audit (test_route21.Archive.test_audit) ... ok
+test_regret_tamper (test_route21.Archive.test_regret_tamper) ... ok
+test_tamper (test_route21.Archive.test_tamper) ... ok
+test_controller (test_route21.IndependentReplay.test_controller) ... ok
+test_ledger (test_route21.IndependentReplay.test_ledger) ... ok
+test_paid_peek (test_route21.IndependentReplay.test_paid_peek) ... ok
+test_scores_tampering (test_route21.IndependentReplay.test_scores_tampering) ... ok
+test_wrong_memory (test_route21.IndependentReplay.test_wrong_memory) ... ok
+test_constant (test_route21.Inference.test_constant) ... ok
+test_count (test_route21.Inference.test_count) ... ok
+test_holm (test_route21.Inference.test_holm) ... ok
+test_incomplete (test_route21.Inference.test_incomplete) ... ok
+test_series_coverage (test_route21.Inference.test_series_coverage) ... ok
+test_student (test_route21.Inference.test_student) ... ok
+test_carry (test_route21.Policy.test_carry) ... ok
+test_denied_restart (test_route21.Policy.test_denied_restart) ... ok
+test_graph (test_route21.Policy.test_graph) ... ok
+test_illegal_address (test_route21.Policy.test_illegal_address) ... ok
+test_invalid_tariff (test_route21.Policy.test_invalid_tariff) ... ok
+test_mask (test_route21.Policy.test_mask) ... ok
+test_no_route_after_cap (test_route21.Policy.test_no_route_after_cap) ... ok
+test_scores (test_route21.Policy.test_scores) ... ok
+test_scoring (test_route21.Policy.test_scoring) ... ok
+test_series (test_route21.Policy.test_series) ... ok
+test_shuffle_change (test_route21.Policy.test_shuffle_change) ... ok
+test_unmatched_purchase (test_route21.Policy.test_unmatched_purchase) ... ok
+test_wrong_action (test_route21.Policy.test_wrong_action) ... ok
+test_wrong_schedule (test_route21.Policy.test_wrong_schedule) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.610s
+
+OK

@@ -1,0 +1,4 @@
+test 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+confirm 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+test 239616 decisions under 13 policies verified. Max absolute full score difference 2.0816681711721685e-17
+confirm 239616 decisions under 13 policies verified. Max absolute full score difference 2.42861286636753e-17

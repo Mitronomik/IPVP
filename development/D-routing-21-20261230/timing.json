@@ -1,0 +1,106 @@
+{
+  "test": {
+    "lives": 384,
+    "spent": 364,
+    "median_exhaustion_t": 18.0,
+    "before_b": [
+      116,
+      116,
+      114
+    ],
+    "blocks": [
+      {
+        "start": 0,
+        "purchases": 3555,
+        "opportunities": 4608,
+        "J": {
+          "full": 0.07177551263237905,
+          "clock": 0.07354074917127096,
+          "reverse": 0.07360155931000084
+        }
+      },
+      {
+        "start": 12,
+        "purchases": 2176,
+        "opportunities": 3037,
+        "J": {
+          "full": 0.07462754725837806,
+          "clock": 0.07471828607940681,
+          "reverse": 0.07497018774232961
+        }
+      },
+      {
+        "start": 24,
+        "purchases": 186,
+        "opportunities": 553,
+        "J": {
+          "full": 0.07810891054493091,
+          "clock": 0.07449860725647274,
+          "reverse": 0.07442292675338821
+        }
+      },
+      {
+        "start": 36,
+        "purchases": 55,
+        "opportunities": 291,
+        "J": {
+          "full": 0.07750064103705832,
+          "clock": 0.07378815131503778,
+          "reverse": 0.07373694939905928
+        }
+      }
+    ]
+  },
+  "confirm": {
+    "lives": 384,
+    "spent": 372,
+    "median_exhaustion_t": 18.0,
+    "before_b": [
+      121,
+      121,
+      116
+    ],
+    "blocks": [
+      {
+        "start": 0,
+        "purchases": 3531,
+        "opportunities": 4608,
+        "J": {
+          "full": 0.06894912015879268,
+          "clock": 0.0710700326346551,
+          "reverse": 0.07091996618408859
+        }
+      },
+      {
+        "start": 12,
+        "purchases": 2279,
+        "opportunities": 3127,
+        "J": {
+          "full": 0.07144336426327726,
+          "clock": 0.07252884095779173,
+          "reverse": 0.07242279459580438
+        }
+      },
+      {
+        "start": 24,
+        "purchases": 203,
+        "opportunities": 478,
+        "J": {
+          "full": 0.0754865044673429,
+          "clock": 0.07273467373649804,
+          "reverse": 0.07273901986027645
+        }
+      },
+      {
+        "start": 36,
+        "purchases": 28,
+        "opportunities": 171,
+        "J": {
+          "full": 0.07470400981241282,
+          "clock": 0.07196448726672112,
+          "reverse": 0.07183392219859337
+        }
+      }
+    ]
+  }
+}
