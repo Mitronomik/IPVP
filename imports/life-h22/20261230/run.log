@@ -1,0 +1,16 @@
+training lives 64
+training lives 128
+training lives 192
+training lives 256
+training lives 320
+training lives 384
+training lives 448
+training lives 512
+training lives 576
+training lives 640
+training lives 704
+training lives 768
+training lives 832
+frozen three networks, threshold 0.008
+test 128 lines x 4 worlds x 48 decisions, practical True
+confirm 128 lines x 4 worlds x 48 decisions, practical True
