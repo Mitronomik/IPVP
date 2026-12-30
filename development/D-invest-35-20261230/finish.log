@@ -1,0 +1,2 @@
+84 tests reproduced from saved operands. All fields match.
+{'Main': False, 'Echo': False, 'Twice': False, 'Noise': False, 'Probe': False, 'transfer': False, 'training_gain': False}
