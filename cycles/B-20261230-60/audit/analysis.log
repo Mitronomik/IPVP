@@ -1,0 +1,38 @@
+Same initial intention, paired worlds yield different actions: 2545
+Same endpoint, differing previews
+different_action  False  True 
+different_intent              
+False             10212      7
+True                782     39
+Among different intentions
+revise_hit   0    1
+revise_hit         
+0           29    5
+1           19  768
+Transition table among unexpected cases
+revise    0     1     2
+intent                 
+0       346    39   112
+1        38  1512   794
+2       137   771  4671
+By availability of a working plan
+                     n  saved  loss
+possible changed                   
+0        0          41      0     0
+         1          31      0     0
+1        0        6488      0     0
+         1        1860   1846    12
+Excluding active faults at length 8
+opportunity    1082
+saved          1071
+harm             12
+keep_hit       1220
+revise_hit     2279
+dtype: int64
+Failure modes
+             n  working  possible  saved  harm  success
+branch                                                 
+change   11040     8450     10957   2489    16    10923
+partial  11040    10160     10955    768     7    10921
+stable   11040    10935     10955      0     0    10935
+Mixture sensitivity by replacement frequency, descriptive only

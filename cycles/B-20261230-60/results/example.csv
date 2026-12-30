@@ -1,0 +1,4 @@
+seed,episode,branch,prior_id,active_id,prior_fault,fault,gap,surprise,p0,intent,p_after_old,p_after_max,preview_m,preview_j,R_m,R_j,R_code,R_src,S_m,S_j,S_code,S_src,V_m,V_j,V_code,V_src,possible,revise,revise_hit,keep,keep_hit,blind,blind_hit,counter,counter_hit,always,always_hit,greedy,greedy_hit,current,current_hit,shuffled,shuffled_hit,changed,opportunity,saved,harm
+39100000,10,stable,440,440,8,8,8.146702749843263e-05,0,0.9796837919312339,2,0.9999253310764511,0.9999253310764511,8,0,-1,-1,-1,-1,13,0,0,12,8,0,1,8,1,2,1,2,1,2,1,1,0,1,0,2,1,2,1,1,0,0,0,0,0
+39100000,10,change,440,28903,8,35,0.8609868604510682,1,0.9796837919312339,2,0.014479599882762734,0.9594716141195259,8,0,-1,-1,-1,-1,35,9,2,33,46,12,0,45,1,1,1,2,0,2,0,2,0,1,1,1,1,1,1,2,0,1,1,1,0
+39100000,10,partial,440,440,8,8,0.0015768930672201747,0,0.9792697083608842,2,0.9999191013731339,0.9999191013731339,8,0,-1,-1,-1,-1,13,0,0,12,8,0,1,8,1,2,1,2,1,2,1,2,1,1,0,2,1,2,1,1,0,0,0,0,0

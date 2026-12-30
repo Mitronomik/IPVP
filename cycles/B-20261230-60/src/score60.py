@@ -26,7 +26,7 @@ def evaluate(seed):
             j = f[branch+'_active'][i]
             old = d['old'][i]
             radius = int(d['radius'][i])
-            seen = set(D[np.unpackbits(d['seen'][i])[:len(D)].astype(bool)])
+            seen = np.unpackbits(d['seen'][i])[:len(D)].astype(bool)
             stale = partial(signals[k]) if small else signals[k].round(4)
             gap = np.linalg.norm(signals[j]-stale)/max(np.linalg.norm(stale),1e-12)
             initial = d[pre+'intent'][i]
@@ -119,9 +119,15 @@ def statistics(df):
     print('Partial:',recover('partial') and win('partial','keep'))
 
 
+def load_cases():
+    return pd.concat([pd.read_csv(OUT/f'{name}.csv.gz',float_precision='round_trip')
+                      for name in net.HISTORIES],ignore_index=True)
+
+
 if __name__=='__main__':
     with ProcessPoolExecutor(5) as pool:
         output = list(pool.map(evaluate,[s for s in SPLITS if SPLITS[s]=='test']))
     df = pd.DataFrame([row for part in output for row in part])
-    df.to_csv(OUT/'episodes.csv.gz',index=False,compression=dict(method='gzip',mtime=0))
+    for name,part in df.groupby('branch'):
+        part.to_csv(OUT/f'{name}.csv.gz',index=False,compression=dict(method='gzip',mtime=0))
     statistics(df)

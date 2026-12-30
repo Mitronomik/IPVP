@@ -1,0 +1,3 @@
+External scoring attempt 1, code at 5cfe541506bc11c732d57ba72795d3632f688301.
+IndexError in score58.check while indexing D[seen]. The caller supplied a set of lengths instead of the boolean membership mask expected by score58.
+No outcomes written. Pass the original unpacked mask. Unchanged protocol, weights, plans and decisions.
