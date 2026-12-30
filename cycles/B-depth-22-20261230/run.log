@@ -1,0 +1,13 @@
+train 223001 32 lines
+train 223002 32 lines
+train 223003 32 lines
+train 223004 32 lines
+Three initializations and threshold frozen
+test 223101 32 lines
+test 223102 32 lines
+test 223103 32 lines
+test 223104 32 lines
+confirm 223201 32 lines
+confirm 223202 32 lines
+confirm 223203 32 lines
+confirm 223204 32 lines
