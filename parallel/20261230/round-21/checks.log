@@ -1,0 +1,77 @@
+SHA256SUMS 17 files OK 
+Life-H21
+ ----------------------------------------------------------------------
+Ran 11 tests in 0.148s
+
+OK
+SHA256SUMS 21 files OK 
+D-routing-21
+ ----------------------------------------------------------------------
+Ran 28 tests in 1.288s
+
+OK
+SHA256SUMS 19 files OK 
+D-temporal-21
+ ----------------------------------------------------------------------
+Ran 29 tests in 0.429s
+
+OK
+SHA256SUMS 26 files OK 
+B-depth-21
+ ----------------------------------------------------------------------
+Ran 16 tests in 0.031s
+
+OK
+ ----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
+SHA256SUMS 17 files OK 
+Round 21: 17 files verified
+Life-H21 18 files including manifest
+D-routing-21 22 files including manifest
+D-temporal-21 20 files including manifest
+B-depth-21 27 files including manifest
+test 18432 choices, outcomes, feasible sets, forecast errors, CIs and verdicts OK
+confirm 18432 choices, outcomes, feasible sets, forecast errors, CIs and verdicts OK
+test 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.942890293094024e-16, 'reading': 2.7755575615628914e-16, 'delayed': 2.7755575615628914e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.6653345369377348e-16, 'reading': 3.3306690738754696e-16, 'delayed': 3.3306690738754696e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
+test 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+confirm 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+test 239616 decisions under 13 policies verified. Max absolute full score difference 2.0816681711721685e-17
+confirm 239616 decisions under 13 policies verified. Max absolute full score difference 2.42861286636753e-17
+test 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+confirm 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+12 contrasts and 669 summary fields checked
+test 6144 witnesses, 18048 pointer deliveries and 18432 sensor decisions including address and abstention matched
+confirm 6144 witnesses, 18048 pointer deliveries and 18432 sensor decisions including address and abstention matched
+test 128 paths x 6 policies, 512 full choices, archives, budgets, forecasts and 7 contrasts verified
+confirm 128 paths x 6 policies, 512 full choices, archives, budgets, forecasts and 7 contrasts verified
+All reports, twin outcomes, 36864 main decisions and 92160 H21-P decisions verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 21: 17 files verified
+Life-H21 18 files including manifest
+D-routing-21 22 files including manifest
+D-temporal-21 20 files including manifest
+B-depth-21 27 files including manifest
+test 18432 choices, outcomes, feasible sets, forecast errors, CIs and verdicts OK
+confirm 18432 choices, outcomes, feasible sets, forecast errors, CIs and verdicts OK
+test 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.942890293094024e-16, 'reading': 2.7755575615628914e-16, 'delayed': 2.7755575615628914e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 55296 MSEs, 239616 billed choices
+Maximum absolute differences {'initial': 0.0, 'target': 0.0, 'loss_gain': 0.0, 'contrib': 0.0, 'alarm': 0.0, 'drift': 2.220446049250313e-16, 'sigma': 0.0, 'effect': 1.6653345369377348e-16, 'reading': 3.3306690738754696e-16, 'delayed': 3.3306690738754696e-16, 'loss': 1.1102230246251565e-16, 'alignment': 1.6653345369377348e-16, 'J': 1.1102230246251565e-16}
+test 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+confirm 18432 routing decisions and local alternatives, 13 paths, 3 frozen free schedules, 12 paired tests OK
+test 239616 decisions under 13 policies verified. Max absolute full score difference 2.0816681711721685e-17
+confirm 239616 decisions under 13 policies verified. Max absolute full score difference 2.42861286636753e-17
+test 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+confirm 18432 temporal states, 55296 policy decisions, 36864 local alternatives verified
+12 contrasts and 669 summary fields checked
+test 6144 witnesses, 18048 pointer deliveries and 18432 sensor decisions including address and abstention matched
+confirm 6144 witnesses, 18048 pointer deliveries and 18432 sensor decisions including address and abstention matched
+test 128 paths x 6 policies, 512 full choices, archives, budgets, forecasts and 7 contrasts verified
+confirm 128 paths x 6 policies, 512 full choices, archives, budgets, forecasts and 7 contrasts verified
+All reports, twin outcomes, 36864 main decisions and 92160 H21-P decisions verified 
+Staged Git reader passed

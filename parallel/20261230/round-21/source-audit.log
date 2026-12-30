@@ -1,0 +1,8 @@
+Source manifests verified 31
+H19/H20 starts 832, unique 832 states 3328 alternatives 14764
+H19 F/G ledgers 5718 actual final weights 2537
+test H19 eligible / G<F / twin changes, H20 correct / noisy addresses [483, 20, 1, 1171, 485, 462]
+confirm H19 eligible / G<F / twin changes, H20 correct / noisy addresses [483, 21, 3, 1183, 493, 462]
+Open 11 A/B 4608 world keys, 9216 rows each, 7680 reused, first choices 1283 / 1440
+Derived table and summary reproduced
+Package files verified 36
