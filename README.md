@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Open-M-P18 · пилот Open-M](development/D-open-M-H18-check-20261230/PILOT.md)** · [Сводка этапа 18](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-18)
+
 **[Карта исследования и выводы D–AM](research/README.md)** · [Статья о GRU](research/paper/IPVP_GRU.pdf) · [Все 20 вариантов весов](research/GRU-20.zip) · [Таблицы](research/tables.zip) · [Как проверить данные](research/RESTORE.md) · [Статус передачи](research/STATUS.md)
 
 ### Как читать проект
