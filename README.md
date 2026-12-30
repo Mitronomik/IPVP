@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Life-H23 · проверка H23](imports/life-h23/20261230/)** · [Сводка этапа 23](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-23)
+
 **[Life-H22 · проверка H22](imports/life-h22/20261230/)** · [Сводка этапа 22](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-22)
 
 **[Life-H21 · проверка H21](imports/life-h21/20261230/)** · [Сводка этапа 21](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-21)
