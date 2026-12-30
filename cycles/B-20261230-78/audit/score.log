@@ -1,0 +1,61 @@
+  panel  run   n  success    joint  behavior  memory  passed  basics  accuracy  components  direct  leakage  pair  improvement   use  inhibit  specific
+   test    0 315      234 0.742857      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    1 284      212 0.746479      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    2 246      154 0.626016      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    3 289      199 0.688581      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    4 327      242 0.740061      True   False   False    True      True        True    True     True  True         True False     True      True
+   test    5 290      196 0.675862      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    6 309      210 0.679612      True   False   False    True      True        True    True     True  True         True  True    False      True
+   test    7 302      196 0.649007      True   False   False    True      True        True    True     True  True         True False    False      True
+confirm    0 313      220 0.702875      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    1 287      206 0.717770      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    2 277      174 0.628159      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    3 289      183 0.633218      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    4 302      222 0.735099      True   False   False    True      True        True    True     True  True         True False     True      True
+confirm    5 295      196 0.664407      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    6 293      209 0.713311      True   False   False    True      True        True    True     True  True         True  True    False      True
+confirm    7 276      158 0.572464      True   False   False    True      True        True    True     True  True         True False    False      True
+Same runs, both panels
+     behavior  memory  passed
+run                          
+0        True   False   False
+1        True   False   False
+2        True   False   False
+3        True   False   False
+4        True   False   False
+5        True   False   False
+6        True   False   False
+7        True   False   False
+All four gain intervals above zero: True
+Confirmed: False
+  panel      metric     mean      low     high
+   test     initial  0.76917  0.74597  0.79199
+   test      middle  0.73724  0.71368  0.76019
+   test        loss  1.41922  1.37438  1.46542
+   test    vs_old77 -0.01179 -0.01876 -0.00480
+   test   vs_freeze -0.33266 -0.35508 -0.31025
+   test     vs_rule -0.00133 -0.01450  0.01165
+   test    full_end  0.77902  0.76031  0.79752
+   test  source_end  0.81403  0.79529  0.83188
+   test   price_end  0.81201  0.79327  0.82977
+   test    none_end  0.80347  0.78427  0.82181
+   test source_gain  0.08450  0.07660  0.09262
+   test source_harm  0.06076  0.05215  0.06992
+   test  price_gain  0.11032  0.09933  0.12210
+   test  price_harm  0.03503  0.02921  0.04138
+   test       joint  0.69560  0.65146  0.73552
+confirm     initial  0.76999  0.74560  0.79367
+confirm      middle  0.73264  0.70917  0.75589
+confirm        loss  1.38349  1.34241  1.42465
+confirm    vs_old77 -0.00641 -0.01293  0.00026
+confirm   vs_freeze -0.33106 -0.35821 -0.30413
+confirm     vs_rule -0.00463 -0.01752  0.00897
+confirm    full_end  0.78595  0.76627  0.80512
+confirm  source_end  0.82410  0.80453  0.84268
+confirm   price_end  0.80719  0.78693  0.82626
+confirm    none_end  0.81302  0.79462  0.83081
+confirm source_gain  0.08957  0.08130  0.09851
+confirm source_harm  0.05042  0.04224  0.05948
+confirm  price_gain  0.09735  0.08658  0.10846
+confirm  price_harm  0.03616  0.03104  0.04150
+confirm       joint  0.67238  0.62680  0.71704

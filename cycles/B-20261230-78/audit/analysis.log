@@ -1,0 +1,66 @@
+  panel  scene  correct  wrong_source_only  wrong_price_only  both_wrong     net  always_original  always_middle  oracle
+   test   full  0.77902            0.08145           0.13000     0.00952 1.46640          1.24093        2.05552 1.24093
+   test source  0.81403            0.07974           0.09674     0.00949 1.40891          1.84745        1.68234 1.24093
+   test  price  0.81201            0.06210           0.11813     0.00775 1.42954          1.68234        1.84745 1.24093
+   test   none  0.80347            0.06265           0.12778     0.00610 1.36768          2.05552        1.24093 1.24093
+confirm   full  0.78595            0.09052           0.11649     0.00705 1.43409          1.20682        2.03760 1.20682
+confirm source  0.82410            0.08884           0.08011     0.00696 1.36726          1.84054        1.65116 1.20682
+confirm  price  0.80719            0.07593           0.10999     0.00690 1.39972          1.65116        1.84054 1.20682
+confirm   none  0.81302            0.07544           0.10645     0.00510 1.33040          2.03760        1.20682 1.20682
+                correct     loss
+panel   tag                     
+confirm freeze  0.11194  1.71455
+        net     0.69863  1.38349
+        old76   0.66579  1.39609
+        old77   0.68454  1.38990
+        oracle  1.00000  1.20682
+        random  0.25000  1.65590
+        reset   0.67806  1.39185
+        rule    0.66187  1.38811
+        swap_p  0.66898  1.39614
+        swap_s  0.67276  1.39318
+test    freeze  0.11084  1.75188
+        net     0.68624  1.41922
+        old76   0.65639  1.43721
+        old77   0.67890  1.43101
+        oracle  1.00000  1.24093
+        random  0.25000  1.72356
+        reset   0.66537  1.42797
+        rule    0.65712  1.42055
+        swap_p  0.65670  1.43171
+        swap_s  0.66217  1.43032
+  panel  scene window tag  checks  correct  source_ok  price_ok  old_source  old_price     old  recent    loss
+confirm   full    end net     8.0  0.78595    0.90244   0.87646     0.90244    0.87646 0.78595 0.00705 1.29373
+confirm   full  first net     8.0  0.28052    0.50583   0.45776     0.50583    0.45776 0.28052 0.31693 1.66635
+confirm   none    end net     8.0  0.81302    0.91946   0.88846     0.08054    0.11154 0.00510 0.81302 1.29013
+confirm   none  first net     8.0  0.77878    0.89465   0.87427     0.10535    0.12573 0.00986 0.77878 1.34500
+confirm  price    end net     8.0  0.80719    0.91718   0.88312     0.08282    0.88312 0.07593 0.10999 1.28757
+confirm  price  first net     8.0  0.42090    0.89758   0.46158     0.10242    0.46158 0.04068 0.47668 1.58182
+confirm source    end net     8.0  0.82410    0.90421   0.91293     0.90421    0.08707 0.08011 0.08884 1.28445
+confirm source  first net     8.0  0.46500    0.51505   0.88779     0.51505    0.11221 0.05005 0.42279 1.48566
+   test   full    end net     8.0  0.77902    0.90903   0.86047     0.90903    0.86047 0.77902 0.00952 1.40128
+   test   full  first net     8.0  0.29553    0.49176   0.49765     0.49176    0.49765 0.29553 0.30612 1.65558
+   test   none    end net     8.0  0.80347    0.93124   0.86612     0.06876    0.13388 0.00610 0.80347 1.38190
+   test   none  first net     8.0  0.75436    0.89667   0.84573     0.10333    0.15427 0.01196 0.75436 1.34726
+   test  price    end net     8.0  0.81201    0.93015   0.87411     0.06985    0.87411 0.06210 0.11813 1.38370
+   test  price  first net     8.0  0.44235    0.90002   0.49243     0.09998    0.49243 0.05008 0.45767 1.56418
+   test source    end net     8.0  0.81403    0.91077   0.89377     0.91077    0.10623 0.09674 0.07974 1.37756
+   test source  first net     8.0  0.43433    0.49722   0.86261     0.49722    0.13739 0.06290 0.42828 1.49393
+  panel  scene tag  first8   last8  start60
+confirm   full net 0.28052 0.78595        9
+confirm   none net 0.77878 0.81302        1
+confirm  price net 0.42090 0.80719        7
+confirm source net 0.46500 0.82410        6
+   test   full net 0.29553 0.77902        9
+   test   none net 0.75436 0.80347        1
+   test  price net 0.44235 0.81201        7
+   test source net 0.43433 0.81403        7
+           basics  accuracy  components  direct  leakage  pair  improvement  behavior  use  inhibit  specific  memory  passed
+panel                                                                                                                        
+confirm         8         8           8       8        8     8            8         8    6        1         8       0       0
+test            8         8           8       8        8     8            8         8    6        1         8       0       0
+same_runs       8         8           8       8        8     8            8         8    6        1         8       0       0
+            n  success
+panel                 
+confirm  2332     1568
+test     2362     1643
