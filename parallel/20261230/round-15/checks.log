@@ -1,0 +1,95 @@
+SHA256SUMS 228 files OK 
+Life-H15
+ ----------------------------------------------------------------------
+Ran 12 tests in 0.006s
+
+OK
+SHA256SUMS 14 files OK 
+D-routing-15
+ ----------------------------------------------------------------------
+Ran 19 tests in 0.069s
+
+OK
+SHA256SUMS 20 files OK 
+D-temporal-15
+ ----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK
+SHA256SUMS 18 files OK 
+B-depth-15
+ ----------------------------------------------------------------------
+Ran 13 tests in 0.007s
+
+OK
+Life 0.2 checksums verified: 67
+series 0 16 lines verified
+series 1 16 lines verified
+series 2 16 lines verified
+48 archived starts and 240 prefixes, all features and growth invariance verified
+10080 transitions with 82470 updates and 20160 MSE values verified
+Max absolute discrepancy: {'prefix': 5.551115123125783e-17, 'weights': 0.0, 'exam': 5.551115123125783e-17, 'growth': 2.220446049250313e-16}
+PASS 
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.013s
+
+OK
+SHA256SUMS 15 files OK 
+Round 15: 15 files verified
+Life-H15 229 files including manifest
+D-routing-15 15 files including manifest
+D-temporal-15 21 files including manifest
+B-depth-15 19 files including manifest
+PASS 24 calibration, 96 training, 48 evaluation lines, stream IDs and per-action budgets
+PASS 4 SVD fits, 960 individual and 960 combined/control decisions, matching histories
+PASS 120 permutations, coverage, sustained labels, extra steps, retention, 9 tests
+PASS all summary fields and both verdicts. Numeric tolerance 1e-10.
+train 96 lines, final exam max error 5.551115123125783e-17
+test 72 lines, final exam max error 5.551115123125783e-17
+Distinct warmup, continuation, training and exam streams, 168 lines, 840 histories
+35280 generation bills, 11760 final exam MSEs, all seven arms verified
+12 augmented least-squares fits, all decisions OK, maximum raw score error 3.2959746043559335e-17
+All summary fields, width strata, three comparisons, Holm and retention verified
+Exploratory support: False
+PASS 4 independent fits, 12 readouts and 6720 decisions
+PASS 120 permutations for every line and fit, 9 paired tests and both verdicts
+D-temporal-15: input pins, 144 lines, 720 histories, matched prefixes and MAC bounds OK
+12 augmented least-squares fits, maximum absolute raw score error 6.938893903907228e-17
+240 paired exam contexts, both menus, 14 tests, Holm, coverage, 8 pair summaries and verdicts OK
+Inputs, observations and first-layer weights verified
+Augmented least squares fit, max abs forecast diff: 8.500145032286355e-17
+1440 decisions and 5760 losses verified, including all equal-prefix pairs
+288 within-line groups checked by exhaustive subset enumeration
+48 line rows and 36 panel rows, coverage, transitions, safety and 8 contrasts verified
+PASS
+Summary, decomposition, 360 cases and figure verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 15: 15 files verified
+Life-H15 229 files including manifest
+D-routing-15 15 files including manifest
+D-temporal-15 21 files including manifest
+B-depth-15 19 files including manifest
+PASS 24 calibration, 96 training, 48 evaluation lines, stream IDs and per-action budgets
+PASS 4 SVD fits, 960 individual and 960 combined/control decisions, matching histories
+PASS 120 permutations, coverage, sustained labels, extra steps, retention, 9 tests
+PASS all summary fields and both verdicts. Numeric tolerance 1e-10.
+train 96 lines, final exam max error 5.551115123125783e-17
+test 72 lines, final exam max error 5.551115123125783e-17
+Distinct warmup, continuation, training and exam streams, 168 lines, 840 histories
+35280 generation bills, 11760 final exam MSEs, all seven arms verified
+12 augmented least-squares fits, all decisions OK, maximum raw score error 3.2959746043559335e-17
+All summary fields, width strata, three comparisons, Holm and retention verified
+Exploratory support: False
+PASS 4 independent fits, 12 readouts and 6720 decisions
+PASS 120 permutations for every line and fit, 9 paired tests and both verdicts
+D-temporal-15: input pins, 144 lines, 720 histories, matched prefixes and MAC bounds OK
+12 augmented least-squares fits, maximum absolute raw score error 6.938893903907228e-17
+240 paired exam contexts, both menus, 14 tests, Holm, coverage, 8 pair summaries and verdicts OK
+Inputs, observations and first-layer weights verified
+Augmented least squares fit, max abs forecast diff: 8.500145032286355e-17
+1440 decisions and 5760 losses verified, including all equal-prefix pairs
+288 within-line groups checked by exhaustive subset enumeration
+48 line rows and 36 panel rows, coverage, transitions, safety and 8 contrasts verified
+PASS
+Summary, decomposition, 360 cases and figure verified 
+Staged Git reader passed

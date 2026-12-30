@@ -1,0 +1,12 @@
+started Life-H15
+Life-H15 exit 0
+started D-routing-15
+started D-temporal-15
+started B-depth-15
+D-routing-15 exit 0
+D-temporal-15 exit 0
+B-depth-15 exit 0
+Life-H15 544 arrays verified, all tables and reports identical
+D-routing-15 17 arrays verified, all tables and reports identical
+D-temporal-15 53 arrays verified, all tables and reports identical
+B-depth-15 22 arrays verified, all tables and reports identical
