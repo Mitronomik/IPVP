@@ -1,0 +1,12 @@
+Restored by n starts Counter({np.int64(5): 75, np.int64(4): 33, np.int64(1): 14, np.int64(3): 11, np.int64(2): 4, np.int64(0): 1})
+{'orders': 3474, 'in_lock': 652, 'other': 2822, 'cancelled_or_late': 1931, 'no_order': 11886, 'age4': 0, 'age7': 5, 'age10': 144, 'age13': 53, 'age16': 450}
+One-shot controls [('Full', np.int16(7), np.int16(31), np.int16(31), np.int16(40)), ('Clock', np.int16(7), np.int16(31), np.int16(7), np.int16(0)), ('FullFirst', np.int16(7), np.int16(31), np.int16(0), np.int16(0)), ('Preview30', np.int16(7), np.int16(31), np.int16(0), np.int16(0)), ('Repeat30', np.int16(7), np.int16(31), np.int16(31), np.int16(34)), ('None', np.int16(7), np.int16(31), np.int16(0), np.int16(0)), ('Rule', np.int16(7), np.int16(31), np.int16(31), np.int16(43)), ('Timer', np.int16(7), np.int16(31), np.int16(43), np.int16(43))]
+Twin orders 869 / 960
+same early vs original 49
+Full 5-base mean 0.11503848605685765
+Clock 5-base mean 0.11098454793294273
+FullFirst 5-base mean 0.11972076416015627
+Preview30 5-base mean 0.11458319769965279
+Repeat30 5-base mean 0.10883694118923612
+Timer 5-base mean 0.12144512600368924
+None 5-base mean 0.1197466532389323
