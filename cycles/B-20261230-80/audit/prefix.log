@@ -1,0 +1,1 @@
+Initial audit asserted equality even on the first forced intervention (6 differences in 18,944 actions). The cut changes the action at onset by design. Check shared history up to onset for cut and through the first action for unforced policies. No data or thresholds changed.

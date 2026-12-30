@@ -25,7 +25,7 @@ def load(panel):
             ix = [i for i,n in enumerate(NAMES) if not n.startswith('cut') and n!='oracle']
             np.testing.assert_array_equal(d[key][ix,:end],base[key][ix,:end])
             for i in (24,32):
-                np.testing.assert_array_equal(d[key][i:i+8,:end],d[key][:8,:end])
+                np.testing.assert_array_equal(d[key][i:i+8,:t],d[key][:8,:t])
         for j in (0,1):
             same = bit(d['a'][:8],j)==bit(d['recent'],j)
             assert np.all(d['on'][...,j]|same)
