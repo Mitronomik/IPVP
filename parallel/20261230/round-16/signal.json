@@ -1,0 +1,18 @@
+{
+  "id": "Life-H16-S",
+  "branch": "ipvp-d-life-20261229",
+  "folder": "imports/life-h16-s/20261230",
+  "base": "33ac0cf0cb4a1793ab7b346ba7020e46bde375af",
+  "protocol": "02bb5c5a7c77a91984aa79825a62ccbf060a30c9",
+  "protocol_files": [
+    "PROTOCOL.md"
+  ],
+  "code": "9a477e69631c5ba1c93b3c8ce564f0ec28099b78",
+  "code_files": [
+    "signal16.py"
+  ],
+  "results": "30a691e6947fc09c01ee02e7ff12a2fbeaca04b9",
+  "report": "7c6e4d9253779f2cab2ffcafcf4b895805c2f8f2",
+  "manifest_sha256": "6e347d4e93756c579afcf4a2e4292ccaebea0f8ec868966ea172bbbdadec97ce",
+  "files": 17
+}

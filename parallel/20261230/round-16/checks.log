@@ -1,0 +1,110 @@
+SHA256SUMS 24 files OK 
+Life-H16
+ ----------------------------------------------------------------------
+Ran 14 tests in 0.023s
+
+OK
+SHA256SUMS 17 files OK 
+D-routing-16
+ ----------------------------------------------------------------------
+Ran 18 tests in 0.372s
+
+OK
+SHA256SUMS 18 files OK 
+D-temporal-16
+ ----------------------------------------------------------------------
+Ran 15 tests in 0.225s
+
+OK
+SHA256SUMS 20 files OK 
+B-depth-16
+ ----------------------------------------------------------------------
+Ran 14 tests in 0.260s
+
+OK
+SHA256SUMS 16 files OK 
+Life-H16-S
+ ----------------------------------------------------------------------
+Ran 19 tests in 0.089s
+
+OK
+series 1 24 lines verified
+series 2 24 lines verified
+series 3 24 lines verified
+series 4 24 lines verified
+96 independent warm-ups, 768 pre-decision states, 768 A, 1536 T replays
+46080 potential steps and bills checked, 4608 actual generations, 52340 deployment gradient updates, 9216 actual exam MSEs
+Paid A and T counts: [81, 72] stage by action: [[548, 96], [50, 17], [14, 14], [5, 9], [6, 9]]
+Maximum absolute gaps: {'feature': 5.551115123125783e-17, 'snapshot': 0.0, 'invariance': 2.220446049250313e-16, 'passive': 5.551115123125783e-17, 'trial': 8.326672684688674e-17, 'deployed': 0.0, 'exam': 5.551115123125783e-17}
+PASS. D0 world, initialization, gradients and v02 warm-up shared. Tolerance 1e-12. 
+H16 training and models verified. 6 SVD readouts, max absolute error 4.568827954853916e-16
+2048 initial queries, follow-up gates and all masked final decisions verified
+All trial, observation and continuation budgets verified for 169 trials
+All 49 summary values verified including paired tests, Holm, coverage and verdicts
+primary True practical False PASS audit 
+18 arrays exactly reproduced, summary identical 
+ ----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK
+SHA256SUMS 19 files OK 
+Round 16: 19 files verified
+Life-H16 25 files including manifest
+D-routing-16 18 files including manifest
+D-temporal-16 19 files including manifest
+B-depth-16 21 files including manifest
+192 training and 96 test lines, 8 scenarios each, all tariffs, steps and budgets matched
+8 augmented least-squares fits, max parameter error 4.451734120225481e-16 best plan 0
+768 first queries, follow-up decisions, actions and predictions matched
+All 201 summary values matched including Holm families, coverage, risks, plans, twins
+primary False practical False PASS audit
+192 development and 96 evaluation lines, seeds, histories, charges and step counts verified
+4 augmented least squares fits, all initial requests and final decisions verified
+96 paired groups, conditional and full permutations, 8 contrasts, all summary fields verified
+PASS
+D-temporal-16: all 288 line IDs, 2304 paired histories and stage budgets verified
+14 augmented least squares fits, cross-fitting and threshold verified
+6912 orders, final decisions and losses, 9 comparisons and both verdicts verified
+Max abs difference of gate outputs 1.238158880978446e-16
+192 training and 96 evaluation lines, all action-specific prices and update counts verified
+11 augmented least-squares fits, out-of-fold predictions, orders, decisions and losses verified
+96 exact permutation means, 96 paired records, 54 panels and seven tests verified
+PASS
+H16 training and models verified. 6 SVD readouts, max absolute error 4.568827954853916e-16
+2048 initial queries, follow-up gates and all masked final decisions verified
+All trial, observation and continuation budgets verified for 169 trials
+All 49 summary values verified including paired tests, Holm, coverage and verdicts
+primary True practical False PASS audit
+Summary, 768 cases and figure verified
+Life-H16-S 17 files verified, including 2048 cases 
+Checking Git reader with staged copies of each registration, program and result
+Round 16: 19 files verified
+Life-H16 25 files including manifest
+D-routing-16 18 files including manifest
+D-temporal-16 19 files including manifest
+B-depth-16 21 files including manifest
+192 training and 96 test lines, 8 scenarios each, all tariffs, steps and budgets matched
+8 augmented least-squares fits, max parameter error 4.451734120225481e-16 best plan 0
+768 first queries, follow-up decisions, actions and predictions matched
+All 201 summary values matched including Holm families, coverage, risks, plans, twins
+primary False practical False PASS audit
+192 development and 96 evaluation lines, seeds, histories, charges and step counts verified
+4 augmented least squares fits, all initial requests and final decisions verified
+96 paired groups, conditional and full permutations, 8 contrasts, all summary fields verified
+PASS
+D-temporal-16: all 288 line IDs, 2304 paired histories and stage budgets verified
+14 augmented least squares fits, cross-fitting and threshold verified
+6912 orders, final decisions and losses, 9 comparisons and both verdicts verified
+Max abs difference of gate outputs 1.238158880978446e-16
+192 training and 96 evaluation lines, all action-specific prices and update counts verified
+11 augmented least-squares fits, out-of-fold predictions, orders, decisions and losses verified
+96 exact permutation means, 96 paired records, 54 panels and seven tests verified
+PASS
+H16 training and models verified. 6 SVD readouts, max absolute error 4.568827954853916e-16
+2048 initial queries, follow-up gates and all masked final decisions verified
+All trial, observation and continuation budgets verified for 169 trials
+All 49 summary values verified including paired tests, Holm, coverage and verdicts
+primary True practical False PASS audit
+Summary, 768 cases and figure verified
+Life-H16-S 17 files verified, including 2048 cases 
+Staged Git reader passed

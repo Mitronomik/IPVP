@@ -1,0 +1,12 @@
+started Life-H16
+Life-H16 exit 0
+started D-routing-16
+started D-temporal-16
+started B-depth-16
+D-routing-16 exit 0
+D-temporal-16 exit 0
+B-depth-16 exit 0
+Life-H16 78 arrays verified, all tables and reports identical
+D-routing-16 34 arrays verified, all tables and reports identical
+D-temporal-16 94 arrays verified, all tables and reports identical
+B-depth-16 70 arrays verified, all tables and reports identical

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 454" role="img" aria-labelledby="title desc">
+<title id="title">Решения о росте и цена проверки</title>
+<desc id="desc">Число ситуаций по типу проверки и средний выигрыш в миллионных долях потери. Интервал чистой разности включает ноль.</desc>
+<rect width="960" height="454" fill="#fafaf7"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#16293a">
+<text x="32" y="41" text-anchor="start" font-size="26" font-weight="700">Когда сеть запрашивала данные</text>
+<text x="928" y="40" text-anchor="end" font-size="17" font-weight="400">96 линий × 8 сценариев</text>
+<rect x="32.000" y="65" width="751.333" height="28" fill="#233e60"/>
+<rect x="32.000" y="113" width="13.000" height="13" fill="#233e60"/>
+<text x="54" y="125" text-anchor="start" font-size="17" font-weight="600">Сразу · 644</text>
+<rect x="783.333" y="65" width="78.167" height="28" fill="#5786b6"/>
+<rect x="302.000" y="113" width="13.000" height="13" fill="#5786b6"/>
+<text x="324" y="125" text-anchor="start" font-size="17" font-weight="600">Только наблюдение · 67</text>
+<rect x="861.500" y="65" width="66.500" height="28" fill="#087c71"/>
+<rect x="648.000" y="113" width="13.000" height="13" fill="#087c71"/>
+<text x="670" y="125" text-anchor="start" font-size="17" font-weight="600">Проба на копиях · 57</text>
+<rect x="32.000" y="150" width="896.000" height="1" fill="#c7cfd2"/>
+<text x="32" y="190" text-anchor="start" font-size="26" font-weight="700">Что дал пересмотр решения</text>
+<text x="32" y="219" text-anchor="start" font-size="17" font-weight="400">Средний выигрыш против немедленного выбора, миллионные доли потери</text>
+<text x="32" y="264" text-anchor="start" font-size="18" font-weight="600">Смена действия</text>
+<rect x="582.000" y="247" width="225.432" height="22" fill="#087c71"/>
+<text x="926" y="264" text-anchor="end" font-size="18" font-weight="700">+25,05</text>
+<text x="32" y="313" text-anchor="start" font-size="18" font-weight="600">Расход ресурса</text>
+<rect x="357.289" y="296" width="224.711" height="22" fill="#be5639"/>
+<text x="926" y="313" text-anchor="end" font-size="18" font-weight="700">−24,97</text>
+<text x="32" y="362" text-anchor="start" font-size="18" font-weight="600">Итог</text>
+<rect x="582.000" y="345" width="0.721" height="22" fill="#087c71"/>
+<text x="926" y="362" text-anchor="end" font-size="18" font-weight="700">+0,08</text>
+<rect x="467.370" y="355" width="230.702" height="2" fill="#172c41"/>
+<rect x="466.370" y="349" width="2.000" height="14" fill="#172c41"/>
+<rect x="697.072" y="349" width="2.000" height="14" fill="#172c41"/>
+<circle cx="582.721" cy="356" r="5" fill="#087c71"/>
+<rect x="581.500" y="236" width="1.000" height="145" fill="#516676"/>
+<text x="582" y="400" text-anchor="middle" font-size="15" font-weight="400">0</text>
+<text x="32" y="434" text-anchor="start" font-size="16" font-weight="400">Отрезок показывает 95% интервал итога от −12,74 до +12,90.</text>
+</g>
+</svg>

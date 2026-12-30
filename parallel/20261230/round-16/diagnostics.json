@@ -1,0 +1,136 @@
+{
+  "by_path": {
+    "direct": {
+      "n": 644,
+      "lines": 96,
+      "changes": 0,
+      "fixes": 0,
+      "breaks": 0,
+      "wins": 0,
+      "losses": 0,
+      "decision": 0.0,
+      "resource": 0.0,
+      "net": 0.0
+    },
+    "A": {
+      "n": 67,
+      "lines": 33,
+      "changes": 20,
+      "fixes": 17,
+      "breaks": 3,
+      "wins": 17,
+      "losses": 50,
+      "decision": 2.140883248308377e-05,
+      "resource": -1.2198028759192762e-05,
+      "net": 9.21080372389101e-06
+    },
+    "T": {
+      "n": 28,
+      "lines": 21,
+      "changes": 8,
+      "fixes": 6,
+      "breaks": 2,
+      "wins": 7,
+      "losses": 21,
+      "decision": 6.0729531554257125e-06,
+      "resource": -1.3845948553605713e-05,
+      "net": -7.772995398180002e-06
+    },
+    "AT": {
+      "n": 14,
+      "lines": 11,
+      "changes": 3,
+      "fixes": 3,
+      "breaks": 0,
+      "wins": 3,
+      "losses": 11,
+      "decision": 1.7498749742623708e-06,
+      "resource": -2.110432949076739e-06,
+      "net": -3.6055797481436834e-07
+    },
+    "TA": {
+      "n": 0,
+      "lines": 0,
+      "changes": 0,
+      "fixes": 0,
+      "breaks": 0,
+      "wins": 0,
+      "losses": 0,
+      "decision": 0.0,
+      "resource": 0.0,
+      "net": 0.0
+    },
+    "TT": {
+      "n": 15,
+      "lines": 13,
+      "changes": 4,
+      "fixes": 3,
+      "breaks": 1,
+      "wins": 3,
+      "losses": 12,
+      "decision": 1.8378981202902608e-06,
+      "resource": -2.835018088647614e-06,
+      "net": -9.97119968357353e-07
+    }
+  },
+  "paid_vs_direct": {
+    "n": 124,
+    "lines": 47,
+    "changes": 35,
+    "fixes": 29,
+    "breaks": 6,
+    "wins": 30,
+    "losses": 94,
+    "decision": 3.106955873306211e-05,
+    "resource": -3.098942835052282e-05,
+    "net": 8.013038253928673e-08
+  },
+  "trial_paths_vs_direct": {
+    "n": 57,
+    "lines": 28,
+    "changes": 15,
+    "fixes": 12,
+    "breaks": 3,
+    "wins": 13,
+    "losses": 44,
+    "decision": 9.660726249978344e-06,
+    "resource": -1.8791399591330067e-05,
+    "net": -9.130673341351723e-06
+  },
+  "stop_before_first_trial": {
+    "n": 57,
+    "lines": 28,
+    "changes": 12,
+    "fixes": 9,
+    "breaks": 3,
+    "wins": 10,
+    "losses": 47,
+    "decision": 7.910851275715974e-06,
+    "resource": -1.8580129297179823e-05,
+    "net": -1.0669278021463852e-05
+  },
+  "stop_after_first_trial": {
+    "n": 15,
+    "lines": 13,
+    "changes": 4,
+    "fixes": 2,
+    "breaks": 2,
+    "wins": 2,
+    "losses": 13,
+    "decision": 8.658952119905202e-07,
+    "resource": -1.5900043004791047e-06,
+    "net": -7.241090884885845e-07
+  },
+  "add_trial_after_A": {
+    "n": 14,
+    "lines": 11,
+    "changes": 0,
+    "fixes": 0,
+    "breaks": 0,
+    "wins": 0,
+    "losses": 14,
+    "decision": 0.0,
+    "resource": -1.8991626549264957e-06,
+    "net": -1.8991626549264957e-06
+  }
+}
