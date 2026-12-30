@@ -1,0 +1,131 @@
+{
+  "heads": {
+    "ipvp-b-depth-20261229": {
+      "sha": "84a02bc2536b96d6d1aa7b96b4d4a121ab11df2e",
+      "msg": "Publish B-depth-19 findings, independent checks and replication materials"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "73d5d86c6c79c669d6b0f3ce712943a4f2546e3d",
+      "msg": "Publish Life-H19 findings, independent checks and replication materials"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "710dd312cdd6697e6d36b3ae87bad965d9bcbf3d",
+      "msg": "Report D-invest-38 retention and failed selective suppression, include verified reproduction"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "459df053acb0c90ca6b58ec6c3ebdc005138927e",
+      "msg": "Publish D-routing-19 findings, independent checks and replication materials"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "7c92805ed6e62a0b64554e8bf426fb79c6f5c814",
+      "msg": "Publish D-temporal-19 findings, independent checks and replication materials"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "16d51795dae5316f55f8cf25098c6fdca691d5be",
+      "msg": "Register B68 paid refusal audits and matched hidden worlds before training"
+    }
+  },
+  "updated": {
+    "ipvp-b-depth-20261229": {
+      "sha": "0160ca9cd08d8440118674eee3a0b34160daa165",
+      "msg": "Pin extra direction-only diagnostic control for H20"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "34bbbb478ddb8440037d22bc896782c7f962ff0a",
+      "msg": "Freeze executable for Life-H20 before H20 training"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "3b0ef78b52021cc67ae91ea346f41c4a107cadc2",
+      "msg": "Report D-invest-39: conditional read intervention, opposed training gradients and reproducible audit"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "eb14348812992573a38479fb0b78edcd5e9a3a06",
+      "msg": "Correct distinct-line counts in descriptive subgroups before H20 training"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "02b63e303925211eafbd5164fe46a8d8f73ab07d",
+      "msg": "Freeze executable for D-temporal-20 before H20 training"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "ba5f690c7fa8b29a6d7e64a2377cd128b58d5914",
+      "msg": "Publish B68 partial result, paired audit controls, failure on regime shift and replay checks"
+    }
+  },
+  "studies": [
+    {
+      "k": "life20",
+      "id": "Life-H20",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h20/20261230",
+      "base": "73d5d86c6c79c669d6b0f3ce712943a4f2546e3d",
+      "script": "life20.py",
+      "plan": "c459a810f89bfa8eabcbbb0e4a0ff3f88bbc739c",
+      "code": "34bbbb478ddb8440037d22bc896782c7f962ff0a"
+    },
+    {
+      "k": "route20",
+      "id": "D-routing-20",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-20-20261230",
+      "base": "459df053acb0c90ca6b58ec6c3ebdc005138927e",
+      "script": "route20.py",
+      "plan": "331257e0500fa83d3845fe5c84b6ff31ed9d8f8e",
+      "code": "eb14348812992573a38479fb0b78edcd5e9a3a06"
+    },
+    {
+      "k": "time20",
+      "id": "D-temporal-20",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-20-20261230",
+      "base": "7c92805ed6e62a0b64554e8bf426fb79c6f5c814",
+      "script": "time20.py",
+      "plan": "ef1de0d4973561e5f6d6a2ed0900b142f200415b",
+      "code": "02b63e303925211eafbd5164fe46a8d8f73ab07d"
+    },
+    {
+      "k": "depth20",
+      "id": "B-depth-20",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-20-20261230",
+      "base": "84a02bc2536b96d6d1aa7b96b4d4a121ab11df2e",
+      "script": "depth20.py",
+      "plan": "f8cf1edaadd3094d9c1ea262745bedaf2195f594",
+      "code": "741b092c5b7e216be2e7a60049d1801e380dce3a"
+    }
+  ],
+  "original_route": "60ee698cdcdd6470c8109ed166bccaa0a2299efe",
+  "controls": "3880ad59171545a6914fda014b39ada7fa64c6d1",
+  "rule": "0160ca9cd08d8440118674eee3a0b34160daa165"
+}
