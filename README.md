@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[D-routing-16 · Выбор наблюдения или эксперимента](development/D-routing-16-20261230/)** · [Сводка этапа 16](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-16)
+
 **[D-routing-15 · Выбор стратегии адаптации](development/D-routing-15-20261230/)** · [Сводка этапа 15](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-15)
 
 **[D-routing-14 · Отказ от замены и возобновление поиска](development/D-routing-14-20261230/)** · [Сводка этапа 14](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-14)

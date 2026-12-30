@@ -1,0 +1,23 @@
+test_blind_final (test_route16.Pipeline.test_blind_final) ... ok
+test_blind_order (test_route16.Pipeline.test_blind_order) ... ok
+test_independent_rebuild (test_route16.Pipeline.test_independent_rebuild) ... ok
+test_overcharge (test_route16.Pipeline.test_overcharge) ... ok
+test_reject_inequal_state (test_route16.Pipeline.test_reject_inequal_state) ... ok
+test_reject_seed_swap (test_route16.Pipeline.test_reject_seed_swap) ... ok
+test_run (test_route16.Pipeline.test_run) ... ok
+test_terminal_heads_unaffected_by_router_outcome (test_route16.Pipeline.test_terminal_heads_unaffected_by_router_outcome) ... ok
+test_unused_signal (test_route16.Pipeline.test_unused_signal) ... ok
+test_conditional_permutation (test_route16.Routing.test_conditional_permutation) ... ok
+test_degenerate_estimates (test_route16.Routing.test_degenerate_estimates) ... ok
+test_holm_is_monotone (test_route16.Routing.test_holm_is_monotone) ... ok
+test_masked_linear_reconstruction (test_route16.Routing.test_masked_linear_reconstruction) ... ok
+test_mixed_permutation_changes_direction (test_route16.Routing.test_mixed_permutation_changes_direction) ... ok
+test_no_training_variation (test_route16.Routing.test_no_training_variation) ... ok
+test_one_series_only (test_route16.Routing.test_one_series_only) ... ok
+test_ties (test_route16.Routing.test_ties) ... ok
+test_zero_competitors (test_route16.Routing.test_zero_competitors) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.318s
+
+OK
