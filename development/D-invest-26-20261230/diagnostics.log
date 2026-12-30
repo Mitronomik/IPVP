@@ -1,0 +1,11 @@
+{'block': 'pooled', 'own_buy': 0, 'method': 'Init', 'n': 3207, 'actual': -0.0007557528561170469, 'forecast': -0.0030647249740302584, 'mse': 0.002691663826516997, 'paid': 1472, 'profit': 163, 'loss': 1309, 'net': -0.0002451427146390279}
+{'block': 'pooled', 'own_buy': 0, 'method': 'Own', 'n': 3207, 'actual': -0.0007557528561170469, 'forecast': -0.020282426506250454, 'mse': 0.002717472414332004, 'paid': 0, 'profit': 0, 'loss': 0, 'net': 0.0}
+{'block': 'pooled', 'own_buy': 0, 'method': 'Probe', 'n': 3207, 'actual': -0.0007557528561170469, 'forecast': -0.0014641649196382482, 'mse': 0.0020745690813307005, 'paid': 1467, 'profit': 201, 'loss': 1266, 'net': 0.0007272716913852333}
+{'block': 'pooled', 'own_buy': 0, 'method': 'Full', 'n': 3207, 'actual': -0.0007557528561170469, 'forecast': 0.0031552038794321626, 'mse': 0.0020451610351124327, 'paid': 1912, 'profit': 259, 'loss': 1653, 'net': 0.0018124119199246806}
+{'block': 'pooled', 'own_buy': 1, 'method': 'Init', 'n': 2553, 'actual': 0.006078282513441191, 'forecast': 0.004307568055153958, 'mse': 0.004562194791756909, 'paid': 1442, 'profit': 260, 'loss': 1182, 'net': 0.0032248721556862293}
+{'block': 'pooled', 'own_buy': 1, 'method': 'Own', 'n': 2553, 'actual': 0.006078282513441191, 'forecast': 0.01838106230207287, 'mse': 0.003821256250501667, 'paid': 2553, 'profit': 429, 'loss': 2124, 'net': 0.006078282513441191}
+{'block': 'pooled', 'own_buy': 1, 'method': 'Probe', 'n': 2553, 'actual': 0.006078282513441191, 'forecast': 0.017085637736396875, 'mse': 0.0037837115346782842, 'paid': 2353, 'profit': 405, 'loss': 1948, 'net': 0.0061720694967337215}
+{'block': 'pooled', 'own_buy': 1, 'method': 'Full', 'n': 2553, 'actual': 0.006078282513441191, 'forecast': 0.01599858069209084, 'mse': 0.003758898302303179, 'paid': 2329, 'profit': 402, 'loss': 1927, 'net': 0.00663012860700308}
+Own {'extra': 0, 'bought': 7627, 'revealed': 7627}
+Probe {'extra': 1678, 'bought': 13800, 'revealed': 13800}
+Full {'extra': 0, 'bought': 15510, 'revealed': 23040}
