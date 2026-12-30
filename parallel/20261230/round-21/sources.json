@@ -1,0 +1,141 @@
+{
+  "heads": {
+    "ipvp-b-depth-20261229": {
+      "sha": "e5e8f93d390a824629812b123da8d050df615606",
+      "msg": "Publish B-depth-20 findings, independent checks and replication materials"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-choice-data-20261230": {
+      "sha": "057ba537996403df388aae0e173026518d95babb",
+      "msg": "Include final B70 replay and D41 unreliable memory results as separate controls"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "fa85e93c4c400d9430e13cc6090ad095afb4f806",
+      "msg": "Publish Life-H20 findings, independent checks and replication materials"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "420e9f6d571cbfb5465e5fb5e74d1fab1d48cd0d",
+      "msg": "D-invest-42: retain all paired worlds, 20 policies, reference traces, interventions, trees and negative decisions"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "5c9b9a674d4a12bce1b5ab189e5279a655f7613b",
+      "msg": "Publish D-routing-20 findings, independent checks and replication materials"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "ef6d0eef3890696ac13df63fac9439e2e1031ed4",
+      "msg": "Publish D-temporal-20 findings, independent checks and replication materials"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "cf27f88337274b1514f46898490b2eb5e36c72fb",
+      "msg": "Freeze B71 review timing, probe use and application before scoring"
+    }
+  },
+  "updated": {
+    "ipvp-b-depth-20261229": {
+      "sha": "2cf9e4915edea498bb33255c16e59855b8863089",
+      "msg": "Pin B-depth-21 implementation before training and scoring"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-choice-data-20261230": {
+      "sha": "057ba537996403df388aae0e173026518d95babb",
+      "msg": "Include final B70 replay and D41 unreliable memory results as separate controls"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "b367058151f3acbb17f9edde8c777740f3bf28a8",
+      "msg": "Register Life-H21 hypothesis, conditions and decision criteria before training"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "78a7ad408f6875585764183d6c3fc8f0dbb0d8e0",
+      "msg": "D-invest-43: lock decision rules, paired exams and mechanism diagnostics before evaluation"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "82ede582604f47cfcb83b047116dc2542e9b1dd1",
+      "msg": "Register D-routing-21 hypothesis, conditions and decision criteria before training"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "b182cfe69858dc58f1d4fe167635db92a9df2e91",
+      "msg": "Pin D-temporal-21 implementation before training and scoring"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "31e8469104fc7064b45b74c849e1c810406abd27",
+      "msg": "Freeze B72 paired stopping estimator and training-only threshold grid"
+    }
+  },
+  "choice": "057ba537996403df388aae0e173026518d95babb",
+  "studies": [
+    {
+      "k": "life21",
+      "id": "Life-H21",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h21/20261230",
+      "base": "fa85e93c4c400d9430e13cc6090ad095afb4f806",
+      "script": "life21.py",
+      "plan": "b367058151f3acbb17f9edde8c777740f3bf28a8",
+      "code": "0e2a0d880caade7b0069a018583ebb5cd929cdef",
+      "results": "c2485e6d5ed0a11288530952733e00da9d8e8218"
+    },
+    {
+      "k": "route21",
+      "id": "D-routing-21",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-21-20261230",
+      "base": "5c9b9a674d4a12bce1b5ab189e5279a655f7613b",
+      "script": "route21.py",
+      "plan": "82ede582604f47cfcb83b047116dc2542e9b1dd1",
+      "code": "14cb3f0ab77f8d0eaf947ba1bfd4af4dfeb08487",
+      "results": "58ec87c186acc4347f2d850713f43e6b6ece32b2"
+    },
+    {
+      "k": "time21",
+      "id": "D-temporal-21",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-21-20261230",
+      "base": "ef6d0eef3890696ac13df63fac9439e2e1031ed4",
+      "script": "time21.py",
+      "plan": "728f584c7e6950929761b4c0047211f57b67222b",
+      "code": "b182cfe69858dc58f1d4fe167635db92a9df2e91",
+      "results": "c5b0e2873fdb0f5bbb1b312af867a2d0058b9b6b"
+    },
+    {
+      "k": "depth21",
+      "id": "B-depth-21",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-21-20261230",
+      "base": "e5e8f93d390a824629812b123da8d050df615606",
+      "script": "depth21.py",
+      "plan": "78b9a014cb130762a4c710e0454eb4ec23e72617",
+      "code": "2cf9e4915edea498bb33255c16e59855b8863089",
+      "results": "58c86f5d32e8972c7e419de4bf30b6366ce53f71"
+    }
+  ]
+}
