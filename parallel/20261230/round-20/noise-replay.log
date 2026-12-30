@@ -1,0 +1,4 @@
+Matched noise arrays verified 56
+All source arrays unchanged by address aggregation correction
+test [512, 508, 512] [485, 462, 314] {'nomap_address': 3.0978894120528295e-05, 'angle_address': 2.7376730810577905e-28, 'forced': 0.3039551989384679, 'chosen': 0.8508254893487343}
+confirm [508, 505, 512] [493, 462, 299] {'nomap_address': 1.3492546104968955e-05, 'angle_address': 7.014387125489045e-28, 'forced': 0.3944677044586959, 'chosen': 0.4992480582275588}
