@@ -1,0 +1,4 @@
+14745600 training outcomes OK, equal H counts in every batch at every step
+20480 complete reward strings, actions and logits OK
+4368 profiles and 2496 paired forks verified, max probability delta 3.885780586188048e-15
+Threshold intersections verified

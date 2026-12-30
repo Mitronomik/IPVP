@@ -1,0 +1,27 @@
+Static 11 0 0 0
+Static 23 0 0 0
+Static 37 0 0 1
+Static 41 0 0 1
+Static 53 0 0 0
+Change 11 0 0 0
+Change 23 0 0 0
+Change 37 0 0 0
+Change 41 0 1786 6
+Change 53 0 0 0
+{
+  "Slot": {
+    "intersection": [],
+    "pooled_and_blocks": false,
+    "satisfied": false
+  },
+  "Rel": {
+    "intersection": [],
+    "pooled_and_blocks": false,
+    "satisfied": false
+  }
+}
+14745600 training outcomes OK, equal H counts in every batch at every step
+20480 complete reward strings, actions and logits OK
+4368 profiles and 2496 paired forks verified, max probability delta 3.885780586188048e-15
+Threshold intersections verified
+All CSVs, reward trees and decision matched in a clean directory
