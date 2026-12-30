@@ -1,0 +1,138 @@
+{
+  "heads": {
+    "ipvp-b-depth-20261229": {
+      "sha": "e018600cca12ba3b0824abab0d42633f82b45a4d",
+      "msg": "Publish B-depth-21 findings, independent checks and replication materials"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-choice-data-20261230": {
+      "sha": "057ba537996403df388aae0e173026518d95babb",
+      "msg": "Include final B70 replay and D41 unreliable memory results as separate controls"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "2f308765ddda3d3b1849d43668616729dcd9c87a",
+      "msg": "Publish Life-H21 findings, independent checks and replication materials"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "954b1687cbfb691a79693d59975a4094a9ea9a25",
+      "msg": "D-invest-44: report unstable revision, full Rel path analysis, second GRU calculation and reproducibility checks"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "500c2454b7f23fa1fb1b2762f0b06a7837e08751",
+      "msg": "Publish D-routing-21 findings, independent checks and replication materials"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "d9cbd0ab073175721ef04a5c2b478f6055a1ac17",
+      "msg": "Publish D-temporal-21 findings, independent checks and replication materials"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "e3fc8fd60134afbe0761b844b5dc4d43bdd16f03",
+      "msg": "Publish B73 last-round opportunity results, ordered archive reader and independent audit"
+    }
+  },
+  "updated": {
+    "ipvp-b-depth-20261229": {
+      "sha": "bffb020e7a834232546326ca326d046c169eab32",
+      "msg": "Archive B-depth-22 primary trajectories and outcomes before interpretation"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-choice-data-20261230": {
+      "sha": "057ba537996403df388aae0e173026518d95babb",
+      "msg": "Include final B70 replay and D41 unreliable memory results as separate controls"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "a7d65fea1ef265c55c4b35a431d4ca2333ede3e9",
+      "msg": "Register Life-H22 hypothesis, conditions and decision criteria before training"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-open-m-h18-20261230": {
+      "sha": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+      "msg": "Publish Open-M-P18 findings, independent checks and replication materials"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "954b1687cbfb691a79693d59975a4094a9ea9a25",
+      "msg": "D-invest-44: report unstable revision, full Rel path analysis, second GRU calculation and reproducibility checks"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "7a58d0060be82cf12d77d766b53e06f57a747a69",
+      "msg": "Correct per-policy terminal stock count caught by synthetic tests before H22"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "d0441e566e236e21eed7e6be31a85199b2556ef0",
+      "msg": "Pin D-temporal-22 implementation before training and scoring"
+    },
+    "ipvp-implementations-20261230": {
+      "sha": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+      "msg": "Archive original Open-M and Life 0.1 with the related IPVP-D implementations\n\nKeep the original Open-M manifest and all 101 Life pilot check"
+    },
+    "main": {
+      "sha": "5ffa4ef818e4ec5ef138c6b1b0931b6b5efebc0a",
+      "msg": "Publish B74 independent-check results, matched source failures and audit"
+    }
+  },
+  "choice": "057ba537996403df388aae0e173026518d95babb",
+  "studies": [
+    {
+      "k": "life22",
+      "id": "Life-H22",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h22/20261230",
+      "base": "2f308765ddda3d3b1849d43668616729dcd9c87a",
+      "script": "life22.py",
+      "plan": "a7d65fea1ef265c55c4b35a431d4ca2333ede3e9",
+      "code": "4ae9f9f62b85610672282dda27326868cc38cc67"
+    },
+    {
+      "k": "route22",
+      "id": "D-routing-22",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-22-20261230",
+      "base": "500c2454b7f23fa1fb1b2762f0b06a7837e08751",
+      "script": "route22.py",
+      "plan": "28036c27e09dc630a8976bc6c0de15041ea41e02",
+      "code": "7a58d0060be82cf12d77d766b53e06f57a747a69",
+      "prior": "772c57851aede2ecefb3786f446a4cbc436d75c9"
+    },
+    {
+      "k": "time22",
+      "id": "D-temporal-22",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-22-20261230",
+      "base": "d9cbd0ab073175721ef04a5c2b478f6055a1ac17",
+      "script": "time22.py",
+      "plan": "aaf8f7b560d87d7707ec86354e7f112b300405bb",
+      "code": "d0441e566e236e21eed7e6be31a85199b2556ef0"
+    },
+    {
+      "k": "depth22",
+      "id": "B-depth-22",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-22-20261230",
+      "base": "e018600cca12ba3b0824abab0d42633f82b45a4d",
+      "script": "depth22.py",
+      "plan": "9a44964ab5c48b9669c915541d3818d5b9541dc6",
+      "code": "b10d4cf4134257ce28f29dc0887a5d510cf9f261"
+    }
+  ]
+}
