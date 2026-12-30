@@ -1,0 +1,44 @@
+{
+  "Free": {
+    "both_lexicons_pass": false,
+    "intersection": []
+  },
+  "FreeCut": {
+    "both_lexicons_pass": true,
+    "intersection": [
+      11,
+      37,
+      41,
+      53
+    ],
+    "advantage": true,
+    "intersection_with_advantage": [
+      11,
+      37,
+      41,
+      53
+    ]
+  },
+  "Read": {
+    "both_lexicons_pass": false,
+    "intersection": []
+  },
+  "ReadCut": {
+    "both_lexicons_pass": true,
+    "intersection": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ],
+    "advantage": true,
+    "intersection_with_advantage": [
+      11,
+      23,
+      37,
+      41,
+      53
+    ]
+  }
+}
