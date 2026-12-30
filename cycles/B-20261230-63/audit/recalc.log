@@ -1,0 +1,9 @@
+results/criteria.csv: OK
+results/gates.csv: OK
+results/lines.csv: OK
+results/summary.csv: OK
+results/sweep.csv: OK
+results/trials.csv.gz: OK
+results/footprint.csv: OK
+results/memory.png: OK
+results/policy.hex: OK
