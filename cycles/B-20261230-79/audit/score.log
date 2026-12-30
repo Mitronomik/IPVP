@@ -1,0 +1,111 @@
+  panel  run  passed  accuracy  components  direct  leakage  separation  use  inhibit  payoff
+   test    0   False      True        True    True     True        True True    False    True
+   test    1   False      True        True    True     True        True True    False    True
+   test    2   False      True        True    True     True        True True    False    True
+   test    3   False      True        True    True     True        True True    False    True
+   test    4   False      True        True    True     True        True True    False    True
+   test    5   False      True        True    True     True        True True    False    True
+   test    6   False      True        True    True     True        True True    False    True
+   test    7   False      True        True    True     True        True True    False    True
+confirm    0   False      True        True    True     True        True True    False    True
+confirm    1   False      True        True    True     True        True True    False    True
+confirm    2   False      True        True    True     True        True True    False    True
+confirm    3   False      True        True    True     True        True True    False    True
+confirm    4   False      True        True    True     True        True True    False    True
+confirm    5   False      True        True    True     True        True True    False    True
+confirm    6   False      True        True    True     True        True True    False    True
+confirm    7   False      True        True    True     True        True True    False    True
+           passed  accuracy  components  direct  leakage  separation  use  inhibit  payoff
+panel                                                                                     
+confirm         0         8           8       8        8           8    8        0       8
+test            0         8           8       8        8           8    8        0       8
+same_runs       0         8           8       8        8           8    8        0       8
+All four loss intervals below zero: True
+Confirmed: False
+  panel                metric     mean      low     high
+   test                  loss  1.35770  1.31253  1.40346
+   test             vs_common -0.01138 -0.01522 -0.00755
+   test              vs_old78 -0.02024 -0.03049 -0.00986
+   test               vs_swap -0.12682 -0.14023 -0.11336
+   test               vs_mean -0.03581 -0.04211 -0.02962
+   test             vs_drop_s -0.00318 -0.01049  0.00412
+   test             vs_drop_p -0.00358 -0.00848  0.00150
+   test               vs_zero -0.00938 -0.01845  0.00019
+   test           vs_constant -0.00900 -0.01486 -0.00307
+   test            vs_archive -0.36192 -0.38470 -0.33906
+   test               vs_rule -0.03282 -0.04567 -0.01937
+   test             vs_random -0.31396 -0.35017 -0.27679
+   test             vs_oracle  0.15318  0.14143  0.16520
+   test              full_end  0.92969  0.91309  0.94574
+   test            source_end  0.86896  0.84375  0.89276
+   test             price_end  0.86990  0.84424  0.89398
+   test              none_end  0.77789  0.74506  0.80920
+   test      source_source_ok  0.97531  0.96338  0.98615
+   test       source_price_ok  0.89041  0.86832  0.91068
+   test           source_gain  0.06604  0.05846  0.07364
+   test           source_harm  0.05096  0.04260  0.05979
+   test            source_gap  0.22164  0.20962  0.23369
+   test    source_direct_gain  0.06604  0.05846  0.07364
+   test    source_direct_harm  0.04189  0.03653  0.04749
+   test source_direct_vs_mean  0.08413  0.07485  0.09391
+   test source_direct_vs_swap  0.25970  0.24098  0.27931
+   test       price_source_ok  0.90073  0.87631  0.92328
+   test        price_price_ok  0.96524  0.95386  0.97549
+   test            price_gain  0.07122  0.06209  0.08057
+   test            price_harm  0.05375  0.04534  0.06287
+   test             price_gap  0.23437  0.22301  0.24559
+   test     price_direct_gain  0.05269  0.04782  0.05761
+   test     price_direct_harm  0.05375  0.04534  0.06287
+   test  price_direct_vs_mean  0.04900  0.04174  0.05668
+   test  price_direct_vs_swap  0.20850  0.18734  0.22983
+   test             s0_direct  0.21637  0.20296  0.22997
+   test               s0_side -0.04042 -0.04367 -0.03715
+   test             s1_direct  0.22151  0.20809  0.23515
+   test               s1_side -0.03663 -0.04130 -0.03190
+   test             p0_direct  0.18675  0.17537  0.19801
+   test               p0_side -0.01247 -0.01394 -0.01108
+   test             p1_direct  0.19053  0.17900  0.20180
+   test               p1_side -0.00734 -0.00878 -0.00592
+confirm                  loss  1.36969  1.32379  1.41666
+confirm             vs_common -0.01525 -0.01970 -0.01113
+confirm              vs_old78 -0.02571 -0.03503 -0.01644
+confirm               vs_swap -0.13131 -0.14743 -0.11544
+confirm               vs_mean -0.04010 -0.04719 -0.03317
+confirm             vs_drop_s -0.00268 -0.00949  0.00391
+confirm             vs_drop_p -0.00457 -0.00980  0.00062
+confirm               vs_zero -0.00852 -0.01756  0.00035
+confirm           vs_constant -0.00817 -0.01431 -0.00218
+confirm            vs_archive -0.36950 -0.39536 -0.34384
+confirm               vs_rule -0.02394 -0.03757 -0.01050
+confirm             vs_random -0.32918 -0.36909 -0.29007
+confirm             vs_oracle  0.14780  0.13411  0.16138
+confirm              full_end  0.92249  0.90427  0.93964
+confirm            source_end  0.86923  0.84573  0.89276
+confirm             price_end  0.85989  0.83395  0.88492
+confirm              none_end  0.77133  0.74237  0.80063
+confirm      source_source_ok  0.97092  0.95831  0.98218
+confirm       source_price_ok  0.89603  0.87402  0.91724
+confirm           source_gain  0.07057  0.06186  0.07934
+confirm           source_harm  0.04943  0.04095  0.05841
+confirm            source_gap  0.21711  0.20510  0.22866
+confirm    source_direct_gain  0.07057  0.06186  0.07934
+confirm    source_direct_harm  0.03809  0.03286  0.04347
+confirm source_direct_vs_mean  0.07734  0.06836  0.08654
+confirm source_direct_vs_swap  0.24101  0.22023  0.26179
+confirm       price_source_ok  0.89468  0.87048  0.91767
+confirm        price_price_ok  0.96371  0.95093  0.97553
+confirm            price_gain  0.06056  0.05192  0.06961
+confirm            price_harm  0.05685  0.04889  0.06521
+confirm             price_gap  0.24527  0.23438  0.25612
+confirm     price_direct_gain  0.05344  0.04754  0.05954
+confirm     price_direct_harm  0.05685  0.04889  0.06521
+confirm  price_direct_vs_mean  0.05683  0.04882  0.06529
+confirm  price_direct_vs_swap  0.23581  0.21465  0.25760
+confirm             s0_direct  0.22401  0.20942  0.23848
+confirm               s0_side -0.03613 -0.04021 -0.03213
+confirm             s1_direct  0.22901  0.21433  0.24363
+confirm               s1_side -0.03346 -0.03872 -0.02826
+confirm             p0_direct  0.18927  0.17735  0.20091
+confirm               p0_side -0.01297 -0.01442 -0.01156
+confirm             p1_direct  0.19194  0.18052  0.20303
+confirm               p1_side -0.00797 -0.00931 -0.00668
