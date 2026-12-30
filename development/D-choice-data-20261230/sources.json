@@ -1,0 +1,180 @@
+{
+  "collector_commit": "69b8c576884ac41ca2db37816cc8ccdfbf4a643f",
+  "manifests": {
+    "SHA256SUMS": {
+      "files": 6678,
+      "sha256": "8d7c1ceb8d580348fa79f1d00f18066023205ad9c5a06e35248f8e70e407fbbf"
+    },
+    "cycles/B-depth-18-20261230/SHA256SUMS": {
+      "files": 20,
+      "sha256": "aeecc170c1a59554447ee964d3ac8d2793faa3f9f3753ec8d730d7a029ed394d"
+    },
+    "cycles/B-depth-19-20261230/SHA256SUMS": {
+      "files": 18,
+      "sha256": "ca2fbb06e372b532ea14b951a611da495f6afe5f9b5f4173f1b7608600e5e526"
+    },
+    "cycles/B-depth-20-20261230/SHA256SUMS": {
+      "files": 24,
+      "sha256": "f5cc38dbd080e00d05d9e86f2afa64e482c4160a50786268291685183b180795"
+    },
+    "development/D-20261228-01/SHA256SUMS": {
+      "files": 46,
+      "sha256": "7bbf7264bdc11eb0ad3ef326d0a15e22a26dfde17cc9fa1b3af466cdd17b704f"
+    },
+    "development/D-open-03-20261228/SHA256SUMS": {
+      "files": 30,
+      "sha256": "7bd7a15bf773c041b19084b61c607746f9e5a8739288493a38ea7b5f65b75254"
+    },
+    "development/D-open-04-20261228/SHA256SUMS": {
+      "files": 24,
+      "sha256": "5fa2da6848dacefcb3e766c2f4672e17af668d9805d50fe8e215a121f46eeca5"
+    },
+    "development/D-open-11-20261228/SHA256SUMS": {
+      "files": 24,
+      "sha256": "bf57021eb4afc9bcd1dacb26d3f85d474cdbc1fb1b0632c61dca8a8eb1374dee"
+    },
+    "development/D-open-12-20261228/SHA256SUMS": {
+      "files": 22,
+      "sha256": "a47b1cedeff71596ee6f716ca9a97ae6c5fe98fad6bc8d1e2bfcb4323937f743"
+    },
+    "development/D-open-13-20261228/SHA256SUMS": {
+      "files": 28,
+      "sha256": "d028eb480c1dc1aa39557e852bdf19d7e44eac4ca4a18bbfa44742d38907d0b7"
+    },
+    "development/D-open-34-20261229/SHA256SUMS": {
+      "files": 52,
+      "sha256": "b7bcdda87999970cb1e09db13d4cd9a8014842634b4ecb9c1b5266cf75e2767e"
+    },
+    "development/D-open-memory-20261230/SHA256SUMS": {
+      "files": 17,
+      "sha256": "c4d4578ea14723cd0c5bd41ec131ebd9e6e085e87bf5a4898bc16f93306fe3f8"
+    },
+    "development/D-routing-18-20261230/SHA256SUMS": {
+      "files": 12,
+      "sha256": "33d285be1bff12c9b0115f484376f6edd0694004d7254590838c2be247c853fc"
+    },
+    "development/D-routing-19-20261230/SHA256SUMS": {
+      "files": 18,
+      "sha256": "9e5c209cc689f029222dad8ef4d76c399482b28eeb12ebd1261c0536f2d5268e"
+    },
+    "development/D-routing-20-20261230/SHA256SUMS": {
+      "files": 17,
+      "sha256": "23a9f1a771186dd0238bd6c9c72f2bde4e39133a9b0ffa2b81298d7a3114257b"
+    },
+    "development/D-temporal-18-20261230/SHA256SUMS": {
+      "files": 19,
+      "sha256": "cbce592936d93e600caae47ed2ec958b325943dd9543c1c9f7f63e46d10cd796"
+    },
+    "development/D-temporal-19-20261230/SHA256SUMS": {
+      "files": 17,
+      "sha256": "9bbdae23f64ac6d329ea908a01de1fce562ae43d55cc5c64be1e5b230b8a52b0"
+    },
+    "development/D-temporal-20-20261230/SHA256SUMS": {
+      "files": 17,
+      "sha256": "98ae5cab81046f6902204eee178ccae55ee4e7264c434f3f159e65c41adfef54"
+    },
+    "imports/life-01/20261229/SHA256SUMS": {
+      "files": 108,
+      "sha256": "a4e59d8abb1c9d50fa48bc6bb27fd8d196ccc48bd4324083c7da8795897f9704"
+    },
+    "imports/life-02/20261229/SHA256SUMS": {
+      "files": 67,
+      "sha256": "8ebc12d0196c783dfa86caf1194b147782cbd18ea99f33f134b07b2019b1f55e"
+    },
+    "imports/life-h14/20261230/SHA256SUMS": {
+      "files": 73,
+      "sha256": "fd78ffc8e41b18798683bc83b849f4f5ac3fbadd7d9d50e4c2cb4c1f8b91a878"
+    },
+    "imports/life-h15/20261230/SHA256SUMS": {
+      "files": 228,
+      "sha256": "6f734777374b0f76f5ab31541de67d132d3a024b5e0565d4ae03c28213b31c98"
+    },
+    "imports/life-h16-s/20261230/SHA256SUMS": {
+      "files": 16,
+      "sha256": "6e347d4e93756c579afcf4a2e4292ccaebea0f8ec868966ea172bbbdadec97ce"
+    },
+    "imports/life-h16/20261230/SHA256SUMS": {
+      "files": 24,
+      "sha256": "277eb28a7f1bf3a5210477130fcfd47addb39344819771740da8f2188fc69e9c"
+    },
+    "imports/life-h17/20261230/SHA256SUMS": {
+      "files": 36,
+      "sha256": "8d784f191106ac5c7c47f3490e277d72ff9be0169873ac9265ef5f648a9f2d5f"
+    },
+    "imports/life-h18/20261230/SHA256SUMS": {
+      "files": 22,
+      "sha256": "994df1da630c91a638470de0e0bc4113f77dabaa9ae3ab343a4d692f99b2fb74"
+    },
+    "imports/life-h19/20261230/SHA256SUMS": {
+      "files": 32,
+      "sha256": "48c373d6f42c3e7a4c4f50c1c2e2791ddd0410527eb64bade23b1c59898f6229"
+    },
+    "imports/life-h20/20261230/SHA256SUMS": {
+      "files": 24,
+      "sha256": "1ccb1b07ece2aa09f87b496971442112f1148ab58842fbc79d619d4d2d9e78d2"
+    },
+    "parallel/20261230/round-18/SHA256SUMS": {
+      "files": 22,
+      "sha256": "e245c46abd928e88f43f58b547d3c1fe59ca6c9be9fd20e905c1f2616adbfc15"
+    },
+    "parallel/20261230/round-19/SHA256SUMS": {
+      "files": 26,
+      "sha256": "4b023a105f212eeadba2213c26b060ea6a3bed739bf950e9bb96eb201b350e37"
+    },
+    "parallel/20261230/round-20/SHA256SUMS": {
+      "files": 41,
+      "sha256": "27e3631746d2a241af10bc700d556941714885e5a777075b73e18d182d7105ce"
+    }
+  },
+  "protocol_commit": "5948b78608803784132b0f374742e3b3072354f6",
+  "raw_commit": "4ff38c189c98c0e8c381a48ab4b7878311df4344",
+  "references_only": [
+    "H19 cal/test/confirm",
+    "H19-P",
+    "H20 test/confirm",
+    "H20-P",
+    "H20-E",
+    "Open 11 trial and paired log",
+    "B69",
+    "D-invest-40"
+  ],
+  "related": [
+    {
+      "H19": "prior",
+      "H20": "diagnosis",
+      "starts": 640
+    },
+    {
+      "H19": "terminal",
+      "H20": "routing",
+      "starts": 192
+    }
+  ],
+  "repository": "Mitronomik/IPVP",
+  "source_refs": {
+    "ipvp-b-depth-20261229": "e5e8f93d390a824629812b123da8d050df615606",
+    "ipvp-d-life-20261229": "fa85e93c4c400d9430e13cc6090ad095afb4f806",
+    "ipvp-d-open-20261228": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+    "ipvp-d-open-m-h18-20261230": "4dec84587e98325f2dbf63fd354eb1cec2a4b1e0",
+    "ipvp-d-recheck-20261228": "8c0a07a254036a9d9fe8111c35495c1c30a92dad",
+    "ipvp-d-routing-20261229": "5c9b9a674d4a12bce1b5ab189e5279a655f7613b",
+    "ipvp-d-temporal-20261229": "ef6d0eef3890696ac13df63fac9439e2e1031ed4",
+    "ipvp-d0-20261228": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+    "ipvp-implementations-20261230": "6c486a71bbd5dc05a027002f52d0ef86faa88099",
+    "main": "66385bc1346bc1f5948bca3588508190473eb7f0"
+  },
+  "training": {
+    "H19": [
+      "prior",
+      "terminal"
+    ],
+    "H20": [
+      "diagnosis",
+      "routing"
+    ],
+    "open11": [
+      "A",
+      "B"
+    ]
+  }
+}

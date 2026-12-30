@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[IPVP-D · Выбор между новыми данными, повторным обучением и изменением сети](development/D-choice-data-20261230/)** · [3 328 учебных состояний](development/D-choice-data-20261230/derived/labels.csv.gz) · [Протокол и проверка](development/D-choice-data-20261230/DATA.md)
+
 **[Этап 20 · Где возникла ошибка](parallel/20261230/round-20/)** · [План](parallel/20261230/round-20/DESIGN.md)
 
 **[Этап 19 · Карта сети и её место в мире](parallel/20261230/round-19/)** · [План](parallel/20261230/round-19/DESIGN.md)

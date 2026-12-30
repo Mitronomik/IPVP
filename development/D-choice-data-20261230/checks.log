@@ -1,0 +1,28 @@
+SHA256SUMS 6678 files OK
+imports/life-01/20261229/SHA256SUMS 108 files OK
+imports/life-02/20261229/SHA256SUMS 67 files OK
+imports/life-h14/20261230/SHA256SUMS 73 files OK
+imports/life-h15/20261230/SHA256SUMS 228 files OK
+imports/life-h16/20261230/SHA256SUMS 24 files OK
+imports/life-h16-s/20261230/SHA256SUMS 16 files OK
+imports/life-h17/20261230/SHA256SUMS 36 files OK
+imports/life-h18/20261230/SHA256SUMS 22 files OK
+imports/life-h19/20261230/SHA256SUMS 32 files OK
+imports/life-h20/20261230/SHA256SUMS 24 files OK
+
+190901 192 113
+190902 192 124
+190903 192 120
+190904 192 123
+191001 640 465
+191002 640 477
+191003 640 484
+191004 640 484
+
+Source manifests verified 31
+H19/H20 starts 832, unique 832 states 3328 alternatives 14764
+H19 F/G ledgers 5718 actual final weights 2537
+test H19 eligible / G<F / twin changes, H20 correct / noisy addresses [483, 20, 1, 1171, 485, 462]
+confirm H19 eligible / G<F / twin changes, H20 correct / noisy addresses [483, 21, 3, 1183, 493, 462]
+Open 11 A/B 4608 world keys, 9216 rows each, 7680 reused, first choices 1283 / 1440
+Derived table and summary reproduced

@@ -1,0 +1,25 @@
+{
+  "Slot": {
+    "recovery": {
+      "satisfied": false,
+      "intersection": []
+    },
+    "accumulation": {
+      "satisfied": false,
+      "intersection": []
+    }
+  },
+  "Rel": {
+    "recovery": {
+      "satisfied": false,
+      "intersection": [
+        37,
+        41
+      ]
+    },
+    "accumulation": {
+      "satisfied": false,
+      "intersection": []
+    }
+  }
+}
