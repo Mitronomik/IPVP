@@ -1,0 +1,10 @@
+test_tied_controls (test_audit23.TestAudit.test_tied_controls) ... ok
+test_unrelated_choices (test_audit23.TestAudit.test_unrelated_choices) ... ok
+test_empty_paired_effect_and_holm (test_route23.RoutingTest.test_empty_paired_effect_and_holm) ... ok
+test_invalid_inputs (test_route23.RoutingTest.test_invalid_inputs) ... ok
+test_synthetic (test_route23.RoutingTest.test_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.193s
+
+OK

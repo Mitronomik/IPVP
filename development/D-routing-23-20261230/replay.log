@@ -1,0 +1,12 @@
+D-routing-23 False False
+test 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+confirm 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+test 1536 policy lines, 6144 windows and 61440 decisions exported
+confirm 1536 policy lines, 6144 windows and 61440 decisions exported
+summary.json matched
+58 arrays matched
+confirm.csv.gz 61440 records matched
+events.csv.gz 12288 records matched
+lives.csv 3072 records matched
+test.csv.gz 61440 records matched
+figure.svg matched
