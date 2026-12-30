@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[B-depth-15 · Когда стоит покупать дополнительные наблюдения](cycles/B-depth-15-20261230/)** · [Сводка этапа 15](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-15)
+
 **[B-depth-14 · Отказ от проб и повторная покупка при смене цены](cycles/B-depth-14-20261230/)** · [Сводка этапа 14](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-14)
 
 **[B-depth-13 · Пересмотр архива и окупаемость новых проб](cycles/B-depth-13-20261230/)** · [Сводка этапа 13](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-13)
