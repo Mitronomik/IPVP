@@ -1,0 +1,16 @@
+All 64 training blocks verified. 100 independent least squares solutions, max coefficient difference 2.055999814842835e-11
+All non-actor values, including the full recurrent core, identical by bytes.
+All 640 matched rows, old and replacement decisions, interventions and eligibility checked.
+3601 free and common-state decisions verified
+3602 free and common-state decisions verified
+3603 free and common-state decisions verified
+3604 free and common-state decisions verified
+3605 free and common-state decisions verified
+3606 free and common-state decisions verified
+3607 free and common-state decisions verified
+3608 free and common-state decisions verified
+3609 free and common-state decisions verified
+3610 free and common-state decisions verified
+3611 free and common-state decisions verified
+3612 free and common-state decisions verified
+3840 common-state rows, 6720 game rows, all criteria and final decisions verified.

@@ -1,0 +1,8 @@
+All 64 training blocks verified. 100 independent least squares solutions, max coefficient difference 2.055999814842835e-11
+All non-actor values, including the full recurrent core, identical by bytes.
+All 640 matched rows, old and replacement decisions, interventions and eligibility checked.
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest47/audit.py", line 170, in <module>
+    assert int(row['n'])==keep.sum() and int(row['correct'])==hit.sum()
+                                             ~~~^^^^^^^^^^^
+KeyError: 'correct'
