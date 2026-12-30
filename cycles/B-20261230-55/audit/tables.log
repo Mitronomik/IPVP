@@ -1,0 +1,10 @@
+results/gates.csv: OK
+results/intervals.csv: OK
+results/lines.csv: OK
+results/pairs.csv: OK
+results/roles.csv: OK
+results/test.csv.gz: OK
+A/results/intervals.csv: OK
+A/results/lines.csv: OK
+A/results/roles.csv: OK
+A/results/test.csv.gz: OK
