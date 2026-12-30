@@ -1,0 +1,5 @@
+arm,n,launched,healthy,false_launch,false_repair,hit,random_expected,sweep_expected,qualified,zero_loss,clean,calls
+foreign,8,4,5,4,0,3,2.149991734929734,4.051461988304093,2,2,2,22
+linear,8,8,5,0,0,8,2.149991734929734,4.051461988304093,7,7,7,8
+random,8,8,5,5,0,3,2.149991734929734,4.051461988304093,1,1,1,52
+self,8,8,5,0,0,8,2.149991734929734,4.051461988304093,7,7,7,8
