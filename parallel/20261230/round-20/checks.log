@@ -1,0 +1,91 @@
+SHA256SUMS 24 files OK 
+Life-H20
+ ----------------------------------------------------------------------
+Ran 10 tests in 0.070s
+
+OK
+SHA256SUMS 17 files OK 
+D-routing-20
+ ----------------------------------------------------------------------
+Ran 20 tests in 0.200s
+
+OK
+SHA256SUMS 17 files OK 
+D-temporal-20
+ ----------------------------------------------------------------------
+Ran 29 tests in 0.189s
+
+OK
+SHA256SUMS 24 files OK 
+B-depth-20
+test 6912 unit effects verified, max abs error 4.440892098500626e-16
+B-depth-20 True
+test 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+confirm 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+12 contrasts, closed testing, coverage and decision criteria matched ----------------------------------------------------------------------
+Ran 25 tests in 0.349s
+
+OK
+ ----------------------------------------------------------------------
+Ran 6 tests in 0.028s
+
+OK
+SHA256SUMS 40 files OK 
+Round 20: 40 files verified
+Life-H20 25 files including manifest
+D-routing-20 18 files including manifest
+D-temporal-20 18 files including manifest
+B-depth-20 25 files including manifest
+diagnosis 640 lines, max alarm discrepancy 2.8449465006019636e-16
+routing 192 lines, max alarm discrepancy 2.220446049250313e-16
+test 128 lines, max alarm discrepancy 2.0816681711721685e-16
+confirm 128 lines, max alarm discrepancy 2.3592239273284576e-16
+test 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK
+confirm 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK
+test 1536 decisions, 6144 alternative outcomes, 9216 permutations, 8 corrected tests OK
+confirm 1536 decisions, 6144 alternative outcomes, 9216 permutations, 8 corrected tests OK
+Independent audit passed, scientific criterion True
+Both cohorts and 3072 events, 3 diagnostic modes, 20 paired contrasts and all gates verified.
+569 summary fields and 44 paired arrays verified.
+test 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+confirm 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+12 contrasts, closed testing, coverage and decision criteria matched
+test 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 1.942890293094024e-16 MSE 5.551115123125783e-17
+confirm 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 2.0816681711721685e-16 MSE 5.551115123125783e-17
+test 1536 routes and delayed observations, 12288 Full/NoHistory posteriors, 3072 action choices. Max absolute discrepancy 4.440892098500626e-16
+confirm 1536 routes and delayed observations, 12288 Full/NoHistory posteriors, 3072 action choices. Max absolute discrepancy 4.996003610813204e-16
+test 512 healthy contribution matrices, 4608 node choices and 1536 threshold actions matched
+confirm 512 healthy contribution matrices, 4608 node choices and 1536 threshold actions matched
+All reports, twin outcomes, 3072 main decisions and H20-P paired diagnoses verified 
+Checking Git reader with staged copies of each registration, program and result
+Round 20: 40 files verified
+Life-H20 25 files including manifest
+D-routing-20 18 files including manifest
+D-temporal-20 18 files including manifest
+B-depth-20 25 files including manifest
+diagnosis 640 lines, max alarm discrepancy 2.8449465006019636e-16
+routing 192 lines, max alarm discrepancy 2.220446049250313e-16
+test 128 lines, max alarm discrepancy 2.0816681711721685e-16
+confirm 128 lines, max alarm discrepancy 2.3592239273284576e-16
+test 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK
+confirm 1536 cases, 6 policies, costs, repairs, confusion and 6 paired contrasts OK
+test 1536 decisions, 6144 alternative outcomes, 9216 permutations, 8 corrected tests OK
+confirm 1536 decisions, 6144 alternative outcomes, 9216 permutations, 8 corrected tests OK
+Independent audit passed, scientific criterion True
+Both cohorts and 3072 events, 3 diagnostic modes, 20 paired contrasts and all gates verified.
+569 summary fields and 44 paired arrays verified.
+test 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+confirm 128 line means, 1536 incidents, 4608 repair choices and 4 subgroups verified
+12 contrasts, closed testing, coverage and decision criteria matched
+test 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 1.942890293094024e-16 MSE 5.551115123125783e-17
+confirm 512 alarm triplets, 13824 MSE values for 9 action codes each on 32 held-out moves
+Maximum discrepancies: alarm 2.0816681711721685e-16 MSE 5.551115123125783e-17
+test 1536 routes and delayed observations, 12288 Full/NoHistory posteriors, 3072 action choices. Max absolute discrepancy 4.440892098500626e-16
+confirm 1536 routes and delayed observations, 12288 Full/NoHistory posteriors, 3072 action choices. Max absolute discrepancy 4.996003610813204e-16
+test 512 healthy contribution matrices, 4608 node choices and 1536 threshold actions matched
+confirm 512 healthy contribution matrices, 4608 node choices and 1536 threshold actions matched
+All reports, twin outcomes, 3072 main decisions and H20-P paired diagnoses verified 
+Staged Git reader passed
