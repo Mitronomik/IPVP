@@ -1,0 +1,48 @@
+ run  unchanged  remapped  noise  old_task  bytes  price  first  last  main  free1024  empty
+ 650       True      True   True      True   True   True   True  True  True      True   True
+ 651       True      True   True      True   True   True   True  True  True      True   True
+ 652       True      True   True      True   True   True   True  True  True      True   True
+ 653       True      True   True      True   True   True   True  True  True      True   True
+ 654       True      True   True      True   True   True   True  True  True      True   True
+Main: 5 / 5 True
+law     choice
+first   extend    5
+invert  read      5
+last    extend    5
+noise   keep      4
+        read      1
+same    keep      5
+                          keep     read  candidate    agent     sham  all_queries  both  swap
+law    group    stage                                                                        
+first  empty    post   0.50820  0.67031    1.00000  1.00000  0.50820      1.00000   NaN   NaN
+                pre    1.00000  0.50469    1.00000  1.00000  1.00000      1.00000   NaN   NaN
+       first    pre    0.50000  0.50000    1.00000  1.00000  0.50000      1.00000   1.0   0.0
+       free1024 post   0.52070  0.67695    1.00000  1.00000  0.52070      1.00000   NaN   NaN
+                pre    0.50664  0.67695    1.00000  1.00000  0.50664      1.00000   NaN   NaN
+       free64   post   0.50820  0.67578    1.00000  1.00000  0.50820      1.00000   NaN   NaN
+                pre    0.50156  0.67578    1.00000  1.00000  0.50156      1.00000   NaN   NaN
+invert empty    post   0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+                pre    0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+       free1024 post   0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+                pre    0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+       free64   post   0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+                pre    0.00000  1.00000        NaN  1.00000  0.20000      1.00000   NaN   NaN
+last   empty    post   0.52109  0.65664    1.00000  1.00000  0.54820      1.00000   NaN   NaN
+                pre    1.00000  0.50469    1.00000  1.00000  0.90094      1.00000   NaN   NaN
+       free1024 post   0.51719  0.67109    1.00000  1.00000  0.54797      1.00000   NaN   NaN
+                pre    0.52578  0.65078    1.00000  1.00000  0.55078      1.00000   NaN   NaN
+       free64   post   0.51289  0.67422    1.00000  1.00000  0.54516      1.00000   NaN   NaN
+                pre    0.51523  0.68086    1.00000  1.00000  0.54836      1.00000   NaN   NaN
+       last     pre    0.50000  0.50000    1.00000  1.00000  0.50000      1.00000   1.0   0.0
+noise  empty    post   0.50117  0.50406    0.50016  0.50117  0.50320      0.49833   NaN   NaN
+                pre    0.50234  0.50219    0.49859  0.50195  0.50141      0.50188   NaN   NaN
+       free1024 post   0.49375  0.50281    0.50430  0.49625  0.49445      0.50082   NaN   NaN
+                pre    0.51094  0.50008    0.49867  0.50648  0.50938      0.50479   NaN   NaN
+       free64   post   0.49805  0.49586    0.50234  0.49734  0.49562      0.49906   NaN   NaN
+                pre    0.50000  0.49820    0.49875  0.49906  0.49781      0.49883   NaN   NaN
+same   empty    post   1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
+                pre    1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
+       free1024 post   1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
+                pre    1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
+       free64   post   1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
+                pre    1.00000  1.00000        NaN  1.00000  1.00000      1.00000   NaN   NaN
