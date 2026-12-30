@@ -1,0 +1,19 @@
+test_disjoint_lines (test_life16.Gate.test_disjoint_lines) ... ok
+test_no_access_on_stop (test_life16.Gate.test_no_access_on_stop) ... ok
+test_no_peeking_at_second_probe (test_life16.Gate.test_no_peeking_at_second_probe) ... ok
+test_only_ordered_evidence (test_life16.Gate.test_only_ordered_evidence) ... ok
+test_stops_on_ties (test_life16.Gate.test_stops_on_ties) ... ok
+test_train_constant_targets (test_life16.Gate.test_train_constant_targets) ... ok
+test_duplicate_and_out_of_order (test_life16.Physics.test_duplicate_and_out_of_order) ... ok
+test_exact_rollback_and_independent_retry (test_life16.Physics.test_exact_rollback_and_independent_retry) ... ok
+test_growth (test_life16.Physics.test_growth) ... ok
+test_integer_budget_and_first_generation_only (test_life16.Physics.test_integer_budget_and_first_generation_only) ... ok
+test_order_does_not_change_direct_evidence (test_life16.Physics.test_order_does_not_change_direct_evidence) ... ok
+test_both_periods (test_life16.Statistics.test_both_periods) ... ok
+test_error_bounds (test_life16.Statistics.test_error_bounds) ... ok
+test_series_and_sign (test_life16.Statistics.test_series_and_sign) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.024s
+
+OK

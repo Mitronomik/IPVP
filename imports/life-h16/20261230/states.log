@@ -1,0 +1,9 @@
+series 1 24 lines verified
+series 2 24 lines verified
+series 3 24 lines verified
+series 4 24 lines verified
+96 independent warm-ups, 768 pre-decision states, 768 A, 1536 T replays
+46080 potential steps and bills checked, 4608 actual generations, 52340 deployment gradient updates, 9216 actual exam MSEs
+Paid A and T counts: [81, 72] stage by action: [[548, 96], [50, 17], [14, 14], [5, 9], [6, 9]]
+Maximum absolute gaps: {'feature': 5.551115123125783e-17, 'snapshot': 0.0, 'invariance': 2.220446049250313e-16, 'passive': 5.551115123125783e-17, 'trial': 8.326672684688674e-17, 'deployed': 0.0, 'exam': 5.551115123125783e-17}
+PASS. D0 world, initialization, gradients and v02 warm-up shared. Tolerance 1e-12.

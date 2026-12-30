@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Life-H16 · Самостоятельная проверка роста на копии сети](imports/life-h16/20261230/)** · [Сводка этапа 16](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-16)
+
 **[Life-H15 · Когда сети выгодно расти](imports/life-h15/20261230/)** · [Сводка этапа 15](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-15)
 
 **[Life-H14 · Возобновление поиска расширения на линиях Life 0.2](imports/life-h14/20261230/)** · [Сводка этапа 14](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-14)
