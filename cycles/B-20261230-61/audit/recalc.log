@@ -3,3 +3,6 @@ results/episodes.csv.gz: OK
 results/lines.csv: OK
 results/paired.csv: OK
 results/summary.csv: OK
+results/delay.csv: OK
+results/delay_lines.csv: OK
+results/delay_pairs.csv.gz: OK
