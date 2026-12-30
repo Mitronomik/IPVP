@@ -1,0 +1,118 @@
+SHA256SUMS 32 files OK 
+Life-H23
+ ----------------------------------------------------------------------
+Ran 8 tests in 0.096s
+
+OK
+SHA256SUMS 22 files OK 
+D-routing-23
+ ----------------------------------------------------------------------
+Ran 5 tests in 1.883s
+
+OK
+SHA256SUMS 23 files OK 
+D-temporal-23
+ ----------------------------------------------------------------------
+Ran 32 tests in 0.344s
+
+OK
+SHA256SUMS 31 files OK 
+B-depth-23
+ ----------------------------------------------------------------------
+Ran 19 tests in 0.770s
+
+OK
+ ----------------------------------------------------------------------
+Ran 8 tests in 0.024s
+
+OK
+SHA256SUMS 29 files OK 
+Round 23: 29 files verified
+Life-H23 33 files including manifest
+D-routing-23 23 files including manifest
+D-temporal-23 24 files including manifest
+B-depth-23 32 files including manifest
+7 initial files identical after diagnostic fix
+test 737280 decisions validated, 8 contrasts, Holm, 128 eligible lines
+confirm 737280 decisions validated, 8 contrasts, Holm, 118 eligible lines
+H23 Life practical False
+test 6144 incidents, 196608 movements, 552960 MSEs, 737280 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+W4-W5 and W8-W9 routes match through switch. W6-W7 match W0 before source changes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'loss_W4': 1.1102230246251565e-16, 'loss_W5': 5.551115123125783e-17, 'loss_W6': 1.1102230246251565e-16, 'loss_W7': 1.1102230246251565e-16, 'loss_W8': 5.551115123125783e-17, 'loss_W9': 1.1102230246251565e-16, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 552960 MSEs, 737280 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+W4-W5 and W8-W9 routes match through switch. W6-W7 match W0 before source changes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.3877787807814457e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 8.326672684688674e-17, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 8.326672684688674e-17, 'loss_W3': 5.551115123125783e-17, 'loss_W4': 8.326672684688674e-17, 'loss_W5': 5.551115123125783e-17, 'loss_W6': 8.326672684688674e-17, 'loss_W7': 8.326672684688674e-17, 'loss_W8': 5.551115123125783e-17, 'loss_W9': 8.326672684688674e-17, 'last_W2': 8.326672684688674e-17, 'J': 8.326672684688674e-17}
+test
+s+ 5 available 128 positive decisions by source [29, 65] of 256 base states
+s+ 6 available 128 positive decisions by source [36, 70] of 256 base states
+737280 choices, gate scores, 12-step history, eligibility and interventions verified
+confirm
+s+ 5 available 128 positive decisions by source [37, 53] of 256 base states
+s+ 6 available 118 positive decisions by source [34, 71] of 256 base states
+737280 choices, gate scores, 12-step history, eligibility and interventions verified
+test 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+confirm 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+test
+30 arrays, 737 runs, 9 paired contrasts and 12 policies verified
+confirm
+30 arrays, 1017 runs, 9 paired contrasts and 12 policies verified
+D-temporal response False practical False
+Training: 128 lines, 2 targets, 3 random projections and 18 ridge normal equations verified.
+Minimum training cost threshold: 0.00025
+test 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+confirm 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+End-to-end criterion: False
+test 6144 physical inputs, 6 matched worlds, 110592 choices and charges, 5 paired tests OK
+test Full total additional probes after change (Empty, Reading, Advice) [79, -12, 17]
+confirm 6144 physical inputs, 6 matched worlds, 110592 choices and charges, 5 paired tests OK
+confirm Full total additional probes after change (Empty, Reading, Advice) [70, -29, -8]
+H23-S transfer False weaker True
+Verified four studies and H23-S including 1474560 and 221184 decisions 
+Checking Git reader with staged copies of each registration, program and result
+Round 23: 29 files verified
+Life-H23 33 files including manifest
+D-routing-23 23 files including manifest
+D-temporal-23 24 files including manifest
+B-depth-23 32 files including manifest
+7 initial files identical after diagnostic fix
+test 737280 decisions validated, 8 contrasts, Holm, 128 eligible lines
+confirm 737280 decisions validated, 8 contrasts, Holm, 118 eligible lines
+H23 Life practical False
+test 6144 incidents, 196608 movements, 552960 MSEs, 737280 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+W4-W5 and W8-W9 routes match through switch. W6-W7 match W0 before source changes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.6653345369377348e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 1.1102230246251565e-16, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 5.551115123125783e-17, 'loss_W3': 5.551115123125783e-17, 'loss_W4': 1.1102230246251565e-16, 'loss_W5': 5.551115123125783e-17, 'loss_W6': 1.1102230246251565e-16, 'loss_W7': 1.1102230246251565e-16, 'loss_W8': 5.551115123125783e-17, 'loss_W9': 1.1102230246251565e-16, 'last_W2': 5.551115123125783e-17, 'J': 1.1102230246251565e-16}
+confirm 6144 incidents, 196608 movements, 552960 MSEs, 737280 billed choices
+W1-W3 prefixes through t=46 and W2-W3 routes match. Checked 1152 external final W2 losses.
+W4-W5 and W8-W9 routes match through switch. W6-W7 match W0 before source changes.
+Maximum absolute differences {'initial': 0.0, 'loss_gain': 0.0, 'drift': 2.220446049250313e-16, 'contrib': 0.0, 'reading': 3.3306690738754696e-16, 'effect': 1.3877787807814457e-16, 'delayed': 3.3306690738754696e-16, 'alignment': 1.6653345369377348e-16, 'alarm': 0.0, 'loss_W0': 8.326672684688674e-17, 'loss_W1': 5.551115123125783e-17, 'loss_W2': 8.326672684688674e-17, 'loss_W3': 5.551115123125783e-17, 'loss_W4': 8.326672684688674e-17, 'loss_W5': 5.551115123125783e-17, 'loss_W6': 8.326672684688674e-17, 'loss_W7': 8.326672684688674e-17, 'loss_W8': 5.551115123125783e-17, 'loss_W9': 8.326672684688674e-17, 'last_W2': 8.326672684688674e-17, 'J': 8.326672684688674e-17}
+test
+s+ 5 available 128 positive decisions by source [29, 65] of 256 base states
+s+ 6 available 128 positive decisions by source [36, 70] of 256 base states
+737280 choices, gate scores, 12-step history, eligibility and interventions verified
+confirm
+s+ 5 available 128 positive decisions by source [37, 53] of 256 base states
+s+ 6 available 118 positive decisions by source [34, 71] of 256 base states
+737280 choices, gate scores, 12-step history, eligibility and interventions verified
+test 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+confirm 737280 decisions, states, costs, terminal pair, 6144 windows and 11 paired tests OK
+test
+30 arrays, 737 runs, 9 paired contrasts and 12 policies verified
+confirm
+30 arrays, 1017 runs, 9 paired contrasts and 12 policies verified
+D-temporal response False practical False
+Training: 128 lines, 2 targets, 3 random projections and 18 ridge normal equations verified.
+Minimum training cost threshold: 0.00025
+test 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+confirm 20736 decisions, matching prefix states, forecasts, 9 tests and Holm verdicts.
+End-to-end criterion: False
+test 6144 physical inputs, 6 matched worlds, 110592 choices and charges, 5 paired tests OK
+test Full total additional probes after change (Empty, Reading, Advice) [79, -12, 17]
+confirm 6144 physical inputs, 6 matched worlds, 110592 choices and charges, 5 paired tests OK
+confirm Full total additional probes after change (Empty, Reading, Advice) [70, -29, -8]
+H23-S transfer False weaker True
+Source tables from D45 and B75 verified
+Verified four studies and H23-S including 1474560 and 221184 decisions 
+Staged Git reader passed

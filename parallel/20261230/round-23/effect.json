@@ -1,0 +1,48 @@
+{
+  "test": {
+    "positions": 256,
+    "eligible": 256,
+    "score_changed": 256,
+    "purchase_changed": 38,
+    "aligned_better": 28,
+    "aligned_worse": 10,
+    "mean_aligned_advantage": 0.0016063221366521556,
+    "by_world": {
+      "quiet": {
+        "changed": 15,
+        "better": 14,
+        "worse": 1,
+        "mean": 5.312500000000006e-05
+      },
+      "hidden": {
+        "changed": 23,
+        "better": 14,
+        "worse": 9,
+        "mean": 0.003159519273304311
+      }
+    }
+  },
+  "confirm": {
+    "positions": 256,
+    "eligible": 236,
+    "score_changed": 256,
+    "purchase_changed": 41,
+    "aligned_better": 26,
+    "aligned_worse": 15,
+    "mean_aligned_advantage": 0.00025014145960015714,
+    "by_world": {
+      "quiet": {
+        "changed": 20,
+        "better": 20,
+        "worse": 0,
+        "mean": 7.031250000000023e-05
+      },
+      "hidden": {
+        "changed": 21,
+        "better": 6,
+        "worse": 15,
+        "mean": 0.0004299704192003141
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="508" viewBox="0 0 1040 508" role="img" aria-labelledby="name description">
+<title id="name">Дополнительные проверки после скрытого сбоя</title>
+<desc id="description">Средние разности и парные интервалы. Две панели дают устойчивый положительный эффект только при пустом ответе датчика в исправной системе.</desc>
+<rect width="1040" height="508" fill="#fafbfc"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#192d3a">
+<text x="30" y="40" text-anchor="start" fill="#192d3a" font-size="26" font-weight="700">Как меняется число проверок после скрытого сбоя</text>
+<text x="30" y="73" text-anchor="start" fill="#192d3a" font-size="17" font-weight="400">Разность между сбоем и исправной системой за пять шагов после перехода</text>
+<path d="M30 122 L1010 122" stroke="#d5dee4" stroke-width="1"/>
+<path d="M30 217 L1010 217" stroke="#d5dee4" stroke-width="1"/>
+<path d="M30 312 L1010 312" stroke="#d5dee4" stroke-width="1"/>
+<path d="M30 407 L1010 407" stroke="#d5dee4" stroke-width="1"/>
+<path d="M321.0 122 L321.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="321.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">−0,4</text>
+<path d="M405.0 122 L405.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="405.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">−0,2</text>
+<path d="M489.0 122 L489.0 407" stroke="#607889" stroke-width="2"/>
+<text x="489.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">0</text>
+<path d="M573.0 122 L573.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="573.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">+0,2</text>
+<path d="M657.0 122 L657.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="657.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">+0,4</text>
+<path d="M741.0 122 L741.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="741.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">+0,6</text>
+<path d="M825.0 122 L825.0 407" stroke="#d5dee4" stroke-width="1"/>
+<text x="825.0" y="435" text-anchor="middle" fill="#192d3a" font-size="14" font-weight="500">+0,8</text>
+<text x="30" y="175" text-anchor="start" fill="#192d3a" font-size="17" font-weight="600">Пустой ответ</text>
+<circle cx="600" cy="101" r="6" fill="#006c77"/>
+<text x="612" y="106" text-anchor="start" fill="#006c77" font-size="16" font-weight="600">test</text>
+<path d="M684.27 154 L812.17 154" stroke="#006c77" stroke-width="3"/>
+<circle cx="748.22" cy="154" r="6" fill="#006c77"/>
+<text x="982" y="160" text-anchor="end" fill="#006c77" font-size="17" font-weight="600">+0,617</text>
+<circle cx="728" cy="101" r="6" fill="#9d451c"/>
+<text x="740" y="106" text-anchor="start" fill="#9d451c" font-size="16" font-weight="600">confirm</text>
+<path d="M649.79 186 L787.59 186" stroke="#9d451c" stroke-width="3"/>
+<circle cx="718.69" cy="186" r="6" fill="#9d451c"/>
+<text x="982" y="192" text-anchor="end" fill="#9d451c" font-size="17" font-weight="600">+0,547</text>
+<text x="30" y="270" text-anchor="start" fill="#192d3a" font-size="17" font-weight="600">Всегда есть диагноз</text>
+<path d="M384.81 249 L514.44 249" stroke="#006c77" stroke-width="3"/>
+<circle cx="449.62" cy="249" r="6" fill="#006c77"/>
+<text x="982" y="255" text-anchor="end" fill="#006c77" font-size="17" font-weight="600">−0,094</text>
+<path d="M334.66 281 L453.03 281" stroke="#9d451c" stroke-width="3"/>
+<circle cx="393.84" cy="281" r="6" fill="#9d451c"/>
+<text x="982" y="287" text-anchor="end" fill="#9d451c" font-size="17" font-weight="600">−0,227</text>
+<text x="30" y="365" text-anchor="start" fill="#192d3a" font-size="17" font-weight="600">Диагноз и совет</text>
+<path d="M501.18 344 L588.38 344" stroke="#006c77" stroke-width="3"/>
+<circle cx="544.78" cy="344" r="6" fill="#006c77"/>
+<text x="982" y="350" text-anchor="end" fill="#006c77" font-size="17" font-weight="600">+0,133</text>
+<path d="M433.97 376 L491.53 376" stroke="#9d451c" stroke-width="3"/>
+<circle cx="462.75" cy="376" r="6" fill="#9d451c"/>
+<text x="982" y="382" text-anchor="end" fill="#9d451c" font-size="17" font-weight="600">−0,062</text>
+<text x="30" y="478" text-anchor="start" fill="#495e6d" font-size="16" font-weight="400">Линии показывают парные 95% интервалы. В каждой панели 128 новых стартов D0.</text>
+</g>
+</svg>
