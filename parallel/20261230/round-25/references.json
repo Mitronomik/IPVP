@@ -1,0 +1,46 @@
+{
+  "B77": {
+    "ref": "0963638fb10062560b3d022845a47127be9466c5",
+    "path": "cycles/B-20261230-77/results/criteria.csv",
+    "sha256": "be22f48347bb786e4ce369af93c19841d9ae8a4a79ac964a3c2919ccf00e4cef",
+    "n": 8,
+    "passed": 2,
+    "means": {
+      "joint": 0.6732325189985999,
+      "paired_success": 0.41796875,
+      "return_end": 0.766387939453125,
+      "brief_end": 0.857635498046875
+    }
+  },
+  "D48": {
+    "ref": "488dd1b0089a67b1001c79ce99d4f217f7386880",
+    "path": "development/D-invest-48-20261230/results/criteria.csv",
+    "sha256": "4e77e1b7e03091b54e754747b9383b0236cfa3c4d551406b764997b6bdc320ad",
+    "n": 10,
+    "passed": 0,
+    "means": {
+      "acc_G": 0.6869669596354167,
+      "acc_W": 0.7098036024305556,
+      "acc_H": 0.6517171223958333,
+      "acc_O": 0.6048692491319444
+    },
+    "W_better": 10
+  },
+  "B78": {
+    "ref": "c00a6a124446a47afeb4e131b64c2161ed0d3324",
+    "path": "cycles/B-20261230-78/results/criteria.csv",
+    "sha256": "f8eeae18cf3a75b1e7f77dde47f18d9fdc23b18522a45d4f5cbafc2bf308bc6d",
+    "n": 16,
+    "passed": 0,
+    "test": {
+      "behavior": 8,
+      "memory": 0,
+      "passed": 0
+    },
+    "confirm": {
+      "behavior": 8,
+      "memory": 0,
+      "passed": 0
+    }
+  }
+}
