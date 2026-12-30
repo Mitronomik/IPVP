@@ -1,0 +1,215 @@
+{
+  "branches": {
+    "ipvp-b-depth-20261229": {
+      "sha": "467275da11bd2b70596343f3f722b9ff830b0503",
+      "msg": "Publish B-depth-15 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d0-20261228": {
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "msg": "IPVP-D0: bounded growing recurrent world-model pilot and paired diagnostic (35 runs)"
+    },
+    "ipvp-d-life-20261229": {
+      "sha": "92e0b8e90d977705634b877e3eddba70e7c54768",
+      "msg": "Publish Life-H15 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d-open-20261228": {
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "msg": "IPVP-D v0.25: report incomplete recovery from selective sampling, replay, diagnostics and branch checks"
+    },
+    "ipvp-d-recheck-20261228": {
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "msg": "Report D-invest-31 deferral, cost of extra orders and verified D30 replay"
+    },
+    "ipvp-d-routing-20261229": {
+      "sha": "ff944b137cfcc39bf9d7c4322ac0c07e2461a6aa",
+      "msg": "Publish D-routing-15 findings, independent checks, tests and checksums"
+    },
+    "ipvp-d-temporal-20261229": {
+      "sha": "13469152fcfae8b69c71a399107d4b1bd2010a3d",
+      "msg": "Publish D-temporal-15 findings, independent checks, tests and checksums"
+    },
+    "main": {
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "msg": "Publish B59 and B59A order controls, matched switches, limits and reproducibility"
+    }
+  },
+  "studies": [
+    {
+      "k": "life16",
+      "id": "Life-H16",
+      "branch": "ipvp-d-life-20261229",
+      "folder": "imports/life-h16/20261230",
+      "script": "life16.py",
+      "base": "92e0b8e90d977705634b877e3eddba70e7c54768",
+      "plan": "2471f9ce09ced37f363512cefbc15cf3b6b2a38c",
+      "code": "b53e8fb03ff7a47aa4a8f7bab305b371170c3044"
+    },
+    {
+      "k": "route16",
+      "id": "D-routing-16",
+      "branch": "ipvp-d-routing-20261229",
+      "folder": "development/D-routing-16-20261230",
+      "script": "route16.py",
+      "base": "ff944b137cfcc39bf9d7c4322ac0c07e2461a6aa",
+      "plan": "22f4ebe9a653f787a7cfe019a819fe103a35a64c",
+      "code": "e1dce3b9f4706c433f12927072274b0c76e95cb4"
+    },
+    {
+      "k": "time16",
+      "id": "D-temporal-16",
+      "branch": "ipvp-d-temporal-20261229",
+      "folder": "development/D-temporal-16-20261230",
+      "script": "time16.py",
+      "base": "13469152fcfae8b69c71a399107d4b1bd2010a3d",
+      "plan": "7e5884a10aa23440d445939cc090cc4b971b998b",
+      "code": "7c0539e431bb97f1ba0a16c83545eeec2d2c5675"
+    },
+    {
+      "k": "depth16",
+      "id": "B-depth-16",
+      "branch": "ipvp-b-depth-20261229",
+      "folder": "cycles/B-depth-16-20261230",
+      "script": "depth16.py",
+      "base": "467275da11bd2b70596343f3f722b9ff830b0503",
+      "plan": "cd0b8cacbfdb0bd43b97311401b853e230f06316",
+      "code": "e2e127e45bc983a34372b450298fadf01ce00aa7"
+    }
+  ],
+  "evidence": [
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-59/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-58/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-58/correction57.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-57/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-56/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-55/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-54/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-53/decision.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "cycles/B-20261230-52/decision.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-31-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-30-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-29-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-28-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-27-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-26-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-25-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-24-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-23-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-recheck-20261228",
+      "sha": "10fe2373528b80159f9697082b4aabb88fca9797",
+      "path": "development/D-invest-22-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-open-20261228",
+      "sha": "7538d0a81ee43126c5970b9393630a8b02c8eff6",
+      "path": "development/D-open-34-20261229/README.md"
+    },
+    {
+      "branch": "ipvp-d0-20261228",
+      "sha": "7ae02235516fee3ed666303c1f7e7e47b432b4fd",
+      "path": "development/D-20261228-01/DIAGNOSTIC.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "research/README.md"
+    },
+    {
+      "branch": "main",
+      "sha": "c2559b4805fdf253bbc4493bbacdaa7449e13be3",
+      "path": "parallel/20261229/review-12/README.md"
+    },
+    {
+      "branch": "ipvp-d-life-20261229",
+      "sha": "92e0b8e90d977705634b877e3eddba70e7c54768",
+      "path": "imports/life-h15/20261230/README.md"
+    },
+    {
+      "branch": "ipvp-b-depth-20261229",
+      "sha": "467275da11bd2b70596343f3f722b9ff830b0503",
+      "path": "cycles/B-depth-15-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-routing-20261229",
+      "sha": "ff944b137cfcc39bf9d7c4322ac0c07e2461a6aa",
+      "path": "development/D-routing-15-20261230/README.md"
+    },
+    {
+      "branch": "ipvp-d-temporal-20261229",
+      "sha": "13469152fcfae8b69c71a399107d4b1bd2010a3d",
+      "path": "development/D-temporal-15-20261230/README.md"
+    }
+  ]
+}
