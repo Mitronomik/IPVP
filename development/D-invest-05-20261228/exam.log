@@ -1,0 +1,19 @@
+11 pool archive error 1.6653345369377348e-16
+11 varied archive error 0.0
+11 1 [('core', 'precise_cross|keep0|switch1|drop'), ('control', '')]
+11 2 [('core', ''), ('control', '')]
+11 3 [('core', ''), ('control', '')]
+11 4 [('core', 'defer|request'), ('control', '')]
+23 pool archive error 2.220446049250313e-16
+23 varied archive error 0.0
+23 1 [('core', ''), ('control', '')]
+23 2 [('core', 'keep0'), ('control', '')]
+23 3 [('core', 'defer'), ('control', '')]
+23 4 [('core', 'defer|request'), ('control', '')]
+37 pool archive error 1.6653345369377348e-16
+37 varied archive error 0.0
+37 1 [('core', ''), ('control', '')]
+37 2 [('core', ''), ('control', '')]
+37 3 [('core', ''), ('control', '')]
+37 4 [('core', ''), ('control', '')]
+Conjunction False

@@ -1,0 +1,148 @@
+{
+  "panels": [
+    {
+      "price": 0.1,
+      "horizon": 1,
+      "simple": 3,
+      "purchases": 31,
+      "beneficial_vs_backup": 21,
+      "beneficial_vs_all": 10,
+      "harm_vs_backup": 10,
+      "harm_vs_all": 21,
+      "missed_vs_backup": 71,
+      "conflicting_111_pairs": 19,
+      "fixed_comparison": {
+        "current": -8.318377997693576e-05,
+        "old": 1.062513630317077e-06,
+        "fees": 8.290250000000002e-05
+      },
+      "backup_comparison": {
+        "current": 2.0135064505851733e-05,
+        "old": -3.031919125389157e-07,
+        "fees": 2.8091666666666697e-06
+      }
+    },
+    {
+      "price": 0.1,
+      "horizon": 6,
+      "simple": 3,
+      "purchases": 53,
+      "beneficial_vs_backup": 42,
+      "beneficial_vs_all": 28,
+      "harm_vs_backup": 11,
+      "harm_vs_all": 25,
+      "missed_vs_backup": 46,
+      "conflicting_111_pairs": 15,
+      "fixed_comparison": {
+        "current": -8.858166554564115e-05,
+        "old": -6.552961721691907e-06,
+        "fees": 9.858750000000003e-05
+      },
+      "backup_comparison": {
+        "current": 8.16320236492359e-05,
+        "old": -8.273604153191486e-06,
+        "fees": 5.897500000000007e-06
+      }
+    },
+    {
+      "price": 1.0,
+      "horizon": 1,
+      "simple": 3,
+      "purchases": 25,
+      "beneficial_vs_backup": 13,
+      "beneficial_vs_all": 7,
+      "harm_vs_backup": 12,
+      "harm_vs_all": 18,
+      "missed_vs_backup": 59,
+      "conflicting_111_pairs": 18,
+      "fixed_comparison": {
+        "current": -8.537574218839458e-05,
+        "old": 5.923725180078643e-07,
+        "fees": 7.371250000000001e-05
+      },
+      "backup_comparison": {
+        "current": 1.7943102294392924e-05,
+        "old": -7.733330248481283e-07,
+        "fees": -6.3808333333333325e-06
+      }
+    },
+    {
+      "price": 1.0,
+      "horizon": 6,
+      "simple": 3,
+      "purchases": 52,
+      "beneficial_vs_backup": 33,
+      "beneficial_vs_all": 21,
+      "harm_vs_backup": 19,
+      "harm_vs_all": 31,
+      "missed_vs_backup": 24,
+      "conflicting_111_pairs": 16,
+      "fixed_comparison": {
+        "current": -8.861530418881666e-05,
+        "old": -6.584541811369136e-06,
+        "fees": 8.300000000000003e-05
+      },
+      "backup_comparison": {
+        "current": 8.15983850060604e-05,
+        "old": -8.305184242868716e-06,
+        "fees": -9.689999999999997e-06
+      }
+    },
+    {
+      "price": 16.0,
+      "horizon": 1,
+      "simple": 3,
+      "purchases": 0,
+      "beneficial_vs_backup": 0,
+      "beneficial_vs_all": 0,
+      "harm_vs_backup": 0,
+      "harm_vs_all": 0,
+      "missed_vs_backup": 17,
+      "conflicting_111_pairs": 6,
+      "fixed_comparison": {
+        "current": -0.00010331884448278751,
+        "old": 1.3657055428559917e-06,
+        "fees": 8.009333333333334e-05
+      },
+      "backup_comparison": {
+        "current": 0.0,
+        "old": 0.0,
+        "fees": 0.0
+      }
+    },
+    {
+      "price": 16.0,
+      "horizon": 6,
+      "simple": 3,
+      "purchases": 0,
+      "beneficial_vs_backup": 0,
+      "beneficial_vs_all": 0,
+      "harm_vs_backup": 0,
+      "harm_vs_all": 0,
+      "missed_vs_backup": 7,
+      "conflicting_111_pairs": 0,
+      "fixed_comparison": {
+        "current": -0.00017021368919487704,
+        "old": 1.720642431499579e-06,
+        "fees": 9.269000000000002e-05
+      },
+      "backup_comparison": {
+        "current": 0.0,
+        "old": 0.0,
+        "fees": 0.0
+      }
+    }
+  ],
+  "overall": {
+    "fixed_comparison": {
+      "current": -0.00010321483759624211,
+      "old": -1.3993782350634214e-06,
+      "fees": 8.516430555555556e-05
+    },
+    "backup_comparison": {
+      "current": 3.355142924259016e-05,
+      "old": -2.942552222241208e-06,
+      "fees": -1.2273611111111089e-06
+    }
+  }
+}

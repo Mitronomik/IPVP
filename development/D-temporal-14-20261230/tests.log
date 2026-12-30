@@ -1,0 +1,22 @@
+test_both_short_must_lose (test_time14.ChoiceTests.test_both_short_must_lose) ... ok
+test_contradictory_evidence_can_be_wrong (test_time14.ChoiceTests.test_contradictory_evidence_can_be_wrong) ... ok
+test_distinct_coverage_threshold (test_time14.ChoiceTests.test_distinct_coverage_threshold) ... ok
+test_joint_success (test_time14.ChoiceTests.test_joint_success) ... ok
+test_no_splicing (test_time14.ChoiceTests.test_no_splicing) ... ok
+test_permutation_matches_groups (test_time14.ChoiceTests.test_permutation_matches_groups) ... ok
+test_small_p_negative_is_not_win (test_time14.ChoiceTests.test_small_p_negative_is_not_win) ... ok
+test_differing_masks (test_time14.StimulusTests.test_differing_masks) ... ok
+test_invalid_payments (test_time14.StimulusTests.test_invalid_payments) ... ok
+test_no_current_feedback (test_time14.StimulusTests.test_no_current_feedback) ... ok
+test_noise_uses_null_advice (test_time14.StimulusTests.test_noise_uses_null_advice) ... ok
+test_observation_balance (test_time14.StimulusTests.test_observation_balance) ... ok
+test_own_matches_substitution (test_time14.StimulusTests.test_own_matches_substitution) ... ok
+test_prefix_equal_through_switch (test_time14.StimulusTests.test_prefix_equal_through_switch) ... ok
+test_restored_at_f (test_time14.StimulusTests.test_restored_at_f) ... ok
+test_schedule (test_time14.StimulusTests.test_schedule) ... ok
+test_verify_archive_mutation (test_time14.StimulusTests.test_verify_archive_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.704s
+
+OK

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="428" viewBox="0 0 1000 428" role="img" aria-labelledby="title desc">
+<title id="title">Парная разность ошибок в тридцати жизнях</title>
+<desc id="desc">Две крупные ошибки одношагового прогноза во второй серии заметно увеличили средний выигрыш длинного горизонта.</desc>
+<rect width="1000" height="428" rx="14" fill="#f7f9fc"/><g font-family="Arial, sans-serif" fill="#1e3046">
+<text x="32" y="39" text-anchor="start" font-size="24" font-weight="700">В каких жизнях помог прогноз на 48 запросов</text>
+<text x="32" y="69" text-anchor="start" font-size="16" font-weight="400">Первичная ошибка при горизонте 1 минус ошибка при горизонте 48</text>
+<line x1="95" y1="351.5" x2="969" y2="351.5" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="356.5" text-anchor="end" font-size="13" font-weight="400">-0,05</text>
+<line x1="95" y1="310" x2="969" y2="310" stroke="#708399" stroke-width="2"/>
+<text x="83" y="315" text-anchor="end" font-size="13" font-weight="400">0,00</text>
+<line x1="95" y1="268.5" x2="969" y2="268.5" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="273.5" text-anchor="end" font-size="13" font-weight="400">0,05</text>
+<line x1="95" y1="227.0" x2="969" y2="227.0" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="232.0" text-anchor="end" font-size="13" font-weight="400">0,10</text>
+<line x1="95" y1="185.5" x2="969" y2="185.5" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="190.5" text-anchor="end" font-size="13" font-weight="400">0,15</text>
+<line x1="95" y1="144.0" x2="969" y2="144.0" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="149.0" text-anchor="end" font-size="13" font-weight="400">0,20</text>
+<line x1="95" y1="102.5" x2="969" y2="102.5" stroke="#dce3ec" stroke-width="1"/>
+<text x="83" y="107.5" text-anchor="end" font-size="13" font-weight="400">0,25</text>
+<line x1="108" y1="310" x2="108" y2="304.8992124780465" stroke="#02796b" stroke-width="16"/>
+<circle cx="108" cy="304.8992124780465" r="3" fill="#02796b"><title>2010101 · +0.00615</title></circle>
+<line x1="136" y1="310" x2="136" y2="319.5235550353558" stroke="#b54323" stroke-width="16"/>
+<circle cx="136" cy="319.5235550353558" r="3" fill="#b54323"><title>2010102 · -0.01147</title></circle>
+<line x1="164" y1="310" x2="164" y2="297.5271646112007" stroke="#02796b" stroke-width="16"/>
+<circle cx="164" cy="297.5271646112007" r="3" fill="#02796b"><title>2010103 · +0.01503</title></circle>
+<line x1="192" y1="310" x2="192" y2="306.2666711530159" stroke="#02796b" stroke-width="16"/>
+<circle cx="192" cy="306.2666711530159" r="3" fill="#02796b"><title>2010104 · +0.00450</title></circle>
+<line x1="220" y1="310" x2="220" y2="328.40818459289636" stroke="#b54323" stroke-width="16"/>
+<circle cx="220" cy="328.40818459289636" r="3" fill="#b54323"><title>2010105 · -0.02218</title></circle>
+<line x1="248" y1="310" x2="248" y2="318.3256705156218" stroke="#b54323" stroke-width="16"/>
+<circle cx="248" cy="318.3256705156218" r="3" fill="#b54323"><title>2010106 · -0.01003</title></circle>
+<line x1="276" y1="310" x2="276" y2="310.31494675211815" stroke="#b54323" stroke-width="16"/>
+<circle cx="276" cy="310.31494675211815" r="3" fill="#b54323"><title>2010107 · -0.00038</title></circle>
+<line x1="304" y1="310" x2="304" y2="323.38255817631267" stroke="#b54323" stroke-width="16"/>
+<circle cx="304" cy="323.38255817631267" r="3" fill="#b54323"><title>2010108 · -0.01612</title></circle>
+<line x1="332" y1="310" x2="332" y2="297.5100174771754" stroke="#02796b" stroke-width="16"/>
+<circle cx="332" cy="297.5100174771754" r="3" fill="#02796b"><title>2010109 · +0.01505</title></circle>
+<line x1="360" y1="310" x2="360" y2="325.9442128418075" stroke="#b54323" stroke-width="16"/>
+<circle cx="360" cy="325.9442128418075" r="3" fill="#b54323"><title>2010110 · -0.01921</title></circle>
+<line x1="399" y1="310" x2="399" y2="303.4239083984515" stroke="#02796b" stroke-width="16"/>
+<circle cx="399" cy="303.4239083984515" r="3" fill="#02796b"><title>2020101 · +0.00792</title></circle>
+<line x1="427" y1="310" x2="427" y2="149.93381813778737" stroke="#02796b" stroke-width="16"/>
+<circle cx="427" cy="149.93381813778737" r="3" fill="#02796b"><title>2020102 · +0.19285</title></circle>
+<text x="427" y="139.93381813778737" text-anchor="middle" font-size="12" font-weight="400">2020102</text>
+<line x1="455" y1="310" x2="455" y2="309.8134779173957" stroke="#02796b" stroke-width="16"/>
+<circle cx="455" cy="309.8134779173957" r="3" fill="#02796b"><title>2020103 · +0.00022</title></circle>
+<line x1="483" y1="310" x2="483" y2="321.4628661192336" stroke="#b54323" stroke-width="16"/>
+<circle cx="483" cy="321.4628661192336" r="3" fill="#b54323"><title>2020104 · -0.01381</title></circle>
+<line x1="511" y1="310" x2="511" y2="140.860701711615" stroke="#02796b" stroke-width="16"/>
+<circle cx="511" cy="140.860701711615" r="3" fill="#02796b"><title>2020105 · +0.20378</title></circle>
+<text x="511" y="130.860701711615" text-anchor="middle" font-size="12" font-weight="400">2020105</text>
+<line x1="539" y1="310" x2="539" y2="321.88679058277984" stroke="#b54323" stroke-width="16"/>
+<circle cx="539" cy="321.88679058277984" r="3" fill="#b54323"><title>2020106 · -0.01432</title></circle>
+<line x1="567" y1="310" x2="567" y2="313.4424614078678" stroke="#b54323" stroke-width="16"/>
+<circle cx="567" cy="313.4424614078678" r="3" fill="#b54323"><title>2020107 · -0.00415</title></circle>
+<line x1="595" y1="310" x2="595" y2="297.03430359410703" stroke="#02796b" stroke-width="16"/>
+<circle cx="595" cy="297.03430359410703" r="3" fill="#02796b"><title>2020108 · +0.01562</title></circle>
+<line x1="623" y1="310" x2="623" y2="298.1690691862499" stroke="#02796b" stroke-width="16"/>
+<circle cx="623" cy="298.1690691862499" r="3" fill="#02796b"><title>2020109 · +0.01425</title></circle>
+<line x1="651" y1="310" x2="651" y2="304.9631520141905" stroke="#02796b" stroke-width="16"/>
+<circle cx="651" cy="304.9631520141905" r="3" fill="#02796b"><title>2020110 · +0.00607</title></circle>
+<line x1="690" y1="310" x2="690" y2="316.254295813185" stroke="#b54323" stroke-width="16"/>
+<circle cx="690" cy="316.254295813185" r="3" fill="#b54323"><title>2030101 · -0.00754</title></circle>
+<line x1="718" y1="310" x2="718" y2="297.60081996495825" stroke="#02796b" stroke-width="16"/>
+<circle cx="718" cy="297.60081996495825" r="3" fill="#02796b"><title>2030102 · +0.01494</title></circle>
+<line x1="746" y1="310" x2="746" y2="364.5510437856972" stroke="#b54323" stroke-width="16"/>
+<circle cx="746" cy="364.5510437856972" r="3" fill="#b54323"><title>2030103 · -0.06572</title></circle>
+<line x1="774" y1="310" x2="774" y2="331.00781430122555" stroke="#b54323" stroke-width="16"/>
+<circle cx="774" cy="331.00781430122555" r="3" fill="#b54323"><title>2030104 · -0.02531</title></circle>
+<line x1="802" y1="310" x2="802" y2="304.04207507504896" stroke="#02796b" stroke-width="16"/>
+<circle cx="802" cy="304.04207507504896" r="3" fill="#02796b"><title>2030105 · +0.00718</title></circle>
+<line x1="830" y1="310" x2="830" y2="278.7296089725364" stroke="#02796b" stroke-width="16"/>
+<circle cx="830" cy="278.7296089725364" r="3" fill="#02796b"><title>2030106 · +0.03768</title></circle>
+<line x1="858" y1="310" x2="858" y2="305.76158522995655" stroke="#02796b" stroke-width="16"/>
+<circle cx="858" cy="305.76158522995655" r="3" fill="#02796b"><title>2030107 · +0.00511</title></circle>
+<line x1="886" y1="310" x2="886" y2="317.7955304485589" stroke="#b54323" stroke-width="16"/>
+<circle cx="886" cy="317.7955304485589" r="3" fill="#b54323"><title>2030108 · -0.00939</title></circle>
+<line x1="914" y1="310" x2="914" y2="310.3132005168875" stroke="#b54323" stroke-width="16"/>
+<circle cx="914" cy="310.3132005168875" r="3" fill="#b54323"><title>2030109 · -0.00038</title></circle>
+<line x1="942" y1="310" x2="942" y2="278.60523217713353" stroke="#02796b" stroke-width="16"/>
+<circle cx="942" cy="278.60523217713353" r="3" fill="#02796b"><title>2030110 · +0.03783</title></circle>
+<text x="234" y="371" text-anchor="middle" font-size="15" font-weight="700">Серия 1</text>
+<text x="525" y="371" text-anchor="middle" font-size="15" font-weight="700">Серия 2</text>
+<text x="816" y="371" text-anchor="middle" font-size="15" font-weight="700">Серия 3</text>
+<text x="32" y="404" text-anchor="start" font-size="15" font-weight="400">Выше нуля точнее горизонт 48 (16 жизней). Ниже нуля точнее горизонт 1 (14 жизней).</text>
+</g></svg>

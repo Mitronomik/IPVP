@@ -1,0 +1,8 @@
+test_labels (test_route4.Check.test_labels) ... ok
+test_smoke (test_route4.Check.test_smoke) ... ok
+test_value_equivalence (test_route4.Check.test_value_equivalence) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.839s
+
+OK

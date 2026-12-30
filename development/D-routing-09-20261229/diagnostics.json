@@ -1,0 +1,719 @@
+{
+  "status": "exploratory",
+  "all_H": {
+    "n": 6228,
+    "better": 207,
+    "worse": 202,
+    "ties": 5819,
+    "benefit_predicted": 0.00112279658380402,
+    "benefit_clipped": 0.0011639735703376356,
+    "benefit_observed": 0.0015111857889985119,
+    "harm_predicted": 0.0006498175265328897,
+    "harm_clipped": 0.0014662914224251448,
+    "harm_observed": 0.0018089319688178933,
+    "more_than_point_one": 64,
+    "net_predicted": 0.00047297905727113044,
+    "net_observed": -0.000297746179819381,
+    "mean_fee_change_excluding_overhead": -0.00016472706213872826
+  },
+  "accepted": {
+    "n": 5328,
+    "better": 160,
+    "worse": 148,
+    "ties": 5020,
+    "benefit_predicted": 0.0011002499652648999,
+    "benefit_clipped": 0.0009668776060314018,
+    "benefit_observed": 0.0012119862834715101,
+    "harm_predicted": 0.00039805190530450173,
+    "harm_clipped": 0.0012226350139311862,
+    "harm_observed": 0.001511797196723314,
+    "more_than_point_one": 45,
+    "net_predicted": 0.000702198059960398,
+    "net_observed": -0.0002998109132518039,
+    "mean_fee_change_excluding_overhead": -0.0002079156148648648
+  },
+  "blocked": {
+    "n": 900,
+    "better": 47,
+    "worse": 54,
+    "ties": 799,
+    "benefit_predicted": 0.0012562725655556124,
+    "benefit_clipped": 0.0023307816790305393,
+    "benefit_observed": 0.0032824468617183647,
+    "harm_predicted": 0.002140270004204946,
+    "harm_clipped": 0.00290873736070938,
+    "harm_observed": 0.003567969819617802,
+    "more_than_point_one": 19,
+    "net_predicted": -0.0008839974386493332,
+    "net_observed": -0.0002855229578994372,
+    "mean_fee_change_excluding_overhead": 9.09491700000001e-05
+  },
+  "contrasts": {
+    "H": {
+      "X_only": {
+        "n": 0,
+        "better": 0,
+        "worse": 0,
+        "ties": 0,
+        "benefit_predicted": null,
+        "benefit_clipped": null,
+        "benefit_observed": null,
+        "harm_predicted": null,
+        "harm_clipped": null,
+        "harm_observed": null,
+        "more_than_point_one": 0,
+        "net_predicted": null,
+        "net_observed": null,
+        "mean_fee_change_excluding_overhead": null
+      },
+      "other_only": {
+        "n": 900,
+        "better": 47,
+        "worse": 54,
+        "ties": 799,
+        "benefit_predicted": 0.0012562725655556124,
+        "benefit_clipped": 0.0023307816790305393,
+        "benefit_observed": 0.0032824468617183647,
+        "harm_predicted": 0.002140270004204946,
+        "harm_clipped": 0.00290873736070938,
+        "harm_observed": 0.003567969819617802,
+        "more_than_point_one": 19,
+        "net_predicted": -0.0008839974386493332,
+        "net_observed": -0.0002855229578994372,
+        "mean_fee_change_excluding_overhead": 9.09491700000001e-05
+      },
+      "X_gain_clipped": {
+        "mean": 1.2127426556526065e-05,
+        "by_series": [
+          2.887856938195775e-05,
+          -2.7854243493675734e-05,
+          3.535795378129618e-05
+        ],
+        "wins": 2,
+        "ci95": [
+          -1.0838980660996564e-05,
+          3.550723181713545e-05
+        ]
+      },
+      "X_gain_on_larger_deltas": {
+        "mean": 4.970251893157585e-06,
+        "by_series": [
+          5.137819288687423e-05,
+          -4.264002505784062e-05,
+          6.17258785043914e-06
+        ],
+        "wins": 2,
+        "ci95": [
+          -2.5226964624760615e-05,
+          3.389999432431851e-05
+        ]
+      },
+      "other_gain_vs_H": {
+        "mean": 0.0,
+        "by_series": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "Q": {
+      "X_only": {
+        "n": 663,
+        "better": 39,
+        "worse": 56,
+        "ties": 568,
+        "benefit_predicted": 0.0032278639381284648,
+        "benefit_clipped": 0.002065807743120909,
+        "benefit_observed": 0.0023266588872690726,
+        "harm_predicted": 0.0018580055215039481,
+        "harm_clipped": 0.0041281183480189765,
+        "harm_observed": 0.005069262322598457,
+        "more_than_point_one": 19,
+        "net_predicted": 0.001369858416624516,
+        "net_observed": -0.0027426034353293842,
+        "mean_fee_change_excluding_overhead": -5.644238914027139e-05
+      },
+      "other_only": {
+        "n": 265,
+        "better": 6,
+        "worse": 5,
+        "ties": 254,
+        "benefit_predicted": 0.0005123207438981363,
+        "benefit_clipped": 0.001126610788928084,
+        "benefit_observed": 0.0012580885159831719,
+        "harm_predicted": 0.000572560865001011,
+        "harm_clipped": 0.0005210987208322558,
+        "harm_observed": 0.0005210987208322558,
+        "more_than_point_one": 1,
+        "net_predicted": -6.0240121102874825e-05,
+        "net_observed": 0.0007369897951509162,
+        "mean_fee_change_excluding_overhead": 0.0001732278000000001
+      },
+      "X_gain_clipped": {
+        "mean": -2.9862793776719847e-05,
+        "by_series": [
+          -1.789836835435186e-05,
+          -6.958383253826919e-05,
+          -2.1061804375384854e-06
+        ],
+        "wins": 0,
+        "ci95": [
+          -5.3732418410762804e-05,
+          -6.174226480990431e-06
+        ]
+      },
+      "X_gain_on_larger_deltas": {
+        "mean": -3.4779284437945636e-05,
+        "by_series": [
+          -1.3516941980481463e-05,
+          -7.810174584336423e-05,
+          -1.2719165489991202e-05
+        ],
+        "wins": 0,
+        "ci95": [
+          -6.327463344437424e-05,
+          -6.965431854214069e-06
+        ]
+      },
+      "other_gain_vs_H": {
+        "mean": 4.659269827727897e-05,
+        "by_series": [
+          6.193299119245495e-05,
+          4.007342869172417e-05,
+          3.7771674947657804e-05
+        ],
+        "wins": 3,
+        "ci95": [
+          2.9740056879042223e-06,
+          9.110544185887267e-05
+        ]
+      }
+    },
+    "K": {
+      "X_only": {
+        "n": 189,
+        "better": 17,
+        "worse": 24,
+        "ties": 148,
+        "benefit_predicted": 0.004582356943909353,
+        "benefit_clipped": 0.0028990341460349003,
+        "benefit_observed": 0.003138037656458579,
+        "harm_predicted": 0.0030019223798488583,
+        "harm_clipped": 0.00766864799786251,
+        "harm_observed": 0.010398761246087391,
+        "more_than_point_one": 13,
+        "net_predicted": 0.0015804345640604935,
+        "net_observed": -0.007260723589628812,
+        "mean_fee_change_excluding_overhead": -4.709587301587291e-05
+      },
+      "other_only": {
+        "n": 557,
+        "better": 19,
+        "worse": 12,
+        "ties": 526,
+        "benefit_predicted": 0.0007715700270617499,
+        "benefit_clipped": 0.001434279403099499,
+        "benefit_observed": 0.0015558644354536529,
+        "harm_predicted": 0.0010521965745574878,
+        "harm_clipped": 0.000833541838063327,
+        "harm_observed": 0.0009775873330794725,
+        "more_than_point_one": 4,
+        "net_predicted": -0.00028062654749573784,
+        "net_observed": 0.0005782771023741803,
+        "mean_fee_change_excluding_overhead": 0.00011135566427289061
+      },
+      "X_gain_clipped": {
+        "mean": -2.409313460483975e-05,
+        "by_series": [
+          -1.801065145374413e-05,
+          -5.854843757521746e-05,
+          4.279685214442324e-06
+        ],
+        "wins": 1,
+        "ci95": [
+          -4.394878020313315e-05,
+          -5.255017930620475e-06
+        ]
+      },
+      "X_gain_on_larger_deltas": {
+        "mean": -3.213253397283601e-05,
+        "by_series": [
+          -3.4378923140439153e-06,
+          -8.472054310200471e-05,
+          -8.239166502459422e-06
+        ],
+        "wins": 0,
+        "ci95": [
+          -5.7041826352834296e-05,
+          -8.930648200744693e-06
+        ]
+      },
+      "other_gain_vs_H": {
+        "mean": 4.0253295357385904e-05,
+        "by_series": [
+          5.8200377217175605e-05,
+          3.5653698732848706e-05,
+          2.690581012213341e-05
+        ],
+        "wins": 3,
+        "ci95": [
+          2.103132811234846e-06,
+          7.889225305050492e-05
+        ]
+      }
+    },
+    "F": {
+      "X_only": {
+        "n": 317,
+        "better": 11,
+        "worse": 18,
+        "ties": 288,
+        "benefit_predicted": 0.0021010238536411188,
+        "benefit_clipped": 0.001232446459448335,
+        "benefit_observed": 0.001254593406756932,
+        "harm_predicted": 0.0014597137877819576,
+        "harm_clipped": 0.002439199867199204,
+        "harm_observed": 0.003234839660350746,
+        "more_than_point_one": 5,
+        "net_predicted": 0.0006413100658591609,
+        "net_observed": -0.001980246253593814,
+        "mean_fee_change_excluding_overhead": 8.31945709779181e-05
+      },
+      "other_only": {
+        "n": 110,
+        "better": 4,
+        "worse": 8,
+        "ties": 98,
+        "benefit_predicted": 0.0013863661274874347,
+        "benefit_clipped": 0.001972896529888718,
+        "benefit_observed": 0.0026047476895262192,
+        "harm_predicted": 0.0018379694294882497,
+        "harm_clipped": 0.0035781006403163246,
+        "harm_observed": 0.0039058936301655744,
+        "more_than_point_one": 3,
+        "net_predicted": -0.00045160330200081457,
+        "net_observed": -0.0013011459406393555,
+        "mean_fee_change_excluding_overhead": 1.4623363636364725e-06
+      },
+      "X_gain_clipped": {
+        "mean": -4.798697918939915e-06,
+        "by_series": [
+          2.1722137216113434e-05,
+          -2.8785802067397453e-05,
+          -7.332428905535731e-06
+        ],
+        "wins": 1,
+        "ci95": [
+          -1.91580194993007e-05,
+          1.007651106935743e-05
+        ]
+      },
+      "X_gain_on_larger_deltas": {
+        "mean": -9.866209011427767e-06,
+        "by_series": [
+          1.505342500237458e-05,
+          -3.193288710470239e-05,
+          -1.2719164931955488e-05
+        ],
+        "wins": 1,
+        "ci95": [
+          -2.8775542439542646e-05,
+          6.3833679355085205e-06
+        ]
+      },
+      "other_gain_vs_H": {
+        "mean": 1.7245531291923035e-05,
+        "by_series": [
+          1.8562704824649524e-05,
+          -9.824034364535519e-06,
+          4.2997923415655113e-05
+        ],
+        "wins": 2,
+        "ci95": [
+          -1.983990553521263e-05,
+          5.352573270809881e-05
+        ]
+      }
+    },
+    "B": {
+      "X_only": {
+        "n": 736,
+        "better": 33,
+        "worse": 38,
+        "ties": 665,
+        "benefit_predicted": 0.0021556893457531203,
+        "benefit_clipped": 0.001823114800678039,
+        "benefit_observed": 0.002095789074689263,
+        "harm_predicted": 0.0011208256195881358,
+        "harm_clipped": 0.0025990685857614944,
+        "harm_observed": 0.003244434621565239,
+        "more_than_point_one": 16,
+        "net_predicted": 0.0010348637261649845,
+        "net_observed": -0.001148645546875976,
+        "mean_fee_change_excluding_overhead": 4.9282944293478365e-05
+      },
+      "other_only": {
+        "n": 169,
+        "better": 6,
+        "worse": 11,
+        "ties": 152,
+        "benefit_predicted": 0.0012953089473996396,
+        "benefit_clipped": 0.0013171538504037799,
+        "benefit_observed": 0.0017284179188068874,
+        "harm_predicted": 0.001975456542919899,
+        "harm_clipped": 0.0030129214650358375,
+        "harm_observed": 0.0032262778489613847,
+        "more_than_point_one": 3,
+        "net_predicted": -0.0006801475955202595,
+        "net_observed": -0.001497859930154498,
+        "mean_fee_change_excluding_overhead": -1.397621893491114e-05
+      },
+      "X_gain_clipped": {
+        "mean": -6.97589151266136e-06,
+        "by_series": [
+          1.5905540137626938e-05,
+          -4.801215197496457e-05,
+          1.1178937299353548e-05
+        ],
+        "wins": 2,
+        "ci95": [
+          -3.063449930222903e-05,
+          1.6235260390959547e-05
+        ]
+      },
+      "X_gain_on_larger_deltas": {
+        "mean": -1.6641837825644903e-05,
+        "by_series": [
+          1.5521950771789623e-05,
+          -6.310854127128931e-05,
+          -2.338922977435017e-06
+        ],
+        "wins": 1,
+        "ci95": [
+          -4.390583459482938e-05,
+          9.151616794129285e-06
+        ]
+      },
+      "other_gain_vs_H": {
+        "mean": 2.0024244076845744e-05,
+        "by_series": [
+          2.3925424943244816e-05,
+          1.5823770800888324e-05,
+          2.0323536486404097e-05
+        ],
+        "wins": 3,
+        "ci95": [
+          -2.25553579056234e-05,
+          6.211522350089503e-05
+        ]
+      }
+    }
+  },
+  "timing": {
+    "X": {
+      "mixed_groups": 163,
+      "variable_groups": 29,
+      "accepted": {
+        "n": 283,
+        "better": 10,
+        "worse": 7,
+        "ties": 266,
+        "benefit_predicted": 0.0019508540324808415,
+        "benefit_clipped": 0.0005479676309154809,
+        "benefit_observed": 0.0005479676309154809,
+        "harm_predicted": 0.0010032298061588426,
+        "harm_clipped": 0.0009280222033754133,
+        "harm_observed": 0.00154801268540858,
+        "more_than_point_one": 2,
+        "net_predicted": 0.0009476242263219989,
+        "net_observed": -0.0010000450544930988,
+        "mean_fee_change_excluding_overhead": 2.289310600706725e-05
+      },
+      "blocked": {
+        "n": 221,
+        "better": 6,
+        "worse": 9,
+        "ties": 206,
+        "benefit_predicted": 0.0013039965185396825,
+        "benefit_clipped": 0.0018235924296477169,
+        "benefit_observed": 0.002286872488072109,
+        "harm_predicted": 0.0018974411754834732,
+        "harm_clipped": 0.002371050508646588,
+        "harm_observed": 0.002816507017377881,
+        "more_than_point_one": 5,
+        "net_predicted": -0.0005934446569437905,
+        "net_observed": -0.0005296345293057717,
+        "mean_fee_change_excluding_overhead": 3.493809502262454e-05
+      },
+      "gain": {
+        "mean": -1.1124634556730914e-06,
+        "by_series": [
+          1.089390883589782e-05,
+          -1.7387887522108203e-05,
+          3.1565883191911064e-06
+        ],
+        "wins": 2,
+        "ci95": [
+          -1.0976222128405968e-05,
+          8.662935391570132e-06
+        ]
+      }
+    },
+    "Q": {
+      "mixed_groups": 249,
+      "variable_groups": 41,
+      "accepted": {
+        "n": 423,
+        "better": 10,
+        "worse": 3,
+        "ties": 410,
+        "benefit_predicted": 0.0012387176242712194,
+        "benefit_clipped": 0.0002182377614257162,
+        "benefit_observed": 0.0002182377614257162,
+        "harm_predicted": 0.00045990622898366194,
+        "harm_clipped": 8.253149377148194e-05,
+        "harm_observed": 8.253149377148194e-05,
+        "more_than_point_one": 0,
+        "net_predicted": 0.0007788113952875576,
+        "net_observed": 0.00013570626765423428,
+        "mean_fee_change_excluding_overhead": -2.956163829787223e-05
+      },
+      "blocked": {
+        "n": 357,
+        "better": 13,
+        "worse": 18,
+        "ties": 326,
+        "benefit_predicted": 0.002452559706393046,
+        "benefit_clipped": 0.001650925690815482,
+        "benefit_observed": 0.002364869703317446,
+        "harm_predicted": 0.0019853189917203324,
+        "harm_clipped": 0.002981409178227783,
+        "harm_observed": 0.003894573097153633,
+        "more_than_point_one": 11,
+        "net_predicted": 0.00046724071467271376,
+        "net_observed": -0.0015297033938361873,
+        "mean_fee_change_excluding_overhead": -2.0874302521008295e-05
+      },
+      "gain": {
+        "mean": 4.692320640278617e-06,
+        "by_series": [
+          1.02282626479469e-05,
+          4.04713690405699e-06,
+          -1.9843763116803917e-07
+        ],
+        "wins": 2,
+        "ci95": [
+          -6.071258870559223e-06,
+          1.5109264833901097e-05
+        ]
+      }
+    },
+    "K": {
+      "mixed_groups": 141,
+      "variable_groups": 28,
+      "accepted": {
+        "n": 272,
+        "better": 6,
+        "worse": 2,
+        "ties": 264,
+        "benefit_predicted": 0.0014827816976178737,
+        "benefit_clipped": 0.00019327054080357976,
+        "benefit_observed": 0.00019327054080357976,
+        "harm_predicted": 0.000902746698834637,
+        "harm_clipped": 0.0002016564683887083,
+        "harm_observed": 0.0002016564683887083,
+        "more_than_point_one": 0,
+        "net_predicted": 0.0005800349987832366,
+        "net_observed": -8.385927585128543e-06,
+        "mean_fee_change_excluding_overhead": 1.399680882352952e-05
+      },
+      "blocked": {
+        "n": 181,
+        "better": 9,
+        "worse": 14,
+        "ties": 158,
+        "benefit_predicted": 0.0030016757323133953,
+        "benefit_clipped": 0.0018451507409493312,
+        "benefit_observed": 0.002478715884762593,
+        "harm_predicted": 0.0032389554023118747,
+        "harm_clipped": 0.004690646620295045,
+        "harm_observed": 0.007191856087727458,
+        "more_than_point_one": 8,
+        "net_predicted": -0.0002372796699984798,
+        "net_observed": -0.004713140202964865,
+        "mean_fee_change_excluding_overhead": 2.826996132596697e-05
+      },
+      "gain": {
+        "mean": 7.914217435597423e-06,
+        "by_series": [
+          1.1554683248080622e-05,
+          9.864875213159586e-06,
+          2.3230938455520595e-06
+        ],
+        "wins": 3,
+        "ci95": [
+          -2.6085954184250877e-06,
+          1.9198869555853583e-05
+        ]
+      }
+    },
+    "F": {
+      "mixed_groups": 135,
+      "variable_groups": 17,
+      "accepted": {
+        "n": 229,
+        "better": 7,
+        "worse": 4,
+        "ties": 218,
+        "benefit_predicted": 0.002001521981403257,
+        "benefit_clipped": 0.0008989287665013308,
+        "benefit_observed": 0.0013675814131447156,
+        "harm_predicted": 0.0008333608513933286,
+        "harm_clipped": 0.0007008337243234186,
+        "harm_observed": 0.0008718631432560416,
+        "more_than_point_one": 2,
+        "net_predicted": 0.0011681611300099282,
+        "net_observed": 0.000495718269888674,
+        "mean_fee_change_excluding_overhead": 3.126742794759837e-05
+      },
+      "blocked": {
+        "n": 195,
+        "better": 3,
+        "worse": 6,
+        "ties": 186,
+        "benefit_predicted": 0.0014159703099339016,
+        "benefit_clipped": 0.0006916489618318515,
+        "benefit_observed": 0.0006916489618318515,
+        "harm_predicted": 0.0015831695132952866,
+        "harm_clipped": 0.0021349640334015806,
+        "harm_observed": 0.0026347153756136415,
+        "more_than_point_one": 3,
+        "net_predicted": -0.00016719920336138503,
+        "net_observed": -0.00194306641378179,
+        "mean_fee_change_excluding_overhead": 4.570401538461551e-05
+      },
+      "gain": {
+        "mean": 6.419392711147962e-06,
+        "by_series": [
+          5.1798507649112565e-06,
+          6.275702139772468e-06,
+          7.802625228760159e-06
+        ],
+        "wins": 3,
+        "ci95": [
+          -1.3745441638396734e-06,
+          1.5777423204335665e-05
+        ]
+      }
+    },
+    "B": {
+      "mixed_groups": 47,
+      "variable_groups": 7,
+      "accepted": {
+        "n": 52,
+        "better": 1,
+        "worse": 0,
+        "ties": 51,
+        "benefit_predicted": 0.0009554873324450728,
+        "benefit_clipped": 0.0009143402166449147,
+        "benefit_observed": 0.0009143402166449147,
+        "harm_predicted": 0.0003695515721344059,
+        "harm_clipped": 0.0,
+        "harm_observed": 0.0,
+        "more_than_point_one": 0,
+        "net_predicted": 0.0005859357603106668,
+        "net_observed": 0.0009143402166449147,
+        "mean_fee_change_excluding_overhead": -0.00012983146153846146
+      },
+      "blocked": {
+        "n": 56,
+        "better": 3,
+        "worse": 3,
+        "ties": 50,
+        "benefit_predicted": 0.0016191181668539756,
+        "benefit_clipped": 0.003468058905018771,
+        "benefit_observed": 0.004667008873634952,
+        "harm_predicted": 0.0013312341109985135,
+        "harm_clipped": 0.0026344485802640293,
+        "harm_observed": 0.0028124415835622386,
+        "more_than_point_one": 2,
+        "net_predicted": 0.00028788405585546204,
+        "net_observed": 0.0018545672900727138,
+        "mean_fee_change_excluding_overhead": -0.00010171858928571421
+      },
+      "gain": {
+        "mean": -5.819080375592798e-07,
+        "by_series": [
+          0.0,
+          3.435984662201444e-06,
+          -5.1817087748792835e-06
+        ],
+        "wins": 1,
+        "ci95": [
+          -5.379264884819052e-06,
+          3.474790032607201e-06
+        ]
+      }
+    }
+  },
+  "Q_over": {
+    "K": {
+      "mean": 6.339402919893099e-06,
+      "by_series": [
+        3.732613975279379e-06,
+        4.4197299588755075e-06,
+        1.086586482552442e-05
+      ],
+      "wins": 3,
+      "ci95": [
+        -1.4718141381558996e-05,
+        2.7820439360182772e-05
+      ]
+    },
+    "U": {
+      "mean": 1.7719111633311625e-05,
+      "by_series": [
+        -5.173933663709317e-06,
+        2.182315458148041e-05,
+        3.6508113982163785e-05
+      ],
+      "wins": 2,
+      "ci95": [
+        -3.575275391211858e-05,
+        7.184510531919792e-05
+      ]
+    },
+    "V": {
+      "mean": 2.7679445778206832e-05,
+      "by_series": [
+        3.956012063399102e-05,
+        -3.119714268501617e-06,
+        4.65979309691311e-05
+      ],
+      "wins": 2,
+      "ci95": [
+        -1.9044645556039817e-05,
+        7.457148648328644e-05
+      ]
+    },
+    "S": {
+      "mean": 7.645753514642349e-05,
+      "by_series": [
+        5.375174529061174e-05,
+        0.0001931104228207088,
+        -1.748956267205007e-05
+      ],
+      "wins": 2,
+      "ci95": [
+        -2.9319482590533773e-05,
+        0.00018272674424454918
+      ]
+    }
+  }
+}

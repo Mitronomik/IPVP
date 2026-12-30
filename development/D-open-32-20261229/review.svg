@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="552" viewBox="0 0 1000 552" role="img" aria-labelledby="title">
+<title id="title">Выбор, проверка и возврат исправления</title>
+<rect width="1000" height="552" fill="#f8fafc"/>
+<text x="28" y="38" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="700" font-size="26">После отказа вернуться труднее</text>
+<text x="28" y="68" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="17">30 независимых запусков  ·  доли по каждому критерию, в процентах</text>
+<line x1="30" y1="102" x2="54" y2="102" stroke="#087668" stroke-width="7"/>
+<text x="65" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="16">v0.23</text>
+<line x1="213" y1="102" x2="237" y2="102" stroke="#bb6726" stroke-width="7"/>
+<text x="248" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="16">Без отдельной пробы</text>
+<line x1="507" y1="102" x2="531" y2="102" stroke="#3759bf" stroke-width="7"/>
+<text x="542" y="107" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="16">Правило восьми наблюдений</text>
+<line x1="357.0" y1="142" x2="357.0" y2="507" stroke="#dae3eb" stroke-width="1"/>
+<text x="357.0" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="14">0</text>
+<line x1="488.25" y1="142" x2="488.25" y2="507" stroke="#dae3eb" stroke-width="1"/>
+<text x="488.25" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="14">25</text>
+<line x1="619.5" y1="142" x2="619.5" y2="507" stroke="#dae3eb" stroke-width="1"/>
+<text x="619.5" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="14">50</text>
+<line x1="750.75" y1="142" x2="750.75" y2="507" stroke="#dae3eb" stroke-width="1"/>
+<text x="750.75" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="14">75</text>
+<line x1="882.0" y1="142" x2="882.0" y2="507" stroke="#dae3eb" stroke-width="1"/>
+<text x="882.0" y="134" text-anchor="middle" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="14">100</text>
+<text x="26" y="184" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600" font-size="16">Сохранение полезных покупок</text>
+<line x1="357" y1="161" x2="877.354386655893" y2="161" stroke="#087668" stroke-width="7"/>
+<text x="887.354386655893" y="166" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600" font-size="14">99,1%</text>
+<line x1="357" y1="180" x2="877.354386655893" y2="180" stroke="#bb6726" stroke-width="7"/>
+<text x="887.354386655893" y="185" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600" font-size="14">99,1%</text>
+<line x1="357" y1="199" x2="865.5051056577393" y2="199" stroke="#3759bf" stroke-width="7"/>
+<text x="875.5051056577393" y="204" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600" font-size="14">96,9%</text>
+<text x="26" y="256" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600" font-size="16">Отмена после поломки</text>
+<line x1="357" y1="233" x2="807.2834131461036" y2="233" stroke="#087668" stroke-width="7"/>
+<text x="817.2834131461036" y="238" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600" font-size="14">85,8%</text>
+<line x1="357" y1="252" x2="854.6114038940127" y2="252" stroke="#bb6726" stroke-width="7"/>
+<text x="864.6114038940127" y="257" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600" font-size="14">94,8%</text>
+<line x1="357" y1="271" x2="808.5444463482386" y2="271" stroke="#3759bf" stroke-width="7"/>
+<text x="818.5444463482386" y="276" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600" font-size="14">86,0%</text>
+<text x="26" y="328" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600" font-size="16">Проверка и отмена за 48 шагов</text>
+<line x1="357" y1="305" x2="672.0" y2="305" stroke="#087668" stroke-width="7"/>
+<text x="682.0" y="310" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600" font-size="14">60,0%</text>
+<line x1="357" y1="324" x2="357.0" y2="324" stroke="#bb6726" stroke-width="7"/>
+<text x="367.0" y="329" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600" font-size="14">0,0%</text>
+<line x1="357" y1="343" x2="882.0" y2="343" stroke="#3759bf" stroke-width="7"/>
+<text x="892.0" y="348" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600" font-size="14">100,0%</text>
+<text x="26" y="400" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600" font-size="16">Покупки после восстановления</text>
+<line x1="357" y1="377" x2="719.9448529411766" y2="377" stroke="#087668" stroke-width="7"/>
+<text x="729.9448529411766" y="382" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600" font-size="14">69,1%</text>
+<line x1="357" y1="396" x2="517.5625" y2="396" stroke="#bb6726" stroke-width="7"/>
+<text x="527.5625" y="401" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600" font-size="14">30,6%</text>
+<line x1="357" y1="415" x2="829.8006788336996" y2="415" stroke="#3759bf" stroke-width="7"/>
+<text x="839.8006788336996" y="420" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600" font-size="14">90,1%</text>
+<text x="26" y="472" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="600" font-size="16">Полный цикл с новой пробой</text>
+<line x1="357" y1="449" x2="514.5" y2="449" stroke="#087668" stroke-width="7"/>
+<text x="524.5" y="454" text-anchor="start" fill="#087668" font-family="Arial,sans-serif" font-weight="600" font-size="14">30,0%</text>
+<line x1="357" y1="468" x2="357.0" y2="468" stroke="#bb6726" stroke-width="7"/>
+<text x="367.0" y="473" text-anchor="start" fill="#bb6726" font-family="Arial,sans-serif" font-weight="600" font-size="14">0,0%</text>
+<line x1="357" y1="487" x2="794.5" y2="487" stroke="#3759bf" stroke-width="7"/>
+<text x="804.5" y="492" text-anchor="start" fill="#3759bf" font-family="Arial,sans-serif" font-weight="600" font-size="14">83,3%</text>
+<text x="28" y="532" text-anchor="start" fill="#142e43" font-family="Arial,sans-serif" font-weight="400" font-size="15">Строки 3 и 5 требуют оплаченной диагностики. Вариант без неё по определению получает ноль.</text>
+</svg>

@@ -1,0 +1,14 @@
+47001 complete
+47002 complete
+47003 complete
+47004 complete
+47005 complete
+47006 complete
+47007 complete
+47008 complete
+47009 complete
+47010 complete
+47011 complete
+47012 complete
+47013 complete
+{'primary': False, 'checks': {'preserved': False, 'gain': False, 'less_excess': False, 'accuracy_guard': True, 'base_guard': True}, 'additional': {'direct_mask_gain': False, 'vs_direct_masked': False, 'vs_old': False, 'charged_vs_rule': False}}

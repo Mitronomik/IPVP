@@ -1,0 +1,21 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "policies": [
+    "net",
+    "rule",
+    "O",
+    "C",
+    "I",
+    "no_C",
+    "no_I",
+    "paid_C",
+    "paid_I",
+    "random",
+    "fake"
+  ],
+  "control_charge": 0.006666666666666666
+}

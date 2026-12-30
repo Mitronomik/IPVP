@@ -1,0 +1,13 @@
+N both, minus only, plus only, neither [1057, 708, 82, 73] net 0.04974903184372625
+zero both, minus only, plus only, neither [0, 1920, 0, 0] net 0.0
+immediate both, minus only, plus only, neither [775, 832, 143, 170] net 0.035885297394886995
+always both, minus only, plus only, neither [1062, 701, 84, 73] net 0.04948609068035562
+repeat both, minus only, plus only, neither [582, 1202, 56, 80] net 0.028081394752965214
+D20 both, minus only, plus only, neither [536, 247, 829, 308] net 0.026877077230934503
+classic both, minus only, plus only, neither [385, 1315, 65, 155] net 0.0038810269126467274
+sum both, minus only, plus only, neither [840, 842, 129, 109] net 0.04184563687376073
+archive silent leader 150
+active open 0 closed 0 count 66 negative 0 sum gross 0.0
+active open 0 closed 1 count 78 negative 78 sum gross -14.991604938271605
+active open 1 closed 0 count 0 negative 0 sum gross 0
+active open 1 closed 1 count 6 negative 6 sum gross -1.721180611575254

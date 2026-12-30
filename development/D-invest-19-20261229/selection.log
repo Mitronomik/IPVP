@@ -1,0 +1,9 @@
+66 events
+{'above_champ': 45, 'tied_champ': 5, 'above_selected': 16, 'tied_selected': 3, 'archive_max': 2}
+No better candidate in generation 19
+62 events
+{'above_champ': 45, 'tied_champ': 1, 'above_selected': 15, 'tied_selected': 2, 'archive_max': 2}
+No better candidate in generation 17
+S [np.float64(0.6351088328859062), np.float64(0.6129616453078238), np.float64(0.6056211941618788)]
+M [np.float64(0.6333427589623422), np.float64(0.6211399080099137), np.float64(0.6006366424148689)]
+X [np.float64(0.6344586322913178), np.float64(0.6151800805237756), np.float64(0.6052258947510475)]

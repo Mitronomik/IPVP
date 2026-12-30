@@ -1,0 +1,15 @@
+test_benefit_is_complementary_only_in_x_and_b (test_route9.Replication.test_benefit_is_complementary_only_in_x_and_b) ... ok
+test_bootstrap_seed (test_route9.Replication.test_bootstrap_seed) ... ok
+test_duplicate_lists (test_route9.Replication.test_duplicate_lists) ... ok
+test_gains_use_fixed_denominator (test_route9.Replication.test_gains_use_fixed_denominator) ... ok
+test_match_exact (test_route9.Replication.test_match_exact) ... ok
+test_orientation_and_missing_direction (test_route9.Replication.test_orientation_and_missing_direction) ... ok
+test_previous_policy_and_isolated_action (test_route9.Replication.test_previous_policy_and_isolated_action) ... ok
+test_stratified (test_route9.Replication.test_stratified) ... ok
+test_strict_cutoff (test_route9.Replication.test_strict_cutoff) ... ok
+test_veto_strictness_and_frozen_h (test_route9.Replication.test_veto_strictness_and_frozen_h) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.688s
+
+OK

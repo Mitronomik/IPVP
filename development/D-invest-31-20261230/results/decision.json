@@ -1,0 +1,8 @@
+{
+  "behavior": true,
+  "economy": false,
+  "practical": false,
+  "no_noise_loss": false,
+  "beats_rule": false,
+  "beats_timer": false
+}

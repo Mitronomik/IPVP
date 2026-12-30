@@ -1,0 +1,9 @@
+test_frozen_policy (test_route6.Replication.test_frozen_policy) ... ok
+test_match_exact (test_route6.Replication.test_match_exact) ... ok
+test_stratified (test_route6.Replication.test_stratified) ... ok
+test_strict_cutoff (test_route6.Replication.test_strict_cutoff) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.189s
+
+OK

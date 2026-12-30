@@ -1,0 +1,1 @@
+{'Main': {'discrimination': True, 'practical': True}, 'Long32': {'discrimination': True, 'practical': True}, 'Long64': {'discrimination': False, 'practical': False}, 'Ordered': {'discrimination': False, 'practical': False}, 'transfer_both_lengths': {'discrimination': False, 'practical': False}} 13824 pairs

@@ -1,0 +1,22 @@
+test_bracketing_zero_gain (test_depth10.TestIntercept.test_bracketing_zero_gain) ... ok
+test_equality_means_stop (test_depth10.TestIntercept.test_equality_means_stop) ... ok
+test_exact_permutation (test_depth10.TestIntercept.test_exact_permutation) ... ok
+test_feedback_equation (test_depth10.TestIntercept.test_feedback_equation) ... ok
+test_grid (test_depth10.TestIntercept.test_grid) ... ok
+test_hidden_values_do_not_change_first_outputs (test_depth10.TestIntercept.test_hidden_values_do_not_change_first_outputs) ... ok
+test_labels_do_not_affect_frozen_policies (test_depth10.TestIntercept.test_labels_do_not_affect_frozen_policies) ... ok
+test_local_does_not_change_source (test_depth10.TestIntercept.test_local_does_not_change_source) ... ok
+test_missing_probe (test_depth10.TestIntercept.test_missing_probe) ... ok
+test_price_specific_threshold (test_depth10.TestIntercept.test_price_specific_threshold) ... ok
+test_prior_source (test_depth10.TestIntercept.test_prior_source) ... ok
+test_probe_uses_observed_only (test_depth10.TestIntercept.test_probe_uses_observed_only) ... ok
+test_reject_overwrite_and_mutation (test_depth10.TestIntercept.test_reject_overwrite_and_mutation) ... ok
+test_split_recovery (test_depth10.TestIntercept.test_split_recovery) ... ok
+test_tariff_and_compute_billing (test_depth10.TestIntercept.test_tariff_and_compute_billing) ... ok
+test_tied_equal_distance (test_depth10.TestIntercept.test_tied_equal_distance) ... ok
+test_upper_threshold_removes_only (test_depth10.TestIntercept.test_upper_threshold_removes_only) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.054s
+
+OK

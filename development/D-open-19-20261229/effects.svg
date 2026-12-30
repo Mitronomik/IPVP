@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 542" role="img">
+  <title>Выигрыш в ранней MSE по сравнению с контролями и 95% интервалы</title>
+  <rect width="900" height="542" fill="#f7fafb" rx="14" />
+  <text x="26" y="39" fill="#14304b" style="font:700 26px Arial,sans-serif">Как менялась ошибка прогноза</text>
+  <text x="26" y="70" fill="#14304b" style="font:400 18px Arial,sans-serif">MSE контроля минус MSE агента. Правее нуля — выигрыш агента.</text>
+  <line x1="408.0" y1="101" x2="408.0" y2="467" stroke="#8294a0" stroke-width="1.5" />
+  <text x="393.0" y="94" fill="#14304b" style="font:400 14px Arial,sans-serif">0,00</text>
+  <line x1="508.0" y1="101" x2="508.0" y2="467" stroke="#d7e2e9" stroke-width="1.5" />
+  <text x="493.0" y="94" fill="#14304b" style="font:400 14px Arial,sans-serif">0,04</text>
+  <line x1="608.0" y1="101" x2="608.0" y2="467" stroke="#d7e2e9" stroke-width="1.5" />
+  <text x="593.0" y="94" fill="#14304b" style="font:400 14px Arial,sans-serif">0,08</text>
+  <line x1="708.0" y1="101" x2="708.0" y2="467" stroke="#d7e2e9" stroke-width="1.5" />
+  <text x="693.0" y="94" fill="#14304b" style="font:400 14px Arial,sans-serif">0,12</text>
+  <line x1="808.0" y1="101" x2="808.0" y2="467" stroke="#d7e2e9" stroke-width="1.5" />
+  <text x="793.0" y="94" fill="#14304b" style="font:400 14px Arial,sans-serif">0,16</text>
+  <text x="26" y="122" fill="#14304b" style="font:700 19px Arial,sans-serif">19A   Поиск в потоке</text>
+  <text x="27" y="159" fill="#14304b" style="font:400 17px Arial,sans-serif">Поиск без библиотеки</text>
+  <line x1="457.97" y1="153" x2="581.93" y2="153" stroke="#02756e" stroke-width="3" />
+  <line x1="457.97" y1="147" x2="457.97" y2="159" stroke="#02756e" stroke-width="2" />
+  <line x1="581.93" y1="147" x2="581.93" y2="159" stroke="#02756e" stroke-width="2" />
+  <circle cx="520.92" cy="153" r="6" fill="#02756e" />
+  <text x="819" y="159" fill="#02756e" style="font:700 17px Arial,sans-serif">0,045</text>
+  <text x="27" y="193" fill="#14304b" style="font:400 17px Arial,sans-serif">Случайные замены</text>
+  <line x1="420.37" y1="187" x2="538.72" y2="187" stroke="#02756e" stroke-width="3" />
+  <line x1="420.37" y1="181" x2="420.37" y2="193" stroke="#02756e" stroke-width="2" />
+  <line x1="538.72" y1="181" x2="538.72" y2="193" stroke="#02756e" stroke-width="2" />
+  <circle cx="478.39" cy="187" r="6" fill="#02756e" />
+  <text x="819" y="193" fill="#02756e" style="font:700 17px Arial,sans-serif">0,028</text>
+  <text x="27" y="227" fill="#14304b" style="font:400 17px Arial,sans-serif">Выбор по давности успеха</text>
+  <line x1="441.0" y1="221" x2="572.92" y2="221" stroke="#02756e" stroke-width="3" />
+  <line x1="441.0" y1="215" x2="441.0" y2="227" stroke="#02756e" stroke-width="2" />
+  <line x1="572.92" y1="215" x2="572.92" y2="227" stroke="#02756e" stroke-width="2" />
+  <circle cx="508.16" cy="221" r="6" fill="#02756e" />
+  <text x="819" y="227" fill="#02756e" style="font:700 17px Arial,sans-serif">0,040</text>
+  <text x="26" y="264" fill="#14304b" style="font:700 19px Arial,sans-serif">19B   Перенос программ</text>
+  <text x="27" y="301" fill="#14304b" style="font:400 17px Arial,sans-serif">Случайные, те же законы</text>
+  <line x1="614.84" y1="295" x2="770.12" y2="295" stroke="#02756e" stroke-width="3" />
+  <line x1="614.84" y1="289" x2="614.84" y2="301" stroke="#02756e" stroke-width="2" />
+  <line x1="770.12" y1="289" x2="770.12" y2="301" stroke="#02756e" stroke-width="2" />
+  <circle cx="691.02" cy="295" r="6" fill="#02756e" />
+  <text x="819" y="301" fill="#02756e" style="font:700 17px Arial,sans-serif">0,113</text>
+  <text x="27" y="335" fill="#14304b" style="font:400 17px Arial,sans-serif">Чужие, те же законы</text>
+  <line x1="566.96" y1="329" x2="693.7" y2="329" stroke="#02756e" stroke-width="3" />
+  <line x1="566.96" y1="323" x2="566.96" y2="335" stroke="#02756e" stroke-width="2" />
+  <line x1="693.7" y1="323" x2="693.7" y2="335" stroke="#02756e" stroke-width="2" />
+  <circle cx="629.67" cy="329" r="6" fill="#02756e" />
+  <text x="819" y="335" fill="#02756e" style="font:700 17px Arial,sans-serif">0,089</text>
+  <text x="27" y="369" fill="#14304b" style="font:400 17px Arial,sans-serif">Случайные, другие законы</text>
+  <line x1="388.42" y1="363" x2="505.4" y2="363" stroke="#b45309" stroke-width="3" />
+  <line x1="388.42" y1="357" x2="388.42" y2="369" stroke="#b45309" stroke-width="2" />
+  <line x1="505.4" y1="357" x2="505.4" y2="369" stroke="#b45309" stroke-width="2" />
+  <circle cx="445.35" cy="363" r="6" fill="#b45309" />
+  <text x="819" y="369" fill="#b45309" style="font:700 17px Arial,sans-serif">0,015</text>
+  <text x="26" y="408" fill="#14304b" style="font:700 19px Arial,sans-serif">19C   Порядок операций</text>
+  <text x="27" y="447" fill="#14304b" style="font:400 17px Arial,sans-serif">Обратный порядок</text>
+  <line x1="567.69" y1="441" x2="690.67" y2="441" stroke="#02756e" stroke-width="3" />
+  <line x1="567.69" y1="435" x2="567.69" y2="447" stroke="#02756e" stroke-width="2" />
+  <line x1="690.67" y1="435" x2="690.67" y2="447" stroke="#02756e" stroke-width="2" />
+  <circle cx="628.96" cy="441" r="6" fill="#02756e" />
+  <text x="819" y="447" fill="#02756e" style="font:700 17px Arial,sans-serif">0,088</text>
+  <line x1="26" y1="477" x2="874" y2="477" stroke="#c9dbe3" stroke-width="1" />
+  <text x="26" y="502" fill="#14304b" style="font:400 15px Arial,sans-serif">Показаны средние и 95% интервалы по 30 парам. Критерии проверялись отдельно в каждой серии.</text>
+  <text x="26" y="525" fill="#14304b" style="font:400 15px Arial,sans-serif">В 19A учитывались последние 8 участков, в 19B и 19C — все 20. Окно прогноза — 32 шага.</text>
+</svg>

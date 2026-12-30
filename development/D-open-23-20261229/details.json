@@ -1,0 +1,39 @@
+{
+  "sealed": {
+    "n": 14,
+    "B_hits": 20.714285714285715,
+    "after_C_hits": 19.214285714285715,
+    "MSE_C": 0.017579632437908995,
+    "MSE_ban": 0.22562520035693506,
+    "MSE_continuous": 0.029427905605753195,
+    "new_on_C": 14,
+    "strict_C": 8,
+    "same_as_ban": 0,
+    "new_on_D": 11,
+    "strict_D": 10,
+    "strict_B_hits": 14,
+    "strict_after_C_hits": 14,
+    "restart_on_B": 0,
+    "exact_duplicate_sealed": 0
+  },
+  "unfinished": {
+    "n": 16,
+    "B_hits": 0.0,
+    "after_C_hits": 0.0,
+    "MSE_C": 0.01991575673003452,
+    "MSE_ban": 0.01991575673003452,
+    "MSE_continuous": 0.02466627207238181,
+    "new_on_C": 0,
+    "strict_C": 0,
+    "same_as_ban": 16,
+    "new_on_D": 0,
+    "strict_D": 0,
+    "collision": 16,
+    "five_correct": 10,
+    "moved_four_or_more": 16,
+    "strict_B_hits": 0,
+    "strict_after_C_hits": 0,
+    "restart_on_B": 13,
+    "exact_duplicate_sealed": 0
+  }
+}

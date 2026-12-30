@@ -1,0 +1,5 @@
+Near length tie 911101 1 0 23 56 [0.05548211 0.03825274 0.05548213] 4
+Near length tie 911101 1 1 23 56 [0.05548211 0.03825274 0.05548213] 4
+Checked 390 arrays, 5750784 paid decisions. Length ties in double precision: 2
+Weights, gate, generator, pre-switch decisions, 26 inputs, 78 block rows and 39 paired rows verified.
+All interval bounds, controls and conclusions verified.

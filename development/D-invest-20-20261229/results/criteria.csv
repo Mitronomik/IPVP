@@ -1,0 +1,8 @@
+contrast,win,tie,loss,mean,met
+recognize_runner,12,0,0,0.08611111111111111,True
+recognize_random,12,0,0,0.1920138888888889,True
+net_leader,12,0,0,0.07537354472773515,True
+net_immediate,12,0,0,0.010890553547751449,True
+net_runner,12,0,0,0.022345222531864693,True
+net_shuffle,11,0,1,0.0040275408418424434,True
+gross_repeat,12,0,0,0.016263340467483737,True

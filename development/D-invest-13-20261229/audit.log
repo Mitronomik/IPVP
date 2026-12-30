@@ -1,0 +1,4 @@
+277 [np.int64(963), np.int64(217)] False False
+293 [np.int64(1864), np.int64(110)] True False
+307 [np.int64(1572), np.int64(603)] False False
+Verified fixed neural forecasts 3194880 and native neural wait inputs 179294

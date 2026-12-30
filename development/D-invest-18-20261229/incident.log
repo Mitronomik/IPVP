@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest18/search.py", line 66, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest18/search.py", line 64, in main
+    vectors=[search(s,a,worlds,valid) for a in METHODS]
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest18/search.py", line 39, in search
+    x=breed(reproduce,x[elite])
+                      ~^^^^^^^
+TypeError: 'NoneType' object is not subscriptable

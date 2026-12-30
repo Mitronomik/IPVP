@@ -1,0 +1,4 @@
+11 [ 0.04311783 -0.01000076  0.09553895]
+23 [ 0.04245212 -0.01629752  0.08709359]
+37 [ 0.04304406 -0.00988782  0.09559385]
+Binds prior start values. Derivative, first risk and symmetric fixture checks OK.

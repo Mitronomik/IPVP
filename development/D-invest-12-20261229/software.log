@@ -1,0 +1,1 @@
+Initial checks.py before training stopped in loss at model.py:46, NameError: name bce is not defined. Restored D-invest-11 logaddexp formula. No training or evaluation data generated in checks.

@@ -1,0 +1,22 @@
+test_joint_success (test_route14.Cases.test_joint_success) ... ok
+test_none_and_ties (test_route14.Cases.test_none_and_ties) ... ok
+test_permutation_preserves_status_and_price (test_route14.Cases.test_permutation_preserves_status_and_price) ... ok
+test_ratio_weighting (test_route14.Cases.test_ratio_weighting) ... ok
+test_replay_does_not_overwrite (test_route14.Cases.test_replay_does_not_overwrite) ... ok
+test_still_bad (test_route14.Cases.test_still_bad) ... ok
+test_zero_denominator (test_route14.Cases.test_zero_denominator) ... ok
+test_disabled_offer (test_route14.Decision.test_disabled_offer) ... ok
+test_empty_training (test_route14.Decision.test_empty_training) ... ok
+test_fee_and_restart (test_route14.Decision.test_fee_and_restart) ... ok
+test_fit_strict_boundary (test_route14.Decision.test_fit_strict_boundary) ... ok
+test_hash_chain (test_route14.Decision.test_hash_chain) ... ok
+test_hidden_shape (test_route14.Decision.test_hidden_shape) ... ok
+test_independent_fee_effect (test_route14.Decision.test_independent_fee_effect) ... ok
+test_no_order_input (test_route14.Decision.test_no_order_input) ... ok
+test_price_input_validation (test_route14.Decision.test_price_input_validation) ... ok
+test_unavailable_offer_shapes (test_route14.Decision.test_unavailable_offer_shapes) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.043s
+
+OK

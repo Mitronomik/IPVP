@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<title>IPVP-D v0.8. Эффект онлайн-обучения при двух начальных правилах</title>
+<rect width="1100" height="650" fill="#f3f6f7"/>
+<g font-family="Arial, sans-serif">
+<text x="38" y="44" text-anchor="start" font-size="30" fill="#182d42" font-weight="700">Помогло ли обучение механизма выбора?</text>
+<text x="38" y="78" text-anchor="start" font-size="19" fill="#182d42" font-weight="400">Разница ранней MSE между замороженным и обучаемым оценщиками</text>
+<text x="255" y="132" text-anchor="start" font-size="16" fill="#995015" font-weight="700">Обучение увеличило ошибку</text>
+<text x="878" y="132" text-anchor="end" font-size="16" fill="#00665a" font-weight="700">Обучение снизило ошибку</text>
+<text x="1005" y="132" text-anchor="middle" font-size="16" fill="#182d42" font-weight="700">Разница</text>
+<path d="M323.0 155L323.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="323.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">-0,03</text>
+<path d="M404.0 155L404.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="404.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">-0,02</text>
+<path d="M485.0 155L485.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="485.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">-0,01</text>
+<path d="M566.0 155L566.0 533" stroke="#99aeb6" stroke-width="2"/>
+<text x="566.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">0</text>
+<path d="M647.0 155L647.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="647.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">+0,01</text>
+<path d="M728.0 155L728.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="728.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">+0,02</text>
+<path d="M809.0 155L809.0 533" stroke="#d2dce0" stroke-width="1"/>
+<text x="809.0" y="557" text-anchor="middle" font-size="15" fill="#182d42" font-weight="400">+0,03</text>
+<text x="38" y="178" text-anchor="start" font-size="17" fill="#182d42" font-weight="700">17A  ·  Базовое правило</text>
+<text x="51" y="223" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 1</text>
+<path d="M613.47 217L835.29 217" stroke="#00665a" stroke-width="3"/>
+<path d="M613.47 210L613.47 224" stroke="#00665a" stroke-width="2"/>
+<path d="M835.29 210L835.29 224" stroke="#00665a" stroke-width="2"/>
+<circle cx="713.12" cy="217" r="7" fill="#00665a"/>
+<text x="1005" y="223" text-anchor="middle" font-size="18" fill="#00665a" font-weight="700">+0,01816</text>
+<text x="51" y="273" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 2</text>
+<path d="M569.94 267L782.65 267" stroke="#00665a" stroke-width="3"/>
+<path d="M569.94 260L569.94 274" stroke="#00665a" stroke-width="2"/>
+<path d="M782.65 260L782.65 274" stroke="#00665a" stroke-width="2"/>
+<circle cx="661.57" cy="267" r="7" fill="#00665a"/>
+<text x="1005" y="273" text-anchor="middle" font-size="18" fill="#00665a" font-weight="700">+0,01180</text>
+<text x="51" y="323" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 3</text>
+<path d="M622.17 317L776.11 317" stroke="#00665a" stroke-width="3"/>
+<path d="M622.17 310L622.17 324" stroke="#00665a" stroke-width="2"/>
+<path d="M776.11 310L776.11 324" stroke="#00665a" stroke-width="2"/>
+<circle cx="689.21" cy="317" r="7" fill="#00665a"/>
+<text x="1005" y="323" text-anchor="middle" font-size="18" fill="#00665a" font-weight="700">+0,01521</text>
+<text x="38" y="370" text-anchor="start" font-size="17" fill="#182d42" font-weight="700">17B  ·  Сильное правило</text>
+<text x="51" y="415" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 1</text>
+<path d="M504.91 409L612.18 409" stroke="#995015" stroke-width="3"/>
+<path d="M504.91 402L504.91 416" stroke="#995015" stroke-width="2"/>
+<path d="M612.18 402L612.18 416" stroke="#995015" stroke-width="2"/>
+<circle cx="559.59" cy="409" r="7" fill="#995015"/>
+<text x="1005" y="415" text-anchor="middle" font-size="18" fill="#995015" font-weight="700">-0,00079</text>
+<text x="51" y="465" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 2</text>
+<path d="M437.61 459L656.59 459" stroke="#995015" stroke-width="3"/>
+<path d="M437.61 452L437.61 466" stroke="#995015" stroke-width="2"/>
+<path d="M656.59 452L656.59 466" stroke="#995015" stroke-width="2"/>
+<circle cx="538.87" cy="459" r="7" fill="#995015"/>
+<text x="1005" y="465" text-anchor="middle" font-size="18" fill="#995015" font-weight="700">-0,00335</text>
+<text x="51" y="515" text-anchor="start" font-size="17" fill="#182d42" font-weight="400">Серия 3</text>
+<path d="M333.18 509L587.65 509" stroke="#995015" stroke-width="3"/>
+<path d="M333.18 502L333.18 516" stroke="#995015" stroke-width="2"/>
+<path d="M587.65 502L587.65 516" stroke="#995015" stroke-width="2"/>
+<circle cx="490.43" cy="509" r="7" fill="#995015"/>
+<text x="1005" y="515" text-anchor="middle" font-size="18" fill="#995015" font-weight="700">-0,00933</text>
+<text x="38" y="599" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">Точка показывает среднюю разницу за первые 32 прогноза после смены закона. Отрезок – парный 95% интервал.</text>
+<text x="38" y="626" text-anchor="start" font-size="16" fill="#182d42" font-weight="400">В каждой серии 12 жизней. Для 17B использованы новые семена. Порог общего успеха включает выигрыш от 5%.</text>
+</g></svg>

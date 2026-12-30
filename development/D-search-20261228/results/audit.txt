@@ -1,0 +1,7 @@
+H world and all predictors OK
+N world and all predictors OK
+T world and all predictors OK
+Q world and all predictors OK
+11 forecasts, 4 plans, trajectories, fees and criteria OK
+23 forecasts, 4 plans, trajectories, fees and criteria OK
+37 forecasts, 4 plans, trajectories, fees and criteria OK

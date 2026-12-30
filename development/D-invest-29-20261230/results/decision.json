@@ -1,0 +1,13 @@
+{
+  "initiative": true,
+  "recovery": false,
+  "joint": false,
+  "economic_tests": true,
+  "practical": false,
+  "beats_periodic": true,
+  "better_timing": true,
+  "transfer": {
+    "Slow": false,
+    "Fast": false
+  }
+}

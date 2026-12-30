@@ -1,0 +1,7 @@
+192 training and 96 evaluation lines, all action-specific prices and update counts verified
+11 augmented least-squares fits, out-of-fold predictions, orders, decisions and losses verified
+96 exact permutation means, 96 paired records, 54 panels and seven tests verified
+PASS
+B-depth-16 False False
+70 arrays exactly equal, including dtype, shape and values
+CSV and JSON files identical

@@ -1,0 +1,34 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "scipy": "1.15.3",
+  "threads": 1,
+  "worlds": [
+    "base",
+    "held"
+  ],
+  "channels": [
+    "clean",
+    "shuffled",
+    "partial"
+  ],
+  "actions": [
+    "G",
+    "F",
+    "Pclean",
+    "Pshuffled",
+    "Ppartial"
+  ],
+  "smoke": false,
+  "horizons": [
+    128,
+    4096
+  ],
+  "tariffs": [
+    0.005,
+    0.03,
+    0.08
+  ]
+}

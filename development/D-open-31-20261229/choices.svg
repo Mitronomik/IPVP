@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="555" viewBox="0 0 1000 555" role="img" aria-labelledby="title">
+<title id="title">Потери при разных способах принятия решений</title>
+<rect width="1000" height="555" fill="#fafbfd"/>
+<text x="28" y="38" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="26">Цена исправления решения</text>
+<text x="28" y="66" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="17">Средние потери J за 320 шагов в 30 жизнях. Левее — лучше.</text>
+<circle cx="36" cy="99" r="5.6" fill="#bd522d"/>
+<text x="51" y="105" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Без исправления</text>
+<circle cx="250" cy="99" r="5.6" fill="#087668"/>
+<text x="265" y="105" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Обучаемое переключение</text>
+<path d="M554 93 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="569" y="105" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Постоянная замена</text>
+<line x1="315.0" y1="144" x2="315.0" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="315.0" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,024</text>
+<line x1="423.8" y1="144" x2="423.8" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="423.8" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,028</text>
+<line x1="532.6" y1="144" x2="532.6" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="532.6" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,032</text>
+<line x1="641.4" y1="144" x2="641.4" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="641.4" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,036</text>
+<line x1="750.2" y1="144" x2="750.2" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="750.2" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,040</text>
+<line x1="859.0" y1="144" x2="859.0" y2="516" stroke="#dbe1ea" stroke-width="1"/>
+<text x="859.0" y="135" text-anchor="middle" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">0,044</text>
+<text x="968" y="135" text-anchor="end" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="14">Эффект</text>
+<text x="28" y="175" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">A</text>
+<text x="60" y="175" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Стабильный мир</text>
+<line x1="351.02" y1="170" x2="351.02" y2="170" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="351.02" cy="170" r="5.6" fill="#087668"/>
+<circle cx="351.02" cy="160" r="5.6" fill="#bd522d"/>
+<path d="M344.49 174 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="175" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+0,00%</text>
+<text x="28" y="228" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">U</text>
+<text x="60" y="228" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Запрет проверок</text>
+<line x1="448.69" y1="223" x2="728.66" y2="223" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="448.69" cy="223" r="5.6" fill="#087668"/>
+<circle cx="728.66" cy="213" r="5.6" fill="#bd522d"/>
+<path d="M344.49 227 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="228" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+26,25%</text>
+<text x="28" y="281" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">M</text>
+<text x="60" y="281" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Игнорирование резерва</text>
+<line x1="506.16" y1="276" x2="631.01" y2="276" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="506.16" cy="276" r="5.6" fill="#087668"/>
+<circle cx="631.01" cy="266" r="5.6" fill="#bd522d"/>
+<path d="M344.49 280 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="281" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+12,89%</text>
+<text x="28" y="334" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">R</text>
+<text x="60" y="334" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Временный запрет</text>
+<line x1="404.91" y1="329" x2="508.01" y2="329" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="404.91" cy="329" r="5.6" fill="#087668"/>
+<circle cx="508.01" cy="319" r="5.6" fill="#bd522d"/>
+<path d="M344.49 333 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="334" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+12,19%</text>
+<text x="28" y="387" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">O</text>
+<text x="60" y="387" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Инверсия риска</text>
+<line x1="425.4" y1="382" x2="562.92" y2="382" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="425.4" cy="382" r="5.6" fill="#087668"/>
+<circle cx="562.92" cy="372" r="5.6" fill="#bd522d"/>
+<path d="M344.49 386 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="387" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+15,27%</text>
+<text x="28" y="440" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">K</text>
+<text x="60" y="440" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Смена закона</text>
+<line x1="513.44" y1="435" x2="514.06" y2="435" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="513.44" cy="435" r="5.6" fill="#087668"/>
+<circle cx="514.06" cy="425" r="5.6" fill="#bd522d"/>
+<path d="M498.98 439 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="440" text-anchor="end" fill="#087668" font-family="Arial,sans-serif" font-weight="700" font-size="16">+0,07%</text>
+<text x="28" y="493" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="700" font-size="16">G</text>
+<text x="60" y="493" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="16">Бесполезный канал</text>
+<line x1="795.57" y1="488" x2="728.66" y2="488" stroke="#aab8ca" stroke-width="3"/>
+<circle cx="795.57" cy="488" r="5.6" fill="#087668"/>
+<circle cx="728.66" cy="478" r="5.6" fill="#bd522d"/>
+<path d="M818.1 492 l6 6 -6 6 -6 -6Z" fill="#155fc7"/>
+<text x="968" y="493" text-anchor="end" fill="#ac4324" font-family="Arial,sans-serif" font-weight="700" font-size="16">-6,27%</text>
+<text x="28" y="541" text-anchor="start" fill="#193047" font-family="Arial,sans-serif" font-weight="400" font-size="15">Эффект — снижение J при обучаемом переключении относительно отсутствия исправлений.</text>
+</svg>

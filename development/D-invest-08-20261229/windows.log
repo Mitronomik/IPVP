@@ -1,0 +1,12 @@
+6 own {'before': 1.70312, 'during': 0.40972, 'after': 4.1326, 'edits_during': 0.27561, 'no_probe': 0.87652, 'early': 0.12001, 'exhausted': 0.00022}
+6 reactive {'before': 4.01758, 'during': 2.41992, 'after': 5.5625, 'edits_during': 1.62391, 'no_probe': 0.0, 'early': 1.0, 'exhausted': 0.01628}
+6 D07 {'before': 1.12066, 'during': 0.0651, 'after': 4.99761, 'edits_during': 0.04405, 'no_probe': 0.97331, 'early': 0.02561, 'exhausted': 0.0}
+6 sham {'before': 1.70312, 'during': 0.40972, 'after': 9.50087, 'edits_during': 0.27561, 'no_probe': 0.87652, 'early': 0.12001, 'exhausted': 0.00022}
+12 own {'before': 1.70312, 'during': 3.6875, 'after': 3.81641, 'edits_during': 2.48372, 'no_probe': 0.00282, 'early': 0.12001, 'exhausted': 0.05208}
+12 reactive {'before': 4.01758, 'during': 5.28125, 'after': 2.70117, 'edits_during': 3.55425, 'no_probe': 0.0, 'early': 1.0, 'exhausted': 0.23958}
+12 D07 {'before': 1.12066, 'during': 1.93902, 'after': 4.85764, 'edits_during': 1.30946, 'no_probe': 0.22157, 'early': 0.02561, 'exhausted': 0.00087}
+12 sham {'before': 1.70312, 'during': 3.6875, 'after': 6.22309, 'edits_during': 2.48372, 'no_probe': 0.00282, 'early': 0.12001, 'exhausted': 0.05208}
+None own {'before': 1.70312, 'during': 2.04861, 'after': 3.9745, 'edits_during': 1.37967, 'no_probe': 0.43967, 'early': 0.12001, 'exhausted': 0.02615}
+None reactive {'before': 4.01758, 'during': 3.85059, 'after': 4.13184, 'edits_during': 2.58908, 'no_probe': 0.0, 'early': 1.0, 'exhausted': 0.12793}
+None D07 {'before': 1.12066, 'during': 1.00206, 'after': 4.92763, 'edits_during': 0.67676, 'no_probe': 0.59744, 'early': 0.02561, 'exhausted': 0.00043}
+None sham {'before': 1.70312, 'during': 2.04861, 'after': 7.86198, 'edits_during': 1.37967, 'no_probe': 0.43967, 'early': 0.12001, 'exhausted': 0.02615}

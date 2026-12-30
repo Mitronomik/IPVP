@@ -1,0 +1,18 @@
+test_band_edges_and_magnitude (test_depth8.Checks.test_band_edges_and_magnitude) ... ok
+test_budget_against_exhaustive (test_depth8.Checks.test_budget_against_exhaustive) ... ok
+test_cost_and_decomposition (test_depth8.Checks.test_cost_and_decomposition) ... ok
+test_counter_weights_get_gradients (test_depth8.Checks.test_counter_weights_get_gradients) ... ok
+test_equal_init_and_previous_control (test_depth8.Checks.test_equal_init_and_previous_control) ... ok
+test_fresh_replay (test_depth8.Checks.test_fresh_replay) ... ok
+test_logged_actions_and_labels (test_depth8.Checks.test_logged_actions_and_labels) ... ok
+test_no_hidden_forecasts (test_depth8.Checks.test_no_hidden_forecasts) ... ok
+test_penalty_gradient_sign (test_depth8.Checks.test_penalty_gradient_sign) ... ok
+test_penalty_scale_and_symmetry (test_depth8.Checks.test_penalty_scale_and_symmetry) ... ok
+test_support_and_balances (test_depth8.Checks.test_support_and_balances) ... ok
+test_teacher_cannot_change_direct (test_depth8.Checks.test_teacher_cannot_change_direct) ... ok
+test_training_targets_and_loss (test_depth8.Checks.test_training_targets_and_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.835s
+
+OK

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" role="img" aria-labelledby="title desc">
+<title id="title">Когда помогает временная остановка роста</title>
+<desc id="desc">Разность средних квадратичных ошибок между копией без роста и обычным агентом. При ремонте и возврате запрет роста снижает ошибку, на новой раскладке повышает.</desc>
+<rect width="1000" height="344" rx="14" fill="#f6f8fc"/>
+<g font-family="Arial, sans-serif" fill="#152942">
+<text x="27" y="38" text-anchor="start" font-size="25" font-weight="700">Как меняется ошибка прогноза при запрете роста</text>
+<text x="27" y="67" text-anchor="start" font-size="16" font-weight="400">Дополнительный опыт   ·   30 парных жизней   ·   Разность MSE с 95% интервалами</text>
+<line x1="256.0" y1="100" x2="256.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="256.0" y="281" text-anchor="middle" font-size="13" font-weight="400">−0,0250</text>
+<line x1="336.0" y1="100" x2="336.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="336.0" y="281" text-anchor="middle" font-size="13" font-weight="400">−0,0200</text>
+<line x1="416.0" y1="100" x2="416.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="416.0" y="281" text-anchor="middle" font-size="13" font-weight="400">−0,0150</text>
+<line x1="496.0" y1="100" x2="496.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="496.0" y="281" text-anchor="middle" font-size="13" font-weight="400">−0,0100</text>
+<line x1="576.0" y1="100" x2="576.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="576.0" y="281" text-anchor="middle" font-size="13" font-weight="400">−0,0050</text>
+<line x1="656" y1="100" x2="656" y2="260" stroke="#64748b" stroke-width="2"/>
+<text x="656" y="281" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<line x1="736.0" y1="100" x2="736.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="736.0" y="281" text-anchor="middle" font-size="13" font-weight="400">+0,0050</text>
+<line x1="816.0" y1="100" x2="816.0" y2="260" stroke="#d7dfe9" stroke-width="1"/>
+<text x="816.0" y="281" text-anchor="middle" font-size="13" font-weight="400">+0,0100</text>
+<text x="27" y="134" text-anchor="start" font-size="17" font-weight="400">Возврат к знакомому</text>
+<line x1="277.67475737645185" y1="128" x2="592.8263852101381" y2="128" stroke="#087361" stroke-width="4"/>
+<line x1="277.67475737645185" y1="121" x2="277.67475737645185" y2="135" stroke="#087361" stroke-width="2"/>
+<line x1="592.8263852101381" y1="121" x2="592.8263852101381" y2="135" stroke="#087361" stroke-width="2"/>
+<circle cx="431.71584930460165" cy="128" r="8" fill="#087361" stroke="white" stroke-width="2"/>
+<text x="963" y="134" text-anchor="end" font-size="18" font-weight="700">−0,0140</text>
+<text x="27" y="186" text-anchor="start" font-size="17" font-weight="400">Ремонт одной связи</text>
+<line x1="499.4452846889152" y1="180" x2="565.4325966386925" y2="180" stroke="#087361" stroke-width="4"/>
+<line x1="499.4452846889152" y1="173" x2="499.4452846889152" y2="187" stroke="#087361" stroke-width="2"/>
+<line x1="565.4325966386925" y1="173" x2="565.4325966386925" y2="187" stroke="#087361" stroke-width="2"/>
+<circle cx="532.0509886896504" cy="180" r="8" fill="#087361" stroke="white" stroke-width="2"/>
+<text x="963" y="186" text-anchor="end" font-size="18" font-weight="700">−0,0077</text>
+<text x="27" y="238" text-anchor="start" font-size="17" font-weight="400">Новая раскладка</text>
+<line x1="723.7362094230218" y1="232" x2="818.2817093064483" y2="232" stroke="#b54518" stroke-width="4"/>
+<line x1="723.7362094230218" y1="225" x2="723.7362094230218" y2="239" stroke="#b54518" stroke-width="2"/>
+<line x1="818.2817093064483" y1="225" x2="818.2817093064483" y2="239" stroke="#b54518" stroke-width="2"/>
+<circle cx="763.2639990921041" cy="232" r="8" fill="#b54518" stroke="white" stroke-width="2"/>
+<text x="963" y="238" text-anchor="end" font-size="18" font-weight="700">+0,0067</text>
+<text x="256" y="320" text-anchor="start" font-size="16" font-weight="700">Меньше ошибка без роста</text>
+<text x="963" y="320" text-anchor="end" font-size="16" font-weight="700">Меньше ошибка с ростом</text>
+</g></svg>

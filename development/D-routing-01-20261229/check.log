@@ -1,0 +1,18 @@
+3100001 37 arrays
+3200001 37 arrays
+3300001 37 arrays
+All series met all criteria: False
+39 imported files verified
+90 unique libraries, 2160 isolated window calls x 61 graphs verified
+Pair MSE for R, J, S, gate [0.00627782 0.00661888 0.00631197 0.0066663 ]
+Pair tasks seen, set changed, strict, any MSE contrast, strict_R, both_gate [  1 135 651  36 656 666]
+Excluding pair sets observed in training 719 [0.0062848  0.00662633 0.006319   0.00667382]
+Gain vs R >1e-10 / loss >1e-10 5 8
+test_criteria (test_routing.TestGate.test_criteria) ... ok
+test_restore_and_cost (test_routing.TestGate.test_restore_and_cost) ... ok
+test_sizes_and_separation (test_routing.TestGate.test_sizes_and_separation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.658s
+
+OK

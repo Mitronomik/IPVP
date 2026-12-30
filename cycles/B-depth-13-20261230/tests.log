@@ -1,0 +1,26 @@
+test_compulsory_expense (test_depth13.DataTests.test_compulsory_expense) ... ok
+test_constant_is_missing (test_depth13.DataTests.test_constant_is_missing) ... ok
+test_correlation (test_depth13.DataTests.test_correlation) ... ok
+test_flat_logits (test_depth13.DataTests.test_flat_logits) ... ok
+test_independent_substreams (test_depth13.DataTests.test_independent_substreams) ... ok
+test_masked_labels_do_not_leak (test_depth13.DataTests.test_masked_labels_do_not_leak) ... ok
+test_partial_channel (test_depth13.DataTests.test_partial_channel) ... ok
+test_payment_strict (test_depth13.DataTests.test_payment_strict) ... ok
+test_prefix_independent_of_partial (test_depth13.DataTests.test_prefix_independent_of_partial) ... ok
+test_scope_and_order (test_depth13.DataTests.test_scope_and_order) ... ok
+test_absent_permutation (test_depth13.DecisionTests.test_absent_permutation) ... ok
+test_balance (test_depth13.DecisionTests.test_balance) ... ok
+test_coding (test_depth13.DecisionTests.test_coding) ... ok
+test_equal_channel_has_equal_decision (test_depth13.DecisionTests.test_equal_channel_has_equal_decision) ... ok
+test_holm_and_negative (test_depth13.DecisionTests.test_holm_and_negative) ... ok
+test_independent_units (test_depth13.DecisionTests.test_independent_units) ... ok
+test_paired_override (test_depth13.DecisionTests.test_paired_override) ... ok
+test_partial_not_scored (test_depth13.DecisionTests.test_partial_not_scored) ... ok
+test_permutation (test_depth13.DecisionTests.test_permutation) ... ok
+test_tied_arms (test_depth13.DecisionTests.test_tied_arms) ... ok
+test_true_price_equal (test_depth13.DecisionTests.test_true_price_equal) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.078s
+
+OK

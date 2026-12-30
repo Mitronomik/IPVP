@@ -1,0 +1,39 @@
+completed 620291
+completed 620303
+completed 620311
+{
+  "seeds": [
+    620291,
+    620303,
+    620311
+  ],
+  "periods": [
+    3,
+    4,
+    5,
+    7
+  ],
+  "policies": [
+    "agent",
+    "long",
+    "recent",
+    "two",
+    "coin",
+    "next",
+    "random"
+  ],
+  "worlds": [
+    "stable",
+    "shift",
+    "miss_stable",
+    "miss_shift"
+  ],
+  "python": "3.12.10",
+  "machine": "arm64",
+  "numpy": "2.1.3",
+  "torch": "2.6.0",
+  "threads": 1,
+  "primary": false,
+  "paired": false
+}
+

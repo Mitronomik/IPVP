@@ -1,0 +1,7 @@
+Number of unique unordered libraries 324
+Unclipped regression identity passed
+Checked 10 368 isolated decisions with 61 graphs, Brier scores and value at three tariffs
+Repeated pairs of program strings 19 of 3456
+Post hoc losses on remaining 3437 pairs in policy order [0.00759382 0.00757388 0.00810222 0.0088604  0.00775592 0.0083987
+ 0.00807592 0.00836264 0.00799603]
+Both tables verified

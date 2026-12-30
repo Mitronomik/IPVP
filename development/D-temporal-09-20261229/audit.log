@@ -1,0 +1,6 @@
+Near tie (890906, 'null', 'stable') blind row 9 step 97 choice 0 double precision logits 1.5150704797431405 1.5150705602919559 difference -8.054881539543146e-08
+Near tie (890906, 'null', 'single') blind row 9 step 97 choice 0 double precision logits 1.5150704797431405 1.5150705602919559 difference -8.054881539543146e-08
+Independent NumPy verification of 159744 base cases and 4313088 paid decisions.
+702 policy scores, 117 contrasts, intervals and all verdicts verified.
+Tolerance for confidence 2e-6, logit direction 5e-6, rewards 1e-12.
+Address deviations in float64 within logit tolerance: 2

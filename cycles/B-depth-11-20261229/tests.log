@@ -1,0 +1,25 @@
+test_always (test_depth11.Checks.test_always) ... ok
+test_denominators (test_depth11.Checks.test_denominators) ... ok
+test_first_choice_cannot_see_truth_or_new_measurements (test_depth11.Checks.test_first_choice_cannot_see_truth_or_new_measurements) ... ok
+test_global_opportunity_cost (test_depth11.Checks.test_global_opportunity_cost) ... ok
+test_grid_equal_scores_choose_zero (test_depth11.Checks.test_grid_equal_scores_choose_zero) ... ok
+test_mixed_draw_uses_whole_records (test_depth11.Checks.test_mixed_draw_uses_whole_records) ... ok
+test_never_including_ties (test_depth11.Checks.test_never_including_ties) ... ok
+test_no_access_to_probe_or_continuation (test_depth11.Checks.test_no_access_to_probe_or_continuation) ... ok
+test_no_overwrite (test_depth11.Checks.test_no_overwrite) ... ok
+test_only_bought_answers_visible (test_depth11.Checks.test_only_bought_answers_visible) ... ok
+test_pairing (test_depth11.Checks.test_pairing) ... ok
+test_permutation_preserves_horizon (test_depth11.Checks.test_permutation_preserves_horizon) ... ok
+test_requires_full_sample (test_depth11.Checks.test_requires_full_sample) ... ok
+test_rule_uses_absolute_change (test_depth11.Checks.test_rule_uses_absolute_change) ... ok
+test_strict_threshold (test_depth11.Checks.test_strict_threshold) ... ok
+test_summary_is_finite_json (test_depth11.Checks.test_summary_is_finite_json) ... ok
+test_support (test_depth11.Checks.test_support) ... ok
+test_unique_streams (test_depth11.Checks.test_unique_streams) ... ok
+test_unknown_world_not_in_permutation (test_depth11.Checks.test_unknown_world_not_in_permutation) ... ok
+test_weights_frozen (test_depth11.Checks.test_weights_frozen) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.895s
+
+OK

@@ -1,0 +1,5 @@
+calibration 24 lines, max output deviation 2.220446049250313e-16
+coverage {'benefit': {'cases': 80, 'lines': 18}, 'harm': {'cases': 21, 'lines': 7}, 'uncertain': {'cases': 19, 'lines': 8}, 'passed': True}
+train 96 lines, max output deviation 2.7755575615628914e-16
+test 48 lines, max output deviation 2.220446049250313e-16
+primary False practical False

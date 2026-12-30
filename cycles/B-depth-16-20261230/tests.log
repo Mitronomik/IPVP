@@ -1,0 +1,19 @@
+test_coverage_threshold (test_depth16.Selection.test_coverage_threshold) ... ok
+test_crossfit_labels_not_visible_to_held_predictor (test_depth16.Selection.test_crossfit_labels_not_visible_to_held_predictor) ... ok
+test_end_to_end_and_changed_summary (test_depth16.Selection.test_end_to_end_and_changed_summary) ... ok
+test_fee_uses_full_probe (test_depth16.Selection.test_fee_uses_full_probe) ... ok
+test_identical_prefix (test_depth16.Selection.test_identical_prefix) ... ok
+test_inactive_selection (test_depth16.Selection.test_inactive_selection) ... ok
+test_masked_T2 (test_depth16.Selection.test_masked_T2) ... ok
+test_no_directional_support (test_depth16.Selection.test_no_directional_support) ... ok
+test_no_purchase_needs_no_T2 (test_depth16.Selection.test_no_purchase_needs_no_T2) ... ok
+test_offsets_not_added_twice (test_depth16.Selection.test_offsets_not_added_twice) ... ok
+test_overlap (test_depth16.Selection.test_overlap) ... ok
+test_price (test_depth16.Selection.test_price) ... ok
+test_unpaid (test_depth16.Selection.test_unpaid) ... ok
+test_unseen_T2 (test_depth16.Selection.test_unseen_T2) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.140s
+
+OK

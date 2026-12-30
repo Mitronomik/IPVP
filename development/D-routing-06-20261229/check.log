@@ -1,0 +1,11 @@
+28 trajectories verified
+56 trajectories verified
+84 trajectories verified
+112 trajectories verified
+140 trajectories verified
+168 trajectories verified
+Distinct program libraries 1512 overlap with stage 05 0
+All 48 384 single deployments verified at 61 graphs each, all tariffs, candidate lists, decision codes and paired budgets checked.
+Exploratory subset with new unordered string pairs 15992
+Losses on those cases in method order [0.00708743 0.0072225  0.00710312 0.00709262 0.00744691 0.00830058
+ 0.00722432]

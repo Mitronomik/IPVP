@@ -1,0 +1,4 @@
+351 arrays, 22643712 paid decisions incl. substitutions, 2515968 float32 length selections verified
+26 input rows, 234 block rows, 39 line rows verified.
+2875392 training examples and 19500 minibatches verified from traces.
+All interval bounds, Holm families, controls and conclusions verified.

@@ -1,0 +1,8 @@
+Near tie (880801, 'null', 'change') blind row 53 step 157 choice 0 double precision logits 1.61635888597245 1.616358893084242 difference -7.111792044156573e-09
+full 13 of 13, passed: True
+blind 0 of 13, passed: False
+hidden 0 of 13, passed: False
+Independent NumPy verification of 159744 base cases, 2555904 + 319488 paid selections.
+416 policy scores, 156 network rows, confidence intervals and verdicts verified.
+Confidence tolerance 2e-6, logit sign tolerance 5e-6, reward tolerance 1e-12.
+Float64 address deviations within tolerance: 1

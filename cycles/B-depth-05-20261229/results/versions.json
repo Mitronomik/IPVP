@@ -1,0 +1,22 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "policies": [
+    "net",
+    "force_first",
+    "force_second",
+    "one",
+    "O",
+    "blind",
+    "old",
+    "rule"
+  ],
+  "tariffs": [
+    0.005,
+    0.03,
+    0.08
+  ]
+}

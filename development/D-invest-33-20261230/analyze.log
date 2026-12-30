@@ -1,0 +1,1 @@
+{'Main': {'separate': True, 'use': False, 'price': False, 'all': False}, 'Long32': {'separate': True, 'use': False, 'price': False, 'all': False}, 'Long64': {'separate': True, 'use': False, 'price': False, 'all': False}, 'long_both': {'separate': True, 'use': False, 'price': False, 'all': False}}

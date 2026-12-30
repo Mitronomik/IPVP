@@ -1,0 +1,3 @@
+Independent NumPy verification of 212992 pre-check decisions and 425984 forced messages passed.
+Maximum float64 vs saved probability discrepancy: 1.5748319870390048e-07
+Rewards, agreement, rule choices, matched budget, verdict verified.

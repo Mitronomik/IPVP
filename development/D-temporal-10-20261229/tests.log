@@ -1,0 +1,16 @@
+test_clean_json_roundtrip (test_time10.MemoryTest.test_clean_json_roundtrip) ... ok
+test_decision_gates (test_time10.MemoryTest.test_decision_gates) ... ok
+test_equal_12 (test_time10.MemoryTest.test_equal_12) ... ok
+test_equal_full (test_time10.MemoryTest.test_equal_full) ... ok
+test_exchange_addresses (test_time10.MemoryTest.test_exchange_addresses) ... ok
+test_lengths_and_padding (test_time10.MemoryTest.test_lengths_and_padding) ... ok
+test_masks (test_time10.MemoryTest.test_masks) ... ok
+test_no_current_data (test_time10.MemoryTest.test_no_current_data) ... ok
+test_shift_control (test_time10.MemoryTest.test_shift_control) ... ok
+test_training_labels_strict_past (test_time10.MemoryTest.test_training_labels_strict_past) ... ok
+test_unselected_values (test_time10.MemoryTest.test_unselected_values) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.666s
+
+OK

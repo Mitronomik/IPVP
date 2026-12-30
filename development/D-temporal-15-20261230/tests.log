@@ -1,0 +1,21 @@
+test_bill (test_time15.Cost.test_bill) ... ok
+test_horizon (test_time15.Cost.test_horizon) ... ok
+test_tariff (test_time15.Cost.test_tariff) ... ok
+test_ambiguity (test_time15.Inference.test_ambiguity) ... ok
+test_constant (test_time15.Inference.test_constant) ... ok
+test_holm (test_time15.Inference.test_holm) ... ok
+test_sign (test_time15.Inference.test_sign) ... ok
+test_deterministic (test_time15.Predict.test_deterministic) ... ok
+test_early_swap (test_time15.Predict.test_early_swap) ... ok
+test_last_blind (test_time15.Predict.test_last_blind) ... ok
+test_mask (test_time15.Predict.test_mask) ... ok
+test_pair_swap (test_time15.Predict.test_pair_swap) ... ok
+test_rule (test_time15.Predict.test_rule) ... ok
+test_shared_stats (test_time15.Predict.test_shared_stats) ... ok
+test_types (test_time15.Predict.test_types) ... ok
+test_unseen_future (test_time15.Predict.test_unseen_future) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.005s
+
+OK

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="#fafbfc"/>
+<g font-family="Arial,sans-serif" fill="#213044" font-size="15">
+<text x="30" y="38" font-size="23" font-weight="bold">Точность прогноза после скрытой смены закона</text>
+<text x="65" y="80" font-size="18">Равноудалённые законы · шум 6%</text>
+<rect x="65" y="109" width="102" height="211" fill="#e1edef"/>
+<path d="M65 320.0 h408" stroke="#bcc8cd"/><text x="58" y="325.0" text-anchor="end">50%</text>
+<path d="M65 277.8 h408" stroke="#bcc8cd"/><text x="58" y="282.8" text-anchor="end">60%</text>
+<path d="M65 235.60000000000002 h408" stroke="#bcc8cd"/><text x="58" y="240.60000000000002" text-anchor="end">70%</text>
+<path d="M65 193.39999999999998 h408" stroke="#bcc8cd"/><text x="58" y="198.39999999999998" text-anchor="end">80%</text>
+<path d="M65 151.2 h408" stroke="#bcc8cd"/><text x="58" y="156.2" text-anchor="end">90%</text>
+<path d="M65 109.0 h408" stroke="#bcc8cd"/><text x="58" y="114.0" text-anchor="end">100%</text>
+<text x="65.0" y="344" text-anchor="middle">0</text>
+<text x="167.0" y="344" text-anchor="middle">24</text>
+<text x="269.0" y="344" text-anchor="middle">48</text>
+<text x="371.0" y="344" text-anchor="middle">72</text>
+<text x="473.0" y="344" text-anchor="middle">96</text>
+<polyline points="82.0,247.38 116.0,139.27 150.0,126.35 184.0,119.90 218.0,118.84 252.0,117.61 286.0,116.05 320.0,114.72 354.0,115.00 388.0,116.65 422.0,113.67 456.0,114.91" stroke="#006f65" stroke-width="3.5"  fill="none"/>
+<path d="M60 395 h36" stroke="#006f65" stroke-width="4" /><text x="103" y="400">Возврат с памятью</text>
+<polyline points="82.0,304.02 116.0,236.71 150.0,202.14 184.0,171.78 218.0,155.84 252.0,148.84 286.0,133.63 320.0,129.51 354.0,126.17 388.0,123.47 422.0,118.25 456.0,118.84" stroke="#ab4717" stroke-width="3.5" stroke-dasharray="8,4" fill="none"/>
+<path d="M330 395 h36" stroke="#ab4717" stroke-width="4" stroke-dasharray="8,4"/><text x="373" y="400">Возврат после удаления</text>
+<polyline points="82.0,312.31 116.0,239.96 150.0,207.08 184.0,173.56 218.0,157.08 252.0,150.58 286.0,134.83 320.0,129.42 354.0,128.14 388.0,124.57 422.0,119.81 456.0,118.71" stroke="#6955a3" stroke-width="3.5" stroke-dasharray="2,4" fill="none"/>
+<path d="M640 395 h36" stroke="#6955a3" stroke-width="4" stroke-dasharray="2,4"/><text x="683" y="400">Новый закон</text>
+<text x="545" y="80" font-size="18">Случайные законы · шум 12%</text>
+<rect x="545" y="109" width="102" height="211" fill="#e1edef"/>
+<path d="M545 320.0 h408" stroke="#bcc8cd"/><text x="538" y="325.0" text-anchor="end">50%</text>
+<path d="M545 277.8 h408" stroke="#bcc8cd"/><text x="538" y="282.8" text-anchor="end">60%</text>
+<path d="M545 235.60000000000002 h408" stroke="#bcc8cd"/><text x="538" y="240.60000000000002" text-anchor="end">70%</text>
+<path d="M545 193.39999999999998 h408" stroke="#bcc8cd"/><text x="538" y="198.39999999999998" text-anchor="end">80%</text>
+<path d="M545 151.2 h408" stroke="#bcc8cd"/><text x="538" y="156.2" text-anchor="end">90%</text>
+<path d="M545 109.0 h408" stroke="#bcc8cd"/><text x="538" y="114.0" text-anchor="end">100%</text>
+<text x="545.0" y="344" text-anchor="middle">0</text>
+<text x="647.0" y="344" text-anchor="middle">24</text>
+<text x="749.0" y="344" text-anchor="middle">48</text>
+<text x="851.0" y="344" text-anchor="middle">72</text>
+<text x="953.0" y="344" text-anchor="middle">96</text>
+<polyline points="562.0,269.13 596.0,192.29 630.0,168.44 664.0,159.05 698.0,155.48 732.0,152.32 766.0,146.04 800.0,146.87 834.0,142.06 868.0,143.94 902.0,144.85 936.0,142.61" stroke="#006f65" stroke-width="3.5"  fill="none"/>
+<polyline points="562.0,301.04 596.0,250.99 630.0,218.67 664.0,193.21 698.0,180.57 732.0,170.63 766.0,158.91 800.0,161.02 834.0,151.22 868.0,149.52 902.0,150.30 936.0,144.62" stroke="#ab4717" stroke-width="3.5" stroke-dasharray="8,4" fill="none"/>
+<polyline points="562.0,299.30 596.0,259.83 630.0,225.03 664.0,199.48 698.0,191.97 732.0,179.24 766.0,168.44 800.0,169.99 834.0,158.09 868.0,152.23 902.0,154.79 936.0,151.13" stroke="#6955a3" stroke-width="3.5" stroke-dasharray="2,4" fill="none"/>
+<text x="500" y="370" text-anchor="middle" fill="#4a6078">Шаги от смены · средние за 8 шагов · выделены первые 24</text></g></svg>

@@ -1,0 +1,24 @@
+test_all_comparisons_required_in_both_groups (test_life17.Learning.test_all_comparisons_required_in_both_groups) ... ok
+test_cap_dominates_probe (test_life17.Learning.test_cap_dominates_probe) ... ok
+test_collection_does_not_consult_exam_or_panel (test_life17.Learning.test_collection_does_not_consult_exam_or_panel) ... ok
+test_frozen_ignores_outcome_for_update (test_life17.Learning.test_frozen_ignores_outcome_for_update) ... ok
+test_lag_never_sees_next_reward (test_life17.Learning.test_lag_never_sees_next_reward) ... ok
+test_must_test_only_on_first_and_can_decline_later (test_life17.Learning.test_must_test_only_on_first_and_can_decline_later) ... ok
+test_no_new_line_carryover (test_life17.Learning.test_no_new_line_carryover) ... ok
+test_online_changes_only_executed_head (test_life17.Learning.test_online_changes_only_executed_head) ... ok
+test_only_old_slots_are_read (test_life17.Learning.test_only_old_slots_are_read) ... ok
+test_zero_effect_not_accepted (test_life17.Learning.test_zero_effect_not_accepted) ... ok
+test_accept_requires_paid_trial (test_life17.Runtime.test_accept_requires_paid_trial) ... ok
+test_bad_batch_is_not_charged (test_life17.Runtime.test_bad_batch_is_not_charged) ... ok
+test_explicit_rejection_pays_and_keeps_parent (test_life17.Runtime.test_explicit_rejection_pays_and_keeps_parent) ... ok
+test_no_automatic_growth (test_life17.Runtime.test_no_automatic_growth) ... ok
+test_nonfinite_input (test_life17.Runtime.test_nonfinite_input) ... ok
+test_reuse_forbidden (test_life17.Runtime.test_reuse_forbidden) ... ok
+test_stale_parent_forbidden (test_life17.Runtime.test_stale_parent_forbidden) ... ok
+test_transfer_matches_replay_and_original_intact (test_life17.Runtime.test_transfer_matches_replay_and_original_intact) ... ok
+test_width_limit (test_life17.Runtime.test_width_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.058s
+
+OK

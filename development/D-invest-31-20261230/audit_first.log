@@ -1,0 +1,18 @@
+1601 8110080
+1602 8110080
+1603 8110080
+1604 8110080
+1605 8110080
+1606 8110080
+1607 8110080
+1608 8110080
+1609 8110080
+1610 8110080
+1611 8110080
+1612 8110080
+AssertionError audit.py:72 on D30 block 1501. All 12 new blocks had passed.
+Input mask dimensions (2,6,5,64,96). Original advanced indexing
+old['nlog'][:,[5,6,7,8,9,15],:,:,:,0] yielded (6,2,5,64,96).
+Swapping the first two axes restored exact equality on the failed operand.
+Correction for both masks and rewards in the verifier only: select field before slicing methods.
+No training, test trajectories, criteria, weights or analysis modified.

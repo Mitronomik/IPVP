@@ -1,0 +1,5 @@
+17694720 steps checked. All selected outcomes, internal inputs, policies and suppression intervals verified.
+Original natural misses 42 enter actual lock 42 offer before lock 42
+Past {'traps': 7115, 'orders': 7115, 'no_first_sign': 881, 'success_after_empty': 881, 'success': 7098, 'aliases': 15}
+Preview {'traps': 7115, 'orders': 7115, 'no_first_sign': 907, 'success_after_empty': 907, 'success': 7096, 'aliases': 15}
+Memory {'traps': 7115, 'orders': 7115, 'no_first_sign': 887, 'success_after_empty': 887, 'success': 7100, 'aliases': 15}

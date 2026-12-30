@@ -1,0 +1,104 @@
+{
+  "status": "exploratory",
+  "movable_switch": {
+    "n": 551,
+    "improved": 9,
+    "harmed": 14,
+    "contribution_mse": -4.366065934333966e-05,
+    "contribution_fee": 3.928825334821429e-06,
+    "contribution_net": -3.973183400851824e-05
+  },
+  "locked_switch": {
+    "n": 497,
+    "improved": 26,
+    "harmed": 17,
+    "contribution_mse": 4.6617285815489593e-05,
+    "contribution_fee": 9.91834337797619e-06,
+    "contribution_net": 5.6535629193465795e-05
+  },
+  "no_switch": {
+    "n": 15080,
+    "improved": 0,
+    "harmed": 0,
+    "contribution_mse": 0.0,
+    "contribution_fee": -1.1220238095238095e-06,
+    "contribution_net": -1.1220238095238095e-06
+  },
+  "switch_in_variable_groups": {
+    "n": 118,
+    "improved": 9,
+    "harmed": 14,
+    "contribution_mse": -4.3660659343339663e-05,
+    "contribution_fee": 2.5490680803571426e-07,
+    "contribution_net": -4.340575253530395e-05
+  },
+  "trajectories_in_variable_groups": 61,
+  "variable_windows": 611,
+  "vs_C": {
+    "mean": 0.00013425317897861888,
+    "positives": 70,
+    "negatives": 93,
+    "negligible": 5,
+    "min_loo": 0.00010717736990685856,
+    "max_loo": 0.00016051608533262132,
+    "series_means": [
+      4.816271582894248e-05,
+      0.0002077180773494677,
+      0.0001468787437574465
+    ]
+  },
+  "vs_V": {
+    "mean": 1.568177137542374e-05,
+    "positives": 112,
+    "negatives": 56,
+    "negligible": 0,
+    "min_loo": -4.6860123122663075e-06,
+    "max_loo": 3.1352341248021344e-05,
+    "series_means": [
+      7.788560447234704e-05,
+      -8.613334490979216e-05,
+      5.529305456371633e-05
+    ]
+  },
+  "vs_D": {
+    "mean": 5.0743749089988874e-06,
+    "positives": 59,
+    "negatives": 109,
+    "negligible": 0,
+    "min_loo": -1.5226794386274522e-05,
+    "max_loo": 2.0745488741751448e-05,
+    "series_means": [
+      5.0426564240727784e-05,
+      -7.283537014709954e-05,
+      3.763193063336841e-05
+    ]
+  },
+  "vs_permutation": {
+    "mean": 4.0327606286313914e-05,
+    "positives": 37,
+    "negatives": 24,
+    "negligible": 107,
+    "min_loo": 1.3475065100568186e-05,
+    "max_loo": 4.863806249299661e-05,
+    "series_means": [
+      8.464189991768095e-05,
+      -3.7526058459571994e-05,
+      7.386697740083278e-05
+    ]
+  },
+  "optimal_vs_permutation": {
+    "mean": 0.00014559297486597874,
+    "positives": 61,
+    "negatives": 0,
+    "negligible": 107,
+    "min_loo": 0.00011937076522861422,
+    "max_loo": 0.0001464647890867331,
+    "series_means": [
+      0.0001431383495684968,
+      8.830164189521212e-05,
+      0.00020533893313422725
+    ]
+  },
+  "disagreement_with_C": 1671,
+  "changes_error_vs_C": 133
+}

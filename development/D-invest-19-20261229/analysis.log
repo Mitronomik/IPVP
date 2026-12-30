@@ -1,0 +1,13 @@
+421 1395 106 unique genotypes and diagnostic-only subset
+422 1266 80 unique genotypes and diagnostic-only subset
+423 1235 108 unique genotypes and diagnostic-only subset
+424 379 0 unique genotypes and diagnostic-only subset
+425 1382 79 unique genotypes and diagnostic-only subset
+426 371 0 unique genotypes and diagnostic-only subset
+427 1440 197 unique genotypes and diagnostic-only subset
+428 1301 165 unique genotypes and diagnostic-only subset
+429 1314 75 unique genotypes and diagnostic-only subset
+430 445 0 unique genotypes and diagnostic-only subset
+431 1178 29 unique genotypes and diagnostic-only subset
+432 1343 112 unique genotypes and diagnostic-only subset
+Witnesses 66 in 7 seeds [{'pair': 'XM', 'wins': 4, 'ties': 5, 'losses': 3, 'mean': 0.00458925233617846, 'median': 0.0, 'meets': False}, {'pair': 'XS', 'wins': 3, 'ties': 4, 'losses': 5, 'mean': -0.00039529941083133564, 'median': 0.0, 'meets': False}, {'pair': 'MS', 'wins': 3, 'ties': 3, 'losses': 6, 'mean': -0.004984551747009795, 'median': -0.00041034430089791855, 'meets': False}]

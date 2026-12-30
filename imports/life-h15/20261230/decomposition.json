@@ -1,0 +1,26 @@
+{
+  "benefit": {
+    "n": 79,
+    "before": 47,
+    "after": 5,
+    "avg_gain": -0.0005342019088292301,
+    "contribution": -0.00011722764110419215,
+    "incremental": 8.756213096461933e-06
+  },
+  "harm": {
+    "n": 195,
+    "before": 128,
+    "after": 12,
+    "avg_gain": 0.00269784423788031,
+    "contribution": 0.0014613322955185015,
+    "incremental": -5.304741610172872e-06
+  },
+  "uncertain": {
+    "n": 86,
+    "before": 41,
+    "after": 18,
+    "avg_gain": -1.7195732880347707e-07,
+    "contribution": -4.107869521416396e-08,
+    "incremental": 4.673017911767467e-07
+  }
+}

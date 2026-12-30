@@ -1,0 +1,6 @@
+11 training twins and ordinary observation equivalence OK
+23 training twins and ordinary observation equivalence OK
+37 training twins and ordinary observation equivalence OK
+False max gradient discrepancy 1.748047019634047e-12
+True max gradient discrepancy 1.6647028807520448e-12
+Constant continuation and all four queries OK

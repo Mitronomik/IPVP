@@ -1,0 +1,3 @@
+11 4320 {'under': True, 'over': True, 'clean_rate': True, 'mae_vs_pool': True, 'mae_vs_same': True, 'mae_vs_shuffle': True, 'cost_vs_pool': True, 'cost_vs_same': True, 'preserve_mae': True, 'preserve_cost': True, 'all': True}
+23 4320 {'under': True, 'over': True, 'clean_rate': True, 'mae_vs_pool': True, 'mae_vs_same': True, 'mae_vs_shuffle': True, 'cost_vs_pool': True, 'cost_vs_same': True, 'preserve_mae': True, 'preserve_cost': True, 'all': True}
+37 4320 {'under': True, 'over': True, 'clean_rate': True, 'mae_vs_pool': True, 'mae_vs_same': True, 'mae_vs_shuffle': True, 'cost_vs_pool': True, 'cost_vs_same': True, 'preserve_mae': True, 'preserve_cost': True, 'all': True}

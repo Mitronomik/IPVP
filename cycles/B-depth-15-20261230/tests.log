@@ -1,0 +1,18 @@
+test_all_lines_required (test_depth15.Regression.test_all_lines_required) ... ok
+test_constant_dataset (test_depth15.Regression.test_constant_dataset) ... ok
+test_inputs (test_depth15.Regression.test_inputs) ... ok
+test_p_adjustment (test_depth15.Regression.test_p_adjustment) ... ok
+test_predictions_have_no_context_identifier (test_depth15.Regression.test_predictions_have_no_context_identifier) ... ok
+test_billing (test_depth15.Tariff.test_billing) ... ok
+test_exact_oracle_coverage (test_depth15.Tariff.test_exact_oracle_coverage) ... ok
+test_experience_must_beat_every_alternative (test_depth15.Tariff.test_experience_must_beat_every_alternative) ... ok
+test_horizon_order (test_depth15.Tariff.test_horizon_order) ... ok
+test_locked_policy_charged_at_actual_price (test_depth15.Tariff.test_locked_policy_charged_at_actual_price) ... ok
+test_only_new_data (test_depth15.Tariff.test_only_new_data) ... ok
+test_permutation_and_rule (test_depth15.Tariff.test_permutation_and_rule) ... ok
+test_ties_and_prices (test_depth15.Tariff.test_ties_and_prices) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.008s
+
+OK

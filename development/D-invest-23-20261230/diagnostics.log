@@ -1,0 +1,9 @@
+40 {'at_risk': 2880, 'eligible': 2698, 'lock': 912, 'continued_despite_eligible': 1786} both 58
+30 {'at_risk': 1968, 'eligible': 1487, 'lock': 611, 'continued_despite_eligible': 876} both 58
+20 {'at_risk': 1357, 'eligible': 1007, 'lock': 396, 'continued_despite_eligible': 611} both 56
+10 {'at_risk': 961, 'eligible': 654, 'lock': 452, 'continued_despite_eligible': 202} both 48
+R 2880 2601 2371
+Shuffle 2880 2461 2041
+N20 2880 2372 2372
+N0 2880 2458 0
+Bypass 2880 2601 0

@@ -1,0 +1,50 @@
+{
+  "11": {
+    "probe": true,
+    "short_history": true,
+    "fresh_history": true,
+    "immediate": true,
+    "expensive": true,
+    "gain": true,
+    "no_gain_short": true,
+    "no_gain_fresh": true,
+    "beats_A": true,
+    "beats_immediate": true,
+    "beats_blind": true,
+    "duration_matters": true,
+    "series_matter": true,
+    "all": true
+  },
+  "23": {
+    "probe": true,
+    "short_history": true,
+    "fresh_history": true,
+    "immediate": true,
+    "expensive": true,
+    "gain": true,
+    "no_gain_short": true,
+    "no_gain_fresh": true,
+    "beats_A": true,
+    "beats_immediate": true,
+    "beats_blind": true,
+    "duration_matters": true,
+    "series_matter": true,
+    "all": true
+  },
+  "37": {
+    "probe": true,
+    "short_history": true,
+    "fresh_history": true,
+    "immediate": true,
+    "expensive": true,
+    "gain": true,
+    "no_gain_short": true,
+    "no_gain_fresh": true,
+    "beats_A": true,
+    "beats_immediate": true,
+    "beats_blind": true,
+    "duration_matters": true,
+    "series_matter": true,
+    "all": true
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "python": "3.12.10",
+  "numpy": "2.1.3",
+  "machine": "arm64",
+  "system": "Darwin",
+  "release": "24.3.0",
+  "clock": "perf_counter_ns",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "1": {
+    "student": {
+      "ns_per_case": 11004.333333333334,
+      "teacher_over_policy": 0.9943703832654678,
+      "faster_than_teacher": 6,
+      "decision_mismatch": 0
+    },
+    "teacher": {
+      "ns_per_case": 10813.802083333334,
+      "teacher_over_policy": 1.0,
+      "faster_than_teacher": 0,
+      "decision_mismatch": 0
+    },
+    "direct": {
+      "ns_per_case": 10599.395833333334,
+      "teacher_over_policy": 1.0037657381004605,
+      "faster_than_teacher": 8,
+      "decision_mismatch": 0
+    },
+    "rule": {
+      "ns_per_case": 8707.03125,
+      "teacher_over_policy": 1.2324955645767552,
+      "faster_than_teacher": 13,
+      "decision_mismatch": 0
+    }
+  },
+  "256": {
+    "student": {
+      "ns_per_case": 127.27864583333333,
+      "teacher_over_policy": 1.6466393861892583,
+      "faster_than_teacher": 13,
+      "decision_mismatch": 0
+    },
+    "teacher": {
+      "ns_per_case": 209.47265625,
+      "teacher_over_policy": 1.0,
+      "faster_than_teacher": 0,
+      "decision_mismatch": 0
+    },
+    "direct": {
+      "ns_per_case": 124.45703125,
+      "teacher_over_policy": 1.686907856124759,
+      "faster_than_teacher": 13,
+      "decision_mismatch": 0
+    },
+    "rule": {
+      "ns_per_case": 49.20703125,
+      "teacher_over_policy": 4.230636191895272,
+      "faster_than_teacher": 13,
+      "decision_mismatch": 0
+    }
+  }
+}

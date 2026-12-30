@@ -1,0 +1,442 @@
+[
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "B",
+    "met": 3,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "C",
+    "met": 4,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "ABC",
+    "met": 7,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D36",
+    "part": "gain",
+    "met": 1,
+    "total": 3,
+    "common_blocks": 0,
+    "common_seeds": 1,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D35",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D35",
+    "part": "B",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D35",
+    "part": "C",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D35",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Main",
+    "arm": "D35",
+    "part": "ABC",
+    "met": 10,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "B",
+    "met": 3,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "C",
+    "met": 4,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "ABC",
+    "met": 7,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D36",
+    "part": "gain",
+    "met": 1,
+    "total": 3,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D35",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D35",
+    "part": "B",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D35",
+    "part": "C",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D35",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Echo",
+    "arm": "D35",
+    "part": "ABC",
+    "met": 10,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "B",
+    "met": 4,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "C",
+    "met": 4,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "ABC",
+    "met": 8,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D36",
+    "part": "gain",
+    "met": 1,
+    "total": 3,
+    "common_blocks": 0,
+    "common_seeds": 1,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D35",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D35",
+    "part": "B",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D35",
+    "part": "C",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D35",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Twice",
+    "arm": "D35",
+    "part": "ABC",
+    "met": 10,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "B",
+    "met": 3,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "C",
+    "met": 3,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "ABC",
+    "met": 6,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D36",
+    "part": "gain",
+    "met": 1,
+    "total": 3,
+    "common_blocks": 0,
+    "common_seeds": 1,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D35",
+    "part": "A",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D35",
+    "part": "B",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D35",
+    "part": "C",
+    "met": 5,
+    "total": 9,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D35",
+    "part": "all480",
+    "met": 0,
+    "total": 11,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  },
+  {
+    "panel": "Noise",
+    "arm": "D35",
+    "part": "ABC",
+    "met": 10,
+    "total": 29,
+    "common_blocks": 0,
+    "common_seeds": 0,
+    "passed": 0
+  }
+]

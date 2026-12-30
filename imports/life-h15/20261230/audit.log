@@ -1,0 +1,4 @@
+PASS 24 calibration, 96 training, 48 evaluation lines, stream IDs and per-action budgets
+PASS 4 SVD fits, 960 individual and 960 combined/control decisions, matching histories
+PASS 120 permutations, coverage, sustained labels, extra steps, retention, 9 tests
+PASS all summary fields and both verdicts. Numeric tolerance 1e-10.

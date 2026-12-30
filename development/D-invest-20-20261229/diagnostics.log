@@ -1,0 +1,22 @@
+decisions request mean 0.750347222222222 positive blocks 12
+decisions selective mean 0.21470047510242599 positive blocks 12
+decisions expected_uniform mean 0.21154896936812287 positive blocks 12
+decisions benefit_uniform mean 0.0031515057343031176 positive blocks 11
+decisions benefit_always mean 0.0006912078781567813 positive blocks 10
+decisions benefit_leader mean 0.07537354472773515 positive blocks 12
+decisions benefit_immediate mean 0.010890553547751446 positive blocks 12
+decisions always_raw_extra mean 0.0005570560107321089 positive blocks 8
+decisions fixed-choice break-even cost vs always 0.0022313231027934247
+rescued ['501', '33', '11', '2', '3', '3', '5', '102', '7', '0.15511568685920574', '0.06546938828849762', '0.029771641197435104', '0.6227019313072706', '0.1919838228942498', '0.12086427921461616', '0.23803769480244025', '1'] fresh -0.111875 -0.03 rank 2
+wrong_reversal ['501', '16', '11', '4', '3', '3', '2', '109', '44', '0.11723660859433079', '0.11145440881032627', '0.037059464321483784', '0.15123774019386288', '0.1567822767410152', '0.1152908857358566', '0.1196522268178399', '1'] fresh 0.13375 0.115 rank 2
+transfer request mean 0.8116666666666666 positive blocks 12
+transfer selective mean 0.5141346229164565 positive blocks 9
+transfer expected_uniform mean 0.5123572909472557 positive blocks 9
+transfer benefit_uniform mean 0.0017773319692008821 positive blocks 6
+transfer benefit_always mean 6.461083269202221e-05 positive blocks 6
+transfer benefit_leader mean -0.02082296133412108 positive blocks 8
+transfer benefit_immediate mean 0.003989696783911314 positive blocks 8
+transfer always_raw_extra mean 0.0008770558339746493 positive blocks 2
+transfer fixed-choice break-even cost vs always 0.004656933631723801
+transfer 600 {'among45': 13, 'asked': 487, 'preferred_before': 423, 'adopted': 395, 'would_prefer_size120': 420, 'published_rescue': 9, 'size120_rescue': 9}
+transfer 13 {'among45': 13, 'asked': 13, 'preferred_before': 13, 'adopted': 13, 'would_prefer_size120': 13, 'published_rescue': 0, 'size120_rescue': 0}

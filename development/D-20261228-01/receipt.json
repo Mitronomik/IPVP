@@ -1,0 +1,11 @@
+{
+  "scope": "D0/D0B engineering pilot",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "openblas_threads": 1,
+  "unittest": "3 passed (growth/state/serialization/budget, finite-difference gradient, repeat)",
+  "deterministic_replay": "35/35 exact equality of JSON values",
+  "d0_protocol_sha256_before_training": "ea93f8ed0b0746a75a3b009d63a8a78b0719f8d2038ff6c6785548ad767835b5",
+  "d0b_protocol_sha256_before_training": "b70defc8d33c9e03c409d916c789bc7db8db6f3f0ee5a7618dc641c0798d6581",
+  "note": "No global historical archive verification in this isolated pilot. No code modification outside bounded NumPy graph. No independent replication."
+}

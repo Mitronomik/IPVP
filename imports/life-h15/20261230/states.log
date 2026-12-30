@@ -1,0 +1,8 @@
+Life 0.2 checksums verified: 67
+series 0 16 lines verified
+series 1 16 lines verified
+series 2 16 lines verified
+48 archived starts and 240 prefixes, all features and growth invariance verified
+10080 transitions with 82470 updates and 20160 MSE values verified
+Max absolute discrepancy: {'prefix': 5.551115123125783e-17, 'weights': 0.0, 'exam': 5.551115123125783e-17, 'growth': 2.220446049250313e-16}
+PASS

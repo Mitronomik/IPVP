@@ -1,0 +1,15 @@
+test_budget_against_exhaustive (test_depth7.Checks.test_budget_against_exhaustive) ... ok
+test_cost_and_decomposition (test_depth7.Checks.test_cost_and_decomposition) ... ok
+test_equal_init_and_previous_control (test_depth7.Checks.test_equal_init_and_previous_control) ... ok
+test_fresh_replay (test_depth7.Checks.test_fresh_replay) ... ok
+test_logged_actions_and_labels (test_depth7.Checks.test_logged_actions_and_labels) ... ok
+test_masked_count_invariance (test_depth7.Checks.test_masked_count_invariance) ... ok
+test_no_count_update (test_depth7.Checks.test_no_count_update) ... ok
+test_no_hidden_forecasts (test_depth7.Checks.test_no_hidden_forecasts) ... ok
+test_support_and_balances (test_depth7.Checks.test_support_and_balances) ... ok
+test_teacher_cannot_change_direct (test_depth7.Checks.test_teacher_cannot_change_direct) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.869s
+
+OK

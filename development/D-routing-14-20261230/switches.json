@@ -1,0 +1,40 @@
+{
+  "eligible": 1802,
+  "changed": 10,
+  "reopened": 851,
+  "reopened_changed": 3,
+  "reopened_equal": 848,
+  "reversed": 1,
+  "total_reopened": 906,
+  "reopened_unprofitable": 37,
+  "unseen_pair_opportunities": 1794,
+  "comparisons": {
+    "K": {
+      "different": 1036,
+      "different_mse": 87,
+      "different_switches": 1035,
+      "unique_successes_T": 0,
+      "unique_successes_control": 945,
+      "correct_refusals_control": 2395,
+      "gross": 2.472810063955413e-06
+    },
+    "F": {
+      "different": 92,
+      "different_mse": 16,
+      "different_switches": 79,
+      "unique_successes_T": 33,
+      "unique_successes_control": 38,
+      "correct_refusals_control": 2435,
+      "gross": 5.510439536201434e-07
+    },
+    "N": {
+      "different": 942,
+      "different_mse": 157,
+      "different_switches": 725,
+      "unique_successes_T": 329,
+      "unique_successes_control": 217,
+      "correct_refusals_control": 2358,
+      "gross": -0.00012364323381025455
+    }
+  }
+}

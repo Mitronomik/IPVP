@@ -1,0 +1,43 @@
+D-open-34-20261229 52 files OK, manifest SHA256 b7bcdda87999970cb1e09db13d4cd9a8014842634b4ecb9c1b5266cf75e2767e
+D-open-memory-20261230 17 files OK, manifest SHA256 c4d4578ea14723cd0c5bd41ec131ebd9e6e085e87bf5a4898bc16f93306fe3f8
+Additional files in Open-M: 0
+model.json 0
+metrics.json 0
+decisions.jsonl.gz 0
+Python 3.12.10 Darwin arm64
+NumPy 2.1.3 PyTorch 2.6.0
+test_address_replay_changes_only_the_source (test_agent.AgentTests.test_address_replay_changes_only_the_source) ... ok
+test_double_switch_does_not_credit_an_expired_address (test_agent.AgentTests.test_double_switch_does_not_credit_an_expired_address) ... ok
+test_early_address_can_change_a_choice_with_identical_recent_history (test_agent.AgentTests.test_early_address_can_change_a_choice_with_identical_recent_history) ... ok
+test_end_to_end_on_synthetic_offers_only (test_agent.AgentTests.test_end_to_end_on_synthetic_offers_only) ... ok
+test_factual_targets_only_and_no_exam_data (test_agent.AgentTests.test_factual_targets_only_and_no_exam_data) ... ok
+test_forks_and_whole_accounting (test_agent.AgentTests.test_forks_and_whole_accounting) ... ok
+test_hidden_answer_keeps_metadata_but_no_content (test_agent.AgentTests.test_hidden_answer_keeps_metadata_but_no_content) ... ok
+test_margin_and_expired_plan (test_agent.AgentTests.test_margin_and_expired_plan) ... ok
+test_memory_long_history_mask_and_address_reads (test_agent.AgentTests.test_memory_long_history_mask_and_address_reads) ... ok
+test_new_feedback_alone_can_reverse_second_choice (test_agent.AgentTests.test_new_feedback_alone_can_reverse_second_choice) ... ok
+test_no_service_without_money_or_after_horizon (test_agent.AgentTests.test_no_service_without_money_or_after_horizon) ... ok
+test_paid_once_then_replan_or_keep (test_agent.AgentTests.test_paid_once_then_replan_or_keep) ... ok
+test_archived_pair_and_independent_forks (test_live.LiveTests.test_archived_pair_and_independent_forks) ... ok
+test_planner_checkpoint_and_invalid_journal (test_live.LiveTests.test_planner_checkpoint_and_invalid_journal) ... ok
+test_four_step_fixture (test_simulator.SimulatorTests.test_four_step_fixture) ... ok
+test_namespace_and_bounds (test_simulator.SimulatorTests.test_namespace_and_bounds) ... ok
+test_base_only_and_paired_intervals (test_summary.SummaryTests.test_base_only_and_paired_intervals) ... ok
+test_matched_transfer_requires_common_parent_and_price (test_summary.SummaryTests.test_matched_transfer_requires_common_parent_and_price) ... ok
+test_mixed_training_budgets (test_summary.SummaryTests.test_mixed_training_budgets) ... ok
+test_reject_incomplete_or_unpaired_data (test_summary.SummaryTests.test_reject_incomplete_or_unpaired_data) ... ok
+test_bill_and_equal_training_cost (test_transfer.TransferTest.test_bill_and_equal_training_cost) ... ok
+test_fixed_matches_trial_when_given_only_its_training_budget (test_transfer.TransferTest.test_fixed_matches_trial_when_given_only_its_training_budget) ... ok
+test_fixed_rejects_bad_inputs (test_transfer.TransferTest.test_fixed_rejects_bad_inputs) ... ok
+test_fixed_uses_all_whole_steps_without_a_trial (test_transfer.TransferTest.test_fixed_uses_all_whole_steps_without_a_trial) ... ok
+test_invalid_inputs (test_transfer.TransferTest.test_invalid_inputs) ... ok
+test_parent_binding_and_explicit_choice (test_transfer.TransferTest.test_parent_binding_and_explicit_choice) ... ok
+test_rejection_still_pays_and_closes (test_transfer.TransferTest.test_rejection_still_pays_and_closes) ... ok
+test_reset_and_accept_match_independent_updates (test_transfer.TransferTest.test_reset_and_accept_match_independent_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 1.850s
+
+OK
+D-open-memory-20261230 17 files OK, manifest SHA256 c4d4578ea14723cd0c5bd41ec131ebd9e6e085e87bf5a4898bc16f93306fe3f8
+Technical tests only. No scientific series started.

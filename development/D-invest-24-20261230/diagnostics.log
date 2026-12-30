@@ -1,0 +1,18 @@
+net -0.02475080181646491
+hindsight_fixed_per_row -0.011035682472984969
+hindsight_even_after_draw -0.00117565785287537
+all_splits_negative 0.7912977430555554
+accept_only_profits_with_perfect_truth 0.022132240820670866
+pairs_with_gain 0.24236111111111114
+both_loss 4364
+ordered 2742
+more 1514
+less 1336
+same 1514
+positive upper blocks 5
+increased 1560
+same 1290
+decreased 30
+mse 0.06543176410729146
+base 0.08071174344928377
+[{'policy': 'Net', 'side': 'high', 'allocated': 23.921875, 'loss': 0.0351987359150563, 'gain': 0.012982566411194382}, {'policy': 'Price', 'side': 'high', 'allocated': 30.0, 'loss': 0.031559568367989656, 'gain': 0.013193056105490387}, {'policy': 'Risk', 'side': 'high', 'allocated': 28.600694444444443, 'loss': 0.0318958032399934, 'gain': 0.013035958897538483}, {'policy': 'Equal', 'side': 'high', 'allocated': 20.0, 'loss': 0.03785805814488305, 'gain': 0.01295900325601412}, {'policy': 'Blind', 'side': 'high', 'allocated': 20.0, 'loss': 0.03834866399007902, 'gain': 0.012834676500262219}, {'policy': 'Net', 'side': 'low', 'allocated': 16.078125, 'loss': 0.010217510875773236, 'gain': 0.012682878563170257}, {'policy': 'Price', 'side': 'low', 'allocated': 10.0, 'loss': 0.011663012745702231, 'gain': 0.012207067942610266}, {'policy': 'Risk', 'side': 'low', 'allocated': 11.399305555555554, 'loss': 0.011130453707117875, 'gain': 0.012235278386331623}, {'policy': 'Equal', 'side': 'low', 'allocated': 20.0, 'loss': 0.009464514536220762, 'gain': 0.01295900325601412}, {'policy': 'Blind', 'side': 'low', 'allocated': 20.0, 'loss': 0.009587165997519754, 'gain': 0.012834676500262219}]

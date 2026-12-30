@@ -1,0 +1,29 @@
+{
+  "11": {
+    "native": false,
+    "h1_descriptive": false,
+    "balanced_hits_and_coverage": true,
+    "probe": false,
+    "explore": false,
+    "utility": true,
+    "overall": false
+  },
+  "23": {
+    "native": false,
+    "h1_descriptive": false,
+    "balanced_hits_and_coverage": true,
+    "probe": false,
+    "explore": false,
+    "utility": true,
+    "overall": false
+  },
+  "37": {
+    "native": false,
+    "h1_descriptive": false,
+    "balanced_hits_and_coverage": true,
+    "probe": false,
+    "explore": false,
+    "utility": true,
+    "overall": false
+  }
+}

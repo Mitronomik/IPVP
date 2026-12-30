@@ -1,0 +1,310 @@
+{
+  "records": [
+    {
+      "seed": 840301,
+      "features_observed_with_both_messages": 372,
+      "L_wrong": {
+        "total": 6383,
+        "both_in_training": 459,
+        "switch_to_buy": 0,
+        "switch_to_keep": 0,
+        "effect": 0.0,
+        "agree_total": 1151,
+        "agree_covered": 360
+      },
+      "L_correct": {
+        "total": 10001,
+        "both_in_training": 1185,
+        "switch_to_buy": 0,
+        "switch_to_keep": 0,
+        "effect": 0.0,
+        "agree_total": 8295,
+        "agree_covered": 994
+      }
+    },
+    {
+      "seed": 840302,
+      "features_observed_with_both_messages": 361,
+      "L_wrong": {
+        "total": 6407,
+        "both_in_training": 525,
+        "switch_to_buy": 0,
+        "switch_to_keep": 31,
+        "effect": -0.05904761904761905,
+        "agree_total": 1255,
+        "agree_covered": 421
+      },
+      "L_correct": {
+        "total": 9977,
+        "both_in_training": 1136,
+        "switch_to_buy": 1,
+        "switch_to_keep": 77,
+        "effect": -0.06690140845070422,
+        "agree_total": 8351,
+        "agree_covered": 973
+      }
+    },
+    {
+      "seed": 840303,
+      "features_observed_with_both_messages": 364,
+      "L_wrong": {
+        "total": 6421,
+        "both_in_training": 508,
+        "switch_to_buy": 0,
+        "switch_to_keep": 22,
+        "effect": -0.04330708661417323,
+        "agree_total": 1186,
+        "agree_covered": 401
+      },
+      "L_correct": {
+        "total": 9963,
+        "both_in_training": 1208,
+        "switch_to_buy": 0,
+        "switch_to_keep": 64,
+        "effect": -0.052980132450331126,
+        "agree_total": 8306,
+        "agree_covered": 1019
+      }
+    },
+    {
+      "seed": 840304,
+      "features_observed_with_both_messages": 364,
+      "L_wrong": {
+        "total": 6509,
+        "both_in_training": 493,
+        "switch_to_buy": 0,
+        "switch_to_keep": 24,
+        "effect": -0.0486815415821501,
+        "agree_total": 1164,
+        "agree_covered": 408
+      },
+      "L_correct": {
+        "total": 9875,
+        "both_in_training": 1162,
+        "switch_to_buy": 0,
+        "switch_to_keep": 58,
+        "effect": -0.04991394148020654,
+        "agree_total": 8220,
+        "agree_covered": 978
+      }
+    },
+    {
+      "seed": 840305,
+      "features_observed_with_both_messages": 369,
+      "L_wrong": {
+        "total": 6457,
+        "both_in_training": 465,
+        "switch_to_buy": 8,
+        "switch_to_keep": 0,
+        "effect": 0.017204301075268817,
+        "agree_total": 1086,
+        "agree_covered": 374
+      },
+      "L_correct": {
+        "total": 9927,
+        "both_in_training": 1125,
+        "switch_to_buy": 21,
+        "switch_to_keep": 0,
+        "effect": 0.018666666666666668,
+        "agree_total": 8230,
+        "agree_covered": 961
+      }
+    },
+    {
+      "seed": 840306,
+      "features_observed_with_both_messages": 365,
+      "L_wrong": {
+        "total": 6487,
+        "both_in_training": 506,
+        "switch_to_buy": 22,
+        "switch_to_keep": 0,
+        "effect": 0.043478260869565216,
+        "agree_total": 1141,
+        "agree_covered": 391
+      },
+      "L_correct": {
+        "total": 9897,
+        "both_in_training": 1162,
+        "switch_to_buy": 52,
+        "switch_to_keep": 0,
+        "effect": 0.04475043029259897,
+        "agree_total": 8201,
+        "agree_covered": 960
+      }
+    },
+    {
+      "seed": 840307,
+      "features_observed_with_both_messages": 362,
+      "L_wrong": {
+        "total": 6491,
+        "both_in_training": 488,
+        "switch_to_buy": 0,
+        "switch_to_keep": 181,
+        "effect": -0.3709016393442623,
+        "agree_total": 1170,
+        "agree_covered": 387
+      },
+      "L_correct": {
+        "total": 9893,
+        "both_in_training": 1213,
+        "switch_to_buy": 0,
+        "switch_to_keep": 474,
+        "effect": -0.3907666941467436,
+        "agree_total": 8189,
+        "agree_covered": 1022
+      }
+    },
+    {
+      "seed": 840308,
+      "features_observed_with_both_messages": 372,
+      "L_wrong": {
+        "total": 6484,
+        "both_in_training": 496,
+        "switch_to_buy": 24,
+        "switch_to_keep": 0,
+        "effect": 0.04838709677419355,
+        "agree_total": 1176,
+        "agree_covered": 400
+      },
+      "L_correct": {
+        "total": 9900,
+        "both_in_training": 1125,
+        "switch_to_buy": 59,
+        "switch_to_keep": 0,
+        "effect": 0.052444444444444446,
+        "agree_total": 8255,
+        "agree_covered": 970
+      }
+    },
+    {
+      "seed": 840309,
+      "features_observed_with_both_messages": 363,
+      "L_wrong": {
+        "total": 6410,
+        "both_in_training": 529,
+        "switch_to_buy": 70,
+        "switch_to_keep": 0,
+        "effect": 0.1323251417769376,
+        "agree_total": 1205,
+        "agree_covered": 432
+      },
+      "L_correct": {
+        "total": 9974,
+        "both_in_training": 1182,
+        "switch_to_buy": 155,
+        "switch_to_keep": 0,
+        "effect": 0.1311336717428088,
+        "agree_total": 8237,
+        "agree_covered": 1005
+      }
+    },
+    {
+      "seed": 840310,
+      "features_observed_with_both_messages": 368,
+      "L_wrong": {
+        "total": 6417,
+        "both_in_training": 484,
+        "switch_to_buy": 0,
+        "switch_to_keep": 5,
+        "effect": -0.010330578512396695,
+        "agree_total": 1131,
+        "agree_covered": 370
+      },
+      "L_correct": {
+        "total": 9967,
+        "both_in_training": 1185,
+        "switch_to_buy": 0,
+        "switch_to_keep": 9,
+        "effect": -0.007594936708860759,
+        "agree_total": 8280,
+        "agree_covered": 985
+      }
+    },
+    {
+      "seed": 840311,
+      "features_observed_with_both_messages": 381,
+      "L_wrong": {
+        "total": 6492,
+        "both_in_training": 505,
+        "switch_to_buy": 54,
+        "switch_to_keep": 0,
+        "effect": 0.10693069306930693,
+        "agree_total": 1165,
+        "agree_covered": 393
+      },
+      "L_correct": {
+        "total": 9892,
+        "both_in_training": 1223,
+        "switch_to_buy": 121,
+        "switch_to_keep": 0,
+        "effect": 0.09893704006541292,
+        "agree_total": 8158,
+        "agree_covered": 1024
+      }
+    },
+    {
+      "seed": 840312,
+      "features_observed_with_both_messages": 367,
+      "L_wrong": {
+        "total": 6434,
+        "both_in_training": 528,
+        "switch_to_buy": 17,
+        "switch_to_keep": 0,
+        "effect": 0.032196969696969696,
+        "agree_total": 1139,
+        "agree_covered": 423
+      },
+      "L_correct": {
+        "total": 9950,
+        "both_in_training": 1221,
+        "switch_to_buy": 39,
+        "switch_to_keep": 0,
+        "effect": 0.03194103194103194,
+        "agree_total": 8302,
+        "agree_covered": 1029
+      }
+    },
+    {
+      "seed": 840313,
+      "features_observed_with_both_messages": 367,
+      "L_wrong": {
+        "total": 6435,
+        "both_in_training": 485,
+        "switch_to_buy": 17,
+        "switch_to_keep": 0,
+        "effect": 0.03505154639175258,
+        "agree_total": 1213,
+        "agree_covered": 394
+      },
+      "L_correct": {
+        "total": 9949,
+        "both_in_training": 1180,
+        "switch_to_buy": 71,
+        "switch_to_keep": 0,
+        "effect": 0.06016949152542373,
+        "agree_total": 8229,
+        "agree_covered": 1003
+      }
+    }
+  ],
+  "pooled": {
+    "L_wrong": {
+      "total": 83827,
+      "both_in_training": 6471,
+      "switch_to_buy": 212,
+      "switch_to_keep": 263,
+      "agree_total": 15182,
+      "agree_covered": 5154,
+      "effect": -0.007881316643486324
+    },
+    "L_correct": {
+      "total": 129165,
+      "both_in_training": 15307,
+      "switch_to_buy": 519,
+      "switch_to_keep": 682,
+      "agree_total": 107253,
+      "agree_covered": 12923,
+      "effect": -0.010648722806559091
+    }
+  }
+}

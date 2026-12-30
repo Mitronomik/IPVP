@@ -1,0 +1,4 @@
+policy,behavior,open_minus_sealed,sealed_rate,min_advantage,information,joint,profitable
+B317_open,False,0.0,0.0,0.0,False,False,False
+B331_open,False,0.0,0.0,0.0,False,False,False
+B347_open,False,0.0,0.0,0.0,False,False,False

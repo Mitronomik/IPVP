@@ -1,0 +1,12 @@
+317 max empty logits open, sealed [-1.54641929 -1.61554543]
+331 max empty logits open, sealed [-2.04094106 -2.15539724]
+347 max empty logits open, sealed [-2.07931334 -0.91790056]
+Training candidates, assessments, all B trajectories OK
+All D13 plans and matched outcomes OK
+A277_N strictly negative on full support 61
+A277_D13 strictly negative on full support 14
+A293_N strictly negative on full support 63
+A293_D13 strictly negative on full support 32
+A307_N strictly negative on full support 62
+A307_D13 strictly negative on full support 6
+All policy rewards, first probes and main decisions OK

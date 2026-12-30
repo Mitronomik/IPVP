@@ -1,0 +1,84 @@
+{
+  "pair": {
+    "options": [
+      1,
+      3
+    ],
+    "rows_best_cols_recommended": [
+      [
+        26,
+        15
+      ],
+      [
+        24,
+        175
+      ]
+    ],
+    "ties": 0,
+    "best": [
+      0,
+      41,
+      0,
+      199
+    ],
+    "matches": 201,
+    "gap": 7.554743331802064e-05,
+    "correct_by_member": [
+      199,
+      211,
+      200,
+      178
+    ],
+    "distinct_from_unordered": 3
+  },
+  "all": {
+    "options": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rows_best_cols_recommended": [
+      [
+        2,
+        4,
+        8,
+        3
+      ],
+      [
+        0,
+        9,
+        10,
+        4
+      ],
+      [
+        0,
+        0,
+        21,
+        13
+      ],
+      [
+        1,
+        13,
+        13,
+        139
+      ]
+    ],
+    "ties": 0,
+    "best": [
+      17,
+      23,
+      34,
+      166
+    ],
+    "matches": 171,
+    "gap": 0.00012099399059780016,
+    "correct_by_member": [
+      163,
+      183,
+      161,
+      161
+    ],
+    "distinct_from_unordered": 6
+  }
+}

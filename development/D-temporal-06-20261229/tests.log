@@ -1,0 +1,13 @@
+test_address_cannot_see_current_data (test_time6.TestStudy.test_address_cannot_see_current_data) ... ok
+test_confidence_not_in_selection (test_time6.TestStudy.test_confidence_not_in_selection) ... ok
+test_controlled_pairs (test_time6.TestStudy.test_controlled_pairs) ... ok
+test_disagree_rule (test_time6.TestStudy.test_disagree_rule) ... ok
+test_equal_both_strata (test_time6.TestStudy.test_equal_both_strata) ... ok
+test_feedback_memory (test_time6.TestStudy.test_feedback_memory) ... ok
+test_other_lives (test_time6.TestStudy.test_other_lives) ... ok
+test_unobserved_readings (test_time6.TestStudy.test_unobserved_readings) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.313s
+
+OK

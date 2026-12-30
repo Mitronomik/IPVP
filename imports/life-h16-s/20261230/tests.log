@@ -1,0 +1,24 @@
+test_hidden_coordinates_cannot_affect_fit_or_prediction (test_signal.Features.test_hidden_coordinates_cannot_affect_fit_or_prediction) ... ok
+test_intercept_unpenalized (test_signal.Features.test_intercept_unpenalized) ... ok
+test_mask_is_after_scaling_and_before_both_paths (test_signal.Features.test_mask_is_after_scaling_and_before_both_paths) ... ok
+test_parent_retains_three_inputs (test_signal.Features.test_parent_retains_three_inputs) ... ok
+test_refit_against_rectangular_least_squares (test_signal.Features.test_refit_against_rectangular_least_squares) ... ok
+test_controls_fixed_inputs_and_charged_targets (test_signal.OldLife16.test_controls_fixed_inputs_and_charged_targets) ... ok
+test_query_matches_old_prefix_only (test_signal.OldLife16.test_query_matches_old_prefix_only) ... ok
+test_correct_stages_and_early_stop_is_blind (test_signal.Outputs.test_correct_stages_and_early_stop_is_blind) ... ok
+test_masked_scores_use_their_own_heads (test_signal.Outputs.test_masked_scores_use_their_own_heads) ... ok
+test_no_probe_on_tie_or_negative_gain (test_signal.Queries.test_no_probe_on_tie_or_negative_gain) ... ok
+test_observe_on_positive_tie_stop_if_follow_is_zero (test_signal.Queries.test_observe_on_positive_tie_stop_if_follow_is_zero) ... ok
+test_trial_after_observation (test_signal.Queries.test_trial_after_observation) ... ok
+test_trial_ends_query_sequence (test_signal.Queries.test_trial_ends_query_sequence) ... ok
+test_cost_sign_and_per_line_pairing (test_signal.Statistics.test_cost_sign_and_per_line_pairing) ... ok
+test_denominator_includes_unqueried_histories (test_signal.Statistics.test_denominator_includes_unqueried_histories) ... ok
+test_exact_coverage_thresholds (test_signal.Statistics.test_exact_coverage_thresholds) ... ok
+test_no_outcomes_allowed_before_a_request (test_signal.Statistics.test_no_outcomes_allowed_before_a_request) ... ok
+test_no_trials (test_signal.Statistics.test_no_trials) ... ok
+test_practical_depends_on_stop_at_equal_decision (test_signal.Statistics.test_practical_depends_on_stop_at_equal_decision) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.086s
+
+OK

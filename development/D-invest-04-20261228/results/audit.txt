@@ -1,0 +1,4 @@
+11 training/held-out counts and moments, two final objectives, 4320 estimates, all 16 updates, 41 test prices, 10 decisions OK
+23 training/held-out counts and moments, two final objectives, 4320 estimates, all 16 updates, 41 test prices, 10 decisions OK
+37 training/held-out counts and moments, two final objectives, 4320 estimates, all 16 updates, 41 test prices, 10 decisions OK
+All decisions verified

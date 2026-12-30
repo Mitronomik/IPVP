@@ -1,0 +1,54 @@
+{
+  "python": "3.12.10",
+  "machine": "arm64",
+  "torch": "2.6.0",
+  "numpy": "2.1.3",
+  "threads": 1,
+  "policies": [
+    "masked",
+    "teacher",
+    "direct_masked",
+    "rule",
+    "force_first",
+    "force_second",
+    "O",
+    "blind",
+    "full",
+    "direct",
+    "old_student",
+    "old_direct"
+  ],
+  "tariffs": [
+    0.005,
+    0.03,
+    0.08
+  ],
+  "width": {
+    "masked": 4,
+    "teacher": 24,
+    "direct_masked": 4,
+    "rule": 0,
+    "O": 0,
+    "full": 4,
+    "direct": 4,
+    "old_student": 4,
+    "old_direct": 4
+  },
+  "panels": [
+    [
+      "base",
+      11,
+      2048
+    ],
+    [
+      "new",
+      12,
+      2048
+    ],
+    [
+      "held",
+      13,
+      4096
+    ]
+  ]
+}
