@@ -1,0 +1,15 @@
+test_cap (test_life18.ControllerTests.test_cap) ... ok
+test_detect_tampering (test_life18.ControllerTests.test_detect_tampering) ... ok
+test_growth_preserves_predictions (test_life18.ControllerTests.test_growth_preserves_predictions) ... ok
+test_isolated_partitions (test_life18.ControllerTests.test_isolated_partitions) ... ok
+test_last_paid_only (test_life18.ControllerTests.test_last_paid_only) ... ok
+test_no_future_observation (test_life18.ControllerTests.test_no_future_observation) ... ok
+test_null_slot (test_life18.ControllerTests.test_null_slot) ... ok
+test_optional_first_probe (test_life18.ControllerTests.test_optional_first_probe) ... ok
+test_prices_and_probe_isolation (test_life18.ControllerTests.test_prices_and_probe_isolation) ... ok
+test_shuffle_effects (test_life18.ControllerTests.test_shuffle_effects) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.154s
+
+OK

@@ -1,5 +1,7 @@
 # ИПВП · Память, получение знаний и проверка собственного влияния
 
+**[Life-H18 · проверка H18](imports/life-h18/20261230/)** · [Сводка этапа 18](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-18)
+
 **[Life-H17 · Наследование весов и память о пробах](imports/life-h17/20261230/)** · [Сводка этапа 17](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-17)
 
 **[Life-H16-S · Что сообщает расширенная копия](imports/life-h16-s/20261230/)** · [Итоги этапа 16](https://github.com/Mitronomik/IPVP/tree/main/parallel/20261230/round-16)
