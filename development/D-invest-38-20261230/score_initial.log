@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/21604f7322b0/invest38/score.py", line 89, in <module>
+    check();verdict(diag(),native())
+                    ^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest38/score.py", line 31, in diag
+    write('diagnostic',out);write('orders',profiles)
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/21604f7322b0/invest38/model.py", line 19, in write
+    w=csv.DictWriter(out,fieldnames=data[0]);w.writeheader();w.writerows(data)
+                                                             ^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/csv.py", line 167, in writerows
+    return self.writer.writerows(map(self._dict_to_list, rowdicts))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/csv.py", line 159, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'erase', 'single_erase', 'late', 'conflict_late', 'conflict_erase', 'single_late'
