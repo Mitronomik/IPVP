@@ -1,0 +1,6 @@
+clean [66668, 167, 54798, 451, 4]
+noise [57100, 1026, 48634, 3200, 28627]
+blind [30313, 1158, 48634, 3200, 1840]
+high [36603, 1341, 35079, 3200, 24522]
+shift [57100, 14611, 48634, 3200, 28627]
+OK. Split, probe masks, paired inputs, sampling, decision and net utility in all five worlds.
