@@ -1,0 +1,24 @@
+test_excess_mac (test_life14.ArchiveChecks.test_excess_mac) ... ok
+test_forged_ids (test_life14.ArchiveChecks.test_forged_ids) ... ok
+test_last_shared_input_checked (test_life14.ArchiveChecks.test_last_shared_input_checked) ... ok
+test_last_shared_weight_checked (test_life14.ArchiveChecks.test_last_shared_weight_checked) ... ok
+test_padding_must_be_zero (test_life14.ArchiveChecks.test_padding_must_be_zero) ... ok
+test_width_without_acceptance (test_life14.ArchiveChecks.test_width_without_acceptance) ... ok
+test_cap_disables_all_gates (test_life14.Gate.test_cap_disables_all_gates) ... ok
+test_feature_order_and_epsilon (test_life14.Gate.test_feature_order_and_epsilon) ... ok
+test_first_exact_threshold (test_life14.Gate.test_first_exact_threshold) ... ok
+test_fresh_must_improve (test_life14.Gate.test_fresh_must_improve) ... ok
+test_intercept_and_constant_columns (test_life14.Gate.test_intercept_and_constant_columns) ... ok
+test_slow_requires_two_of_three_complete (test_life14.Gate.test_slow_requires_two_of_three_complete) ... ok
+test_strict_positive_net (test_life14.Gate.test_strict_positive_net) ... ok
+test_worst_memory_blocks_admission (test_life14.Gate.test_worst_memory_blocks_admission) ... ok
+test_batch_and_memory_split (test_life14.Simulation.test_batch_and_memory_split) ... ok
+test_caps_and_controller_charge (test_life14.Simulation.test_caps_and_controller_charge) ... ok
+test_changing_fresh_and_trial_cannot_change_net_decision (test_life14.Simulation.test_changing_fresh_and_trial_cannot_change_net_decision) ... ok
+test_exams_from_padded_tensor (test_life14.Simulation.test_exams_from_padded_tensor) ... ok
+test_shadow_never_changes_hold (test_life14.Simulation.test_shadow_never_changes_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.084s
+
+OK
