@@ -1,0 +1,45 @@
+SHA256SUMS 38 files OK
+D-routing-14 39
+SHA256SUMS 29 files OK
+D-temporal-14 30
+SHA256SUMS 43 files OK
+B-depth-14 44
+SHA256SUMS 73 files OK
+Life-H14 74
+Ran 17 tests in 0.037s
+
+OK
+Ran 17 tests in 0.677s
+
+OK
+Ran 20 tests in 1.460s
+
+OK
+Ran 19 tests in 0.067s
+
+OK
+Hub tests
+test_pins (test_recheck.Archive.test_pins) ... ok
+test_replay_keys_values_types_count (test_recheck.Archive.test_replay_keys_values_types_count) ... ok
+test_comparison_rejects_mismatches (test_recheck.Scoring.test_comparison_rejects_mismatches) ... ok
+test_constant_effects (test_recheck.Scoring.test_constant_effects) ... ok
+test_joint_rule (test_recheck.Scoring.test_joint_rule) ... ok
+test_monotonic_holm (test_recheck.Scoring.test_monotonic_holm) ... ok
+test_series_and_strict_threshold (test_recheck.Scoring.test_series_and_strict_threshold) ... ok
+test_unit_of_analysis (test_recheck.Scoring.test_unit_of_analysis) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.008s
+
+OK
+Git reader test in a temporary tree with local test references
+round-14 17 files verified
+D-routing-14 38 files verified
+D-temporal-14 29 files verified
+B-depth-14 43 files verified
+Life-H14 73 files verified
+Primary arrays reproduce summary.json
+Branch verdicts and specified comparisons match
+Matched Life continuations verified
+Reported effects reproduce effects.svg
+Git reader passed on the staged tree

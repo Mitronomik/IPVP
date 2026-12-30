@@ -1,0 +1,92 @@
+[
+  {
+    "id": "D-routing-14",
+    "branch": "ipvp-d-routing-20261229",
+    "folder": "development/D-routing-14-20261230",
+    "base": "d3b43499d413dba5f7b2cfdc27d7d814d7a7cb7a",
+    "protocol": "5b3d842975de79e04fc790e231d55c0aed3d9794",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "e2c5e477da47117b4ab553c6ee29a79d698c0d15",
+    "code_files": [
+      "route14.py"
+    ],
+    "results": "f172ab008c5d3baed5eb4596917a20dfc6cd179d",
+    "report": "e7b9f28fd094bc499fa63d6a7657c898f82859fd",
+    "manifest_sha256": "554ae6b1e46f15ca7dfffd1b812a2374dc105ecbdb0b7ddf0961a98aef1fb4f5",
+    "files": 39
+  },
+  {
+    "id": "D-temporal-14",
+    "branch": "ipvp-d-temporal-20261229",
+    "folder": "development/D-temporal-14-20261230",
+    "base": "38fc7150afa1729cd3f3e665c625c5e7c91e011a",
+    "protocol": "c36b865b9f7720279cbe24343701253418812245",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "8d58cfe52ccb8162eeb18c3d37a75eef1f65df18",
+    "code_files": [
+      "time14.py"
+    ],
+    "results": "589a5f2e2fe35dd8ac4d3dbc309bf895110c0550",
+    "report": "08c0a542a3a5590bd0880f0d623139e71eba041e",
+    "manifest_sha256": "e8c3a1d0f073f5b04e43b16ec7c2cacc897135e2c301f421cf9d8a2dd5bed852",
+    "files": 30
+  },
+  {
+    "id": "B-depth-14",
+    "branch": "ipvp-b-depth-20261229",
+    "folder": "cycles/B-depth-14-20261230",
+    "base": "ccd4d613e6ba83cb90305e20408f77f98175d59c",
+    "protocol": "9066fc3288e4142cffb50f5473bb590852585627",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "7b97a029813c0d78d04c8ea28af329b5f81ac93c",
+    "code_files": [
+      "depth14.py"
+    ],
+    "results": "1cef3f0541af1c56f2b10b328ed22055d1ca9ae1",
+    "report": "ae66fbc64a0f3cd2968a2c1a137eee2a17c29c1d",
+    "manifest_sha256": "e6e37ce87492ef8ad0a125962882d3b89f8748a419adeca2c4d7d2a3391cc88b",
+    "files": 44
+  },
+  {
+    "id": "Life-H14",
+    "branch": "ipvp-d-life-20261229",
+    "folder": "imports/life-h14/20261230",
+    "base": "3dd56c22a91860f51dacb3e4ecf3b579acdd1839",
+    "protocol": "7e98b113da297c9129c511089a3b9dfe8e239c2c",
+    "protocol_files": [
+      "PROTOCOL.md"
+    ],
+    "code": "ad33bcc24da02be3c80af5d1bbd979c72562ec4c",
+    "code_files": [
+      "life14.py"
+    ],
+    "results": "b510f84e4413c6b63b5cc34b692b398ec0e71e7e",
+    "first": "85e97d5c3e4b74082af2ae8c4fe4d31da74596d3",
+    "first_files": [
+      "first-run.log",
+      "FIRST.sha256"
+    ],
+    "diagnostic": "4d86d08ff83e602983d691132d3b9f70eba3a83f",
+    "diagnostic_files": [
+      "PAIRED.md",
+      "paired14.py"
+    ],
+    "paired": "28b2ce3a7ff4fd9138c25d64f180ee0a96ce0242",
+    "paired_files": [
+      "paired/paired0.npz",
+      "paired/paired1.npz",
+      "paired/paired2.npz",
+      "paired/summary.json",
+      "paired.log"
+    ],
+    "report": "554731e4591a82b959f753720038976db2144954",
+    "manifest_sha256": "fd78ffc8e41b18798683bc83b849f4f5ac3fbadd7d9d50e4c2cb4c1f8b91a878",
+    "files": 74
+  }
+]

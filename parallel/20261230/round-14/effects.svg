@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="984" viewBox="0 0 1040 984" role="img">
+<title>Этап 14. Средние парные разности и 95% интервалы</title>
+<rect width="1040" height="984" rx="14" fill="#f7f8fb"/>
+<g font-family="Arial, sans-serif" fill="#1e3347">
+<text x="30" y="40" text-anchor="start" font-weight="700" font-size="26" fill="#1e3347">ИПВП   /   Этап 14</text>
+<text x="1010" y="38" text-anchor="end" font-weight="400" font-size="17" fill="#1e3347">Положительная разность означает выигрыш сети</text>
+<path d="M32.00 67L1008.00 67" stroke="#ced8e2" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="100" text-anchor="start" font-weight="700" font-size="21" fill="#1e3347">Контролируемая эволюция Life</text>
+<text x="1008" y="99" text-anchor="end" font-weight="400" font-size="16" fill="#4b6175">снижение потери на поколение × 10³</text>
+<path d="M562.00 125L562.00 245" stroke="#8293a5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="562" y="120" text-anchor="middle" font-weight="400" font-size="14" fill="#6b8090">0</text>
+<text x="32" y="143" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">До смены против постоянного поиска</text>
+<path d="M494.93 137L566.83 137" stroke="#546b83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="530.88" cy="137" r="6.8" fill="#546b83" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="143" text-anchor="end" font-weight="600" font-size="14" fill="#546b83">-1,50  [-3,24 … +0,23]</text>
+<text x="32" y="186" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">После смены против запрета с начала</text>
+<path d="M598.50 180L716.21 180" stroke="#126a60" stroke-width="4" stroke-linecap="round"/>
+<circle cx="657.35" cy="180" r="6.8" fill="#126a60" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="186" text-anchor="end" font-weight="600" font-size="14" fill="#126a60">+4,61  [+1,76 … +7,45]</text>
+<text x="32" y="229" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Весь опыт против правила замедления</text>
+<path d="M513.67 223L586.13 223" stroke="#546b83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="549.90" cy="223" r="6.8" fill="#546b83" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="229" text-anchor="end" font-weight="600" font-size="14" fill="#546b83">-0,58  [-2,33 … +1,17]</text>
+<path d="M32.00 273L1008.00 273" stroke="#ced8e2" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="306" text-anchor="start" font-weight="700" font-size="21" fill="#1e3347">Смена поиска</text>
+<text x="1008" y="305" text-anchor="end" font-weight="400" font-size="16" fill="#4b6175">снижение потери на окно × 10⁶</text>
+<path d="M562.00 331L562.00 451" stroke="#8293a5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="562" y="326" text-anchor="middle" font-weight="400" font-size="14" fill="#6b8090">0</text>
+<text x="32" y="349" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против прежнего контроллера N</text>
+<path d="M407.79 343L531.92 343" stroke="#ae4625" stroke-width="4" stroke-linecap="round"/>
+<circle cx="472.64" cy="343" r="6.8" fill="#ae4625" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="349" text-anchor="end" font-weight="600" font-size="14" fill="#ae4625">-124,94  [-215,60 … -42,05]</text>
+<text x="32" y="392" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против сохранения V</text>
+<path d="M481.72 386L556.62 386" stroke="#ae4625" stroke-width="4" stroke-linecap="round"/>
+<circle cx="519.86" cy="386" r="6.8" fill="#ae4625" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="392" text-anchor="end" font-weight="600" font-size="14" fill="#ae4625">-58,91  [-112,24 … -7,53]</text>
+<text x="32" y="435" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против перестановки решений</text>
+<path d="M554.85 429L567.26 429" stroke="#546b83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="561.49" cy="429" r="6.8" fill="#546b83" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="435" text-anchor="end" font-weight="600" font-size="14" fill="#546b83">-0,72  [-10,00 … +7,36]</text>
+<path d="M32.00 479L1008.00 479" stroke="#ced8e2" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="512" text-anchor="start" font-weight="700" font-size="21" fill="#1e3347">Длина памяти</text>
+<text x="1008" y="511" text-anchor="end" font-weight="400" font-size="16" fill="#4b6175">изменение точности или доли, п. п.</text>
+<path d="M562.00 537L562.00 657" stroke="#8293a5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="562" y="532" text-anchor="middle" font-weight="400" font-size="14" fill="#6b8090">0</text>
+<text x="32" y="555" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Удержание против окна 32</text>
+<path d="M526.17 549L538.01 549" stroke="#ae4625" stroke-width="4" stroke-linecap="round"/>
+<circle cx="532.09" cy="549" r="6.8" fill="#ae4625" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="555" text-anchor="end" font-weight="600" font-size="14" fill="#ae4625">-0,451  [-0,540 … -0,362]</text>
+<text x="32" y="598" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Новая смена против окна 32</text>
+<path d="M626.70 592L642.14 592" stroke="#126a60" stroke-width="4" stroke-linecap="round"/>
+<circle cx="634.42" cy="592" r="6.8" fill="#126a60" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="598" text-anchor="end" font-weight="600" font-size="14" fill="#126a60">+1,091  [+0,975 … +1,208]</text>
+<text x="32" y="641" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Полная цепочка против перестановки</text>
+<path d="M407.79 635L641.76 635" stroke="#546b83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="524.78" cy="635" r="6.8" fill="#546b83" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="641" text-anchor="end" font-weight="600" font-size="14" fill="#546b83">-0,561  [-2,324 … +1,202]</text>
+<path d="M32.00 685L1008.00 685" stroke="#ced8e2" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="718" text-anchor="start" font-weight="700" font-size="21" fill="#1e3347">Покупка опыта</text>
+<text x="1008" y="717" text-anchor="end" font-weight="400" font-size="16" fill="#4b6175">изменение отдачи × 10⁶ на случай</text>
+<path d="M562.00 743L562.00 863" stroke="#8293a5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="562" y="738" text-anchor="middle" font-weight="400" font-size="14" fill="#6b8090">0</text>
+<text x="32" y="761" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против запрета покупок</text>
+<path d="M651.01 755L716.21 755" stroke="#126a60" stroke-width="4" stroke-linecap="round"/>
+<circle cx="683.61" cy="755" r="6.8" fill="#126a60" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="761" text-anchor="end" font-weight="600" font-size="14" fill="#126a60">+1010,52  [+739,66 … +1281,39]</text>
+<text x="32" y="804" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против покупки при скидке 90%</text>
+<path d="M550.14 798L600.91 798" stroke="#546b83" stroke-width="4" stroke-linecap="round"/>
+<circle cx="575.52" cy="798" r="6.8" fill="#546b83" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="804" text-anchor="end" font-weight="600" font-size="14" fill="#546b83">+112,37  [-98,55 … +323,29]</text>
+<text x="32" y="847" text-anchor="start" font-weight="400" font-size="16" fill="#1e3347">Против правила короткого горизонта</text>
+<path d="M465.18 841L510.11 841" stroke="#ae4625" stroke-width="4" stroke-linecap="round"/>
+<circle cx="487.64" cy="841" r="6.8" fill="#ae4625" stroke="white" stroke-width="1.5"/>
+<text x="1014" y="847" text-anchor="end" font-weight="600" font-size="14" fill="#ae4625">-617,86  [-804,55 … -431,18]</text>
+<text x="32" y="933" text-anchor="start" font-weight="400" font-size="16" fill="#44596b">В каждой группе своя шкала. Показаны парные 95% интервалы.</text>
+<text x="32" y="960" text-anchor="start" font-weight="400" font-size="16" fill="#44596b">Поправки на несколько сравнений и условия зачёта приведены в отчёте.</text>
+</g></svg>

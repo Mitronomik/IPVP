@@ -1,0 +1,37 @@
+{
+  "threads": {
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "KMP_USE_SHM": "0"
+  },
+  "python": "3.12.10",
+  "runs": {
+    "D-routing-14": {
+      "script": "route14.py",
+      "started_utc": "2026-12-30T06:49:08.033+00:00",
+      "ended_utc": "2026-12-30T06:52:48.384+00:00",
+      "exit_code": 0
+    },
+    "D-temporal-14": {
+      "script": "time14.py",
+      "started_utc": "2026-12-30T06:49:08.035+00:00",
+      "ended_utc": "2026-12-30T06:49:40.577+00:00",
+      "exit_code": 0
+    },
+    "B-depth-14": {
+      "script": "depth14.py",
+      "started_utc": "2026-12-30T06:49:08.036+00:00",
+      "ended_utc": "2026-12-30T06:51:11.121+00:00",
+      "exit_code": 0
+    },
+    "Life-H14": {
+      "script": "life14.py",
+      "started_utc": "2026-12-30T06:49:08.037+00:00",
+      "ended_utc": "2026-12-30T06:50:43.705+00:00",
+      "exit_code": 0
+    }
+  },
+  "elapsed_seconds": 220.55
+}

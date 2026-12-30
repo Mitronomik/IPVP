@@ -1,0 +1,13 @@
+D-routing-14 started
+D-temporal-14 started
+B-depth-14 started
+Life-H14 started
+D-temporal-14 exit 0
+Life-H14 exit 0
+B-depth-14 exit 0
+D-routing-14 exit 0
+D-routing-14 686 arrays verified, all tables and reports identical
+D-temporal-14 234 arrays verified, all tables and reports identical
+B-depth-14 975 arrays verified, all tables and reports identical
+Life-H14 294 arrays verified, all tables and reports identical
+Isolated parallel launch reproduced summary.json byte for byte
