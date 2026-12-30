@@ -1,0 +1,10 @@
+             training  validation    shared
+m  search                                  
+16 disjoint  0.000025    0.000047  0.000000
+   free      0.000021    0.000045  0.615385
+24 disjoint  0.000026    0.000068  0.000000
+   free      0.000021    0.000058  1.000000
+m
+16     8
+24    13
+Name: shared, dtype: int64
